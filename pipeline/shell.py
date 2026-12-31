@@ -58,7 +58,7 @@ def outside():
     """The closed house, seen from outside."""
     P = PLANES; under = lambda s, *names: s if not names else under(P[names[0]].under(s), *names[1:])
     study, bed, dormer = bounds(ROOMS["study"]["floor"]), bounds(ROOMS["bedroom-3"]["floor"]), bounds(H["dormer"]["plan"]); t = 0.14
-    low = MAIN.difference(unary_union([Polygon(H["nook"]["plan"]), Polygon(H["dining_bay"]["plan"]), Polygon(H["chase"]["plan"])]).buffer(0.001)).buffer(-0.001, join_style=2).buffer(0.001, join_style=2)
+    low = MAIN.difference(unary_union([Polygon(H["nook"]["plan"]), Polygon(H["dining_bay"]["plan"]), Polygon(H["chase"]["plan"])]).buffer(-0.002, join_style=2)).buffer(-0.001, join_style=2).buffer(0.001, join_style=2)
     garage = low.intersection(box(mx0 - 1, my0 - 1, x_of("dining")[0] - 0.05, bounds(ROOMS["garage"]["floor"])[3] + 0.06)); wing = low.intersection(box(ux1, my0, mx1 + 1, my1 + 1)); core = low.intersection(box(ux0 - 0.01, bounds(ROOMS["foyer"]["floor"])[1] - 0.15, ux1 + 0.01, my1 + 1))
     front_gable = lambda b, e: box(b[0] - t, b[1] - t, b[2] + t, e)
     sr = R["side-front"]; SX = sr["x"]; mx_garage = bounds(ROOMS["garage"]["floor"])[2] + 0.14; uy_side = 0.7

@@ -34,10 +34,10 @@ def gather(which=None):
 
 def lid():
     """The solid house is hollow, has no bottom, and its foundation ends at the lawn. Without this black tray around the basement, light from under the lawn comes up inside the walls and glows along
-    the edges of the rooms. It stands 8 cm inside the foundation."""
+    the edges of the rooms. It stands 2 cm inside the foundation, and 8 cm under the study, whose wall is drawn farther in."""
     from bl.house import HOUSE, faces
     P = [p for v in HOUSE["levels"].values() for ring in v["outline"] for p in ring]; (x0, y0), (x1, y1) = [[f(p[i] for p in P) + d for i in (0, 1)] for f, d in ((min, -0.15), (max, 0.15))]
-    t = faces("block", "").astype(float); n = np.cross(t[:, 1] - t[:, 0], t[:, 2] - t[:, 0]); n /= np.maximum(np.linalg.norm(n, axis=1, keepdims=True), 1e-12); side = np.abs(n[:, 2]) < 0.3; t = t[side] - n[side][:, None] * 0.08; t[..., 0] = np.clip(t[..., 0], -12.05, 6.57)
+    t = faces("block", "").astype(float); n = np.cross(t[:, 1] - t[:, 0], t[:, 2] - t[:, 0]); n /= np.maximum(np.linalg.norm(n, axis=1, keepdims=True), 1e-12); side = np.abs(n[:, 2]) < 0.3; t = t[side] - n[side][:, None] * np.where((t[side][:, :, 1].mean(1) < -1) & (t[side][:, :, 0].min(1) > 2), 0.08, 0.02)[:, None, None]; t[..., 0] = np.clip(t[..., 0], -12.05, 6.57)
     v = [(x0, y0, -3.19), (x1, y0, -3.19), (x1, y1, -3.19), (x0, y1, -3.19), *map(tuple, t.reshape(-1, 3))]; f = [(0, 1, 2, 3), *[(k, k + 1, k + 2) for k in range(4, len(v), 3)]]
     me = bpy.data.meshes.new("lid"); me.from_pydata(v, [], f); m = bpy.data.materials.new("lid"); b = m.node_tree.nodes["Principled BSDF"]
     b.inputs["Base Color"].default_value = (0, 0, 0, 1); b.inputs["Specular IOR Level"].default_value = 0; me.materials.append(m); bpy.context.scene.collection.objects.link(bpy.data.objects.new("lid", me))
