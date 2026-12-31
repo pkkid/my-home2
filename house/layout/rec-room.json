@@ -238,8 +238,8 @@
    "id": "rec-room-game-table",
    "asset": "rec-room-game-table",
    "position": [
-    -0.85,
-    5.35,
+    -0.95,
+    5.47,
     -2.638
    ],
    "rotation": 0,
@@ -250,17 +250,17 @@
    ],
    "look": "Game table under a brown vinyl cover, balls in their racks",
    "seen": "B 172-275",
-   "basis": "read from the video +/- 0.15"
+   "basis": "video +/- 0.15, then moved so that there is room to walk past (owner)"
   },
   {
    "id": "rec-room-rocker",
    "asset": "rec-room-rocker",
    "position": [
-    0.55,
-    4.25,
+    0.88,
+    4.135,
     -2.638
    ],
-   "rotation": 172,
+   "rotation": 180,
    "size": [
     0.627,
     0.852,
@@ -268,7 +268,7 @@
    ],
    "look": "Red brown rocking chair with slats and a woven rush seat",
    "seen": "B 172-275",
-   "basis": "read from the video +/- 0.15"
+   "basis": "video +/- 0.15, then moved so that there is room to walk past (owner)"
   },
   {
    "id": "rec-room-barrel",
