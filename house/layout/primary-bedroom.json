@@ -221,7 +221,7 @@
    "asset": "primary-dresser-oak-9drawer",
    "position": [
     -4.372,
-    4.97,
+    5.08,
     2.718
    ],
    "rotation": 270,
@@ -241,7 +241,7 @@
    "asset": "primary-mirror-oak-arched",
    "position": [
     -4.1795,
-    4.97,
+    5.08,
     3.518
    ],
    "rotation": 270,
@@ -263,7 +263,7 @@
    "asset": "primary-side-chair-oak",
    "position": [
     -4.402,
-    6.03,
+    6.13,
     2.718
    ],
    "rotation": 270,
@@ -284,7 +284,7 @@
    "asset": "tv-primary-40in",
    "position": [
     -4.1755,
-    3.89,
+    3.94,
     4.083
    ],
    "rotation": 270,
@@ -301,7 +301,7 @@
    "basis": "measured +/- 0.05",
    "mount": [
     -4.122,
-    3.89,
+    3.94,
     4.083
    ]
   },
@@ -520,7 +520,7 @@
    "asset": "tv-remote-black",
    "position": [
     -4.44,
-    4.52,
+    4.63,
     3.518
    ],
    "rotation": 262,
@@ -542,7 +542,7 @@
    "asset": "plant-jade",
    "position": [
     -4.36,
-    5.6,
+    5.71,
     3.518
    ],
    "rotation": 20,
