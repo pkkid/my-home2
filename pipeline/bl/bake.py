@@ -449,7 +449,7 @@ def arrange(e, inside, door):
     if door and e.get("door", e["id"]) == door: return 1
     if ajar and e["id"].startswith(ajar + "/"): return 1
     if e.get("unlit"): return None                             # a toilet lid, or the doors in front of a dart board: what they cover would stay black after opening
-    if inside and e.get("into") and e["parts"][0]["type"] == "slide": return None      # two sliding panels that are both open only change places
+    if inside and e.get("into"): return None                   # the doors of a closet: two sliding panels that are both open only change places, and a leaf that swings inward cuts a narrow closet in two
     return 1 if inside and not e.get("outdoors") else e.get("start", 0)
 
 

@@ -116,7 +116,7 @@ Learned in phase 0, so the house avoids it:
 
 - Bake rooms with everything in its starting position. Moving parts use light probes,
   not lightmaps, so they look right at any angle.
-- Bake closet, pantry, fridge, and oven interiors separately, lit as if open. They are
+- Bake closet, pantry, fridge, and oven interiors separately, lit as if open. The doors of closets are taken away for it (`into`, `arrange()` in `bake.py`). They are
   hidden while closed.
 - The fridge and oven have an interior light that comes on with the door.
 - Opening an exterior door lets daylight in. Bake that as an extra daylight layer for the

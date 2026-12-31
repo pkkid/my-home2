@@ -18,13 +18,13 @@ export class Seen {
   zone = '';
   seen = new Set<Chunk>();
 
-  /** What stands behind a closed closet or fridge door is not drawn, unless the door is glass. The walls of a closet stay, because they show in the crack between its doors. */
+  /** What stands behind a closed closet or fridge door is not drawn, unless the door is glass or the visitor is in there. The walls of a closet stay, because they show in the crack between its doors. */
   hide() {
     for (const [zone, meshes] of this.insides) {
       const doors = this.world.openings.filter(o =>
         zone.startsWith('in ') ? o.cfg.id.startsWith(`${zone.slice(3)}/`) : o.cfg.into === zone,
       );
-      const shown = !doors.length || doors.some(o => o.t > 0 || o.clear);
+      const shown = !doors.length || zone === this.zone || doors.some(o => o.t > 0 || o.clear);
       for (const m of meshes) m.visible = shown;
     }
     this.world.carry?.shut(id => {
@@ -52,6 +52,7 @@ export class Seen {
     const zone = this.world.plan.zoneAt(p) || this.world.plan.outside.name;
     if (zone === this.zone && !force) return;
     this.zone = zone;
+    this.hide();
     const seen = new Set(
       [...this.world.chunks.values()].filter(c => c.state === 'here' && this.world.loading.rank(c) === 0),
     );
