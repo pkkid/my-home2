@@ -1,4 +1,4 @@
-# House 2: photorealistic web walkthrough
+# House Two: photorealistic web walkthrough
 
 Build a photorealistic 3D version of the owner's second real house that people can walk
 through in a browser, inside and out. Assets are made in Blender and displayed with
@@ -440,11 +440,8 @@ Defaults apply until answered. Questions that came out of measuring are in `docs
 
 | Question | Default |
 |---|---|
-| Put the site online at house2.pkarma.com? | Not before the owner says so |
 | The GitHub repo is public. Make it private before the first push? | Nothing is pushed until answered |
-| What is the site called? | House 2 |
 | Other characters than those of the sister project? | The same four |
-| Pool open in summer dress, or covered as filmed? | Open |
 | Family photos on the walls | Same frame, neutral landscape |
 | Straight-on photos of the wall art, saved to `reference/artwork/` | Video frames, stand-ins where they are too poor |
 | Cars in the garage or driveway? | No |

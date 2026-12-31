@@ -42,4 +42,5 @@ All furniture is made by `assets/rec-room-kit/reckit.py`, its folders by `folder
 
 - Sizes of the furniture +/- 5 cm, places +/- 15 cm. Backs, undersides, and the insides of the cabinet and fridges were never seen.
 - The street print and the city view are blurred in the video. Straight-on photos of all pictures here would help.
+- The old prints of a city, a canal, and a tower stay (owner, 2026-12-31), without titles or names.
 - The closet behind the green door is not in `house/house.json`, so the door stays shut.

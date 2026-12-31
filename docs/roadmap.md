@@ -1,4 +1,4 @@
-# House 2 roadmap
+# House Two roadmap
 
 The first complete version stood on 2026-12-31: all rooms, the yard, and the light. The owner has not walked through it yet. Nothing is online or pushed.
 

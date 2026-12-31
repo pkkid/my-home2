@@ -64,7 +64,7 @@ await run(async () => {
   await page.evaluate(() => document.fonts.ready);
   let v = await state('loading', `hello line people progress keys quality${esc}`);
   check('says how far it is', /[A-Z][a-z ]+ \d+%/.test(v.text));
-  check('named House 2', /^house 2/i.test(v.text) && (await page.title()) === 'House 2');
+  check('named House Two', /^house two/i.test(v.text) && (await page.title()) === 'House Two');
   check(
     'its own fonts are used',
     await page.evaluate(() => [...document.fonts].filter(f => f.status === 'loaded').length === 2),

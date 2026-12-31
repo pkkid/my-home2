@@ -1,6 +1,6 @@
 // What is special about this house, and which parts of the engine it uses. Everything else is read from the packed scene (rooms/house/scene.json, house/house.json).
 
-export const TITLE = 'House 2';
+export const TITLE = 'House Two';
 /** Where a visit begins, if the scene does not say it. */
 export const START = 'go-front';
 
