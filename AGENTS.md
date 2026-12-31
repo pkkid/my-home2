@@ -341,7 +341,7 @@ How it all works is in `docs/walkthrough.md`, `docs/features.md`, `docs/games.md
 
 ## 11. Order of work
 
-The phases are done, and the site is live. `docs/roadmap.md` says what comes next and how the house was built.
+The first complete version stands, but nothing is online. `docs/roadmap.md` says what comes next.
 
 Work in this order when something new comes in: the owner's word, then what is broken, then the roadmap. Do not start something large without the owner's go.
 After any change in `house/`, run `pipeline/house.py check`, rebuild the blockout, and run the test `walk`, because it finds blocked doors and bad heights in seconds.

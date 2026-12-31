@@ -1,20 +1,20 @@
-# Mild Suburbia roadmap
+# House 2 roadmap
 
-The house is finished and live. Everything the owner asked for up to item 261 is built and published. New wishes come from
-the owner in the chat or as [dev notes](dev-notes.md).
+The first complete version stood on 2026-12-31: all rooms, the yard, and the light. The owner has not walked through it yet. Nothing is online or pushed.
 
 ## Open
 
-- [ ] **Voices.** Built, but hidden until the relay has its keys (see [together.md](together.md)). The owner wants a reminder to test them.
-- [ ] **[Cartoon characters](characters.md).** All four are in. Improve them when the owner asks.
+- [ ] The owner looks at the house and says what is wrong.
+- [ ] Better sources for the pictures that are stand-ins, see `wall-art.md`.
+- [ ] Speed: the front view is far over the budget, see `speed.md`. Try a mid-range computer and a phone.
+- [ ] Put it online at the owner's address for it, once they say so. Then the questions in section 15 of `AGENTS.md`.
+- [ ] Water in the waterfall at the pool.
 
-## Ideas, only when the owner asks
+## Later, when the owner asks
 
-- [Performance](performance.md): fewer triangles in places nobody looks at closely. The speed feels fine to the owner, so measure first.
-- [Immersion and realism](enhancements.md)
-- [Chores](chores.md) and [games](games.md) that are listed there and not built
+- Chores, games, and other add-ons. The code of the sister project is still here, switched off in `web/src/house.ts`.
 
-## How it was built
+## How the sister project was built
 
 The phases, in order. All of them are done.
 
