@@ -152,6 +152,30 @@
    "solid": false
   },
   {
+   "id": "foyer-dog-bell",
+   "asset": "dog-bell-brass",
+   "position": [
+    0.48,
+    0.0763,
+    0.01
+   ],
+   "mount": [
+    0.48,
+    0.0342,
+    0
+   ],
+   "rotation": 180,
+   "size": [
+    0.034,
+    0.0845,
+    0.113
+   ],
+   "look": "Small brass bell for the dog on a white spring strap, at the foot of the white strip beside the front door",
+   "seen": "M 0:58",
+   "basis": "place measured +/- 0.02, size estimated",
+   "solid": false
+  },
+  {
    "id": "foyer-outlet",
    "asset": "outlet-duplex-white",
    "position": [

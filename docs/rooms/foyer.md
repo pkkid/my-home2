@@ -18,6 +18,7 @@ Videos: M 0:54 to 1:02, U 0:00 to 0:02, U 1:08 to 1:12, B 0:00 to 0:10. Two floo
 | Low dark bench | In front of the console | seen once from above, +/- 0.15 |
 | Black mat for shoes, empty | Right of the front door | +/- 0.1 |
 | Small rug | Inside the front door, clear of its swing | design from an existing asset |
+| Small brass bell for the dog on a white spring strap | At the foot of the white strip between the door and the right sidelight, just over the floor | M 0:58, size about 1 cm |
 | Seven small glazed plates on a wire, cream door chime above them | Front wall, right of the door | +/- 0.06, glazes guessed |
 | Birch canvas | Front wall, left of the door | stand-in |
 | Two blue canvases: tree at a lake, winter path | Left wall between the dining room and the kitchen | real pictures |

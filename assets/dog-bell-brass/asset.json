@@ -1,0 +1,26 @@
+{
+  "id": "dog-bell-brass",
+  "name": "Small brass bell for the dog on a white spring strap",
+  "size": [
+    0.034,
+    0.0845,
+    0.113
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-main 57.5",
+    "video-main 58"
+  ],
+  "estimated": [
+    "size, about 1 cm"
+  ],
+  "moving": [],
+  "about": "Origin: on the wall, at the height of the floor",
+  "size_tolerance": 0.01
+}
