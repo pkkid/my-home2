@@ -36,6 +36,8 @@ are on. Turning off a lamp removes its layer, and the result is as accurate as t
 - No live bounce light. Phase 0 showed the layers are closer to a path trace.
 - Polished surfaces show screen-space reflections of the last frame (`gloss.ts`) where they find something, and the room's reflection
   probe elsewhere. A material asks for them with `"screen_reflections": true`. They swap light, never add it, and a dull floor never shows a window as a bright shard, which looked like white splotches (owner). Off on phones.
+- `"shine": 0.4` in a `material.json` weakens what a surface mirrors. The brown wood floors need it: without it the window beside the primary bed covers the floor in pale green, with a jagged edge where the
+  bed hides it. Path traced it is a soft gray sheen.
 - Each time of day has a set exposure and white balance in the scene config, for indoors. `daylight_color` is how much of the color cast of
   daylight indoors is kept, because the full green of the trees looks wrong on gray fabric. That is for the living room. `daylight_color_out` does the same
   for outdoors. Each other room starts from its

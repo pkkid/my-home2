@@ -31,11 +31,14 @@ Starting budgets. Measure, then adjust with the owner:
 | | Desktop | Phone |
 |---|---|---|
 | Frame rate | 60 fps at 1080p on a mid-range GPU | 30 fps |
-| Download before walking, whole house included | 70 MB (52 used, December 2026) | 70 MB, not reduced yet |
+| Download before walking, whole house included | 70 MB (45 used, December 2026) | 70 MB, not reduced yet |
 | Everything after a tour of the house | 200 MB | 200 MB, not reduced yet |
 | Visible triangles | 1.5 million | 400 thousand |
 | Draw calls | 300 | 150 |
 | GPU texture memory | 1 GB | 350 MB |
+
+House 2 on 2026-12-31 (RTX 4090, WebGL): 44.5 MB before walking. The front of the house is the heaviest view, with 1,467 draws and 3.6 million triangles, shadows included, on Best (9.6 ms of
+graphics time) and 1,186 draws and 2.5 million on Fast (4.9 ms). That is far over the budget, and nobody has tried it on a mid-range computer or a phone yet.
 
 **Shaders are the slowest thing to load.** The house once had over 1,200 of them and ran at 1 frame per second for its first half minute. So:
 

@@ -956,6 +956,10 @@ export class Player {
         back();
         y = this.floor();
       } // no room to stand up there
+      if (this.up !== null && y > this.roof() + 0.08) {
+        back();
+        y = this.floor();
+      } // nor do they jump onto a table under a low ceiling
       const low = this.up === null ? Infinity : Math.max(y, this.roof());
       if (this.feet.y > low) {
         this.feet.y = low;

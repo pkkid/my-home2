@@ -471,7 +471,8 @@ try {
             p.update(dt);
             if (k % 6 === 0) {
               const c = ceiling();
-              if (p.feet.y + 1.7 > c) {
+              if (p.feet.y + p.tall + p.over > c + 0.09) {
+                // the engine allows 8 cm, and the eyes are 10 cm lower
                 head++;
                 res.low ??= [q.id, ...where(), +c.toFixed(2)];
               }

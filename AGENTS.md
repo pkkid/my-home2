@@ -315,7 +315,7 @@ Budgets. Measure, then adjust with the owner:
 | | Desktop | Phone |
 |---|---|---|
 | Frame rate | 60 fps at 1080p on a mid-range GPU | 30 fps |
-| Download before walking, whole house included | 70 MB (52 used, December 2026) | 70 MB, not reduced yet |
+| Download before walking, whole house included | 70 MB (45 used, December 2026) | 70 MB, not reduced yet |
 | Everything after a tour of the house | 200 MB | 200 MB, not reduced yet |
 | Visible triangles | 1.5 million | 400 thousand |
 | Draw calls | 300 | 150 |

@@ -89,6 +89,8 @@ export interface Spec {
   sheen?: number;
   sheen_color?: string;
   screen_reflections?: boolean;
+  /** How strongly it mirrors the room, 1 if missing. For a floor that takes up much of the picture in front of a sunny window: path traced it shows less than this. */
+  shine?: number;
   sun?: { direction: number[]; irradiance: number[] };
   sky_irradiance_up?: number[];
   /** Water: how much of each color a meter of it swallows. */
@@ -520,6 +522,7 @@ export class Materials {
         !!at.cloth,
         !!s.sheen,
         !!s.screen_reflections,
+        s.shine !== undefined,
         /^screen-black/.test(id),
         room.indoor,
         other?.indoor,
@@ -859,6 +862,7 @@ export class Materials {
       m.lightMapNode = e;
       m.reflection = pick(air, r => this.reflect(r, e, out, s.screen_reflections, black));
     }
+    if (s.shine !== undefined && m.reflection) m.reflection = m.reflection.mul(own('shine', s.shine));
     const bed = this.beds && !room.indoor ? grows(id, !!wind) : '';
     if (bed) m.colorNode = this.beds!.color(bed, m.colorNode ?? own('color', m.color)) as any;
     if (wind)
