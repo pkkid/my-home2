@@ -119,7 +119,7 @@ door("pantry-door", "main", "pantry", "kitchen", "back", (18.4, 24.36), ft(2), "
 door("entry-garage-door", "main", "entry", "garage-steps", "front", (42.2, 22.17), ft(2, 8), "lo", "+", depth=.116); openings[-1]["rooms"] = ["entry", "garage"]
 door("closet-entry-door", "main", "closet-entry", "entry", "front", (38.6, 28.19), ft(2, 4), "hi", "-", depth=.116)
 door("half-bath-door", "main", "half-bath", "entry", rt, (43.95, 25.54), ft(2), "lo", "+", depth=.116); openings[-1]["swing"][0]["to"] = -60      # folds back toward the wall, or nobody gets past it
-door("laundry-door", "main", "laundry", "entry", "front", (42.2, 29.02), ft(2, 8), "lo", "+", depth=.116)
+op("laundry-doorway", "doorway", "main", "laundry", "entry", "front", (42.2, 29.02), ft(2, 8), 0, 2.04, .116)      # trimmed like a door, but without one (owner)
 door("closet-shoes-door", "main", "closet-shoes", "laundry", lt, (40.33, 32.165), ft(2, 4), "lo", "+", depth=.116)
 
 # upper floor

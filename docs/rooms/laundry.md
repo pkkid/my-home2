@@ -10,7 +10,7 @@ Brick red walls, white trim, slate look tile.
 | Back wall | Black and white print, window, cream laundry tub on steel legs in the right corner |
 | Floor | Dark plum runner with LAUNDRY in cream, wall register, outlet |
 
-Washer and dryer open. **On the cabinet:** folded white towels, nothing else.
+The doorway from the entry has white trim and no door (owner). Washer and dryer open. **On the cabinet:** folded white towels, nothing else.
 
 **Left out:** detergents, broom, mop, baskets, papers, hanging clothes, drying brackets on the wall.
 
