@@ -6,7 +6,7 @@
    "asset": "closet-guest-bookcase",
    "position": [
     -5.05,
-    1.655,
+    1.595,
     -2.638
    ],
    "rotation": 90,
@@ -24,7 +24,7 @@
    "asset": "books-row-three",
    "position": [
     -5.052,
-    1.4,
+    1.34,
     -1.878
    ],
    "rotation": 90,
@@ -46,7 +46,7 @@
    "asset": "towels-folded-stack-beige",
    "position": [
     -5.05,
-    1.83,
+    1.77,
     -2.398
    ],
    "rotation": 90,
@@ -68,7 +68,7 @@
    "asset": "books-flat-stack",
    "position": [
     -5.052,
-    1.75,
+    1.69,
     -1.878
    ],
    "rotation": 85,
@@ -90,7 +90,7 @@
    "asset": "picture-frame-tabletop-fern",
    "position": [
     -5.042,
-    1.45,
+    1.39,
     -1.518
    ],
    "rotation": 90,
@@ -112,7 +112,7 @@
    "asset": "basket-woven",
    "position": [
     -5.05,
-    1.86,
+    1.8,
     -1.518
    ],
    "rotation": 90,

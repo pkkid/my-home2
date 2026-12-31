@@ -155,7 +155,7 @@ fabric folds. Do not add dirt or damage, and do not make things look like plasti
 - Blinds and shades are fully or mostly raised and curtains are pulled back.
   Window sashes stay closed.
 - All TVs, monitors, and other screens start off.
-- All lamps start off. At night only the porch, garage, and path lights are on. Visitors can switch the lights. Whoever arrives at night finds a few lights on.
+- All lamps start off, except in the two basement closets, which get no daylight (owner: too dark). At night only the porch, garage, and path lights are on. Visitors can switch the lights. Whoever arrives at night finds a few lights on.
 - Beds made and toilet lids down.
 - Starting positions: exterior doors, closets, pantry, cabinets, and appliances closed.
   Doors between rooms open. Section 10 covers what visitors can open.

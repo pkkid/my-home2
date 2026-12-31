@@ -95,9 +95,13 @@
    "lumens": 900,
    "color": "#ffd9b0",
    "at_lamp": false,
-   "on_at": [],
+   "on_at": [
+    "early",
+    "day",
+    "night"
+   ],
    "look": "Small white dome, never in view",
-   "basis": "guess"
+   "basis": "guess. On at first, because the closet has no window (owner: too dark)"
   }
  ],
  "switches": [
