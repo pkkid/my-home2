@@ -426,7 +426,7 @@ does, mirrors are correct, and the owner has approved it.
 ## 14. Git and writing
 
 - Commit as often as useful. Small commits, one
-  room or system each. The repo on GitHub is public. **Push nothing until the owner has said how** (section 15). Run the address and privacy check in section 5 before every push. Push branches only, never `refs/t3`.
+  room or system each. The repo on GitHub is public. The first push was on 2026-12-31, `main` only. **Push only when the owner asks.** Run the address and privacy check in section 5 before every push. Push branches only, never `refs/t3`.
 - Commits that start with "Dev note:" are fixes the owner has not looked at yet. If `git log origin/main..` shows
   any, ask the owner before pushing.
 - Binary sources go through Git LFS. Never commit `reference/`, `build/`, or secrets.
@@ -440,7 +440,6 @@ Defaults apply until answered. Questions that came out of measuring are in `docs
 
 | Question | Default |
 |---|---|
-| The GitHub repo is public. Make it private before the first push? | Nothing is pushed until answered |
 | Other characters than those of the sister project? | The same four |
 | Family photos on the walls | Same frame, neutral landscape |
 | Straight-on photos of the wall art, saved to `reference/artwork/` | Video frames, stand-ins where they are too poor |

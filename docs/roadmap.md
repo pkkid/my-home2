@@ -1,6 +1,6 @@
 # House Two roadmap
 
-The first complete version stood on 2026-12-31: all rooms, the yard, and the light. It went online at house2.pkarma.com the same day. The owner will come back with changes. Nothing is pushed.
+The first complete version stood on 2026-12-31: all rooms, the yard, and the light. It went online at house2.pkarma.com the same day. The owner will come back with changes. It is on GitHub since then, too.
 
 ## Open
 
