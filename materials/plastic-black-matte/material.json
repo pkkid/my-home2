@@ -1,0 +1,15 @@
+{
+  "id": "plastic-black-matte",
+  "source": "made for this project (make.py)",
+  "color": "#131314",
+  "size_m": [
+    0.08,
+    0.08
+  ],
+  "normal_strength": 0.7,
+  "license": "CC0-1.0",
+  "files": {
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

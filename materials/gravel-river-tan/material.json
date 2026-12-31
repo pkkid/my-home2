@@ -1,0 +1,16 @@
+{
+  "id": "gravel-river-tan",
+  "source": "drawn by materials/gravel-river-tan/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.2,
+    0.2
+  ],
+  "texels_per_m": 5000,
+  "normal_strength": 1.0,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

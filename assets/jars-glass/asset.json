@@ -1,0 +1,19 @@
+{
+  "id": "jars-glass",
+  "name": "Four glass jars with bamboo lids: rice, beans, oats, flour",
+  "size": [
+    0.469,
+    0.11,
+    0.222
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 10000
+  },
+  "origin": "floor",
+  "estimated": "everything, the pantry is never seen open",
+  "moving": [],
+  "status": "done"
+}

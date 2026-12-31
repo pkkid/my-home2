@@ -1,0 +1,26 @@
+{
+  "id": "brick-built-house-gray",
+  "name": "Narrow gray town house built of toy bricks",
+  "size": [
+    0.08,
+    0.072,
+    0.114
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 152.9",
+    "video-upstairs 164"
+  ],
+  "estimated": [
+    "our own design"
+  ],
+  "moving": [],
+  "hold": {"kind": "thing", "say": "brick house"}
+}

@@ -1,0 +1,27 @@
+{
+  "id": "wall-cabinet-2door-cherry",
+  "name": "Bathroom wall cabinet, dark cherry, two raised-panel doors, crown",
+  "size": [
+    0.585,
+    0.158,
+    0.74
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 7000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 95.2",
+    "video-upstairs 95.5",
+    "video-upstairs 96.5",
+    "video-upstairs 106.1"
+  ],
+  "estimated": [
+    "inside, not visible"
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "custom"
+}

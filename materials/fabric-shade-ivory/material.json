@@ -1,0 +1,19 @@
+{
+ "id": "fabric-shade-ivory",
+ "about": "Ivory cloth of a plain lampshade",
+ "source": "made for this project (materials/fabric-shade-ivory/make.py)",
+ "license": "Original work",
+ "color": "#ffffff",
+ "roughness": 0.88,
+ "translucency": 0.5,
+ "normal_strength": 0.4,
+ "size_m": [
+  0.06,
+  0.06
+ ],
+ "texels_per_m": 8533,
+ "files": {
+  "color": "color.jpg",
+  "normal": "normal.jpg"
+ }
+}

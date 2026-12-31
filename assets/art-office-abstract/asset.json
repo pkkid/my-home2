@@ -1,0 +1,25 @@
+{
+  "id": "art-office-abstract",
+  "name": "Large stormy abstract in a thin black float frame",
+  "size": [
+    1.205,
+    0.036,
+    0.615
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, from a straight-on photo, cropped to the picture. License of the picture: owner's artwork, only for this walkthrough",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "the owner's photo in reference/artwork/",
+    "video-upstairs 161.4",
+    "video-upstairs 160.3 to 162"
+  ],
+  "estimated": [
+    "frame depth"
+  ],
+  "moving": []
+}

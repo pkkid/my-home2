@@ -1,0 +1,212 @@
+{
+ "id": "fridge-stainless-bottom-freezer",
+ "name": "Bottom-freezer refrigerator, bowed steel fronts, gray sides",
+ "size": [
+  0.889,
+  0.829,
+  1.69
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 30000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-downstairs 38.0",
+  "video-downstairs 40.7",
+  "video-downstairs 41.3",
+  "video-downstairs 48.8",
+  "video-downstairs 116.8"
+ ],
+ "estimated": [
+  "both insides",
+  "opening angle",
+  "freezer travel"
+ ],
+ "seats": [],
+ "moving": [
+  {
+   "object": "door",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": 90,
+   "default": 0
+  },
+  {
+   "object": "door-bins",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": 90,
+   "default": 0
+  },
+  {
+   "object": "freezer-drawer",
+   "type": "slide",
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "travel": 0.45,
+   "default": 0
+  }
+ ],
+ "about": "Origin: the layout position. At 90 degrees the front of the door stays 1 cm clear of the left wall and the handle stands in the foyer opening",
+ "opens": [
+  {
+   "say": "fridge",
+   "parts": [
+    "door",
+    "door-bins"
+   ]
+  },
+  {
+   "say": "freezer",
+   "parts": [
+    "freezer-drawer"
+   ]
+  }
+ ],
+ "shelves": [
+  {
+   "name": "top",
+   "z": 1.406,
+   "min": [
+    -0.365,
+    -0.205
+   ],
+   "max": [
+    0.365,
+    0.22
+   ],
+   "clear": 0.19,
+   "behind": "fridge"
+  },
+  {
+   "name": "middle",
+   "z": 1.171,
+   "min": [
+    -0.365,
+    -0.205
+   ],
+   "max": [
+    0.365,
+    0.22
+   ],
+   "clear": 0.21,
+   "behind": "fridge"
+  },
+  {
+   "name": "low",
+   "z": 0.963,
+   "min": [
+    -0.365,
+    -0.205
+   ],
+   "max": [
+    0.365,
+    0.22
+   ],
+   "clear": 0.19,
+   "behind": "fridge"
+  },
+  {
+   "name": "crisper-left",
+   "z": 0.7195,
+   "min": [
+    -0.352,
+    -0.185
+   ],
+   "max": [
+    -0.03,
+    0.195
+   ],
+   "clear": 0.21,
+   "behind": "fridge"
+  },
+  {
+   "name": "crisper-right",
+   "z": 0.7195,
+   "min": [
+    0.03,
+    -0.185
+   ],
+   "max": [
+    0.352,
+    0.195
+   ],
+   "clear": 0.21,
+   "behind": "fridge"
+  },
+  {
+   "name": "door-low",
+   "z": 0.7785,
+   "min": [
+    -0.33,
+    -0.318
+   ],
+   "max": [
+    0.33,
+    -0.22
+   ],
+   "clear": 0.24,
+   "on": "door",
+   "behind": "fridge"
+  },
+  {
+   "name": "door-middle",
+   "z": 1.0385,
+   "min": [
+    -0.33,
+    -0.318
+   ],
+   "max": [
+    0.33,
+    -0.22
+   ],
+   "clear": 0.235,
+   "on": "door",
+   "behind": "fridge"
+  },
+  {
+   "name": "door-top",
+   "z": 1.2935,
+   "min": [
+    -0.33,
+    -0.318
+   ],
+   "max": [
+    0.33,
+    -0.22
+   ],
+   "clear": 0.19,
+   "on": "door",
+   "behind": "fridge"
+  },
+  {
+   "name": "freezer-basket",
+   "z": 0.1515,
+   "min": [
+    -0.32,
+    -0.26
+   ],
+   "max": [
+    0.32,
+    0.145
+   ],
+   "clear": 0.38,
+   "on": "freezer-drawer",
+   "behind": "freezer"
+  }
+ ]
+}

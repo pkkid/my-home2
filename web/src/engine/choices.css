@@ -1,0 +1,51 @@
+/* The buttons beside a game on a table: paper like the note on the fridge. --p is a pixel of the drawing, see panel.css of the bar. */
+.choices {
+  position: fixed;
+  z-index: 1;
+  left: max(calc(16 * var(--p)), env(safe-area-inset-left));
+  bottom: max(calc(16 * var(--p)), env(safe-area-inset-bottom));
+  width: calc(168 * var(--p));
+  display: flex;
+  flex-direction: column;
+  gap: calc(7 * var(--p));
+  pointer-events: none;
+  color: #33302b;
+  font:
+    500 calc(14 * var(--p)) / 1.3 "Suburbia Text",
+    "Arial Narrow",
+    system-ui,
+    sans-serif;
+}
+.choices[hidden] {
+  display: none;
+}
+.choices button {
+  padding: calc(9 * var(--p)) calc(10 * var(--p));
+  font: inherit;
+  color: inherit;
+  background: #f3ecd9;
+  border: 0;
+  border-radius: 3px;
+  box-shadow: 0 2px 5px #0006;
+}
+.choices button.main {
+  padding-block: calc(13 * var(--p));
+  background: #2f4a4a;
+  color: #fdf6e3;
+  font-weight: 650;
+}
+.choices button.over {
+  outline: 2px solid #d9a441;
+  outline-offset: 1px;
+}
+.choices small {
+  padding: calc(4 * var(--p)) calc(8 * var(--p));
+  border-radius: 3px;
+  background: #1d1b18a6;
+  color: #f3ecd9;
+  font-size: 0.88em;
+}
+body.shot .choices,
+body:has(#start:not(.gone)) .choices {
+  visibility: hidden;
+}

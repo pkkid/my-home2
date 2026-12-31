@@ -1,0 +1,23 @@
+{
+  "id": "flowers-orchid-hanging-white",
+  "name": "Hanging bunch of white cloth orchids",
+  "size": [
+    0.14,
+    0.166,
+    0.39
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 12000
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-downstairs 63.6"
+  ],
+  "estimated": [
+    "how it is fastened"
+  ],
+  "moving": []
+}

@@ -1,0 +1,17 @@
+{
+ "id": "duvet-gray-pintuck",
+ "name": "King duvet, gray sateen with pinch pleats in a diamond grid, laid over the bed",
+ "size": [
+  2.367,
+  1.8,
+  0.583
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 25000
+ },
+ "size_tolerance": 0.05,
+ "status": "done",
+ "moving": []
+}

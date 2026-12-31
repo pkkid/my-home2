@@ -1,0 +1,23 @@
+{
+  "id": "curtain-rod-black-short",
+  "name": "Black curtain rod with end caps, 2 m",
+  "size": [
+    2.01,
+    0.099,
+    0.06
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2500
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-downstairs 137, 157"
+  ],
+  "estimated": [
+    "Brackets"
+  ],
+  "moving": []
+}

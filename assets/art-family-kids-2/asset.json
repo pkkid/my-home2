@@ -1,0 +1,24 @@
+{
+  "id": "art-family-kids-2",
+  "name": "Child's painting, green eye",
+  "size": [
+    0.28,
+    0.016,
+    0.2
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, cleaned up from several video frames, cropped to the picture. License of the picture: owner's artwork, only for this walkthrough",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-downstairs 126.7",
+    "video-downstairs 126.4 to 127.4"
+  ],
+  "estimated": [
+    "depth"
+  ],
+  "moving": []
+}

@@ -1,0 +1,8 @@
+{
+  "id": "shed-shell", "name": "Garden shed without doors and windows, inside and out", "size": [4.09, 3.50, 3.89], "size_tolerance": 0.04,
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 32000 }, "origin": "custom",
+  "seen": "video-outside 1:15, 1:57 to 1:59, 2:04 to 2:07, 0:03",
+  "estimated": "Everything inside, the back wall, spacing of the blocks",
+  "place": "Origin: middle of the shed at the top of its floor. The front looks to -Y, so rotation 90 at mount [-11.475, 14.81, -0.34]. Windows, ramp, and base use the same mount",
+  "moving": [], "seats": [], "status": "done"
+}

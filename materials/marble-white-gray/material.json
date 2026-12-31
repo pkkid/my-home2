@@ -1,0 +1,18 @@
+{
+  "id": "marble-white-gray",
+  "source": "made for this project (materials/paint-cabinet-teal/make.py)",
+  "license": "Original work",
+  "roughness": 0.16,
+  "roughness_range": [
+    0.1,
+    0.26
+  ],
+  "size_m": [
+    0.45,
+    0.45
+  ],
+  "files": {
+    "color": "color.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

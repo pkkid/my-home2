@@ -1,0 +1,16 @@
+{
+  "id": "petal-geranium",
+  "source": "drawn by materials/petal-pansy/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Coral red geranium petals, four in one picture",
+  "size_m": [
+    0.048,
+    0.017
+  ],
+  "roughness": 0.62,
+  "translucency": 0.28,
+  "files": {
+    "color": "color.jpg"
+  }
+}

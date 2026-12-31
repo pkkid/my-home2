@@ -1,0 +1,24 @@
+{
+ "id": "deck-coffee-table-brown",
+ "name": "Low deck table, dark brown plastic lumber",
+ "size": [
+  0.92,
+  0.46,
+  0.43
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 6000
+ },
+ "origin": "floor",
+ "status": "done",
+ "seen": [
+  "video-outside 104",
+  "video-outside 106"
+ ],
+ "estimated": [
+  "badge is blank"
+ ],
+ "moving": []
+}

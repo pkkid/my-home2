@@ -1,0 +1,25 @@
+{
+  "id": "chandelier-nickel-5arm",
+  "name": "Brushed nickel chandelier with five frosted glass shades on a chain",
+  "size": [
+    0.583,
+    0.563,
+    1.96
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 32000
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 66.7",
+    "video-downstairs 67.3",
+    "video-downstairs 68.2"
+  ],
+  "estimated": [
+    "ceiling cup",
+    "number of chain links"
+  ],
+  "origin": "ceiling"
+}

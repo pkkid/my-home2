@@ -1,0 +1,20 @@
+{
+  "id": "loafers-pair",
+  "name": "Pair of black loafers",
+  "size": [
+    0.213,
+    0.304,
+    0.077
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "floor",
+  "estimated": "everything, the closets are never seen open",
+  "moving": [],
+  "status": "done",
+  "hold": {"kind": "armful", "say": "loafers"}
+}

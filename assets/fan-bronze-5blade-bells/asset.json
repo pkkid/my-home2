@@ -1,0 +1,41 @@
+{
+ "id": "fan-bronze-5blade-bells",
+ "name": "Ceiling fan: dark bronze, five walnut blades, four frosted bell glasses",
+ "size": [
+  1.25,
+  1.2,
+  0.46
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 26500
+ },
+ "status": "done",
+ "origin": "ceiling",
+ "seen": [
+  "video-upstairs 61",
+  "video-upstairs 62",
+  "video-upstairs 70",
+  "video-upstairs 84"
+ ],
+ "estimated": [
+  "screws",
+  "inside of the glasses",
+  "canopy"
+ ],
+ "moving": [
+  {
+   "object": "spin",
+   "type": "spin",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": 360,
+   "default": 0
+  }
+ ],
+ "span": 1.3
+}

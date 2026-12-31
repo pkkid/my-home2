@@ -1,0 +1,25 @@
+{
+  "id": "pegboard-tape-blue",
+  "name": "Roll of blue tape on a peg hook",
+  "size": [
+    0.106,
+    0.06,
+    0.118
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2600
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-downstairs 152 to 159"
+  ],
+  "estimated": [
+    "Size"
+  ],
+  "moving": [],
+  "hold": {"kind": "lying", "say": "tape"}
+}

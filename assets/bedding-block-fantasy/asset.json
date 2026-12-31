@@ -1,0 +1,14 @@
+{
+  "id": "bedding-block-fantasy",
+  "name": "Mattress, comforter with a blocky dungeon adventure, two white pillows, and a green one",
+  "size": [1.79, 2.13, 0.65],
+  "size_tolerance": 0.05,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 25000},
+  "origin": "custom",
+  "status": "done",
+  "seen": ["video-upstairs 190.4", "video-upstairs 193.4", "video-upstairs 213.5"],
+  "estimated": ["thickness of the mattress"],
+  "moving": []
+}

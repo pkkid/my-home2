@@ -1,0 +1,21 @@
+{
+ "id": "house-ranch-white",
+ "name": "Low white house of one story with a garage under the same roof",
+ "size": [
+  13.24,
+  11.655,
+  6.5
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 8000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [],
+ "estimated": [
+  "Invented design. Only its size, distance, and place follow the video, about 1 to 2 m either way"
+ ],
+ "moving": []
+}

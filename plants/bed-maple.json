@@ -1,0 +1,266 @@
+{
+ "garden": true,
+ "name": "Low plants around the weeping maple",
+ "seed": 12,
+ "gloss": 0.5,
+ "fill": 0.12,
+ "bed": {
+  "outline": [
+   [
+    -2.4,
+    -5.5
+   ],
+   [
+    -0.9,
+    -4.8
+   ],
+   [
+    0.4,
+    -5.9
+   ],
+   [
+    -0.5,
+    -7.6
+   ],
+   [
+    -2.4,
+    -8.4
+   ]
+  ],
+  "origin": [
+   -1.3,
+   -6.6
+  ],
+  "keep_out": [
+   [
+    -1.7,
+    -6.1,
+    0.45
+   ],
+   [
+    -2.2,
+    -5.45,
+    0.12
+   ]
+  ],
+  "mix": [
+   {
+    "kind": "hosta-blue",
+    "groups": 1,
+    "each": [
+     2,
+     3
+    ],
+    "gap": 0.55,
+    "from_edge": [
+     0.3,
+     0.8
+    ]
+   },
+   {
+    "kind": "catmint-mound",
+    "groups": 1,
+    "each": [
+     3,
+     4
+    ],
+    "gap": 0.42,
+    "from_edge": [
+     0.2,
+     0.45
+    ]
+   },
+   {
+    "kind": "daffodil",
+    "groups": 3,
+    "each": [
+     4,
+     6
+    ],
+    "gap": 0.15,
+    "from_edge": [
+     0.15,
+     0.8
+    ]
+   },
+   {
+    "kind": "lambs-ear",
+    "groups": 2,
+    "each": [
+     2,
+     4
+    ],
+    "gap": 0.27,
+    "from_edge": [
+     0.14,
+     0.4
+    ]
+   },
+   {
+    "kind": "barren",
+    "cover": 0.16,
+    "gap": 0.13
+   }
+  ]
+ },
+ "herbs": [
+  {
+   "id": "hosta-blue",
+   "type": "rosette",
+   "count": 24,
+   "height": 0.3,
+   "wide": 0.38,
+   "tilt": [
+    6,
+    80
+   ],
+   "leaf": 0.215,
+   "crown": 0.03,
+   "cells": [
+    "hosta-blue"
+   ],
+   "tint": [
+    0.781,
+    0.798,
+    0.84
+   ],
+   "flat": 0.72,
+   "droop": 0.95,
+   "fold": 0.16,
+   "rows": 4,
+   "stalk": 0.85,
+   "stalk_radius": 0.0034,
+   "stem": "#8ba486",
+   "variants": 2,
+   "loose": 0.12
+  },
+  {
+   "id": "catmint-mound",
+   "type": "catmint",
+   "count": 34,
+   "height": 0.34,
+   "wide": 0.42,
+   "leaf": 0.026,
+   "spike": 0.135,
+   "cells": [
+    "catmint"
+   ],
+   "spikes": [
+    "catmint-1",
+    "catmint-2"
+   ],
+   "tint": [
+    0.763,
+    0.779,
+    0.82
+   ],
+   "variants": 3,
+   "round": 0.05
+  },
+  {
+   "id": "daffodil",
+   "type": "blades",
+   "count": 13,
+   "height": 0.3,
+   "wide": 0.26,
+   "tilt": [
+    4,
+    38
+   ],
+   "length": 0.38,
+   "crown": 0.02,
+   "cells": [
+    "daffodil"
+   ],
+   "tint": [
+    0.8,
+    0.817,
+    0.86
+   ],
+   "droop": 1.1,
+   "fold": 0.12,
+   "rows": 5,
+   "rib": false,
+   "thin": 0.62,
+   "variants": 4,
+   "thick": 0.2
+  },
+  {
+   "id": "lambs-ear",
+   "type": "rosette",
+   "count": 17,
+   "height": 0.1,
+   "wide": 0.2,
+   "tilt": [
+    4,
+    82
+   ],
+   "leaf": 0.12,
+   "crown": 0.03,
+   "cells": [
+    "lambsear"
+   ],
+   "tint": [
+    0.856,
+    0.874,
+    0.92
+   ],
+   "flat": 0.75,
+   "droop": 0.55,
+   "fold": 0.28,
+   "rows": 3,
+   "stalk": 0.55,
+   "stalk_radius": 0.0022,
+   "stem": "#a9b49c",
+   "variants": 4,
+   "loose": 0.2
+  },
+  {
+   "id": "barren",
+   "type": "rosette",
+   "count": 6,
+   "height": 0.1,
+   "wide": 0.12,
+   "tilt": [
+    8,
+    62
+   ],
+   "leaf": 0.08,
+   "crown": 0.02,
+   "cells": [
+    "barren-1",
+    "barren-2"
+   ],
+   "tint": [
+    0.8,
+    0.817,
+    0.86
+   ],
+   "flat": 0.85,
+   "droop": 0.35,
+   "fold": 0.12,
+   "rows": 2,
+   "stalk": 0.75,
+   "stalk_radius": 0.0009,
+   "stem": "#84994f",
+   "variants": 5,
+   "loose": 0.2
+  }
+ ],
+ "sway": {
+  "stem": 0.1,
+  "leaf": 0.25,
+  "speed": 0.7
+ },
+ "steps": {
+  "lod": [
+   1.6,
+   6
+  ],
+  "thin": [
+   8,
+   34,
+   0.3
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "desk-holder-lime",
+  "name": "Small lime green holder",
+  "size": [
+    0.09,
+    0.07,
+    0.1
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1200
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 152.4",
+    "video-downstairs 155"
+  ],
+  "estimated": [
+    "shape, half hidden in the video"
+  ],
+  "moving": [],
+  "size_tolerance": 0.015,
+  "hold": {"kind": "thing", "say": "holder"}
+}

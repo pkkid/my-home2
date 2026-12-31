@@ -1,0 +1,58 @@
+{
+ "garden": true,
+ "name": "Geranium",
+ "seed": 2,
+ "gloss": 0.5,
+ "fill": 0.1,
+ "clump": {
+  "radius": 0,
+  "lean": 0
+ },
+ "herbs": [
+  {
+   "id": "geranium",
+   "type": "rosette",
+   "count": 22,
+   "height": 0.26,
+   "wide": 0.34,
+   "tilt": [
+    4,
+    72
+   ],
+   "leaf": 0.105,
+   "crown": 0.03,
+   "cells": [
+    "geranium-1",
+    "geranium-2"
+   ],
+   "tint": [
+    0.707,
+    0.722,
+    0.76
+   ],
+   "flat": 0.8,
+   "droop": 0.45,
+   "fold": 0.1,
+   "rows": 3,
+   "stalk": 0.95,
+   "stalk_radius": 0.0013,
+   "stem": "#8f8f58",
+   "variants": 1,
+   "loose": 0.2,
+   "flower": {
+    "count": 11,
+    "cell": "geranium-flower",
+    "radius": 0.0165,
+    "height": 0.36,
+    "tilt": 30,
+    "cup": 0.28,
+    "stem": "#8c8458"
+   }
+  }
+ ],
+ "sway": {
+  "stem": 0.1,
+  "leaf": 0.25,
+  "speed": 0.7
+ }
+}

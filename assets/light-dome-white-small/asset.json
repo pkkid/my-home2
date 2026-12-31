@@ -1,0 +1,22 @@
+{
+  "id": "light-dome-white-small",
+  "name": "Small white flush dome",
+  "size": [
+    0.256,
+    0.256,
+    0.1
+  ],
+  "size_tolerance": 0.012,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 7000
+  },
+  "origin": "ceiling",
+  "status": "done",
+  "seen": [],
+  "estimated": [
+    "everything, the light is never in view"
+  ],
+  "moving": []
+}

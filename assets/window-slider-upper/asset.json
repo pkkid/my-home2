@@ -1,0 +1,19 @@
+{
+  "id": "window-slider-upper",
+  "name": "Pair of double-hung windows of the upper front rooms",
+  "size": [
+    1.716,
+    0.229,
+    1.292
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 12000
+  },
+  "origin": "custom",
+  "seen": "video-upstairs 1:10, 2:12, 4:00, video-outside 0:05",
+  "estimated": "width of the post between the two (2 cm)",
+  "moving": [],
+  "status": "done"
+}

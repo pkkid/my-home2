@@ -1,0 +1,23 @@
+{
+  "id": "desk-walnut-butcher-block",
+  "name": "Desk with a walnut butcher block top and black legs at one end",
+  "size": [
+    1.87,
+    0.635,
+    0.738
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2500
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 152.9",
+    "video-upstairs 156.4"
+  ],
+  "estimated": [
+    "rear leg",
+    "leg mounting"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "table-pine",
+  "name": "Honey pine work table",
+  "size": [
+    1.2,
+    0.75,
+    0.73
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2500
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 139 to 142"
+  ],
+  "estimated": [
+    "Height and apron, under the things on it",
+    "Thickness of the top, about 3 cm"
+  ],
+  "moving": []
+}

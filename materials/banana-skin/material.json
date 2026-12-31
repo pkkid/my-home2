@@ -1,0 +1,21 @@
+{
+  "id": "banana-skin",
+  "source": "drawn by materials/banana-skin/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.2,
+    0.48
+  ],
+  "roughness": 0.45,
+  "roughness_range": [
+    0.34,
+    0.6
+  ],
+  "normal_strength": 0.4,
+  "texels_per_m": 5000,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

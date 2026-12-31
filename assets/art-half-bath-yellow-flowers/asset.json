@@ -1,0 +1,25 @@
+{
+  "id": "art-half-bath-yellow-flowers",
+  "name": "Stacked stones with yellow flowers, canvas",
+  "size": [
+    0.305,
+    0.02,
+    0.305
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, from a straight-on photo, cropped to the picture. License of the picture: owner's artwork, only for this walkthrough",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "the owner's photo in reference/artwork/",
+    "video-downstairs 107.5",
+    "video-downstairs 105.6 to 108"
+  ],
+  "estimated": [
+    "depth"
+  ],
+  "moving": []
+}

@@ -1,0 +1,36 @@
+{
+ "id": "coffee-maker-12cup-black-steel",
+ "name": "Coffee maker with a glass carafe and a single-cup side, black and steel",
+ "size": [
+  0.24,
+  0.299,
+  0.39
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 14000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-downstairs 37.3",
+  "video-downstairs 46.9",
+  "video-downstairs 53.8"
+ ],
+ "estimated": [
+  "depth",
+  "back"
+ ],
+ "seats": [],
+ "moving": [],
+ "display": {
+  "object": "display",
+  "size": [
+   0.035,
+   0.0235
+  ],
+  "digits": "black on gray LCD, no backlight",
+  "note": "uv 0 to 1 over the face"
+ }
+}

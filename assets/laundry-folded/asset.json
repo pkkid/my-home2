@@ -1,0 +1,26 @@
+{
+ "id": "laundry-folded",
+ "name": "Clothes, folded and stacked",
+ "size": [
+  0.27,
+  0.216,
+  0.16
+ ],
+ "loose": true,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 26000
+ },
+ "origin": "floor",
+ "seen": "white basket in video-downstairs 76, own shapes",
+ "estimated": "all",
+ "moving": [],
+ "grip": [
+  0.14,
+  0,
+  0.02
+ ],
+ "status": "done",
+ "size_tolerance": 0.12
+}

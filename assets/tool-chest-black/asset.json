@@ -1,0 +1,19 @@
+{
+  "id": "tool-chest-black",
+  "name": "Black rolling tool chest with a second chest on top",
+  "size": [
+    0.764,
+    0.46,
+    1.35
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 20000
+  },
+  "origin": "floor",
+  "seen": "video-downstairs 3:23 to 3:43",
+  "estimated": "depth, back",
+  "moving": [],
+  "status": "done"
+}

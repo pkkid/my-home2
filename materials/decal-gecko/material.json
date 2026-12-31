@@ -1,0 +1,14 @@
+{
+  "id": "decal-gecko",
+  "license": "made for this project",
+  "source": "drawn by materials/print-cat-runner/make.py",
+  "about": "Wall sticker of a climbing gecko in red and blue. One picture; shape.json is its outline in meters",
+  "size_m": [
+    0.17,
+    0.17
+  ],
+  "roughness": 0.5,
+  "files": {
+    "color": "color.jpg"
+  }
+}

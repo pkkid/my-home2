@@ -1,0 +1,26 @@
+{
+  "id": "plant-pothos",
+  "name": "Pothos in a white cylinder pot",
+  "size": [
+    0.334,
+    0.33,
+    0.339
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "size_tolerance": 0.03,
+  "status": "done",
+  "seen": [
+    "video-downstairs 66.7",
+    "video-downstairs 73.8"
+  ],
+  "estimated": [
+    "leaf count"
+  ],
+  "origin": "custom",
+  "loose": true,
+  "hold": {"kind": "armful", "say": "plant"}
+}

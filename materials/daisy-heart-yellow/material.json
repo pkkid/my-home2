@@ -1,0 +1,16 @@
+{
+  "id": "daisy-heart-yellow",
+  "source": "drawn by materials/petal-pansy/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Heart of a daisy, seen from above",
+  "size_m": [
+    0.012,
+    0.012
+  ],
+  "roughness": 0.8,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

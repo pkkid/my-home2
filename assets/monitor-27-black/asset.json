@@ -1,0 +1,13 @@
+{
+  "id": "monitor-27-black",
+  "name": "Curved 27 inch monitor, black",
+  "size": [0.61, 0.21, 0.42],
+  "size_tolerance": 0.03,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 4500},
+  "status": "done",
+  "seen": ["video-upstairs 258.4", "video-upstairs 259.3"],
+  "estimated": ["back"],
+  "moving": []
+}

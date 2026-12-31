@@ -1,0 +1,23 @@
+{
+  "id": "plant-strap-white-pot",
+  "name": "Dark strap-leaved plant in a white pot with saucer",
+  "size": [
+    0.309,
+    0.322,
+    0.291
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 8000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 63.6"
+  ],
+  "estimated": [
+    "the back"
+  ],
+  "moving": []
+}

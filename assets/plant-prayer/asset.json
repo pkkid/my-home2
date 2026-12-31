@@ -1,0 +1,25 @@
+{
+  "id": "plant-prayer",
+  "name": "Prayer plant in a white pot",
+  "size": [
+    0.333,
+    0.31,
+    0.224
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 12000
+  },
+  "size_tolerance": 0.03,
+  "status": "done",
+  "seen": [
+    "video-downstairs 62.5"
+  ],
+  "estimated": [
+    "pot shape"
+  ],
+  "origin": "custom",
+  "loose": true,
+  "hold": {"kind": "armful", "say": "plant"}
+}

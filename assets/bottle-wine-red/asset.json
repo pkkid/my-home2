@@ -1,0 +1,22 @@
+{
+  "id": "bottle-wine-red",
+  "name": "Bottle of red wine, plain label",
+  "size": [
+    0.0752,
+    0.0752,
+    0.3
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3500
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 29.4"
+  ],
+  "estimated": [
+    "label and glass, only the ends can be seen"
+  ]
+}

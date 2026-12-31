@@ -1,0 +1,23 @@
+{
+  "id": "stool-round-wood",
+  "name": "Round wooden stool, reddish brown",
+  "size": [
+    0.32,
+    0.32,
+    0.6
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 131.4",
+    "video-upstairs 152.9",
+    "video-upstairs 156.4"
+  ],
+  "estimated": [
+    "exact shape of the turned legs"
+  ]
+}

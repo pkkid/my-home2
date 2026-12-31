@@ -1,0 +1,17 @@
+{
+  "id": "rope-jute",
+  "source": "drawn by materials/porcelain-lotus-blue/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Twisted jute twine",
+  "size_m": [
+    0.012,
+    0.012
+  ],
+  "roughness": 0.92,
+  "normal_strength": 0.8,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

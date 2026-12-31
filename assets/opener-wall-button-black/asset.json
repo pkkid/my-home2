@@ -1,0 +1,19 @@
+{
+  "id": "opener-wall-button-black",
+  "name": "Two black wall buttons for the overhead doors",
+  "size": [
+    0.2,
+    0.0247,
+    0.115
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "wall",
+  "seen": "video-downstairs 3:26",
+  "estimated": "buttons without lettering",
+  "moving": [],
+  "status": "done"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "floor-oak-golden",
+  "source": "https://polyhaven.com/a/laminate_floor_02",
+  "license": "CC0-1.0",
+  "authors": [
+    "Charlotte Baglioni",
+    "Dario Barresi"
+  ],
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg",
+    "displacement": "displacement.jpg",
+    "ao": "ao.jpg"
+  },
+  "size_m": [
+    1.7,
+    1.7
+  ],
+  "resolution": "2k",
+  "roughness_range": [
+    0.15,
+    0.75
+  ],
+  "texels_per_m": 1200
+}

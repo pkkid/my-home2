@@ -1,0 +1,24 @@
+{
+  "id": "wall-planter-black-2pocket",
+  "name": "Wire wall planter with two gray metal pockets of pothos",
+  "size": [
+    0.406,
+    0.135,
+    0.606
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 20000
+  },
+  "size_tolerance": 0.03,
+  "status": "done",
+  "seen": [
+    "video-downstairs 73.5",
+    "video-downstairs 73.8"
+  ],
+  "estimated": [
+    "depth of the pockets"
+  ],
+  "origin": "custom"
+}

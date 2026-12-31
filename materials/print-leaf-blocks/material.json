@@ -1,0 +1,15 @@
+{
+  "id": "print-leaf-blocks",
+  "about": "Cotton printed with leaves made of small squares",
+  "source": "made for this project (materials/print-web-red/make.py)",
+  "license": "made for this project",
+  "roughness": 0.86,
+  "size_m": [
+    0.62,
+    0.62
+  ],
+  "sheen": 0.12,
+  "files": {
+    "color": "color.jpg"
+  }
+}

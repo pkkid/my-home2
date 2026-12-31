@@ -1,0 +1,41 @@
+{
+ "id": "curtain-sheer-white-leaf-right",
+ "name": "Sheer white curtain with gray leaves, tied back, right side of the window",
+ "size": [
+  0.385,
+  0.08,
+  2.1
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 21000
+ },
+ "status": "done",
+ "size_tolerance": 0.03,
+ "seen": [
+  "video-upstairs 68",
+  "video-upstairs 71",
+  "video-upstairs 74",
+  "video-upstairs 75",
+  "video-upstairs 76"
+ ],
+ "estimated": [
+  "knot",
+  "hem"
+ ],
+ "moving": [],
+ "covers": {
+  "say": "curtain",
+  "kind": "slide",
+  "fixed": true,
+  "parts": [
+   "cloth",
+   "tie"
+  ],
+  "area": [
+   0.75,
+   1.14
+  ]
+ }
+}

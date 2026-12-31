@@ -1,0 +1,44 @@
+{
+  "id": "office-chair-mesh-ergonomic",
+  "name": "Ergonomic desk chair, open woven back, black",
+  "size": [
+    0.65,
+    0.6,
+    1.05
+  ],
+  "size_tolerance": 0.02,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 30000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 129.7",
+    "video-upstairs 131.4",
+    "video-upstairs 137.2",
+    "video-upstairs 139.2",
+    "video-upstairs 140.3"
+  ],
+  "estimated": [
+    "seat cushion, hidden under the desk",
+    "tilt mechanism",
+    "details of the front side"
+  ],
+  "seats": [
+    {
+      "position": [
+        0,
+        -0.072,
+        0.475
+      ],
+      "facing": 0,
+      "eye": 1.18,
+      "stand": [
+        0,
+        0.62
+      ]
+    }
+  ],
+  "moving": []
+}

@@ -1,0 +1,23 @@
+{
+  "id": "plant-lucky-bamboo",
+  "name": "Lucky bamboo in a blue-gray pot",
+  "size": [
+    0.377,
+    0.337,
+    0.618
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 22000
+  },
+  "size_tolerance": 0.03,
+  "status": "done",
+  "seen": [
+    "video-downstairs 62.5"
+  ],
+  "estimated": [
+    "number of canes"
+  ],
+  "origin": "custom"
+}

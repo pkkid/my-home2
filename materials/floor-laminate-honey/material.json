@@ -1,0 +1,19 @@
+{
+  "id": "floor-laminate-honey",
+  "note": "Honey laminate printed as 65 mm strips, almost no grain, satin. Foyer. Made by pipeline/strip_floor.py",
+  "source": [
+    "https://polyhaven.com/a/red_oak_veneer",
+    "https://polyhaven.com/a/oak_veneer_05"
+  ],
+  "license": "CC0-1.0",
+  "size_m": [
+    2.73,
+    2.73
+  ],
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  },
+  "screen_reflections": true
+}

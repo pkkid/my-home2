@@ -1,0 +1,29 @@
+{
+  "id": "succulent-white-cube",
+  "name": "Succulent in a white panda cube",
+  "size": [
+    0.088,
+    0.088,
+    0.15
+  ],
+  "loose": true,
+  "size_tolerance": 0.02,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "status": "done",
+  "seen": [
+    "owner photo living-side-table-right",
+    "video-downstairs 261.3",
+    "video-downstairs 265.5"
+  ],
+  "estimated": [
+    "leaf count",
+    "back of the pot"
+  ],
+  "seats": [],
+  "moving": [],
+  "hold": {"kind": "thing", "say": "succulent"}
+}

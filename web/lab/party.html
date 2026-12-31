@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Block Party</title><link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; } canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+  #room { z-index: 1; } #game { z-index: 2; visibility: hidden; } #hint { position: fixed; z-index: 3; left: 0; right: 0; bottom: 6vh; text-align: center; color: #fff; font: 500 18px system-ui, sans-serif; text-shadow: 0 1px 4px #000a; pointer-events: none; } #dark { position: fixed; inset: 0; z-index: 1; background: #000; opacity: 0; pointer-events: none; }
+</style>
+<canvas id="room"></canvas><div id="dark"></div><canvas id="game"></canvas><p id="hint">Loading</p>
+<script type="module" src="./party.ts"></script></html>

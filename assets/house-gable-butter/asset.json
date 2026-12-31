@@ -1,0 +1,21 @@
+{
+ "id": "house-gable-butter",
+ "name": "Butter yellow two-story house with a front gable over a double garage and a long porch",
+ "size": [
+  13.635,
+  10.045,
+  9.413
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 8000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [],
+ "estimated": [
+  "Invented design. Only its size, distance, and place follow the video, about 1 to 2 m either way"
+ ],
+ "moving": []
+}

@@ -1,0 +1,137 @@
+{
+ "garden": true,
+ "name": "Azalea in flower",
+ "seed": 3,
+ "bark": "bark-twig-gray",
+ "gloss": 0.8,
+ "form": {
+  "step": 0.045,
+  "stem_radius": 0.012,
+  "tip": 0.0015,
+  "pipe": 2.4,
+  "bark_m": 0.12,
+  "heart": 0.35,
+  "dense": 0.6,
+  "stems": [
+   {
+    "count": 7,
+    "angle": [
+     4,
+     34
+    ],
+    "spread": 0.08,
+    "length": [
+     0.25,
+     0.45
+    ],
+    "up": 0.05,
+    "wiggle": 0.1
+   }
+  ],
+  "clouds": [
+   {
+    "kind": "turned",
+    "points": 1200,
+    "base": 0.2,
+    "top": 0.92,
+    "radius": 0.42,
+    "profile": [
+     0.5,
+     0.85,
+     1.0,
+     0.95,
+     0.72,
+     0.32
+    ],
+    "shell": 0.5,
+    "lumps": 0.2,
+    "turn": 0.5
+   }
+  ],
+  "fill": {
+   "reach": 0.35,
+   "kill": 0.06,
+   "momentum": 0.35,
+   "rise": 0.2,
+   "wiggle": 0.16
+  }
+ },
+ "sprigs": [
+  {
+   "type": "shoot",
+   "cells": [
+    "azalea"
+   ],
+   "twig": 0.05,
+   "count": 8,
+   "order": "spiral",
+   "leaf": 0.036,
+   "tint": [
+    0.79,
+    0.807,
+    0.85
+   ],
+   "angle": 52,
+   "light": 0.8,
+   "lift": 0.8,
+   "droop": 0.35,
+   "fold": 0.25,
+   "rows": 2,
+   "cols": 2,
+   "stalk": 0.08,
+   "spacing": 0.038,
+   "max_radius": 0.004,
+   "twig_angle": 40,
+   "reach_up": 0.45,
+   "reach_out": 0.35,
+   "variants": 4,
+   "stem": "#80704a",
+   "twig_radius": 0.0012
+  },
+  {
+   "type": "shoot",
+   "where": "ends",
+   "share": 0.8,
+   "cells": [
+    "azalea"
+   ],
+   "twig": 0.03,
+   "count": 5,
+   "order": "whorl",
+   "leaf": 0.032,
+   "tint": [
+    0.837,
+    0.855,
+    0.9
+   ],
+   "angle": 66,
+   "rows": 2,
+   "cols": 2,
+   "max_radius": 0.004,
+   "reach_up": 0.6,
+   "reach_out": 0.6,
+   "outside": 0.16,
+   "variants": 4,
+   "bloom": {
+    "type": "truss",
+    "cells": [
+     "azalea-flower"
+    ],
+    "radius": 0.025,
+    "count": 3,
+    "tint": [
+     1.05,
+     1.22,
+     1.12
+    ]
+   }
+  }
+ ],
+ "sway": {
+  "trunk": 0.004,
+  "limb": 0.04,
+  "side": 0.05,
+  "leaf": 0.3,
+  "speed": 0.55
+ }
+}

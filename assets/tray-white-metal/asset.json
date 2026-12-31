@@ -1,0 +1,41 @@
+{
+  "id": "tray-white-metal",
+  "name": "Shallow white tray",
+  "size": [
+    0.3,
+    0.3,
+    0.08
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 152.4",
+    "video-downstairs 155"
+  ],
+  "estimated": [
+    "material"
+  ],
+  "moving": [],
+  "shelves": [
+    {
+      "name": "tray",
+      "z": 0.002,
+      "min": [
+        -0.135,
+        -0.135
+      ],
+      "max": [
+        0.135,
+        0.135
+      ],
+      "clear": 0.3
+    }
+  ],
+  "hold": {"kind": "armful", "say": "tray"}
+}

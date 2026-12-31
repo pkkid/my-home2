@@ -1,0 +1,9 @@
+{
+  "id": "paper-log-cover",
+  "source": "drawn by web/src/paper/book.py --cover",
+  "license": "made for this project",
+  "about": "Cover of an old notebook: green pressboard, faded and stained, with a paper label",
+  "size_m": [0.15, 0.21],
+  "roughness": 0.78,
+  "files": { "color": "color.jpg" }
+}

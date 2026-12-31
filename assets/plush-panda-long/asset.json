@@ -1,0 +1,15 @@
+{
+  "id": "plush-panda-long",
+  "name": "Long stuffed panda, lying",
+  "size": [0.52, 0.21, 0.17],
+  "loose": true,
+  "size_tolerance": 0.04,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 16000},
+  "status": "done",
+  "seen": ["video-upstairs 213.5", "video-upstairs 216"],
+  "estimated": ["back"],
+  "moving": [],
+  "hold": {"kind": "armful", "say": "panda"}
+}

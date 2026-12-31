@@ -1,0 +1,107 @@
+{
+ "garden": true,
+ "name": "Forsythia after flowering, a mass of arching stems",
+ "seed": 6,
+ "bark": "bark-twig-gray",
+ "gloss": 0.8,
+ "form": {
+  "step": 0.12,
+  "taper": 0.8,
+  "wood_min": 0.0032,
+  "stem_radius": 0.013,
+  "tip": 0.0021,
+  "pipe": 2.6,
+  "bark_m": 0.2,
+  "heart": 0.35,
+  "dense": 0.5,
+  "stems": [
+   {
+    "count": 38,
+    "angle": [
+     2,
+     33
+    ],
+    "spread": 0.6,
+    "length": [
+     1.9,
+     2.9
+    ],
+    "up": 0.03,
+    "sag": 0.27,
+    "wiggle": 0.05,
+    "shorter": 0.1,
+    "side": [
+     {
+      "every": 0.24,
+      "ratio": 0.3,
+      "taper": 0.4,
+      "angle": 46,
+      "up": 0.05,
+      "sag": 0.25,
+      "wiggle": 0.07,
+      "from": 0.15,
+      "deeper": false
+     }
+    ]
+   }
+  ]
+ },
+ "sprigs": [
+  {
+   "type": "shoot",
+   "cells": [
+    "forsythia-1",
+    "forsythia-2"
+   ],
+   "twig": 0.2,
+   "count": 8,
+   "order": "pair",
+   "turned": 0.6,
+   "leaf": 0.082,
+   "tint": [
+    0.688,
+    0.703,
+    0.74
+   ],
+   "angle": 56,
+   "light": 1.1,
+   "lift": 0.4,
+   "droop": 0.4,
+   "fold": 0.2,
+   "rows": 1,
+   "cols": 2,
+   "rod": 1,
+   "stalk": 0.1,
+   "spacing": 0.085,
+   "max_radius": 0.0085,
+   "above": 0.15,
+   "twig_angle": 44,
+   "reach_up": 0.15,
+   "reach_out": 0.2,
+   "variants": 5,
+   "stem": "#a08f55",
+   "sizes": [
+    0.75,
+    1.2
+   ]
+  }
+ ],
+ "steps": {
+  "lod": [
+   3,
+   11
+  ],
+  "thin": [
+   12,
+   50,
+   0.25
+  ]
+ },
+ "sway": {
+  "trunk": 0.004,
+  "limb": 0.045,
+  "side": 0.05,
+  "leaf": 0.5,
+  "speed": 0.55
+ }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "umbrella-black-folded",
+  "name": "Rolled black umbrella with a wood crook",
+  "size": [
+    0.125,
+    0.058,
+    0.874
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4500
+  },
+  "origin": "custom",
+  "about": "Hangs by its crook. Origin: the inside top of the crook, which rests on the top of the rod. The crook opens to -x",
+  "estimated": "everything, the closets are never seen open",
+  "moving": [],
+  "status": "done",
+  "bounds": {
+    "min": [
+      -0.053,
+      -0.03,
+      -0.858
+    ],
+    "max": [
+      0.072,
+      0.028,
+      0.016
+    ]
+  }
+}

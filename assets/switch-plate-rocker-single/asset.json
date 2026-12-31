@@ -1,0 +1,34 @@
+{
+  "id": "switch-plate-rocker-single",
+  "name": "Single wall plate with a rocker",
+  "size": [
+    0.07,
+    0.0085,
+    0.114
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1200
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-downstairs 242",
+    "video-downstairs 245"
+  ],
+  "estimated": [],
+  "moving": [
+    {
+      "object": "rocker",
+      "type": "hinge",
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "travel": 6,
+      "default": 0
+    }
+  ]
+}

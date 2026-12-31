@@ -1,0 +1,116 @@
+{
+  "id": "cube-shelf-3x2-black",
+  "name": "Low cube shelf, 3 wide by 2 high, black-brown",
+  "size": [
+    1.12,
+    0.39,
+    0.77
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 121 to 132"
+  ],
+  "estimated": [
+    "bottom row, hidden behind things"
+  ],
+  "moving": [],
+  "shelves": [
+    {
+      "name": "top",
+      "z": 0.77,
+      "min": [
+        -0.56,
+        -0.195
+      ],
+      "max": [
+        0.56,
+        0.195
+      ],
+      "clear": 0.5
+    },
+    {
+      "name": "cube-11",
+      "z": 0.393,
+      "min": [
+        -0.511,
+        -0.195
+      ],
+      "max": [
+        -0.181,
+        0.195
+      ],
+      "clear": 0.33
+    },
+    {
+      "name": "cube-12",
+      "z": 0.393,
+      "min": [
+        -0.165,
+        -0.195
+      ],
+      "max": [
+        0.165,
+        0.195
+      ],
+      "clear": 0.33
+    },
+    {
+      "name": "cube-13",
+      "z": 0.393,
+      "min": [
+        0.181,
+        -0.195
+      ],
+      "max": [
+        0.511,
+        0.195
+      ],
+      "clear": 0.33
+    },
+    {
+      "name": "cube-21",
+      "z": 0.047,
+      "min": [
+        -0.511,
+        -0.195
+      ],
+      "max": [
+        -0.181,
+        0.195
+      ],
+      "clear": 0.33
+    },
+    {
+      "name": "cube-22",
+      "z": 0.047,
+      "min": [
+        -0.165,
+        -0.195
+      ],
+      "max": [
+        0.165,
+        0.195
+      ],
+      "clear": 0.33
+    },
+    {
+      "name": "cube-23",
+      "z": 0.047,
+      "min": [
+        0.181,
+        -0.195
+      ],
+      "max": [
+        0.511,
+        0.195
+      ],
+      "clear": 0.33
+    }
+  ]
+}

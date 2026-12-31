@@ -1,0 +1,26 @@
+{
+ "id": "rug-runner-floral-gray",
+ "name": "Runner rug, gray and cream with rosettes",
+ "size": [
+  3.132,
+  0.622,
+  0.009
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 4000
+ },
+ "origin": "floor",
+ "status": "done",
+ "seen": [
+  "video-downstairs 40.7",
+  "video-downstairs 41.3"
+ ],
+ "estimated": [
+  "pattern: an original design in the same style"
+ ],
+ "seats": [],
+ "moving": [],
+ "about": "The picture covers half the rug and is mirrored"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "tile-mosaic-dark",
+  "note": "Border of two rows of 20 mm dark mosaic. The whole height of the picture is the whole border. Shower of the primary bath. Made by materials/tile-mosaic-dark/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    1.28,
+    0.04
+  ],
+  "texels_per_m": 1700,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

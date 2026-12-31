@@ -1,0 +1,17 @@
+{
+  "id": "art-foyer-shoreline",
+  "color": "#ffffff",
+  "roughness": 0.6,
+  "metallic": 0,
+  "size_m": [
+    0.36,
+    0.275
+  ],
+  "texels_per_m": 1024,
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "the owner's wall art from several video frames, without the people. Waves and wet sand from media/tv-slides/landscape-10 (CC0)",
+  "license": "owner's artwork, only for this walkthrough",
+  "note": "people removed"
+}

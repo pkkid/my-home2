@@ -1,0 +1,111 @@
+{
+ "id": "freezer-upright-dark",
+ "name": "Narrow upright freezer with a dark steel door",
+ "size": [
+  0.5,
+  0.55,
+  1.42
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 20000
+ },
+ "origin": "floor",
+ "seen": "video-downstairs 3:23, 3:44 to 3:48",
+ "estimated": "depth, foot",
+ "moving": [
+  {
+   "object": "door",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": 95,
+   "default": 0
+  }
+ ],
+ "status": "done",
+ "opens": [
+  {
+   "say": "garage freezer",
+   "parts": [
+    "door"
+   ]
+  }
+ ],
+ "shelves": [
+  {
+   "name": "floor",
+   "z": 0.108,
+   "min": [
+    -0.18,
+    -0.1
+   ],
+   "max": [
+    0.18,
+    0.165
+   ],
+   "clear": 0.26,
+   "behind": "garage freezer"
+  },
+  {
+   "name": "one",
+   "z": 0.385,
+   "min": [
+    -0.18,
+    -0.1
+   ],
+   "max": [
+    0.18,
+    0.165
+   ],
+   "clear": 0.2,
+   "behind": "garage freezer"
+  },
+  {
+   "name": "two",
+   "z": 0.62,
+   "min": [
+    -0.18,
+    -0.1
+   ],
+   "max": [
+    0.18,
+    0.165
+   ],
+   "clear": 0.2,
+   "behind": "garage freezer"
+  },
+  {
+   "name": "three",
+   "z": 0.86,
+   "min": [
+    -0.18,
+    -0.1
+   ],
+   "max": [
+    0.18,
+    0.165
+   ],
+   "clear": 0.2,
+   "behind": "garage freezer"
+  },
+  {
+   "name": "top",
+   "z": 1.11,
+   "min": [
+    -0.18,
+    -0.1
+   ],
+   "max": [
+    0.18,
+    0.165
+   ],
+   "clear": 0.2,
+   "behind": "garage freezer"
+  }
+ ]
+}

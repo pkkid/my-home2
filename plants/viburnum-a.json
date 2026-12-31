@@ -1,0 +1,139 @@
+{
+ "garden": true,
+ "name": "Viburnum with white flower heads",
+ "seed": 5,
+ "bark": "bark-twig-gray",
+ "gloss": 0.9,
+ "form": {
+  "step": 0.07,
+  "stem_radius": 0.017,
+  "tip": 0.002,
+  "pipe": 2.5,
+  "bark_m": 0.15,
+  "heart": 0.35,
+  "dense": 0.55,
+  "stems": [
+   {
+    "count": 9,
+    "angle": [
+     3,
+     22
+    ],
+    "spread": 0.14,
+    "length": [
+     0.8,
+     1.3
+    ],
+    "up": 0.03,
+    "wiggle": 0.05
+   }
+  ],
+  "clouds": [
+   {
+    "kind": "turned",
+    "points": 900,
+    "base": 0.35,
+    "top": 1.95,
+    "radius": 0.76,
+    "profile": [
+     0.45,
+     0.75,
+     0.95,
+     1.0,
+     0.86,
+     0.45
+    ],
+    "shell": 0.5,
+    "lumps": 0.18
+   }
+  ],
+  "fill": {
+   "reach": 0.6,
+   "kill": 0.125,
+   "momentum": 0.45,
+   "rise": 0.35,
+   "wiggle": 0.1
+  }
+ },
+ "sprigs": [
+  {
+   "type": "shoot",
+   "cells": [
+    "viburnum-1",
+    "viburnum-2"
+   ],
+   "twig": 0.09,
+   "count": 5,
+   "order": "pair",
+   "leaf": 0.07,
+   "tint": [
+    0.688,
+    0.703,
+    0.74
+   ],
+   "angle": 66,
+   "light": 1.1,
+   "lift": 0.5,
+   "droop": 0.45,
+   "fold": 0.18,
+   "rows": 2,
+   "fold1": true,
+   "stalk": 0.16,
+   "spacing": 0.072,
+   "max_radius": 0.005,
+   "twig_angle": 48,
+   "reach_up": 0.35,
+   "reach_out": 0.35,
+   "variants": 5,
+   "stem": "#8b7a5a"
+  },
+  {
+   "type": "shoot",
+   "where": "ends",
+   "share": 0.85,
+   "cells": [
+    "viburnum-2"
+   ],
+   "twig": 0.07,
+   "count": 4,
+   "order": "pair",
+   "tip": false,
+   "leaf": 0.062,
+   "tint": [
+    0.763,
+    0.779,
+    0.82
+   ],
+   "angle": 62,
+   "light": 0.9,
+   "lift": 0.9,
+   "droop": 0.4,
+   "rows": 3,
+   "fold1": true,
+   "stalk": 0.14,
+   "max_radius": 0.004,
+   "reach_up": 0.7,
+   "reach_out": 0.4,
+   "outside": 0.28,
+   "variants": 4,
+   "stem": "#8a9a5a",
+   "bloom": {
+    "type": "head",
+    "cells": [
+     "cyme-1",
+     "cyme-2"
+    ],
+    "radius": 0.055,
+    "stalk": 0.06,
+    "dome": 0.16
+   }
+  }
+ ],
+ "sway": {
+  "trunk": 0.004,
+  "limb": 0.045,
+  "side": 0.05,
+  "leaf": 0.5,
+  "speed": 0.55
+ }
+}

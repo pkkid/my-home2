@@ -1,0 +1,23 @@
+{
+  "id": "food-bun-crust",
+  "source": "made for this project (materials/label-bar/make.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.42,
+  "roughness_range": [
+    0.32,
+    0.6
+  ],
+  "normal_strength": 0.3,
+  "size_m": [
+    0.155,
+    0.045
+  ],
+  "texels_per_m": 2048,
+  "about": "Burger bun, uv once around, v from the underside to the top",
+  "files": {
+    "color": "color.jpg",
+    "roughness": "roughness.jpg",
+    "normal": "normal.jpg"
+  }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "propane-tank-box",
+ "name": "Box that hides the gas bottle, hand hole in the lid",
+ "size": [
+  0.4,
+  0.42,
+  0.58
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 4000
+ },
+ "origin": "floor",
+ "status": "done",
+ "seen": [
+  "video-outside 104"
+ ],
+ "estimated": [
+  "back",
+  "panel depth",
+  "size within 7 cm"
+ ],
+ "moving": []
+}

@@ -1,0 +1,317 @@
+{
+ "person-a": [
+  {
+   "name": "Rust corduroy overshirt",
+   "arm": {
+    "color": "#a85f38",
+    "grain": 0.8
+   }
+  },
+  {
+   "name": "Forest hoodie",
+   "arm": {
+    "color": "#2f5a48",
+    "grain": 0.35
+   }
+  },
+  {
+   "name": "Sunset T-shirt",
+   "arm": {
+    "color": "#26364f",
+    "bare": true,
+    "grain": 0.15
+   },
+   "skin": "skin-person-a-2"
+  },
+  {
+   "name": "Color block fleece",
+   "arm": {
+    "color": "#e9dfca",
+    "cuff": "#d9653b",
+    "grain": 0.9
+   }
+  },
+  {
+   "name": "Plaid flannel over a hoodie",
+   "arm": {
+    "color": "#b8423a",
+    "grain": 0.15,
+    "checks": {
+     "color": "#22283a",
+     "line": "#f0dcae",
+     "every": 0.074,
+     "wide": 0.036
+    }
+   }
+  },
+  {
+   "name": "Movie night pajamas",
+   "arm": {
+    "color": "#23304a",
+    "bare": true,
+    "grain": 0.15
+   },
+   "skin": "skin-person-a-2"
+  },
+  {
+   "name": "Cable sweater",
+   "arm": {
+    "color": "#e6dcc6",
+    "grain": 1
+   }
+  },
+  {
+   "name": "Quilted vest",
+   "arm": {
+    "color": "#59636e",
+    "grain": 0.15
+   }
+  },
+  {
+   "name": "Swim trunks",
+   "arm": {
+    "color": "#24405f",
+    "bare": true,
+    "grain": 0.15
+   },
+   "for": "shower",
+   "skin": "skin-person-a-2"
+  }
+ ],
+ "person-b": [
+  {
+   "name": "Striped shirt and cargo pants",
+   "arm": {
+    "color": "#f4ecdc",
+    "grain": 0.15,
+    "bars": {
+     "color": "#2f5a78",
+     "every": 0.03,
+     "wide": 0.011
+    }
+   }
+  },
+  {
+   "name": "Cream sherpa jacket",
+   "arm": {
+    "color": "#efe3cb",
+    "grain": 0.9
+   }
+  },
+  {
+   "name": "Pink hoodie and wide jeans",
+   "arm": {
+    "color": "#e58f8a",
+    "grain": 0.35
+   }
+  },
+  {
+   "name": "Lilac cable cardigan",
+   "arm": {
+    "color": "#b6a0d6",
+    "grain": 1
+   }
+  },
+  {
+   "name": "Tie-dye T-shirt",
+   "arm": {
+    "color": "#f6efe0",
+    "bare": true,
+    "grain": 0.15
+   },
+   "skin": "skin-person-b-4"
+  },
+  {
+   "name": "Cloud pajamas",
+   "arm": {
+    "color": "#a9cbe0",
+    "grain": 0.7
+   }
+  },
+  {
+   "name": "Green track jacket",
+   "arm": {
+    "color": "#1f7a5c",
+    "cuff": "#f4ecdc",
+    "grain": 0.15
+   }
+  },
+  {
+   "name": "Berry quilted jacket",
+   "arm": {
+    "color": "#a63a5e",
+    "grain": 0.15
+   }
+  },
+  {
+   "name": "Sporty two-piece",
+   "arm": {
+    "color": "#d9705f",
+    "bare": true,
+    "grain": 0.15
+   },
+   "for": "shower",
+   "skin": "skin-person-b-4"
+  }
+ ],
+ "person-c": [
+  {
+   "name": "Black hoodie and baggy jeans",
+   "arm": {
+    "color": "#2b2d34",
+    "grain": 0.35
+   }
+  },
+  {
+   "name": "Boxy tee over a long sleeve",
+   "arm": {
+    "color": "#f2ecdf",
+    "grain": 0.15,
+    "bars": {
+     "color": "#2b2d34",
+     "every": 0.026,
+     "wide": 0.01
+    }
+   }
+  },
+  {
+   "name": "Washed zip hoodie",
+   "arm": {
+    "color": "#6a7fa8",
+    "grain": 0.35
+   }
+  },
+  {
+   "name": "Green flannel",
+   "arm": {
+    "color": "#4f7a58",
+    "grain": 0.15,
+    "checks": {
+     "color": "#1f2a30",
+     "line": "#efe0b4",
+     "every": 0.07,
+     "wide": 0.034
+    }
+   }
+  },
+  {
+   "name": "Hooded long sleeve T-shirt",
+   "arm": {
+    "color": "#3b4f7a",
+    "grain": 0.15
+   }
+  },
+  {
+   "name": "Block game pajamas",
+   "arm": {
+    "color": "#3f4a5c",
+    "bare": true,
+    "grain": 0.15
+   },
+   "skin": "skin-person-c-5"
+  },
+  {
+   "name": "Orange puffer jacket",
+   "arm": {
+    "color": "#dd6b2c",
+    "grain": 0.15
+   }
+  },
+  {
+   "name": "Color block sweatshirt",
+   "arm": {
+    "color": "#e9dfca",
+    "cuff": "#7a3f4e",
+    "grain": 0.35
+   }
+  },
+  {
+   "name": "Swim shirt and shorts",
+   "arm": {
+    "color": "#1f7f7a",
+    "bare": true,
+    "grain": 0.15
+   },
+   "for": "shower",
+   "skin": "skin-person-c-5"
+  }
+ ],
+ "person-d": [
+  {
+   "name": "Teal and yellow windbreaker",
+   "arm": {
+    "color": "#1f9c94",
+    "grain": 0.15
+   }
+  },
+  {
+   "name": "Ghost T-shirt over stripes",
+   "arm": {
+    "color": "#f2ecdf",
+    "grain": 0.15,
+    "bars": {
+     "color": "#d23f35",
+     "every": 0.024,
+     "wide": 0.009
+    }
+   }
+  },
+  {
+   "name": "Red hoodie",
+   "arm": {
+    "color": "#d23f35",
+    "cuff": "#2b3a5c",
+    "grain": 0.35
+   }
+  },
+  {
+   "name": "Tie-dye T-shirt",
+   "arm": {
+    "color": "#eef3f3",
+    "bare": true,
+    "grain": 0.15
+   },
+   "skin": "skin-person-d-3"
+  },
+  {
+   "name": "Gray hoodie, green joggers",
+   "arm": {
+    "color": "#a7adb3",
+    "grain": 0.35
+   }
+  },
+  {
+   "name": "Space pajamas",
+   "arm": {
+    "color": "#e9a13b",
+    "cuff": "#27366b",
+    "grain": 0.7
+   }
+  },
+  {
+   "name": "Blue puffer vest",
+   "arm": {
+    "color": "#e9e2d2",
+    "grain": 0.15
+   }
+  },
+  {
+   "name": "Green mushroom sweatshirt",
+   "arm": {
+    "color": "#f2ecdf",
+    "cuff": "#6fa04a",
+    "grain": 0.35
+   }
+  },
+  {
+   "name": "Swim shirt and shorts",
+   "arm": {
+    "color": "#2c6fb0",
+    "bare": true,
+    "grain": 0.15
+   },
+   "for": "shower",
+   "skin": "skin-person-d-3"
+  }
+ ]
+}

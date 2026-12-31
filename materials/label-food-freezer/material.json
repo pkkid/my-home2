@@ -1,0 +1,21 @@
+{
+  "id": "label-food-freezer",
+  "source": "made for this project (materials/label-food-fridge/make.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.42,
+  "roughness_range": [
+    0.34,
+    0.55
+  ],
+  "size_m": [
+    0.4,
+    0.4
+  ],
+  "texels_per_m": 5120,
+  "about": "Sheet of printed freezer packages with plain product names. Each side has its own place",
+  "files": {
+    "color": "color.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

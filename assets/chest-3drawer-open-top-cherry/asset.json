@@ -1,0 +1,65 @@
+{
+ "id": "chest-3drawer-open-top-cherry",
+ "name": "Media chest in dark cherry, two open cubbies and three drawers",
+ "size": [
+  1.07,
+  0.455,
+  0.945
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 14000
+ },
+ "status": "done",
+ "seen": [
+  "video-upstairs 69 to 73",
+  "video-upstairs 119"
+ ],
+ "estimated": [
+  "back",
+  "depth of the cubbies"
+ ],
+ "moving": [],
+ "shelves": [
+  {
+   "name": "top",
+   "z": 0.945,
+   "min": [
+    -0.51,
+    -0.2
+   ],
+   "max": [
+    0.51,
+    0.21
+   ],
+   "clear": 0.4
+  },
+  {
+   "name": "cubby-left",
+   "z": 0.76,
+   "min": [
+    -0.45,
+    -0.17
+   ],
+   "max": [
+    -0.13,
+    0.21
+   ],
+   "clear": 0.134
+  },
+  {
+   "name": "cubby-right",
+   "z": 0.76,
+   "min": [
+    -0.1,
+    -0.17
+   ],
+   "max": [
+    0.45,
+    0.21
+   ],
+   "clear": 0.134
+  }
+ ]
+}

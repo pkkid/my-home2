@@ -1,0 +1,17 @@
+{
+ "id": "cloth-people-weave",
+ "about": "Knit, rib, fleece, jersey, denim, sherpa, and waffle close by. Red and green: bumps, blue: light and dark",
+ "source": "made for this project (assets/people/), painted by code",
+ "license": "Original work",
+ "color": "#ffffff",
+ "roughness": 0.9,
+ "files": {
+  "cloth-0": "cloth-0.png",
+  "cloth-1": "cloth-1.png",
+  "cloth-2": "cloth-2.png",
+  "cloth-3": "cloth-3.png",
+  "cloth-4": "cloth-4.png",
+  "cloth-5": "cloth-5.png",
+  "cloth-6": "cloth-6.png"
+ }
+}

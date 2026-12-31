@@ -1,0 +1,92 @@
+{
+ "note": "Tall thin red maple of the woods",
+ "form": "crown",
+ "seed": 61,
+ "bark": "bark-maple-gray",
+ "trunks": [
+  {
+   "path": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0.15,
+     0.05,
+     4
+    ],
+    [
+     0.1,
+     0.3,
+     9
+    ],
+    [
+     0.5,
+     0.4,
+     17.5
+    ]
+   ],
+   "r": 0.16
+  }
+ ],
+ "crown": {
+  "base": 7.5,
+  "top": 19.5,
+  "radius": 2.7,
+  "profile": [
+   0.35,
+   0.7,
+   0.95,
+   1,
+   0.9,
+   0.7,
+   0.35
+  ],
+  "points": 2100,
+  "step": 0.32,
+  "reach": 2.1,
+  "kill": 0.62,
+  "seed": 61
+ },
+ "limbs": {
+  "n": 10,
+  "z": [
+   6.0,
+   15.600000000000001
+  ],
+  "up": [
+   18,
+   55
+  ],
+  "reach": 0.85,
+  "curl": 0.02,
+  "wander": 0.05
+ },
+ "leaves": {
+  "kind": "red-maple",
+  "twigs": 1250,
+  "size": 1.5,
+  "cull": 0.1
+ },
+ "steps": {"lod": [6, 22], "thin": [9, 56, 0.3]},
+ "sway": {
+  "trunk": 0.012,
+  "limb": 0.03,
+  "side": 0.034,
+  "leaf": 0.7,
+  "speed": 0.36
+ },
+ "wobble": 0.07,
+ "flare": 0.5,
+ "wood_mid": 0.03,
+ "wood_far": 0.055,
+ "leaders": {
+  "n": 2,
+  "z": [
+   7,
+   10
+  ],
+  "spread": 0.45
+ }
+}

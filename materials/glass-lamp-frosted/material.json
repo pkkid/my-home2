@@ -1,0 +1,21 @@
+{
+  "id": "glass-lamp-frosted",
+  "source": "made for this project (materials/rug-floral-gray/make_small.py)",
+  "license": "Original work",
+  "color": "#f1efea",
+  "roughness": 0.42,
+  "roughness_range": [
+    0.36,
+    0.5
+  ],
+  "translucency": 0.55,
+  "size_m": [
+    0.2,
+    0.2
+  ],
+  "texels_per_m": 2560,
+  "about": "White frosted lamp glass",
+  "files": {
+    "roughness": "roughness.jpg"
+  }
+}

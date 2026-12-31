@@ -1,0 +1,16 @@
+{
+  "id": "brick-fireplace",
+  "note": "Smooth red-brown brick with light gray joints, running bond, a few burnt dark. Fireplace of the family room. A bed joint is centered on v = 0. Made by materials/brick-fireplace/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    2.04,
+    2.01
+  ],
+  "texels_per_m": 850,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

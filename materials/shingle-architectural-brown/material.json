@@ -1,0 +1,20 @@
+{
+  "id": "shingle-architectural-brown",
+  "note": "Architectural asphalt shingles, weathered brown, clean and new. Eight courses of 0.143 m, the lower edge of a course is at v = 0. Made by materials/shingle-architectural-brown/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    2.288,
+    1.144
+  ],
+  "courses": {
+    "pitch": 0.143,
+    "average": "#7a6c60"
+  },
+  "texels_per_m": 895,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

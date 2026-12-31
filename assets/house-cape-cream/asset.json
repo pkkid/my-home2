@@ -1,0 +1,21 @@
+{
+ "id": "house-cape-cream",
+ "name": "Pale cream Cape with two dormers",
+ "size": [
+  10.44,
+  15.03,
+  8.21
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 8000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [],
+ "estimated": [
+  "Invented design. Only its size, distance, and place follow the video, about 1 to 2 m either way"
+ ],
+ "moving": []
+}

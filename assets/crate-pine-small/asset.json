@@ -1,0 +1,5 @@
+{
+  "id": "crate-pine-small", "name": "Small open pine crate", "size": [0.38, 0.23, 0.165], "size_tolerance": 0.006,
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 4000 }, "origin": "floor",
+  "seen": "not in the videos", "estimated": "Everything. It holds the eight cornhole bags in the shed, in two stacks", "moving": [], "status": "done"
+}

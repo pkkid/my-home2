@@ -1,0 +1,20 @@
+{
+  "id": "sneakers-kids-pair",
+  "name": "Pair of blue children's sneakers with straps",
+  "size": [
+    0.195,
+    0.233,
+    0.086
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 7000
+  },
+  "origin": "floor",
+  "estimated": "everything, the closets are never seen open",
+  "moving": [],
+  "status": "done",
+  "hold": {"kind": "armful", "say": "sneakers"}
+}

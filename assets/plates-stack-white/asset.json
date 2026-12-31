@@ -1,0 +1,22 @@
+{
+ "id": "plates-stack-white",
+ "name": "Stack of six dinner plates",
+ "size": [
+  0.238,
+  0.238,
+  0.053
+ ],
+ "size_tolerance": 0.03,
+ "loose": true,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 7500
+ },
+ "origin": "floor",
+ "seen": "The owner said that it is there. Own shapes",
+ "estimated": "all",
+ "moving": [],
+ "about": "",
+ "status": "done"
+}

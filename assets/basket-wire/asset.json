@@ -1,0 +1,20 @@
+{
+  "id": "basket-wire",
+  "name": "Black wire basket with folded kitchen towels",
+  "size": [
+    0.374,
+    0.256,
+    0.196
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 10000
+  },
+  "origin": "floor",
+  "estimated": "everything, the pantry is never seen open",
+  "moving": [],
+  "status": "done",
+  "hold": {"kind": "armful", "say": "basket"}
+}

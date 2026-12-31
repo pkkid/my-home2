@@ -1,0 +1,47 @@
+{
+  "id": "switch-plate-dimmer-rocker",
+  "name": "Double wall plate, slide dimmer and rocker",
+  "size": [
+    0.116,
+    0.0166,
+    0.1144
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4000
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-downstairs 171"
+  ],
+  "estimated": [
+    "dimmer travel"
+  ],
+  "moving": [
+    {
+      "object": "rocker",
+      "type": "hinge",
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "travel": 11,
+      "default": 0
+    },
+    {
+      "object": "rocker-2",
+      "type": "hinge",
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "travel": 6,
+      "default": 0
+    }
+  ],
+  "size_tolerance": 0.008
+}

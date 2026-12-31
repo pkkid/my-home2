@@ -1,0 +1,25 @@
+{
+  "id": "monitor-ultrawide-curved-34",
+  "name": "Black curved 34 inch ultrawide monitor, screen off",
+  "size": [
+    0.81,
+    0.22,
+    0.45
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 137",
+    "video-upstairs 139",
+    "video-upstairs 197"
+  ],
+  "estimated": [
+    "stand and back"
+  ],
+  "moving": []
+}

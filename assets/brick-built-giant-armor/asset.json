@@ -1,0 +1,15 @@
+{
+  "id": "brick-built-giant-armor",
+  "name": "Giant armored suit of toy bricks in dark red and gold, helmet closed",
+  "size": [0.391, 0.16, 0.463],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 40000},
+  "origin": "floor",
+  "status": "done",
+  "seen": "Owner's photo family-room-mantel, D 2:05 and 2:15",
+  "estimated": ["Its back and its depth"],
+  "moving": [],
+  "loose": true,
+  "hold": {"kind": "armful", "say": "brick armor"}
+}

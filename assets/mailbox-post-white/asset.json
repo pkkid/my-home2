@@ -1,0 +1,39 @@
+{
+ "id": "mailbox-post-white",
+ "name": "White mailbox post with a pointed finial and a black box",
+ "size": [
+  0.208,
+  0.866,
+  1.5
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 9000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-outside 1"
+ ],
+ "estimated": [
+  "size within 10 cm",
+  "back of the box",
+  "box is plain, no numbers",
+  "inside"
+ ],
+ "moving": [
+  {
+   "object": "door",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "travel": 85,
+   "default": 0
+  }
+ ],
+ "about": "web/src/housework/mail.ts moves the door"
+}

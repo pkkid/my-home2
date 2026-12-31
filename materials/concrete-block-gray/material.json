@@ -1,0 +1,16 @@
+{
+  "id": "concrete-block-gray",
+  "note": "Cast concrete block, open pores. Made by materials/concrete-block-gray/make.py",
+  "source": "drawn by materials/wood-chips-tan/make.py",
+  "license": "Original work",
+  "size_m": [
+    0.4,
+    0.4
+  ],
+  "texels_per_m": 1280,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

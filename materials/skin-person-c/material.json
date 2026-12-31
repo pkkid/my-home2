@@ -1,0 +1,17 @@
+{
+ "id": "skin-person-c",
+ "about": "Skin and eyes of person-c, one picture for the whole body",
+ "source": "made for this project (assets/people/), painted by code",
+ "license": "Original work",
+ "color": "#ffffff",
+ "roughness": 0.6,
+ "size_m": [
+  1,
+  1
+ ],
+ "files": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "roughness": "roughness.jpg"
+ }
+}

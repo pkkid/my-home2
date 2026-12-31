@@ -1,0 +1,11 @@
+{
+ "id": "skin-arm-smooth",
+ "about": "The same skin without the fine hairs. Bumps and roughness come from skin-arm",
+ "source": "painted by materials/skin-arm/make.py",
+ "license": "made for this project",
+ "files": {
+  "color": "color.jpg"
+ },
+ "color": "#ffffff",
+ "roughness": 0.5
+}

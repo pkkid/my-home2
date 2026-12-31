@@ -1,0 +1,9 @@
+{
+  "id": "drink-citrus",
+  "source": "made for this project (materials/label-food-fridge/make.py)",
+  "license": "Original work",
+  "color": "#b9c83a",
+  "roughness": 0.05,
+  "about": "Greenish yellow soda",
+  "files": {}
+}

@@ -1,0 +1,13 @@
+{
+  "id": "lamp-desk-black-orange",
+  "name": "Black jointed desk lamp with an orange knitted cap",
+  "size": [0.153, 0.3, 0.56],
+  "size_tolerance": 0.05,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 12000},
+  "status": "done",
+  "seen": ["video-upstairs 258.4", "video-upstairs 264.3", "video-upstairs 265"],
+  "estimated": ["springs", "lower arm"],
+  "moving": []
+}

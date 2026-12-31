@@ -1,0 +1,22 @@
+{
+ "id": "books-cloth-two",
+ "name": "Two cloth-bound books lying on each other, no titles",
+ "size": [
+  0.25,
+  0.18,
+  0.052
+ ],
+ "loose": true,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 3000
+ },
+ "status": "done",
+ "seen": [],
+ "estimated": [
+  "not in the video: a small staging touch"
+ ],
+ "moving": [],
+  "hold": {"kind": "book", "say": "books"}
+}

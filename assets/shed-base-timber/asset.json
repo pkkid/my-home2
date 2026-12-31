@@ -1,0 +1,6 @@
+{
+  "id": "shed-base-timber", "name": "Timber border with gravel around the shed", "size": [4.74, 4.13, 0.46], "size_tolerance": 0.05,
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 14000 }, "origin": "custom",
+  "seen": "video-outside 1:57, 2:04 to 2:07", "estimated": "Back side", "place": "Same mount and rotation as shed-shell. The ramp passes over its front timber",
+  "moving": [], "seats": [], "status": "done"
+}

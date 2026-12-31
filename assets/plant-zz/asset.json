@@ -1,0 +1,24 @@
+{
+  "id": "plant-zz",
+  "name": "ZZ plant in a cream pot with a saucer",
+  "size": [
+    0.4,
+    0.4,
+    0.513
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 20000
+  },
+  "size_tolerance": 0.03,
+  "status": "done",
+  "seen": [
+    "video-downstairs 73.5",
+    "video-downstairs 73.8"
+  ],
+  "estimated": [
+    "number of stems"
+  ],
+  "origin": "custom"
+}

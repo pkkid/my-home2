@@ -1,0 +1,19 @@
+{
+  "id": "paint-small-parts",
+  "source": "drawn by materials/wood-black-brown-foil/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.64,
+    0.64
+  ],
+  "roughness": 0.41000000000000003,
+  "roughness_range": [
+    0.32,
+    0.5
+  ],
+  "note": "A field of plain colors, 80 mm each. PALETTE in make.py lists them",
+  "files": {
+    "color": "color.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

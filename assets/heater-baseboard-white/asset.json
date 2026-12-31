@@ -1,0 +1,26 @@
+{
+  "id": "heater-baseboard-white",
+  "name": "Baseboard heater, 1 m",
+  "size": [
+    1.0,
+    0.0635,
+    0.19
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 4",
+    "video-upstairs 174",
+    "video-upstairs 175"
+  ],
+  "estimated": [
+    "damper",
+    "fins and pipe"
+  ],
+  "moving": []
+}

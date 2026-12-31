@@ -1,0 +1,23 @@
+{
+ "id": "junction-box-gray-conduit",
+ "name": "Small gray box under the meter, with pipes above and below",
+ "size": [
+  0.12,
+  0.08,
+  0.75
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 3000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-outside 133"
+ ],
+ "estimated": [
+  "length of the pipes"
+ ],
+ "moving": []
+}

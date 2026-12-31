@@ -1,0 +1,15 @@
+{
+  "id": "clock-digital-round-lamp",
+  "name": "Round bedside clock with a light on top",
+  "size": [0.1, 0.12, 0.08],
+  "size_tolerance": 0.012,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 3500},
+  "origin": "custom",
+  "status": "done",
+  "seen": ["video-upstairs 258.4"],
+  "estimated": ["back"],
+  "moving": [],
+  "display": {"object": "display", "size": [0.0589, 0.023], "digits": "cool white with a faint lilac tint #ECE9FF on gray #A9AAAC, plain seven segments 0.015 high, whole time about 0.04 wide", "note": "uv 0 to 1 over the curved front. The background must stay the color of the drum"}
+}

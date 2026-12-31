@@ -1,0 +1,19 @@
+{
+  "id": "plastic-bracket-clear",
+  "source": "made for this project (materials/paint-cabinet-teal/make.py)",
+  "license": "Original work",
+  "roughness": 0.16,
+  "roughness_range": [
+    0.1,
+    0.24
+  ],
+  "translucency": 0.6,
+  "size_m": [
+    0.2,
+    0.2
+  ],
+  "files": {
+    "roughness": "roughness.jpg"
+  },
+  "color": "#b9bab8"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "leaf-snake-gold",
+  "source": "drawn by materials/leaf-snake-gold/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Leaves of a yellow-edged snake plant, four in one picture",
+  "size_m": [
+    0.075,
+    0.55
+  ],
+  "roughness_range": [
+    0.35,
+    0.52
+  ],
+  "normal_strength": 0.5,
+  "translucency": 0.1,
+  "files": {
+    "color": "color.jpg",
+    "roughness": "roughness.jpg",
+    "normal": "normal.jpg"
+  }
+}

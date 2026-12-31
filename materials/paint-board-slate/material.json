@@ -1,0 +1,22 @@
+{
+  "id": "paint-board-slate",
+  "source": "drawn by materials/metal-pewter-speckled/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "metallic": 0,
+  "roughness_range": [
+    0.54,
+    0.66
+  ],
+  "normal_strength": 0.8,
+  "size_m": [
+    0.3,
+    0.3
+  ],
+  "texels_per_m": 3413,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

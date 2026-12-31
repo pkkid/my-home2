@@ -1,0 +1,21 @@
+{
+  "id": "wood-acacia-weathered",
+  "about": "Wire brushed acacia boards with drying cracks, light brown. Sixteen rows of 125 mm, the lowest two are end grain",
+  "source": "https://polyhaven.com/a/walnut_veneer_02 for the figure; staves, cracks, and end grain drawn by materials/wood-acacia-weathered/make.py",
+  "license": "CC0-1.0",
+  "size_m": [
+    2.0,
+    2.0
+  ],
+  "roughness_range": [
+    0.42,
+    0.78
+  ],
+  "normal_strength": 0.8,
+  "dyed": "#96785c",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "bowl-fruit-stoneware",
+  "name": "Stoneware bowl with apples, oranges, and lemons",
+  "size": [
+    0.287,
+    0.287,
+    0.15
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 12000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 72"
+  ],
+  "estimated": [
+    "no fruit bowl in the video, asked for by the layout"
+  ],
+  "moving": []
+}

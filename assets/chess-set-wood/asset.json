@@ -1,0 +1,6 @@
+{
+  "id": "chess-set-wood", "name": "Wooden chess board with a full Staunton set in start position", "size": [0.5, 0.5, 0.115], "loose": true, "size_tolerance": 0.012,
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 30000 }, "status": "done",
+  "seen": ["video-downstairs 248.5", "video-downstairs 266", "video-downstairs 269", "video-downstairs 270", "video-downstairs 285"],
+  "estimated": ["exact turning of the pieces", "board thickness"], "seats": [], "moving": []
+}

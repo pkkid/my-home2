@@ -1,0 +1,16 @@
+{
+  "id": "plywood-fir-old",
+  "note": "Old plywood that has turned orange brown, grain along v. Made by materials/plywood-fir-old/make.py",
+  "source": "drawn by materials/lumber-treated-tan/make.py",
+  "license": "Original work",
+  "size_m": [
+    0.8,
+    1.0806
+  ],
+  "texels_per_m": 720,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

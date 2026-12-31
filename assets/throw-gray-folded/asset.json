@@ -1,0 +1,24 @@
+{
+  "id": "throw-gray-folded",
+  "name": "Light gray knit throw, folded lengthwise, laid over a sofa arm",
+  "size": [
+    0.42,
+    0.43,
+    0.43
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "status": "done",
+  "size_tolerance": 0.03,
+  "origin": "custom",
+  "seen": [],
+  "estimated": [
+    "all of it: added for staging, it is not in the video"
+  ],
+  "placement": "Fits the left arm of sofa-gray-2cushion (the arm at x < 0, seen from the front of the sofa). In the sofa's own axes: position [-0.95, -0.06, 0], rotation 0. For the right arm: [0.95, -0.06, 0], rotation 180. Height 0 is the floor under the sofa.",
+  "seats": [],
+  "moving": []
+}

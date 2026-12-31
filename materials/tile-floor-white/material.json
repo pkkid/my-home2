@@ -1,0 +1,17 @@
+{
+  "id": "tile-floor-white",
+  "note": "White 8 in tile, 0.207 pitch, dark gray grout, a joint crossing at uv 0, 0. Hall bath floor. Made by materials/tile-floor-white/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    2.484,
+    2.484
+  ],
+  "texels_per_m": 850,
+  "screen_reflections": true,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

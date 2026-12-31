@@ -1,0 +1,18 @@
+{
+  "id": "plastic-red-gloss",
+  "source": "made for this project (materials/paint-cabinet-teal/make.py)",
+  "license": "Original work",
+  "roughness": 0.24,
+  "roughness_range": [
+    0.18,
+    0.3
+  ],
+  "size_m": [
+    0.2,
+    0.2
+  ],
+  "files": {
+    "roughness": "roughness.jpg"
+  },
+  "color": "#8f1519"
+}

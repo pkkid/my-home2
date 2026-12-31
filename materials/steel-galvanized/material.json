@@ -1,0 +1,17 @@
+{
+  "id": "steel-galvanized",
+  "note": "Zinc-coated steel with a faint spangle. Made by materials/steel-galvanized/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    0.2,
+    0.2
+  ],
+  "texels_per_m": 1400,
+  "metallic": 1.0,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

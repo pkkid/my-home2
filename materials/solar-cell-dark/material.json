@@ -1,0 +1,16 @@
+{
+  "id": "solar-cell-dark",
+  "source": "drawn by materials/wicker-resin-brown/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "roughness": 0.07,
+  "about": "Small solar cell under glass, printed once",
+  "size_m": [
+    0.1,
+    0.1
+  ],
+  "texels_per_m": 5120,
+  "files": {
+    "color": "color.jpg"
+  }
+}

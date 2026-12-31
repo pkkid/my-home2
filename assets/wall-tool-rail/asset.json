@@ -1,0 +1,19 @@
+{
+  "id": "wall-tool-rail",
+  "name": "Light steel tool rail with black clip hooks",
+  "size": [
+    2.3,
+    0.1,
+    0.085
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "wall",
+  "seen": "video-downstairs 3:23, 3:47 to 3:51",
+  "estimated": "section of the rail",
+  "moving": [],
+  "status": "done"
+}

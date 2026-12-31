@@ -1,0 +1,42 @@
+{
+  "id": "soap-pump-amber",
+  "name": "Hand soap, amber bottle with a white pump, invented label",
+  "size": [
+    0.066,
+    0.055,
+    0.188
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 98.0",
+    "video-downstairs 98.9"
+  ],
+  "estimated": [
+    "label"
+  ],
+  "seats": [],
+  "moving": [
+    {
+      "object": "pump",
+      "type": "slide",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "travel": 0.008,
+      "default": 0
+    }
+  ],
+  "origin": "custom",
+  "size_tolerance": 0.02,
+  "soap": {
+    "pump": "pump"
+  }
+}

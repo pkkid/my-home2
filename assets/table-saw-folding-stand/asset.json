@@ -1,0 +1,21 @@
+{
+  "id": "table-saw-folding-stand",
+  "name": "Orange and gray portable table saw on a folding stand",
+  "size": [
+    1.083,
+    0.606,
+    0.807
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 22000
+  },
+  "origin": "floor",
+  "seen": "video-downstairs 3:23, 3:44",
+  "estimated": "depth, the back, the crossed legs behind the car, motor",
+  "moving": [],
+  "status": "done",
+  "size_tolerance": 0.02,
+  "about": "Front toward -Y, carrying handle at -X, wheels at +X"
+}

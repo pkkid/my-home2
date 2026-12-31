@@ -1,0 +1,17 @@
+{
+  "id": "fabric-floral-clover",
+  "about": "Cream cotton with a block print of three-lobed flowers in black and gray. One picture for one pillow",
+  "source": "drawn by materials/fabric-woven-charcoal/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.54,
+    0.54
+  ],
+  "texels_per_m": 3793,
+  "roughness": 0.9,
+  "normal_strength": 0.6,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

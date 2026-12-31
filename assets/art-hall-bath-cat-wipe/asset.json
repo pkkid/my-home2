@@ -1,0 +1,24 @@
+{
+  "id": "art-hall-bath-cat-wipe",
+  "name": "Framed cat poster, cat washing",
+  "size": [
+    0.24,
+    0.02,
+    0.345
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, cleaned up from several video frames, cropped to the picture. License of the picture: owner's artwork, only for this walkthrough",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-upstairs 36.0",
+    "video-upstairs 31.5 to 37"
+  ],
+  "estimated": [
+    "frame depth"
+  ],
+  "moving": []
+}

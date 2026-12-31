@@ -1,0 +1,59 @@
+{
+ "garden": true,
+ "name": "Maiden grass, new spring blades",
+ "seed": 1,
+ "gloss": 0.8,
+ "fill": 0.1,
+ "steps": {
+  "lod": [
+   2.5,
+   9
+  ],
+  "thin": [
+   14,
+   50,
+   0.6
+  ]
+ },
+ "clump": {
+  "radius": 0.16,
+  "lean": 26
+ },
+ "herbs": [
+  {
+   "id": "grass",
+   "type": "blades",
+   "part": true,
+   "parts": 17,
+   "variants": 4,
+   "spread": 1.0,
+   "thin": 0.3,
+   "count": 44,
+   "height": 0.7,
+   "wide": 0.5,
+   "tilt": [
+    2,
+    30
+   ],
+   "length": 0.86,
+   "crown": 0.03,
+   "cells": [
+    "grass"
+   ],
+   "tint": [
+    0.744,
+    0.76,
+    0.8
+   ],
+   "droop": 1.25,
+   "fold": 0.4,
+   "rows": 5,
+   "rib": false
+  }
+ ],
+ "sway": {
+  "stem": 0.16,
+  "leaf": 0.15,
+  "speed": 0.7
+ }
+}

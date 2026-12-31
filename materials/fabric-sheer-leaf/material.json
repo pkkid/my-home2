@@ -1,0 +1,18 @@
+{
+  "id": "fabric-sheer-leaf",
+  "source": "made for this project (materials/rug-taupe-quatrefoil/make.py)",
+  "license": "Original work",
+  "about": "Thin white voile printed with gray outlined leaves",
+  "color": "#ffffff",
+  "size_m": [
+    0.5,
+    1.0
+  ],
+  "roughness": 0.88,
+  "translucency": 0.68,
+  "texels_per_m": 2048,
+  "files": {
+    "color": "color.jpg"
+  },
+  "sheet": true
+}

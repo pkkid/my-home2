@@ -1,0 +1,17 @@
+{
+ "id": "wood-chips-tan",
+ "note": "Clean tan wood chips, up to 4 cm long. Made by materials/wood-chips-tan/make.py",
+ "source": "drawn by materials/wood-chips-tan/make.py",
+ "license": "Original work",
+ "size_m": [
+  1.4,
+  1.4
+ ],
+ "texels_per_m": 800,
+ "files": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "roughness": "roughness.jpg"
+ },
+ "untile": 0.9
+}

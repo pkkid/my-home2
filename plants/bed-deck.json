@@ -1,0 +1,199 @@
+{
+ "garden": true,
+ "name": "Barren strawberry behind the deck",
+ "seed": 9,
+ "gloss": 0.5,
+ "fill": 0.12,
+ "bed": {
+  "outline": [
+   [
+    1.6,
+    14.95
+   ],
+   [
+    5.9,
+    14.95
+   ],
+   [
+    5.7,
+    15.7
+   ],
+   [
+    4.7,
+    16.0
+   ],
+   [
+    3.0,
+    16.0
+   ],
+   [
+    1.4,
+    15.6
+   ]
+  ],
+  "origin": [
+   4.8,
+   15.5
+  ],
+  "keep_out": [
+   [
+    5.2,
+    15.2,
+    0.22
+   ],
+   [
+    3.85,
+    15.25,
+    0.22
+   ],
+   [
+    2.3,
+    15.4,
+    0.14
+   ]
+  ],
+  "mix": [
+   {
+    "kind": "hosta-green",
+    "groups": 1,
+    "each": [
+     2,
+     2
+    ],
+    "gap": 0.5,
+    "from_edge": [
+     0.25,
+     0.5
+    ]
+   },
+   {
+    "kind": "barren-bloom",
+    "cover": 0.16,
+    "gap": 0.15
+   },
+   {
+    "kind": "barren",
+    "cover": 0.62,
+    "gap": 0.125
+   }
+  ]
+ },
+ "herbs": [
+  {
+   "id": "hosta-green",
+   "type": "rosette",
+   "count": 23,
+   "height": 0.27,
+   "wide": 0.38,
+   "tilt": [
+    6,
+    80
+   ],
+   "leaf": 0.185,
+   "crown": 0.03,
+   "cells": [
+    "hosta-green"
+   ],
+   "tint": [
+    0.688,
+    0.703,
+    0.74
+   ],
+   "flat": 0.72,
+   "droop": 0.95,
+   "fold": 0.16,
+   "rows": 4,
+   "stalk": 0.85,
+   "stalk_radius": 0.0034,
+   "stem": "#7f9f55",
+   "variants": 2,
+   "loose": 0.12
+  },
+  {
+   "id": "barren-bloom",
+   "type": "rosette",
+   "count": 6,
+   "height": 0.1,
+   "wide": 0.12,
+   "tilt": [
+    8,
+    62
+   ],
+   "leaf": 0.08,
+   "crown": 0.02,
+   "cells": [
+    "barren-1",
+    "barren-2"
+   ],
+   "tint": [
+    0.8,
+    0.817,
+    0.86
+   ],
+   "flat": 0.85,
+   "droop": 0.35,
+   "fold": 0.12,
+   "rows": 2,
+   "stalk": 0.75,
+   "stalk_radius": 0.0009,
+   "stem": "#84994f",
+   "variants": 3,
+   "loose": 0.2,
+   "flower": {
+    "count": 3,
+    "cell": "barren-flower",
+    "radius": 0.0095,
+    "height": 0.13,
+    "tilt": 22,
+    "cup": 0.2
+   }
+  },
+  {
+   "id": "barren",
+   "type": "rosette",
+   "count": 6,
+   "height": 0.1,
+   "wide": 0.12,
+   "tilt": [
+    8,
+    62
+   ],
+   "leaf": 0.08,
+   "crown": 0.02,
+   "cells": [
+    "barren-1",
+    "barren-2"
+   ],
+   "tint": [
+    0.8,
+    0.817,
+    0.86
+   ],
+   "flat": 0.85,
+   "droop": 0.35,
+   "fold": 0.12,
+   "rows": 2,
+   "stalk": 0.75,
+   "stalk_radius": 0.0009,
+   "stem": "#84994f",
+   "variants": 5,
+   "loose": 0.2
+  }
+ ],
+ "sway": {
+  "stem": 0.1,
+  "leaf": 0.25,
+  "speed": 0.7
+ },
+ "steps": {
+  "lod": [
+   1.6,
+   6
+  ],
+  "thin": [
+   8,
+   34,
+   0.3
+  ]
+ }
+}

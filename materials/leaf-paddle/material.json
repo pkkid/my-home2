@@ -1,0 +1,21 @@
+{
+  "id": "leaf-paddle",
+  "source": "drawn by materials/leaf-pothos-green/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.26,
+    0.6
+  ],
+  "roughness_range": [
+    0.28,
+    0.5
+  ],
+  "normal_strength": 0.6,
+  "translucency": 0.25,
+  "texels_per_m": 4000,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

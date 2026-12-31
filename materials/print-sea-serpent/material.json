@@ -1,0 +1,14 @@
+{
+  "id": "print-sea-serpent",
+  "license": "made for this project",
+  "source": "painted by materials/print-sea-serpent/make.py",
+  "about": "Desk mat with a sea serpent and a sailing ship beside dark slate. One picture, our own",
+  "size_m": [
+    0.8,
+    0.3
+  ],
+  "roughness": 0.92,
+  "files": {
+    "color": "color.jpg"
+  }
+}

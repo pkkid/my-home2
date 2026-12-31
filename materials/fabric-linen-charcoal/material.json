@@ -1,0 +1,19 @@
+{
+  "id": "fabric-linen-charcoal",
+  "source": "drawn by materials/fabric-linen-charcoal/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.3,
+    0.3
+  ],
+  "texels_per_m": 6000,
+  "roughness": 0.92,
+  "normal_strength": 0.7,
+  "sheen": 0.12,
+  "sheen_color": "#a9adb5",
+  "sheen_roughness": 0.5,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

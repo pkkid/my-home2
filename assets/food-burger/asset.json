@@ -1,0 +1,110 @@
+{
+ "id": "food-burger",
+ "name": "Cheeseburger",
+ "size": [
+  0.108,
+  0.108,
+  0.061
+ ],
+ "loose": true,
+ "budget": {
+  "triangles": 90000
+ },
+ "estimated": [
+  "everything"
+ ],
+ "about": "Origin: middle of the underside. used: how many bites are gone. state 1: just right, 2: burnt",
+ "source": "build.py",
+ "license": "made for this project",
+ "origin": "custom",
+ "status": "done",
+ "seen": [],
+ "moving": [],
+ "show": {
+  "burger-0": {
+   "used": [
+    0
+   ],
+   "state": [
+    0,
+    1
+   ]
+  },
+  "burger-1": {
+   "used": [
+    1
+   ],
+   "state": [
+    0,
+    1
+   ]
+  },
+  "burger-2": {
+   "used": [
+    2
+   ],
+   "state": [
+    0,
+    1
+   ]
+  },
+  "burger-3": {
+   "used": [
+    3
+   ],
+   "state": [
+    0,
+    1
+   ]
+  },
+  "burger-4": {
+   "used": [
+    4
+   ],
+   "state": [
+    0,
+    1
+   ]
+  },
+  "burnt-burger-0": {
+   "used": [
+    0
+   ],
+   "state": [
+    2
+   ]
+  },
+  "burnt-burger-1": {
+   "used": [
+    1
+   ],
+   "state": [
+    2
+   ]
+  },
+  "burnt-burger-2": {
+   "used": [
+    2
+   ],
+   "state": [
+    2
+   ]
+  },
+  "burnt-burger-3": {
+   "used": [
+    3
+   ],
+   "state": [
+    2
+   ]
+  },
+  "burnt-burger-4": {
+   "used": [
+    4
+   ],
+   "state": [
+    2
+   ]
+  }
+ }
+}

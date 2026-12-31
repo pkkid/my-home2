@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <title>House blockout</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="/src/blockout/style.css" />
+  </head>
+  <body>
+    <canvas id="view" tabindex="0" aria-label="3D view of the house"></canvas>
+    <div id="tags" aria-hidden="true"></div>
+    <div id="dot" aria-hidden="true"></div>
+    <div id="words"><div id="prompt" role="status" aria-live="polite"></div></div>
+    <div id="here"></div>
+    <div id="bar"><div class="group"><button id="menu" aria-expanded="false" title="Go to a room (M)">Rooms</button><button id="names" aria-pressed="true" title="Show names (L)">Names</button></div></div>
+    <div id="rooms" hidden></div>
+    <div id="start"><div><h1>House blockout</h1><p>Sizes, positions, doors, and seats only. No materials or real furniture yet.</p><p id="progress">Loading</p><button id="enter" hidden>Walk around</button><p id="keys" hidden></p></div></div>
+    <button id="drop" hidden>Put the darts back</button>
+    <div id="stick" hidden><i></i></div>
+    <script type="module" src="/src/blockout/main.ts"></script>
+  </body>
+</html>

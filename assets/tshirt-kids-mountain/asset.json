@@ -1,0 +1,31 @@
+{
+  "id": "tshirt-kids-mountain",
+  "name": "Children's T-shirt with mountains on a hanger",
+  "size": [
+    0.406,
+    0.069,
+    0.635
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "origin": "custom",
+  "about": "Origin: the inside top of the hook, which rests on the top of the rod. The rod runs along y",
+  "estimated": "everything, the closets are never seen open",
+  "moving": [],
+  "status": "done",
+  "bounds": {
+    "min": [
+      -0.204,
+      -0.035,
+      -0.63
+    ],
+    "max": [
+      0.202,
+      0.034,
+      0.005
+    ]
+  }
+}

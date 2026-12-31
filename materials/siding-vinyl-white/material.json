@@ -1,0 +1,21 @@
+{
+  "id": "siding-vinyl-white",
+  "note": "White vinyl siding with a faint pressed cedar grain along u. The laps are real, `laps` adds the soft line of shade under each. Made by materials/siding-vinyl-white/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    2.048,
+    1.024
+  ],
+  "texels_per_m": 1000,
+  "laps": {
+    "pitch": 0.102,
+    "bottom": -0.216,
+    "depth": 0.014
+  },
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

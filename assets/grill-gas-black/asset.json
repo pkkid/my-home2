@@ -1,0 +1,81 @@
+{
+ "id": "grill-gas-black",
+ "name": "Gas grill with a rounded black lid that opens",
+ "size": [
+  1.12,
+  0.65,
+  1.18
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 30000
+ },
+ "origin": "floor",
+ "status": "done",
+ "seen": [
+  "video-outside 42 (under its cover)",
+  "video-outside 67",
+  "video-outside 104"
+ ],
+ "estimated": [
+  "everything but the overall size: only the cover is visible in the video"
+ ],
+ "moving": [
+  {
+   "object": "lid",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "travel": -76,
+   "default": 0
+  },
+  {
+   "object": "gauge-glass",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "travel": -76,
+   "default": 0
+  }
+ ],
+ "opens": [
+  {
+   "say": "grill",
+   "parts": [
+    "lid",
+    "gauge-glass"
+   ],
+   "unlit": true
+  }
+ ],
+ "points": {
+  "patty": [
+   0.06,
+   -0.03,
+   0.8875
+  ],
+  "smoke": [
+   0.06,
+   -0.03,
+   0.905
+  ],
+  "side": [
+   0.44,
+   -0.02,
+   0.8906
+  ],
+  "rest": [
+   -0.44,
+   -0.03,
+   0.8906
+  ]
+ },
+ "about": "points: where the patty lies, where a finished burger goes, and where the turner rests"
+}

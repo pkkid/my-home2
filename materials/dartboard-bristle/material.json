@@ -1,0 +1,17 @@
+{
+  "id": "dartboard-bristle",
+  "source": "made for this project (materials/enamel-black-cabinet/make.py)",
+  "license": "made for this project",
+  "about": "Face of a bristle dart board, the ends of pressed sisal fibers",
+  "roughness": 0.92,
+  "normal_strength": 0.8,
+  "size_m": [
+    0.451,
+    0.451
+  ],
+  "texels_per_m": 4541.019955654102,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

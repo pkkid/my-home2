@@ -1,0 +1,19 @@
+{
+  "id": "cans-food",
+  "name": "Eleven food cans with five made-up labels",
+  "size": [
+    0.401,
+    0.162,
+    0.224
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 12000
+  },
+  "origin": "floor",
+  "estimated": "everything, the pantry is never seen open",
+  "moving": [],
+  "status": "done"
+}

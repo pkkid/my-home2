@@ -1,0 +1,25 @@
+{
+  "id": "art-office-beach",
+  "name": "Beach at sunset, clipped glass",
+  "size": [
+    0.51,
+    0.0073,
+    0.345
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, from a straight-on photo and video frames, cropped to the picture. License of the picture: owner's artwork, only for this walkthrough",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "the owner's photo in reference/artwork/",
+    "video-upstairs 143.0",
+    "video-upstairs 141 to 144"
+  ],
+  "estimated": [
+    "thickness of glass and back board"
+  ],
+  "moving": []
+}

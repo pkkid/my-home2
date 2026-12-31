@@ -1,0 +1,24 @@
+{
+  "id": "plant-floor-white-pot",
+  "name": "Young bird of paradise in a white fluted floor pot",
+  "size": [
+    0.582,
+    0.595,
+    0.616
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "size_tolerance": 0.03,
+  "status": "done",
+  "seen": [
+    "video-downstairs 62.5",
+    "video-downstairs 65.3"
+  ],
+  "estimated": [
+    "species, large paddle leaves in the video"
+  ],
+  "origin": "custom"
+}

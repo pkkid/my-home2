@@ -1,0 +1,45 @@
+{
+  "id": "desk-black",
+  "name": "Black-brown desk with solid ends and a flat drawer",
+  "size": [
+    1.65,
+    0.75,
+    0.75
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 139, 142, 155"
+  ],
+  "estimated": [
+    "The side where somebody sits. The drawer is ours: it is a hiding place for the note with the code of the shed lock",
+    "The panel at the back is about 40 cm high"
+  ],
+  "moving": [
+    {
+      "object": "drawer",
+      "type": "slide",
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "travel": 0.3,
+      "default": 0
+    }
+  ],
+  "opens": [
+    {
+      "say": "drawer",
+      "parts": [
+        "drawer"
+      ],
+      "free": true
+    }
+  ]
+}

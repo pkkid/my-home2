@@ -1,0 +1,8 @@
+{
+  "id": "cornhole-board", "name": "Cornhole board of fir plywood on a frame, with folding legs", "size": [0.61, 1.219, 0.102], "size_tolerance": 0.006,
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 7000 }, "origin": "floor",
+  "place": "Lying flat with its legs folded into the frame, the end with the hole at +Y. On the lawn it stands on its front edge and its legs, see web/server/bags.ts",
+  "seen": "not in the videos", "estimated": "Everything. Regulation size: 61 by 122 cm, a hole of 15.2 cm with its middle 22.9 cm from the back edge, 30.5 cm high at the back",
+  "moving": [{ "object": "legs", "type": "hinge", "axis": [1, 0, 0], "travel": 99.7, "default": 0 }],
+  "status": "done"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "log-book-ringed",
+  "name": "Old ringed notebook with a pen",
+  "size": [0.156, 0.21, 0.026],
+  "size_tolerance": 0.01,
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": { "triangles": 16000 },
+  "origin": "floor",
+  "estimated": "everything, our own design (item 209)",
+  "moving": [],
+  "status": "done"
+}

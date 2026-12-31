@@ -1,0 +1,14 @@
+{
+  "id": "game-pouch-velvet",
+  "name": "Velvet pouch of the card game",
+  "size": [0.116, 0.117, 0.105],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": { "triangles": 14000 },
+  "origin": "floor",
+  "estimated": "everything, our own design",
+  "moving": [],
+  "status": "done",
+  "hold": { "kind": "thing", "say": "Sealed with Wax" }
+}

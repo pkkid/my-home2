@@ -1,0 +1,21 @@
+{
+  "id": "yard-chainsaw-gray",
+  "name": "Cordless chainsaw, gray and black with a green knob, hanging",
+  "size": [
+    0.257,
+    0.151,
+    0.8
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 10000
+  },
+  "origin": "custom",
+  "seen": "video-downstairs 3:23, 3:49 to 3:51",
+  "estimated": "bar in its sheath",
+  "moving": [],
+  "status": "done",
+  "size_tolerance": 0.05,
+  "about": "Hangs on a fork of wall-tool-rail: wall at y = 0, top of the prongs at z = 0, middle of the fork at x = 0"
+}

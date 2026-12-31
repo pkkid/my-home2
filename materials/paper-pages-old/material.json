@@ -1,0 +1,8 @@
+{
+  "id": "paper-pages-old",
+  "source": "materials/paper-pages, browned: magick -fill '#c9a468' -colorize 34 -modulate 90,112",
+  "license": "made for this project",
+  "size_m": [0.06, 0.06],
+  "roughness": 0.88,
+  "files": { "color": "color.jpg" }
+}

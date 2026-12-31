@@ -1,0 +1,23 @@
+{
+  "id": "pegboard-cup-black",
+  "name": "Small black open cup on the pegboard",
+  "size": [
+    0.084,
+    0.074,
+    0.074
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2500
+  },
+  "origin": "custom",
+  "seen": "video-downstairs 3:26, 3:42",
+  "estimated": "depth",
+  "moving": [],
+  "status": "done",
+  "size_tolerance": 0.03,
+  "about": "Origin: middle of its back, on the face of the pegboard. Two pegs at x = -0.0127 and 0.0127, z = 0.025",
+  "hold": {"kind": "thing", "say": "cup"}
+}

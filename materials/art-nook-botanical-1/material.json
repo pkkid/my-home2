@@ -1,0 +1,16 @@
+{
+  "id": "art-nook-botanical-1",
+  "color": "#ffffff",
+  "roughness": 0.7,
+  "metallic": 0,
+  "size_m": [
+    0.262,
+    0.348
+  ],
+  "texels_per_m": 2048,
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "olive, colored plate, from a German atlas of medicinal plants of 1887, scan: https://commons.wikimedia.org/wiki/File:Olea_europaea_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-229.jpg",
+  "license": "Public domain"
+}

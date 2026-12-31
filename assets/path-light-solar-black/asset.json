@@ -1,0 +1,25 @@
+{
+ "id": "path-light-solar-black",
+ "name": "Solar path light on a stake, clear hourglass body",
+ "size": [
+  0.13,
+  0.13,
+  0.45
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 7000
+ },
+ "origin": "floor",
+ "status": "done",
+ "seen": [
+  "video-outside 151",
+  "video-outside 153",
+  "video-outside 154"
+ ],
+ "estimated": [
+  "inside of the body"
+ ],
+ "moving": []
+}

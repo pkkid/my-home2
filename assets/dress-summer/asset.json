@@ -1,0 +1,31 @@
+{
+  "id": "dress-summer",
+  "name": "Summer dress with small blue flowers on a hanger",
+  "size": [
+    0.464,
+    0.099,
+    1.201
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "origin": "custom",
+  "about": "Origin: the inside top of the hook, which rests on the top of the rod. The rod runs along y",
+  "estimated": "everything, the closets are never seen open",
+  "moving": [],
+  "status": "done",
+  "bounds": {
+    "min": [
+      -0.229,
+      -0.049,
+      -1.198
+    ],
+    "max": [
+      0.235,
+      0.049,
+      0.003
+    ]
+  }
+}

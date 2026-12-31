@@ -1,0 +1,31 @@
+{
+  "id": "jacket-denim",
+  "name": "Blue denim jacket on a hanger",
+  "size": [
+    0.48,
+    0.126,
+    0.804
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "origin": "custom",
+  "about": "Origin: the inside top of the hook, which rests on the top of the rod. The rod runs along y",
+  "estimated": "everything, the closets are never seen open",
+  "moving": [],
+  "status": "done",
+  "bounds": {
+    "min": [
+      -0.239,
+      -0.065,
+      -0.801
+    ],
+    "max": [
+      0.241,
+      0.061,
+      0.003
+    ]
+  }
+}

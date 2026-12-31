@@ -1,0 +1,21 @@
+{
+  "id": "linen-oatmeal-sheer",
+  "source": "made for this project (materials/linen-oatmeal-slub/make.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.92,
+  "translucency": 0.45,
+  "normal_strength": 0.7,
+  "size_m": [
+    0.4,
+    0.4
+  ],
+  "texels_per_m": 2500,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  },
+  "sheet": true,
+  "through": "#ffb868",
+  "about": "The single layer of a woven roman shade. The sun shines through it like through a lampshade"
+}

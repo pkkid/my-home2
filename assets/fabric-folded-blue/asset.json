@@ -1,0 +1,24 @@
+{
+  "id": "fabric-folded-blue",
+  "name": "One folded piece of blue cotton",
+  "size": [
+    0.26,
+    0.2,
+    0.034
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1800
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [],
+  "estimated": [
+    "everything: chosen for staging"
+  ],
+  "moving": [],
+  "size_tolerance": 0.012,
+  "hold": {"kind": "book", "say": "fabric"}
+}

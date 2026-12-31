@@ -1,0 +1,41 @@
+{
+  "id": "soap-pump-red",
+  "name": "Hand soap, red glass with a red pump, invented label",
+  "size": [
+    0.054,
+    0.06,
+    0.17
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 28.5",
+    "video-upstairs 52.5"
+  ],
+  "estimated": [
+    "label"
+  ],
+  "seats": [],
+  "moving": [
+    {
+      "object": "pump",
+      "type": "slide",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "travel": 0.008,
+      "default": 0
+    }
+  ],
+  "size_tolerance": 0.02,
+  "soap": {
+    "pump": "pump"
+  }
+}

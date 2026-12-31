@@ -1,0 +1,23 @@
+{
+  "id": "art-office-green-frame",
+  "name": "Photo of a garden in a wide frame of old dark wood",
+  "size": [
+    0.203,
+    0.0205,
+    0.206
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's photo, approved by the owner, only for this walkthrough",
+  "budget": {
+    "triangles": 2600
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "owner's photo of the wall and of the frame"
+  ],
+  "estimated": [
+    "frame depth"
+  ],
+  "moving": []
+}

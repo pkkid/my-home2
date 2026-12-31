@@ -1,0 +1,21 @@
+{
+  "id": "swing-set-timber", "name": "Timber swing set", "size": [5.4, 2.0, 2.4], "size_tolerance": 0.02,
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 45000 }, "origin": "floor",
+  "seen": "video-outside 1:17, 2:00 to 2:01",
+  "estimated": "Beam height, spacing of the frames, and hanging heights are scaled from the 5.4 m beam (+/- 0.1). Hidden sides of the brackets and of the glider",
+  "moving": [
+    { "object": "swing-ring-red", "type": "hinge", "axis": [1, 0, 0], "travel": 4, "default": 0 },
+    { "object": "swing-ring-blue", "type": "hinge", "axis": [1, 0, 0], "travel": 4, "default": 0 },
+    { "object": "swing-glider", "type": "hinge", "axis": [1, 0, 0], "travel": 1.5, "default": 0 },
+    { "object": "swing-plank", "type": "hinge", "axis": [1, 0, 0], "travel": 3, "default": 0 },
+    { "object": "swing-trapeze", "type": "hinge", "axis": [1, 0, 0], "travel": 3, "default": 0 },
+    { "object": "swing-belt", "type": "hinge", "axis": [1, 0, 0], "travel": 3, "default": 0 }
+  ],
+  "seats": [
+    { "position": [1.87, 0, 0.52], "facing": 0, "eye": 1.24, "stand": [1.87, -1.35], "on": "swing-belt" },
+    { "position": [0.31, 0, 0.55], "facing": 0, "eye": 1.27, "stand": [0.31, -1.35], "on": "swing-plank" },
+    { "position": [-0.565, -0.17, 0.53], "facing": 0, "eye": 1.24, "stand": [-0.565, -1.45], "on": "swing-glider" },
+    { "position": [-0.565, 0.17, 0.53], "facing": 180, "eye": 1.24, "stand": [-0.565, 1.45], "on": "swing-glider" }
+  ],
+  "status": "done"
+}

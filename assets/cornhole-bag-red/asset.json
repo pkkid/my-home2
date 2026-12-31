@@ -1,0 +1,6 @@
+{
+  "id": "cornhole-bag-red", "name": "Cornhole bag of red duck cloth", "size": [0.152, 0.152, 0.03], "size_tolerance": 0.006,
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 2600 }, "origin": "floor",
+  "place": "Lying flat. The page bends it (web/src/engine/cornhole.ts), so its points must lie close enough together",
+  "seen": "not in the videos", "estimated": "Everything. Regulation size: 15.2 cm square, about 450 g", "moving": [], "status": "done"
+}

@@ -1,0 +1,61 @@
+{
+  "seed": 37,
+  "bark": "bark-oak",
+  "trunk_radius": 0.2,
+  "tip_radius": 0.003,
+  "bark_m": 0.6,
+  "lean": 0.04,
+  "crown": {
+    "base": 4.0,
+    "top": 15.0,
+    "radius": 4.1,
+    "profile": [
+      0.6,
+      0.95,
+      0.9,
+      1,
+      0.86,
+      0.6,
+      0.3
+    ],
+    "points": 4600,
+    "shell": 0.8,
+    "step": 0.2,
+    "reach": 1.7,
+    "kill": 0.42,
+    "momentum": 0.45,
+    "rise": 0.1
+  },
+  "leaves": {
+    "count": 11,
+    "kinds": 4,
+    "twig": 0.42,
+    "spacing": 0.08,
+    "max_radius": 0.026,
+    "length": 0.15,
+    "width": 0.14,
+    "stalk": 0.05,
+    "opposite": true,
+    "angle": 62,
+    "fold": 0.28,
+    "droop": 0.45,
+    "outline": [
+      0.0,
+      0.78,
+      1.0,
+      0.72,
+      0.0
+    ],
+    "color": "#4d7330",
+    "young_color": "#84a54a",
+    "young": 0.5,
+    "stem": "#6a5846"
+  },
+  "sway": {
+    "trunk": 0.012,
+    "limb": 0.034,
+    "side": 0.036,
+    "leaf": 0.6,
+    "speed": 0.38
+  }
+}

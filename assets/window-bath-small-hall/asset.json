@@ -1,0 +1,19 @@
+{
+  "id": "window-bath-small-hall",
+  "name": "Small slider of the hall bath",
+  "size": [
+    0.806,
+    0.227,
+    0.652
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "custom",
+  "seen": "video-upstairs 0:20 to 0:50",
+  "estimated": "nothing larger than 1 cm",
+  "moving": [],
+  "status": "done"
+}

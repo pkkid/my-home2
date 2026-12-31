@@ -1,0 +1,13 @@
+{
+  "id": "label-soap-amber",
+  "source": "made for this project (materials/paint-cabinet-teal/make.py)",
+  "license": "Original work",
+  "roughness": 0.3,
+  "size_m": [
+    0.04,
+    0.06
+  ],
+  "files": {
+    "color": "color.jpg"
+  }
+}

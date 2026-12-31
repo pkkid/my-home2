@@ -1,0 +1,28 @@
+{
+  "id": "picture-frame-tabletop-white",
+  "name": "Wide white frame with a landscape",
+  "size": [
+    0.3,
+    0.07,
+    0.27
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project; the picture is CC0 (Poly Haven)",
+  "budget": {
+    "triangles": 500
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-downstairs 152.4",
+    "video-downstairs 155"
+  ],
+  "estimated": [
+    "picture: a neutral landscape instead of the photo in the video",
+    "leg"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02,
+  "hold": {"kind": "thing", "say": "picture"}
+}

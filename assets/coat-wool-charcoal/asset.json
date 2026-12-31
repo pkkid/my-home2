@@ -1,0 +1,31 @@
+{
+  "id": "coat-wool-charcoal",
+  "name": "Charcoal wool coat on a hanger",
+  "size": [
+    0.523,
+    0.139,
+    1.114
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "origin": "custom",
+  "about": "Origin: the inside top of the hook, which rests on the top of the rod. The rod runs along y",
+  "estimated": "everything, the closets are never seen open",
+  "moving": [],
+  "status": "done",
+  "bounds": {
+    "min": [
+      -0.258,
+      -0.073,
+      -1.111
+    ],
+    "max": [
+      0.264,
+      0.066,
+      0.003
+    ]
+  }
+}

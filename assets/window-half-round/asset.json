@@ -1,0 +1,19 @@
+{
+  "id": "window-half-round",
+  "name": "Arched window over the casements of the nook",
+  "size": [
+    1.766,
+    0.204,
+    0.863
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 8000
+  },
+  "origin": "custom",
+  "seen": "video-downstairs 0:58 to 1:12, video-outside 0:35",
+  "estimated": "nothing larger than 1 cm",
+  "moving": [],
+  "status": "done"
+}

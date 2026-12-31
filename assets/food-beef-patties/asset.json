@@ -1,0 +1,28 @@
+{
+ "id": "food-beef-patties",
+ "name": "Four beef patties in a tray",
+ "size": [
+  0.236,
+  0.236,
+  0.0245
+ ],
+ "loose": true,
+ "budget": {
+  "triangles": 9000
+ },
+ "estimated": [
+  "everything"
+ ],
+ "about": "",
+ "source": "build.py",
+ "license": "made for this project",
+ "origin": "floor",
+ "status": "done",
+ "seen": [],
+ "moving": [],
+ "grip": [
+  0.118,
+  0,
+  0.012
+ ]
+}

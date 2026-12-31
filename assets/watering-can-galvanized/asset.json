@@ -1,0 +1,22 @@
+{
+  "id": "watering-can-galvanized",
+  "name": "Galvanized watering can",
+  "size": [
+    0.401,
+    0.162,
+    0.274
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "floor",
+  "seen": "layout surfaces",
+  "estimated": "all",
+  "moving": [],
+  "status": "done",
+  "size_tolerance": 0.03,
+  "hold": {"kind": "armful", "say": "watering can"}
+}

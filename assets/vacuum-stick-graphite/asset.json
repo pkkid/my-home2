@@ -1,0 +1,10 @@
+{
+  "id": "vacuum-stick-graphite", "name": "Cordless stick vacuum, dark gray", "size": [0.25, 0.237, 1.10], "size_tolerance": 0.03,
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 14000 }, "origin": "custom",
+  "place": "Origin: on the floor under the head. It stands upright with its front at -Y, as on its stand",
+  "seen": ["video-upstairs 62.2 to 63.6, beside the dresser of the primary bedroom"],
+  "estimated": ["sizes, by common ones of this kind", "details of the handle and the head. Our own design, without a brand"],
+  "moving": [{ "object": "vacuum-body", "type": "hinge", "axis": [1, 0, 0], "travel": 75, "default": 0 }],
+  "tool": { "kind": "vacuum", "head": ["vacuum-head"], "body": ["vacuum-body"], "neck": [0, 0.03, 0.058], "grip": [0, 0.035, 1.07], "bar": [0, 1, 0.25] },
+  "status": "done"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "track-kitchen-wave-nickel",
+ "name": "Wavy ceiling rail with four frosted bells, brushed nickel",
+ "size": [
+  2.363,
+  0.443,
+  0.208
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 14000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-downstairs 48.8",
+  "video-downstairs 49.4"
+ ],
+ "estimated": [
+  "ends of the rail",
+  "fixing points"
+ ],
+ "seats": [],
+ "moving": [],
+ "about": "Origin: middle of the canopy, on the ceiling. Everything hangs below z 0"
+}

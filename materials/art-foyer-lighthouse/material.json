@@ -1,0 +1,16 @@
+{
+  "id": "art-foyer-lighthouse",
+  "color": "#ffffff",
+  "roughness": 0.55,
+  "metallic": 0,
+  "size_m": [
+    0.827,
+    0.227
+  ],
+  "texels_per_m": 2048,
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "the owner's wall art, from a straight-on photo and video frames, cropped to the picture",
+  "license": "owner's artwork, only for this walkthrough"
+}

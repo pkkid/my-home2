@@ -1,0 +1,16 @@
+{
+  "id": "print-block-dungeon",
+  "about": "Cotton comforter cover printed with our own blocky dungeon adventure. One picture, uv from 0 to 1",
+  "source": "made for this project (make.py)",
+  "license": "made for this project",
+  "color": "#dcd2cc",
+  "roughness": 0.86,
+  "sheen": 0.12,
+  "size_m": [
+    2.0,
+    1.75
+  ],
+  "files": {
+    "color": "color.jpg"
+  }
+}

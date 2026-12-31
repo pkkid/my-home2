@@ -1,0 +1,22 @@
+{
+  "id": "fruit-flesh-apple",
+  "source": "drawn by materials/fruit-flesh-apple/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Bitten apple",
+  "size_m": [
+    0.05,
+    0.05
+  ],
+  "roughness_range": [
+    0.28,
+    0.5
+  ],
+  "normal_strength": 0.7,
+  "texels_per_m": 10240,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

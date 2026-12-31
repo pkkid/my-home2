@@ -1,0 +1,22 @@
+{
+  "id": "cloth-crepe-rose",
+  "about": "Soft crepe of a blouse, dusty rose",
+  "source": "made for this project (assets/closet-kit/cloths.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "size_m": [
+    0.1,
+    0.1
+  ],
+  "texels_per_m": 5120,
+  "roughness": 0.74,
+  "normal_strength": 0.6,
+  "translucency": 0.1,
+  "sheen": 0.15,
+  "sheen_color": "#f0d6d2",
+  "sheen_roughness": 0.5,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

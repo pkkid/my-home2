@@ -1,0 +1,19 @@
+{
+  "id": "bag-sports-blue",
+  "name": "Blue sports bag",
+  "size": [
+    0.514,
+    0.266,
+    0.343
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "floor",
+  "estimated": "everything, the closets are never seen open",
+  "moving": [],
+  "status": "done"
+}

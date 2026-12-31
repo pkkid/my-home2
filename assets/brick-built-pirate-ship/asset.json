@@ -1,0 +1,15 @@
+{
+  "id": "brick-built-pirate-ship",
+  "name": "Pirate ship of toy bricks with a ram at its bow and a skull with a straw hat on its sail",
+  "size": [0.335, 0.161, 0.308],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 20000},
+  "origin": "floor",
+  "status": "done",
+  "seen": "Owner's photo family-room-mantel, D 2:05 and 2:15",
+  "estimated": ["Its back"],
+  "moving": [],
+  "loose": true,
+  "hold": {"kind": "thing", "say": "pirate ship"}
+}

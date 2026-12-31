@@ -1,0 +1,896 @@
+{
+ "id": "person-a",
+ "about": "A grown man, cartoon style (toon.py)",
+ "body": {
+  "height_m": 1.829,
+  "macro": {
+   "gender": 1,
+   "age": 0.52,
+   "muscle": 0.66,
+   "weight": 0.52,
+   "height": 0.6,
+   "proportions": 0.75,
+   "race": {
+    "caucasian": 0.97,
+    "asian": 0.02,
+    "african": 0.01
+   }
+  },
+  "shapes": {
+   "eyes/eye-scale-incr": 0.3,
+   "eyes/eye-height2-incr": 1.0,
+   "eyes/eye-height1-incr": 0.9,
+   "mouthSmileLeft": 0.85,
+   "mouthSmileRight": 0.85,
+   "cheekSquintLeft": 0.3,
+   "cheekSquintRight": 0.3,
+   "mouth/mouth-scale-vert-decr": 0.0,
+   "head/head-oval": 0.0,
+   "nose/nose-scale-horiz-decr": 0.0,
+   "nose/nose-scale-vert-decr": 0.05,
+   "nose/nose-point-up": 0.2,
+   "cheek/cheek-volume-incr": 0.1,
+   "chin/chin-width-decr": 0.0,
+   "eyes/eye-height3-incr": 0.8,
+   "head/head-round": 0.2,
+   "chin/chin-width-incr": 0.35
+  }
+ },
+ "skin": {
+  "tone": "#e2b092",
+  "blush": "#d06a56",
+  "lips": "#c98474",
+  "cheeks": 1.5,
+  "freckles": 0,
+  "shadow": 0.3,
+  "hair_root": "#8a6746",
+  "lash": "#4a3426",
+  "seed": 1
+ },
+ "brow": {
+  "color": "#6b4a2e",
+  "thick": 1.7,
+  "arch": 1.5,
+  "full": 1.0,
+  "up_mm": 4.5,
+  "length": 0.95
+ },
+ "eyes": {
+  "iris": [
+   "#22384a",
+   "#7fa3b5"
+  ],
+  "lashes": 0.2
+ },
+ "hair": {
+  "style": "crop",
+  "color": "#8a6d4c",
+  "hairline": {
+   "front": 7,
+   "temple": 9,
+   "nape": 14,
+   "behind": 8
+  },
+  "crown": [
+   0.02,
+   0.35,
+   1
+  ],
+  "caps": [
+   {
+    "ends": [
+     [
+      0,
+      90
+     ],
+     [
+      30,
+      87
+     ],
+     [
+      46,
+      78
+     ],
+     [
+      60,
+      42
+     ],
+     [
+      72,
+      2
+     ],
+     [
+      80,
+      4
+     ],
+     [
+      90,
+      24
+     ],
+     [
+      108,
+      10
+     ],
+     [
+      135,
+      -34
+     ],
+     [
+      180,
+      -48
+     ]
+    ],
+    "thick": 4.5,
+    "rim_mm": 2,
+    "locks": 26,
+    "points_mm": 4,
+    "groove_mm": 1.6,
+    "fine": 6
+   },
+   {
+    "ends": [
+     [
+      -180,
+      40
+     ],
+     [
+      -110,
+      52
+     ],
+     [
+      -80,
+      57
+     ],
+     [
+      -55,
+      62
+     ],
+     [
+      -30,
+      72
+     ],
+     [
+      0,
+      76
+     ],
+     [
+      30,
+      72
+     ],
+     [
+      55,
+      60
+     ],
+     [
+      80,
+      57
+     ],
+     [
+      110,
+      52
+     ],
+     [
+      180,
+      40
+     ]
+    ],
+    "lean": [
+     [
+      -180,
+      0
+     ],
+     [
+      -75,
+      12
+     ],
+     [
+      -30,
+      34
+     ],
+     [
+      20,
+      38
+     ],
+     [
+      75,
+      14
+     ],
+     [
+      180,
+      0
+     ]
+    ],
+    "thick": [
+     [
+      0,
+      11
+     ],
+     [
+      60,
+      9
+     ],
+     [
+      180,
+      8
+     ]
+    ],
+    "rim_mm": 4,
+    "locks": 19,
+    "points_mm": 7,
+    "groove_mm": 4.5,
+    "lift": [
+     [
+      -12,
+      40,
+      0.9,
+      0.3,
+      17
+     ],
+     [
+      25,
+      30,
+      0.9,
+      0.3,
+      9
+     ]
+    ],
+    "flick_mm": 4,
+    "uneven": 0.22,
+    "stray": 3
+   }
+  ]
+ },
+ "clothes": {
+  "name": "Rust corduroy overshirt",
+  "top": {
+   "cut": "long",
+   "loose_mm": 13,
+   "large": 0.05,
+   "color": "#a85f38",
+   "cloth": "rib",
+   "bend": 0.8,
+   "soft": 7,
+   "trim": "rib",
+   "hem_mm": -10,
+   "taper": 0.04,
+   "collar_mm": 9,
+   "neck_mm": 8,
+   "band_mm": 34,
+   "sleeve_mm": 45,
+   "shirt": "#a85f38",
+   "collar_gap": 0.62,
+   "open": {
+    "inner": "#f2ecdf",
+    "wide_mm": [
+     46,
+     46,
+     52,
+     60
+    ],
+    "band": "#93512e",
+    "band_mm": 24,
+    "buttons": 5,
+    "print": {
+     "art": "mountains",
+     "wide_mm": 190
+    }
+   }
+  },
+  "bottom": {
+   "cut": "jeans",
+   "loose_mm": 3,
+   "large": 0.01,
+   "cloth": "denim",
+   "bend": 1.6,
+   "mass": 0.4,
+   "color": "#3c5f8a",
+   "thread": "#c9924f",
+   "faded": 0.9,
+   "leg_mm": [
+    76,
+    76,
+    78,
+    86,
+    95
+   ],
+   "end_mm": 8,
+   "soft": 7,
+   "crumple": 1,
+   "jean": true,
+   "pale": "#b9cde0"
+  },
+  "shoes": {
+   "color": "#e9e2d2",
+   "sole": "#f4f0e6",
+   "laces": "#f4f0e6",
+   "socks": "#f4f0e6",
+   "chunky_mm": 7,
+   "accent": "#8a6a4c",
+   "sole_line": "#a85f38"
+  },
+  "watch": "#4a3328",
+  "metal": "#c9ccd0"
+ },
+ "glasses": null,
+ "toon": {
+  "jaw": 1.08,
+  "chin_mm": 2.0,
+  "eyes": 1.42,
+  "cheeks_mm": 5,
+  "nose": 1.06,
+  "neck": 0.98,
+  "smile_mm": 7.5,
+  "mouth": 1.0,
+  "nose_mm": 7,
+  "ears": 0.9
+ },
+ "outfits": [
+  {
+   "name": "Rust corduroy overshirt",
+   "top": {
+    "cut": "long",
+    "loose_mm": 13,
+    "large": 0.05,
+    "color": "#a85f38",
+    "cloth": "rib",
+    "bend": 0.8,
+    "soft": 7,
+    "trim": "rib",
+    "hem_mm": -10,
+    "taper": 0.04,
+    "collar_mm": 9,
+    "neck_mm": 8,
+    "band_mm": 34,
+    "sleeve_mm": 45,
+    "shirt": "#a85f38",
+    "collar_gap": 0.62,
+    "open": {
+     "inner": "#f2ecdf",
+     "wide_mm": [
+      46,
+      46,
+      52,
+      60
+     ],
+     "band": "#93512e",
+     "band_mm": 24,
+     "buttons": 5,
+     "print": {
+      "art": "mountains",
+      "wide_mm": 190
+     }
+    }
+   },
+   "bottom": {
+    "cut": "jeans",
+    "loose_mm": 3,
+    "large": 0.01,
+    "cloth": "denim",
+    "bend": 1.6,
+    "mass": 0.4,
+    "color": "#3c5f8a",
+    "thread": "#c9924f",
+    "faded": 0.9,
+    "leg_mm": [
+     76,
+     76,
+     78,
+     86,
+     95
+    ],
+    "end_mm": 8,
+    "soft": 7,
+    "crumple": 1,
+    "jean": true,
+    "pale": "#b9cde0"
+   },
+   "shoes": {
+    "color": "#e9e2d2",
+    "sole": "#f4f0e6",
+    "laces": "#f4f0e6",
+    "socks": "#f4f0e6",
+    "chunky_mm": 7,
+    "accent": "#8a6a4c",
+    "sole_line": "#a85f38"
+   },
+   "watch": "#4a3328",
+   "metal": "#c9ccd0"
+  },
+  {
+   "name": "Forest hoodie",
+   "top": {
+    "cut": "long",
+    "loose_mm": 15,
+    "large": 0.05,
+    "color": "#2f5a48",
+    "cloth": "fleece",
+    "bend": 0.8,
+    "soft": 7,
+    "trim": "rib",
+    "hem_mm": -35,
+    "taper": 0.04,
+    "collar_mm": 9,
+    "neck_mm": 8,
+    "band_mm": 34,
+    "sleeve_mm": 45,
+    "hood": true,
+    "collar_gap": 0.5,
+    "pocket": true,
+    "heather": 0.5,
+    "prints": [
+     {
+      "art": "bolt",
+      "wide_mm": 62,
+      "side_mm": 62,
+      "up_mm": -15
+     }
+    ]
+   },
+   "bottom": {
+    "cut": "jeans",
+    "loose_mm": 3,
+    "large": 0.01,
+    "cloth": "denim",
+    "bend": 1.6,
+    "mass": 0.4,
+    "color": "#b39a74",
+    "thread": "#b39a74",
+    "faded": 0,
+    "leg_mm": [
+     68,
+     90,
+     95,
+     100,
+     105
+    ],
+    "end_mm": 8,
+    "soft": 6,
+    "crumple": 1,
+    "cargo": true
+   },
+   "shoes": {
+    "color": "#d8d2c4",
+    "sole": "#f4f0e6",
+    "laces": "#f4f0e6",
+    "socks": "#f4f0e6",
+    "chunky_mm": 7,
+    "accent": "#6f7f72",
+    "sole_line": "#2f5a48"
+   },
+   "watch": "#333333"
+  },
+  {
+   "name": "Sunset T-shirt",
+   "top": {
+    "cut": "short",
+    "loose_mm": 14,
+    "large": 0.05,
+    "color": "#26364f",
+    "cloth": "jersey",
+    "bend": 0.3,
+    "soft": 7,
+    "trim": "rib",
+    "hem_mm": -45,
+    "taper": 0.04,
+    "collar_mm": 9,
+    "neck_mm": 10,
+    "band_mm": 16,
+    "sleeve_mm": 45,
+    "prints": [
+     {
+      "art": "sunset",
+      "wide_mm": 235,
+      "colors": [
+       "#f4c95d",
+       "#ee8a4a",
+       "#d9566b",
+       "#6fa3ad",
+       "#f3ead9"
+      ]
+     }
+    ],
+    "heather": 0.35
+   },
+   "bottom": {
+    "cut": "jeans",
+    "loose_mm": 3,
+    "large": 0.01,
+    "cloth": "denim",
+    "bend": 1.6,
+    "mass": 0.4,
+    "color": "#4a719c",
+    "thread": "#c9924f",
+    "faded": 0.9,
+    "ankle_mm": 50,
+    "ease_mm": 7,
+    "end_mm": 22,
+    "soft": 8,
+    "crumple": 0.9,
+    "stack": 1.1,
+    "jean": true,
+    "pale": "#b9cde0"
+   },
+   "shoes": {
+    "color": "#f2ede3",
+    "sole": "#f4f0e6",
+    "laces": "#f4f0e6",
+    "socks": "#f4f0e6",
+    "chunky_mm": 7,
+    "accent": "#d9653b",
+    "sole_line": "#d9653b"
+   },
+   "watch": "#333333"
+  },
+  {
+   "name": "Color block fleece",
+   "top": {
+    "cut": "long",
+    "loose_mm": 15,
+    "large": 0.05,
+    "color": "#e9dfca",
+    "cloth": "sherpa",
+    "bend": 0.8,
+    "soft": 7,
+    "trim": "rib",
+    "hem_mm": -25,
+    "taper": 0.04,
+    "collar_mm": 26,
+    "neck_mm": 8,
+    "band_mm": 34,
+    "sleeve_mm": 45,
+    "blocks": [
+     {
+      "at": [
+       0.72,
+       1.4
+      ],
+      "color": "#2f6b78"
+     }
+    ],
+    "cuff_color": "#d9653b",
+    "hem_color": "#d9653b"
+   },
+   "bottom": {
+    "cut": "jeans",
+    "loose_mm": 3,
+    "large": 0.01,
+    "cloth": "denim",
+    "bend": 1.6,
+    "mass": 0.4,
+    "color": "#4b4f3f",
+    "thread": "#4b4f3f",
+    "faded": 0,
+    "leg_mm": [
+     76,
+     76,
+     78,
+     86,
+     95
+    ],
+    "end_mm": 8,
+    "soft": 7,
+    "crumple": 1
+   },
+   "shoes": {
+    "color": "#8a6a4c",
+    "sole": "#f4f0e6",
+    "laces": "#d9653b",
+    "socks": "#f4f0e6",
+    "chunky_mm": 7,
+    "accent": "#5b4632"
+   },
+   "watch": "#4a3328"
+  },
+  {
+   "name": "Plaid flannel over a hoodie",
+   "top": {
+    "cut": "long",
+    "loose_mm": 15,
+    "large": 0.05,
+    "color": "#b8423a",
+    "cloth": "jersey",
+    "bend": 0.8,
+    "soft": 7,
+    "trim": "rib",
+    "hem_mm": -20,
+    "taper": 0.04,
+    "collar_mm": 9,
+    "neck_mm": 8,
+    "band_mm": 34,
+    "sleeve_mm": 45,
+    "hood": true,
+    "collar_gap": 0.5,
+    "checks": {
+     "color": "#22283a",
+     "line": "#f0dcae",
+     "every_mm": 74,
+     "wide_mm": 36
+    },
+    "open": {
+     "inner": "#8f959c",
+     "wide_mm": [
+      46,
+      46,
+      52,
+      60
+     ],
+     "band": "#a33a33",
+     "band_mm": 24,
+     "buttons": 5
+    }
+   },
+   "bottom": {
+    "cut": "jeans",
+    "loose_mm": 3,
+    "large": 0.01,
+    "cloth": "denim",
+    "bend": 1.6,
+    "mass": 0.4,
+    "color": "#2c3d59",
+    "thread": "#c9924f",
+    "faded": 0.5,
+    "leg_mm": [
+     76,
+     76,
+     78,
+     86,
+     95
+    ],
+    "end_mm": 8,
+    "soft": 7,
+    "crumple": 1,
+    "jean": true,
+    "pale": "#b9cde0"
+   },
+   "shoes": {
+    "color": "#c79a5c",
+    "sole": "#e9dcc0",
+    "laces": "#5b4632",
+    "socks": "#f4f0e6",
+    "chunky_mm": 7,
+    "accent": "#a87a42"
+   },
+   "watch": "#4a3328"
+  },
+  {
+   "name": "Movie night pajamas",
+   "top": {
+    "cut": "short",
+    "loose_mm": 14,
+    "large": 0.05,
+    "color": "#23304a",
+    "cloth": "jersey",
+    "bend": 0.3,
+    "soft": 7,
+    "trim": "rib",
+    "hem_mm": -45,
+    "taper": 0.04,
+    "collar_mm": 9,
+    "neck_mm": 10,
+    "band_mm": 16,
+    "sleeve_mm": 45,
+    "heather": 0.4,
+    "prints": [
+     {
+      "art": "planet",
+      "wide_mm": 240
+     }
+    ]
+   },
+   "bottom": {
+    "cut": "jeans",
+    "loose_mm": 3,
+    "large": 0.01,
+    "cloth": "jersey",
+    "bend": 1.6,
+    "mass": 0.4,
+    "color": "#a93a3c",
+    "thread": "#a93a3c",
+    "faded": 0,
+    "leg_mm": [
+     79,
+     86,
+     87,
+     92,
+     99
+    ],
+    "end_mm": 4,
+    "soft": 5,
+    "crumple": 0.9,
+    "drape": 0.5,
+    "checks": {
+     "color": "#23304a",
+     "line": "#f0e2c0",
+     "every_mm": 66,
+     "wide_mm": 32
+    }
+   },
+   "shoes": {
+    "color": "#7a6a5a",
+    "sole": "#4a4038",
+    "laces": null,
+    "socks": "#7a6a5a",
+    "chunky_mm": 0,
+    "cloth": "sherpa"
+   }
+  },
+  {
+   "name": "Cable sweater",
+   "top": {
+    "cut": "long",
+    "loose_mm": 13,
+    "large": 0.05,
+    "color": "#e6dcc6",
+    "cloth": "knit",
+    "bend": 0.8,
+    "soft": 7,
+    "trim": "rib",
+    "hem_mm": -35,
+    "taper": 0.04,
+    "collar_mm": 14,
+    "neck_mm": 8,
+    "band_mm": 34,
+    "sleeve_mm": 45,
+    "cables": {
+     "every_mm": 64
+    }
+   },
+   "bottom": {
+    "cut": "jeans",
+    "loose_mm": 3,
+    "large": 0.01,
+    "cloth": "denim",
+    "bend": 1.6,
+    "mass": 0.4,
+    "color": "#5a4636",
+    "thread": "#5a4636",
+    "faded": 0,
+    "leg_mm": [
+     76,
+     76,
+     78,
+     86,
+     95
+    ],
+    "end_mm": 8,
+    "soft": 7,
+    "crumple": 1
+   },
+   "shoes": {
+    "color": "#6b4a34",
+    "sole": "#e9dcc0",
+    "laces": "#e6dcc6",
+    "socks": "#f4f0e6",
+    "chunky_mm": 7,
+    "accent": "#573a28"
+   },
+   "watch": "#4a3328"
+  },
+  {
+   "name": "Quilted vest",
+   "top": {
+    "cut": "long",
+    "loose_mm": 14,
+    "large": 0.05,
+    "color": "#d98e32",
+    "cloth": "jersey",
+    "bend": 0.8,
+    "soft": 7,
+    "trim": "rib",
+    "hem_mm": -15,
+    "taper": 0.04,
+    "collar_mm": 26,
+    "neck_mm": 8,
+    "band_mm": 34,
+    "sleeve_mm": 45,
+    "quilt": {
+     "every_mm": 74,
+     "body": true
+    },
+    "sleeve_color": "#59636e",
+    "cuff_color": "#59636e",
+    "open": {
+     "inner": "#59636e",
+     "wide_mm": [
+      38,
+      38,
+      42,
+      50
+     ],
+     "band": "#c47c26",
+     "band_mm": 18,
+     "zip": true
+    }
+   },
+   "bottom": {
+    "cut": "jeans",
+    "loose_mm": 3,
+    "large": 0.01,
+    "cloth": "denim",
+    "bend": 1.6,
+    "mass": 0.4,
+    "color": "#31507a",
+    "thread": "#c9924f",
+    "faded": 0.9,
+    "leg_mm": [
+     76,
+     76,
+     78,
+     86,
+     95
+    ],
+    "end_mm": 8,
+    "soft": 7,
+    "crumple": 1,
+    "jean": true,
+    "pale": "#b9cde0"
+   },
+   "shoes": {
+    "color": "#59636e",
+    "sole": "#f4f0e6",
+    "laces": "#f4f0e6",
+    "socks": "#f4f0e6",
+    "chunky_mm": 7,
+    "accent": "#d98e32",
+    "sole_line": "#d98e32"
+   },
+   "watch": "#333333"
+  },
+  {
+   "name": "Swim trunks",
+   "for": "shower",
+   "top": {
+    "cut": "short",
+    "loose_mm": 14,
+    "large": 0.05,
+    "color": "#24405f",
+    "cloth": "jersey",
+    "bend": 0.3,
+    "soft": 7,
+    "trim": "rib",
+    "hem_mm": -45,
+    "taper": 0.04,
+    "collar_mm": 9,
+    "neck_mm": 10,
+    "band_mm": 16,
+    "sleeve_mm": 45,
+    "swim": "none"
+   },
+   "bottom": {
+    "cut": "jeans",
+    "short": 1.42,
+    "loose_mm": 3,
+    "large": 0.01,
+    "cloth": "jersey",
+    "bend": 1.6,
+    "mass": 0.4,
+    "color": "#f3ead6",
+    "thread": "#22304f",
+    "faded": 0,
+    "leg_mm": [
+     90,
+     97,
+     101
+    ],
+    "soft": 6,
+    "crumple": 0.7,
+    "drape": 0.5,
+    "bars": {
+     "color": "#22304f",
+     "every_mm": 46,
+     "wide_mm": 10
+    }
+   },
+   "shoes": {
+    "color": "#e9e2d2",
+    "sole": "#f4f0e6",
+    "laces": "#22304f",
+    "socks": "#f3ead6",
+    "chunky_mm": 7,
+    "accent": "#8a6a4c",
+    "sole_line": "#a85f38"
+   },
+   "barefoot": true
+  }
+ ]
+}

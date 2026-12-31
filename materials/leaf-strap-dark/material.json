@@ -1,0 +1,18 @@
+{
+  "id": "leaf-strap-dark",
+  "source": "drawn by materials/petal-silk-mixed/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Long dark strap leaves, four in one picture",
+  "size_m": [
+    0.034,
+    0.4
+  ],
+  "roughness": 0.44,
+  "normal_strength": 0.5,
+  "translucency": 0.14,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

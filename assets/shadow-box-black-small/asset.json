@@ -1,0 +1,27 @@
+{
+  "id": "shadow-box-black-small",
+  "name": "Open black shadow box, small",
+  "size": [
+    0.127,
+    0.11,
+    0.125
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 800
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 247.4",
+    "video-downstairs 262",
+    "video-downstairs 264"
+  ],
+  "estimated": [
+    "back panel",
+    "board thickness"
+  ],
+  "moving": []
+}

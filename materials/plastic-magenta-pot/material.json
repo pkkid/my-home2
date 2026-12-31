@@ -1,0 +1,21 @@
+{
+  "id": "plastic-magenta-pot",
+  "source": "drawn by materials/wicker-resin-brown/make.py",
+  "license": "made for this project",
+  "color": "#c91f7c",
+  "about": "Bright pink plastic pot",
+  "translucency": 0.04,
+  "roughness_range": [
+    0.225,
+    0.462
+  ],
+  "size_m": [
+    0.12,
+    0.12
+  ],
+  "texels_per_m": 8533,
+  "files": {
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

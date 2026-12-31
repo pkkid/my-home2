@@ -1,0 +1,22 @@
+{
+  "id": "edging-timber-strip",
+  "name": "Timber edge of the planting strip along the garage",
+  "size": [
+    0.85,
+    6.9,
+    0.24
+  ],
+  "size_tolerance": 0.02,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "origin": "custom",
+  "seen": "video-outside 0:20 to 0:35",
+  "estimated": "Joints, second course",
+  "place": "Origin: middle of the strip at soil height. Open toward the wall at +x",
+  "moving": [],
+  "seats": [],
+  "status": "done"
+}

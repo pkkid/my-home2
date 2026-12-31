@@ -1,0 +1,23 @@
+{
+ "id": "line-set-cover-elbow",
+ "name": "White pipe cover, short level run that turns up",
+ "size": [
+  0.548,
+  0.085,
+  0.318
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 3500
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-outside 133"
+ ],
+ "estimated": [
+  "lengths"
+ ],
+ "moving": []
+}

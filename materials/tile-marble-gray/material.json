@@ -1,0 +1,17 @@
+{
+  "id": "tile-marble-gray",
+  "note": "White and gray streaked marble-look tile, 0.307 pitch, stacked, a joint crossing at uv 0, 0. Hall bath walls. Made by materials/tile-marble-gray/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    2.456,
+    2.456
+  ],
+  "texels_per_m": 820,
+  "screen_reflections": false,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

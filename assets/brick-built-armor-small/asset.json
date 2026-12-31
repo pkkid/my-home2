@@ -1,0 +1,15 @@
+{
+  "id": "brick-built-armor-small",
+  "name": "Small armored suit of toy bricks in red and gold",
+  "size": [0.111, 0.043, 0.133],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 9000},
+  "origin": "floor",
+  "status": "done",
+  "seen": "Owner's photo family-room-mantel, D 2:05 and 2:15",
+  "estimated": ["Its back"],
+  "moving": [],
+  "loose": true,
+  "hold": {"kind": "thing", "say": "brick armor"}
+}

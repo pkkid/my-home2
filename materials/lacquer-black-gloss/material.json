@@ -1,0 +1,20 @@
+{
+  "id": "lacquer-black-gloss",
+  "source": "made for this project (materials/plastic-black-satin/draw.py)",
+  "license": "made for this project",
+  "color": "#070708",
+  "roughness": 0.06,
+  "roughness_range": [
+    0.035,
+    0.085
+  ],
+  "files": {
+    "roughness": "roughness.jpg"
+  },
+  "size_m": [
+    0.7,
+    0.7
+  ],
+  "texels_per_m": 400,
+  "screen_reflections": true
+}

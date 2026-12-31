@@ -1,0 +1,15 @@
+{
+  "id": "fish-silver",
+  "source": "drawn by materials/gravel-river-tan/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.045,
+    0.036
+  ],
+  "texels_per_m": 14000,
+  "metallic": 0.35,
+  "files": {
+    "color": "color.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

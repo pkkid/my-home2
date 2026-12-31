@@ -1,0 +1,20 @@
+{
+  "id": "spice-jars",
+  "name": "Six spice jars with black lids",
+  "size": [
+    0.287,
+    0.047,
+    0.097
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "floor",
+  "estimated": "everything, the pantry is never seen open",
+  "moving": [],
+  "status": "done",
+  "hold": {"kind": "thing", "say": "spice jars"}
+}

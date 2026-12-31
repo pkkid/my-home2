@@ -1,0 +1,27 @@
+{
+  "id": "flowers-orange-vase-small",
+  "name": "Two orange chrysanthemums in a small vase",
+  "size": [
+    0.13,
+    0.12,
+    0.3
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 12000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 139",
+    "video-upstairs 145"
+  ],
+  "estimated": [
+    "vase, hidden in the video"
+  ],
+  "moving": [],
+  "size_tolerance": 0.03,
+  "loose": true,
+  "hold": {"kind": "thing", "say": "flowers"}
+}

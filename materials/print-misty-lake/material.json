@@ -1,0 +1,15 @@
+{
+  "id": "print-misty-lake",
+  "source": "drawn by materials/porcelain-lotus-blue/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "A misty mountain lake, drawn by code. For the picture frame in the dining room",
+  "size_m": [
+    0.18,
+    0.13
+  ],
+  "roughness": 0.3,
+  "files": {
+    "color": "color.jpg"
+  }
+}

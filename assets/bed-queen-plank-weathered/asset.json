@@ -1,0 +1,13 @@
+{
+  "id": "bed-queen-plank-weathered",
+  "name": "Queen bed of light weathered acacia planks",
+  "size": [1.68, 2.15, 1.43],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 16000},
+  "status": "done",
+  "seen": ["video-upstairs 189.7", "video-upstairs 190.4", "video-upstairs 193.4", "video-upstairs 209.2", "video-upstairs 213.5"],
+  "estimated": ["back of the headboard", "slats", "middle beam"],
+  "moving": [],
+  "seats": [{"position": [-0.38, 0.45, 0.6], "facing": 0, "kind": "lie", "eye": 1.02, "stand": [-1.18, -0.25]}, {"position": [0.38, 0.45, 0.6], "facing": 0, "kind": "lie", "eye": 1.02, "stand": [-1.18, -0.25]}]
+}

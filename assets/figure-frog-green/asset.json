@@ -1,0 +1,26 @@
+{
+  "id": "figure-frog-green",
+  "name": "Green frog of bolts and chain links with a wide hat",
+  "size": [
+    0.058,
+    0.1,
+    0.138
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "owner photos piano-figure-green"
+  ],
+  "estimated": [
+    "depths, from two photos each"
+  ],
+  "moving": [],
+  "size_tolerance": 0.012,
+  "loose": true,
+  "hold": {"kind": "thing", "say": "frog"}
+}

@@ -1,0 +1,28 @@
+{
+  "id": "plant-flower-red-small-white-pot",
+  "name": "Small artificial plant with red flowers, round white pot",
+  "size": [
+    0.15,
+    0.15,
+    0.165
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 95.8",
+    "video-downstairs 99.5"
+  ],
+  "estimated": [
+    "number of leaves"
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "custom",
+  "size_tolerance": 0.03,
+  "loose": true,
+  "hold": {"kind": "thing", "say": "flowers"}
+}

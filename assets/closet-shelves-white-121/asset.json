@@ -1,0 +1,31 @@
+{
+  "id": "closet-shelves-white-121",
+  "name": "Four white shelves of the office closet",
+  "size": [
+    1.209,
+    0.412,
+    1.256
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "origin": "custom",
+  "estimated": "everything. The owner said that there are more shelves with boxes",
+  "moving": [],
+  "status": "done",
+  "about": "Origin: on the back wall, in the middle, at floor height",
+  "bounds": {
+    "min": [
+      -0.6045,
+      -0.412,
+      0.344
+    ],
+    "max": [
+      0.6045,
+      0,
+      1.6004
+    ]
+  }
+}

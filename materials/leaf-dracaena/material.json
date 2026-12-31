@@ -1,0 +1,21 @@
+{
+  "id": "leaf-dracaena",
+  "source": "drawn by materials/leaf-pothos-green/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.034,
+    0.26
+  ],
+  "roughness_range": [
+    0.3,
+    0.52
+  ],
+  "normal_strength": 0.5,
+  "translucency": 0.25,
+  "texels_per_m": 6000,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

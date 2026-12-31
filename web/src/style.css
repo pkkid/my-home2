@@ -1,0 +1,993 @@
+:root {
+  color-scheme: dark;
+  font:
+    15px / 1.45 system-ui,
+    sans-serif;
+  --ink: #f4f1ea;
+  --glass: rgb(24 24 22 / 62%);
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #171715;
+  color: var(--ink);
+}
+canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  outline: 0;
+  touch-action: none;
+}
+canvas {
+  transition: opacity 1.2s;
+}
+canvas.early {
+  opacity: 0;
+} /* until the house is there, a picture of it */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background: url("./front.webp") center / cover;
+}
+#dot {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  width: 5px;
+  height: 5px;
+  margin: -2.5px;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 75%);
+  box-shadow: 0 0 2px rgb(0 0 0 / 60%);
+  pointer-events: none;
+  transition: scale 0.15s;
+}
+#dot.on {
+  scale: 2.6;
+  background: #fff;
+  box-shadow:
+    0 0 0 0.6px rgb(0 0 0 / 55%),
+    0 0 4px rgb(0 0 0 / 70%);
+}
+/* Everything that is said about keys stands here, at the bottom in the middle. The lowest line is what can be done now, and it keeps its place while there is nothing to do. On phones it stays above the buttons */
+#words {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: max(16px, env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  gap: 8px;
+  pointer-events: none;
+}
+#prompt {
+  min-height: 34px;
+  max-width: calc(100vw - 24px);
+  padding: 6px 13px;
+  border-radius: 8px;
+  background: var(--glass);
+  backdrop-filter: blur(10px);
+  opacity: 0;
+  transition: opacity 0.15s;
+  pointer-events: none;
+  white-space: nowrap;
+}
+#prompt.on {
+  opacity: 1;
+}
+#prompt small {
+  display: block;
+  text-align: center;
+  opacity: 0.75;
+}
+#grab {
+  order: 1;
+  padding: 6px 13px;
+  border-radius: 8px;
+  background: var(--glass);
+  backdrop-filter: blur(10px);
+  pointer-events: none;
+  white-space: nowrap;
+}
+#grab[hidden],
+#grab:empty {
+  display: none;
+}
+#prompt kbd ~ kbd,
+#prompt span + kbd {
+  margin-left: 14px;
+}
+#prompt kbd {
+  font: inherit;
+  font-weight: 650;
+  padding: 0 6px;
+  margin-right: 6px;
+  border-radius: 4px;
+  background: rgb(255 255 255 / 18%);
+}
+button:focus-visible {
+  outline: 2px solid #ffd9a0;
+  outline-offset: 1px;
+}
+#stick {
+  position: fixed;
+  left: 26px;
+  bottom: 84px;
+  width: 116px;
+  height: 116px;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 12%);
+  border: 1px solid rgb(255 255 255 / 25%);
+  touch-action: none;
+}
+#stick i {
+  position: absolute;
+  left: 33px;
+  top: 33px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 45%);
+}
+#jump {
+  position: fixed;
+  right: 26px;
+  bottom: 34px;
+  font: inherit;
+  padding: 13px 20px;
+  border: 0;
+  border-radius: 9px;
+  background: var(--glass);
+  color: inherit;
+  touch-action: none;
+}
+#pose {
+  position: fixed;
+  right: 200px;
+  bottom: 34px;
+  font: inherit;
+  padding: 13px 18px;
+  border: 0;
+  border-radius: 9px;
+  background: var(--glass);
+  color: inherit;
+  touch-action: none;
+}
+body:not(.low) #pose,
+body.low #daytime {
+  display: none;
+}
+#duck {
+  position: fixed;
+  right: 114px;
+  bottom: 34px;
+  font: inherit;
+  padding: 13px 18px;
+  border: 0;
+  border-radius: 9px;
+  background: var(--glass);
+  color: inherit;
+  touch-action: none;
+}
+#daytime {
+  position: fixed;
+  right: 200px;
+  bottom: 34px;
+  font: inherit;
+  padding: 13px 16px;
+  border: 0;
+  border-radius: 9px;
+  background: var(--glass);
+  color: inherit;
+  touch-action: none;
+}
+#wave {
+  position: fixed;
+  left: 26px;
+  bottom: 34px;
+  width: 54px;
+  font: inherit;
+  padding: 11px 0;
+  border: 0;
+  border-radius: 9px;
+  background: var(--glass);
+  color: inherit;
+  touch-action: none;
+}
+#rest {
+  position: fixed;
+  left: 88px;
+  bottom: 34px;
+  width: 54px;
+  font: inherit;
+  padding: 11px 0;
+  border: 0;
+  border-radius: 9px;
+  background: var(--glass);
+  color: inherit;
+  touch-action: manipulation;
+}
+@media (max-width: 560px) {
+  #wave,
+  #rest {
+    bottom: 214px;
+  }
+}
+#putdown {
+  position: fixed;
+  right: 26px;
+  bottom: 96px;
+  font: inherit;
+  padding: 13px 20px;
+  border: 0;
+  border-radius: 9px;
+  background: var(--glass);
+  color: inherit;
+  touch-action: none;
+}
+#getoff {
+  position: fixed;
+  right: 26px;
+  bottom: 158px;
+  font: inherit;
+  padding: 13px 20px;
+  border: 0;
+  border-radius: 9px;
+  background: var(--glass);
+  color: inherit;
+  touch-action: none;
+}
+#toss {
+  position: fixed;
+  right: 26px;
+  bottom: 158px;
+  font: inherit;
+  padding: 13px 20px;
+  border: 0;
+  border-radius: 9px;
+  background: var(--glass);
+  color: inherit;
+  touch-action: none;
+}
+#more {
+  position: fixed;
+  right: 26px;
+  bottom: 220px;
+  font: inherit;
+  padding: 13px 20px;
+  border: 0;
+  border-radius: 9px;
+  background: var(--glass);
+  color: inherit;
+  touch-action: none;
+}
+#chords {
+  position: fixed;
+  right: 26px;
+  bottom: 282px;
+  display: flex;
+  gap: 6px;
+}
+#chords button {
+  width: 48px;
+  font: inherit;
+  padding: 13px 0;
+  border: 0;
+  border-radius: 9px;
+  background: var(--glass);
+  color: inherit;
+  touch-action: none;
+}
+#chords[hidden],
+#putdown[hidden],
+#getoff[hidden],
+#more[hidden] {
+  display: none;
+}
+#start:not(.gone) ~ :is(#jump, #duck, #pose, #wave, #rest, #daytime, #putdown, #getoff, #toss, #chords, #more) {
+  visibility: hidden;
+}
+body.shot #jump,
+body.shot #duck,
+body.shot #pose,
+body.shot #wave,
+body.shot #rest,
+body.shot #daytime,
+body.shot #putdown,
+body.shot #getoff,
+body.shot #toss,
+body.shot #chords,
+body.shot #more,
+body.shot #dot,
+body.shot #words,
+body.shot #bar,
+body.shot #start {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
+#stream {
+  position: fixed;
+  left: 0;
+  top: 0;
+  border: 0;
+  transform-origin: 0 0;
+  background: #000;
+  z-index: -1;
+  pointer-events: none;
+}
+#stream.front {
+  z-index: 0;
+  pointer-events: auto;
+}
+#still {
+  position: fixed;
+  left: 50%;
+  top: 22%;
+  translate: -50%;
+  z-index: 3;
+  padding: 12px 20px;
+  border-radius: 10px;
+  background: rgb(24 24 22 / 90%);
+  font-weight: 600;
+  text-align: center;
+  max-width: calc(100vw - 40px);
+}
+#still[hidden],
+#start [hidden] {
+  display: none;
+}
+body:has(#start:not(.gone)) :is(#dot, #words, #bar, #stick) {
+  visibility: hidden;
+}
+:is(#mown, #cleaned) {
+  position: fixed;
+  left: max(12px, env(safe-area-inset-left));
+  top: max(12px, env(safe-area-inset-top));
+  padding: 6px 13px;
+  border-radius: 8px;
+  background: var(--glass);
+  backdrop-filter: blur(10px);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}
+#mown :is(small, .runs) {
+  display: block;
+  font-weight: 500;
+  font-size: 13.5px;
+}
+#mown b {
+  font-size: 21px;
+}
+#mown i {
+  font-style: normal;
+  opacity: 0.75;
+  margin-left: 5px;
+}
+#mown .runs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px 11px;
+  max-width: 200px;
+  margin-top: 4px;
+}
+#mown .runs span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  opacity: 0.8;
+}
+#mown .runs .me {
+  opacity: 1;
+  font-weight: 700;
+}
+#mown img {
+  width: 20px;
+  height: 23px;
+  object-fit: cover;
+  object-position: 50% 18%;
+  border-radius: 4px;
+}
+#confetti {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+:is(#mown, #cleaned)[hidden] {
+  display: none;
+}
+#game {
+  position: fixed;
+  left: 50%;
+  top: max(12px, env(safe-area-inset-top));
+  translate: -50%;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 6px 13px;
+  border-radius: 9px;
+  background: var(--glass);
+  backdrop-filter: blur(10px);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}
+#game span:empty,
+#game[hidden],
+#dark[hidden] {
+  display: none;
+}
+#game span:first-child {
+  display: flex;
+  gap: 4px;
+}
+#game img {
+  width: 24px;
+  height: 28px;
+  object-fit: cover;
+  object-position: 50% 18%;
+  border-radius: 5px;
+}
+#game img.seeks {
+  box-shadow: 0 0 0 2px #ffe2b2;
+}
+#game img.found {
+  opacity: 0.35;
+}
+#game kbd {
+  font: inherit;
+  font-weight: 650;
+  padding: 0 6px;
+  margin: 0 5px 0 4px;
+  border-radius: 4px;
+  background: rgb(255 255 255 / 18%);
+}
+#game button {
+  font: inherit;
+  font-size: 13.5px;
+  padding: 8px 12px;
+  margin: -2px -8px -2px 0;
+  border: 0;
+  border-radius: 7px;
+  background: rgb(255 255 255 / 18%);
+  color: inherit;
+  pointer-events: auto;
+  touch-action: none;
+}
+#game button[hidden] {
+  display: none;
+}
+#dark {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  background: #0d0d0c;
+  font-size: 17px;
+}
+#dark b {
+  font-size: 88px;
+  font-weight: 600;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+body.shot :is(#game, #dark),
+body:has(#start:not(.gone)) :is(#game, #dark) {
+  visibility: hidden;
+}
+body.shot :is(#mown, #cleaned, #miles, #confetti),
+body:has(#start:not(.gone)) :is(#mown, #cleaned, #miles) {
+  visibility: hidden;
+}
+/* Cornhole: how strong the swing is, and the button for it on phones */
+#power,
+#swing {
+  position: fixed;
+  left: calc(50% + 46px);
+  top: calc(50% - 112px);
+  width: 10px;
+  height: 120px;
+  border-radius: 5px;
+  background: var(--glass);
+  overflow: hidden;
+  pointer-events: none;
+}
+:is(#power, #swing) i {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgb(255 250 235 / 88%);
+}
+#power[hidden],
+#swing[hidden],
+#throw[hidden],
+#toss[hidden] {
+  display: none;
+}
+#throw {
+  position: fixed;
+  right: max(18px, env(safe-area-inset-right));
+  bottom: 102px;
+  width: 100px;
+  height: 100px;
+  font: inherit;
+  font-weight: 600;
+  border: 0;
+  border-radius: 50%;
+  background: var(--glass);
+  color: inherit;
+  touch-action: none;
+}
+body.shot :is(#power, #swing, #throw),
+body:has(#start:not(.gone)) :is(#power, #swing, #throw) {
+  visibility: hidden;
+}
+/* At a PC: its keys stand below the screen, and phones get buttons beside it. */
+body:is(.pc, .board, .chalking, .wiping) #dot {
+  visibility: hidden;
+}
+body:is(.pc, .board, .chalking, .wiping)
+  :is(#jump, #duck, #pose, #wave, #rest, #daytime, #putdown, #getoff, #toss, #chords, #more) {
+  display: none;
+}
+body.pc:not(.steers) #stick,
+body:is(.board, .chalking, .wiping) #stick {
+  display: none;
+}
+:is(#board, #chalks, #wipes, .wipes) {
+  position: fixed;
+  left: max(12px, env(safe-area-inset-left));
+  top: max(12px, env(safe-area-inset-top));
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+}
+:is(#board, #chalks, #wipes, .wipes)[hidden] {
+  display: none;
+}
+:is(#board, #chalks, #wipes, .wipes) button {
+  font: inherit;
+  border: 0;
+  padding: 11px 16px;
+  border-radius: 9px;
+  background: var(--glass);
+  color: inherit;
+  touch-action: none;
+}
+@media (orientation: portrait) {
+  :is(#board, #chalks, #wipes, .wipes) {
+    right: 12px;
+    flex-flow: row wrap;
+  }
+}
+#start:not(.gone) ~ :is(#board, #chalks, #wipes, .wipes),
+body.shot :is(#board, #chalks, #wipes, .wipes) {
+  visibility: hidden;
+}
+#pcback,
+#pcgo {
+  display: none;
+  position: fixed;
+  font: inherit;
+  border: 0;
+  background: var(--glass);
+  color: inherit;
+  touch-action: none;
+}
+body.pc #pcback {
+  display: block;
+  left: max(12px, env(safe-area-inset-left));
+  top: max(12px, env(safe-area-inset-top));
+  padding: 11px 16px;
+  border-radius: 9px;
+}
+body.pc #pcgo {
+  display: block;
+  right: max(22px, env(safe-area-inset-right));
+  bottom: 84px;
+  width: 106px;
+  height: 106px;
+  border-radius: 50%;
+  font-weight: 600;
+}
+body.pc #pcgo[hidden] {
+  display: none;
+}
+@media (pointer: coarse) and (orientation: landscape) {
+  body.pc #stick {
+    left: max(14px, env(safe-area-inset-left));
+  }
+}
+#start:not(.gone) ~ :is(#pcback, #pcgo),
+body.shot :is(#pcback, #pcgo) {
+  visibility: hidden;
+}
+/* The VR headset: the dark inside of it, and the game on a sheet of its own. Touches go through to the view, which passes them on. */
+#visor,
+#party {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+#visor {
+  background: #000;
+}
+#visor[hidden],
+body.shot :is(#visor, #party) {
+  display: none;
+}
+body.vr
+  :is(#chords, #dot, #bar, #words, #jump, #duck, #pose, #wave, #rest, #daytime, #putdown, #getoff, #more, #stick) {
+  display: none;
+}
+/* The telescope: a round view with a soft dark edge, and a name for what is in the middle */
+#scope {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+#scope[hidden] {
+  display: none;
+}
+#scope.round {
+  background: radial-gradient(
+    circle at center,
+    transparent 40vmin,
+    rgb(0 0 0 / 14%) 42.5vmin,
+    rgb(0 0 0 / 60%) 45vmin,
+    #000 47vmin
+  );
+}
+#scope i {
+  position: absolute;
+  inset: 0;
+  background: #000;
+}
+#scope span {
+  position: absolute;
+  left: 50%;
+  top: calc(50% + 31vmin);
+  translate: -50%;
+  white-space: nowrap;
+  font-size: 14px;
+  color: rgb(236 232 220 / 88%);
+  text-shadow:
+    0 0 3px #000,
+    0 0 8px #000,
+    0 0 14px rgb(0 0 0 / 70%);
+}
+body.scope #dot {
+  visibility: hidden;
+}
+body.behind #dot {
+  visibility: hidden;
+}
+body.scope :is(#jump, #duck, #pose, #wave, #rest, #daytime, #putdown, #toss, #chords) {
+  display: none;
+}
+body.shot #scope {
+  display: none;
+}
+/* An open closet in the own bedroom: the outfits, with the keys to choose one */
+#closet {
+  order: 3;
+  padding: 8px 8px 6px;
+  border-radius: 12px;
+  background: var(--glass);
+  backdrop-filter: blur(10px);
+  pointer-events: none;
+}
+#closet[hidden] {
+  display: none;
+}
+#closet div {
+  display: flex;
+  gap: 5px;
+}
+#closet p {
+  margin: 6px 0 0;
+  text-align: center;
+  font-size: 14px;
+}
+#closet button {
+  position: relative;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  background: rgb(255 255 255 / 9%);
+  color: inherit;
+  font: inherit;
+  pointer-events: auto;
+  touch-action: none;
+}
+#closet button.on {
+  box-shadow: 0 0 0 2px #ffe2b2;
+  background: rgb(255 255 255 / 20%);
+}
+#closet img {
+  display: block;
+  width: 66px;
+  height: 132px;
+}
+#closet span {
+  position: absolute;
+  left: 5px;
+  top: 2px;
+  font-size: 12px;
+  font-weight: 650;
+  opacity: 0.8;
+}
+@media (pointer: coarse), (max-width: 640px) {
+  #closet {
+    position: fixed;
+    left: 50%;
+    top: calc(var(--under) + 6px);
+    translate: -50%;
+  }
+  #closet img {
+    width: min(66px, 10.6vw);
+    height: auto;
+    aspect-ratio: 1 / 2;
+  }
+  #closet div {
+    gap: 3px;
+  }
+}
+@media (pointer: coarse) {
+  #words {
+    bottom: 88px;
+  }
+  #prompt {
+    max-width: calc(100vw - 390px);
+    white-space: normal;
+    text-align: center;
+    text-wrap: balance;
+  }
+  body:is(.pc, .board, .chalking, .wiping, .scope) #words {
+    bottom: max(14px, env(safe-area-inset-bottom));
+  }
+}
+@media (pointer: coarse) and (max-width: 560px) {
+  #words {
+    bottom: 274px;
+  }
+  #prompt {
+    max-width: calc(100vw - 24px);
+  }
+}
+
+/* Rock, paper, scissors on phones */
+#signs {
+  order: 2;
+  display: flex;
+  gap: 8px;
+}
+#signs button {
+  pointer-events: auto;
+  font: inherit;
+  font-weight: 600;
+  padding: 15px 15px;
+  border: 0;
+  border-radius: 9px;
+  background: var(--glass);
+  color: inherit;
+  touch-action: none;
+}
+#signs button:last-child {
+  font-weight: 400;
+  opacity: 0.8;
+}
+#signs[hidden] {
+  display: none;
+}
+/* The pointer at the chess board */
+:is(#chesstip, #locktip) {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 1;
+  width: 26px;
+  height: 31px;
+  pointer-events: none;
+  filter: drop-shadow(0 1px 2px #000a);
+}
+:is(#chesstip, #locktip) svg {
+  display: block;
+  margin: -1px 0 0 -2px;
+}
+:is(#chesstip, #locktip)[hidden],
+body.shot :is(#chesstip, #locktip) {
+  display: none;
+}
+body:has(#start:not(.gone)) :is(#chesstip, #locktip) {
+  visibility: hidden;
+}
+
+/* The fastest miles on the walker (mile.ts) */
+#miles {
+  position: fixed;
+  left: max(12px, env(safe-area-inset-left));
+  top: 50%;
+  translate: 0 -50%;
+  min-width: 190px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: var(--glass);
+  backdrop-filter: blur(10px);
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}
+#miles[hidden] {
+  display: none;
+}
+#miles ol {
+  margin: 7px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: place;
+}
+#miles li {
+  display: flex;
+  gap: 9px;
+  line-height: 1.55;
+  counter-increment: place;
+  opacity: 0.85;
+}
+#miles li::before {
+  content: counter(place);
+  width: 1.2em;
+  text-align: right;
+  opacity: 0.6;
+}
+#miles li span:last-child {
+  margin-left: auto;
+  padding-left: 14px;
+}
+#miles .me {
+  opacity: 1;
+  font-weight: 700;
+  color: #ffd98a;
+}
+@media (max-height: 420px) {
+  #miles {
+    font-size: 12.5px;
+    padding: 8px 12px;
+  }
+  #miles li {
+    line-height: 1.35;
+  }
+}
+
+/* The name for the list of the best on a PC (scores.ts) */
+#myname {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+  z-index: 2;
+  width: min(400px, calc(100vw - 32px));
+  padding: 20px 24px 18px;
+  border-radius: 14px;
+  background: #1d2a33;
+  color: #f4f1ea;
+  box-shadow: 0 12px 40px #000a;
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.4;
+}
+#myname b {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 18px;
+  color: #ffe2b2;
+  text-wrap: balance;
+}
+#myname label {
+  display: block;
+  margin-bottom: 5px;
+}
+#myname input {
+  width: 100%;
+  font: 600 20px / 1.3 inherit;
+  font-family: inherit;
+  text-align: center;
+  padding: 8px 10px;
+  border: 2px solid #ffe2b280;
+  border-radius: 8px;
+  background: #0f181e;
+  color: #fff;
+}
+#myname input:focus {
+  outline: none;
+  border-color: #ffe2b2;
+}
+#myname input::placeholder {
+  color: #f4f1ea73;
+  font-weight: 500;
+}
+#myname p {
+  margin: 9px 0 0;
+}
+#myname .no {
+  color: #ffb59c;
+  min-height: 1.4em;
+  margin-top: 4px;
+}
+#myname div {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 8px;
+}
+#myname button {
+  font: inherit;
+  font-weight: 600;
+  padding: 9px 22px;
+  border: 0;
+  border-radius: 8px;
+  background: #ffffff24;
+  color: inherit;
+  cursor: pointer;
+}
+#myname button[type="submit"] {
+  background: #ffe2b2;
+  color: #22251f;
+}
+#myname button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+#myname button:disabled {
+  opacity: 0.5;
+}
+body:has(#start:not(.gone)) #myname {
+  visibility: hidden;
+}
+@media (max-height: 500px) {
+  #myname {
+    top: 6px;
+    translate: -50% 0;
+    padding: 10px 18px;
+    font-size: 14px;
+  }
+  #myname b {
+    margin-bottom: 4px;
+    font-size: 16px;
+  }
+  #myname p {
+    margin-top: 5px;
+  }
+  #myname .no {
+    margin-top: 0;
+  }
+  #myname div {
+    margin-top: 4px;
+  }
+}
+@media (pointer: coarse) and (orientation: portrait) {
+  #myname {
+    top: 24%;
+  }
+}

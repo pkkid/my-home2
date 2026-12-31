@@ -1,0 +1,39 @@
+{
+ "id": "nightstand-3drawer-cherry",
+ "name": "Nightstand in dark cherry, three drawers",
+ "size": [
+  0.7,
+  0.45,
+  0.71
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 12000
+ },
+ "status": "done",
+ "seen": [
+  "video-upstairs 64 to 68",
+  "video-upstairs 84, 85"
+ ],
+ "estimated": [
+  "exact line of the bracket feet",
+  "back"
+ ],
+ "moving": [],
+ "shelves": [
+  {
+   "name": "top",
+   "z": 0.71,
+   "min": [
+    -0.33,
+    -0.2
+   ],
+   "max": [
+    0.33,
+    0.21
+   ],
+   "clear": 1.0
+  }
+ ]
+}

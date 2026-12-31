@@ -1,0 +1,15 @@
+{
+  "id": "stone-dark",
+  "source": "drawn by materials/gravel-river-tan/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.1,
+    0.1
+  ],
+  "texels_per_m": 4000,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

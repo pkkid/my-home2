@@ -1,0 +1,26 @@
+{
+ "note": "Fern of the wet edge of the woods",
+ "form": "fern",
+ "seed": 82,
+ "fronds": 11,
+ "size": 0.82,
+ "steps": {
+  "lod": [
+   4,
+   14
+  ],
+  "thin": [
+   10,
+   40,
+   0.4
+  ]
+ },
+ "sway": {
+  "trunk": 0.05,
+  "limb": 0,
+  "side": 0,
+  "leaf": 0.4,
+  "speed": 0.5
+ },
+ "gloss": 0.5
+}

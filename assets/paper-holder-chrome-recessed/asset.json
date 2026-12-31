@@ -1,0 +1,26 @@
+{
+  "id": "paper-holder-chrome-recessed",
+  "name": "Paper holder, chrome, set into the wall, with a roll",
+  "size": [
+    0.165,
+    0.05,
+    0.165
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 94.7",
+    "video-downstairs 98.9"
+  ],
+  "estimated": [
+    "depth behind the wall is not modeled"
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "custom",
+  "size_tolerance": 0.015
+}

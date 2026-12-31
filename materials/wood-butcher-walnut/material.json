@@ -1,0 +1,22 @@
+{
+  "id": "wood-butcher-walnut",
+  "about": "Oiled walnut worktop of 44 mm staves, grain along u",
+  "source": "https://polyhaven.com/a/walnut_veneer_02, cut into staves by materials/wood-butcher-walnut/make.py",
+  "license": "CC0-1.0",
+  "size_m": [
+    1.6,
+    0.8
+  ],
+  "texels_per_m": 1280,
+  "roughness_range": [
+    0.3,
+    0.5
+  ],
+  "normal_strength": 0.6,
+  "screen_reflections": true,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "towel-bar-chrome-bell-18in",
+  "name": "Towel bar, chrome, 18 in, bell-shaped posts, with a plain white hand towel",
+  "size": [
+    0.45,
+    0.07,
+    0.36
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 12000
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 103.7"
+  ],
+  "estimated": [
+    "towel plain instead of printed"
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "custom",
+  "size_tolerance": 0.03
+}

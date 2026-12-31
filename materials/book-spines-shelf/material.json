@@ -1,0 +1,13 @@
+{
+  "id": "book-spines-shelf",
+  "source": "drawn by make.py, original designs without readable text",
+  "license": "made for this project",
+  "size_m": [
+    1.0,
+    0.54
+  ],
+  "roughness": 0.36,
+  "files": {
+    "color": "color.jpg"
+  }
+}

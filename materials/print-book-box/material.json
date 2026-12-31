@@ -1,0 +1,14 @@
+{
+  "id": "print-book-box",
+  "license": "made for this project",
+  "source": "drawn by materials/print-cat-runner/make.py",
+  "about": "Spines of a book set and its slipcase with a landscape of little squares. One picture",
+  "size_m": [
+    0.26,
+    0.4
+  ],
+  "roughness": 0.42,
+  "files": {
+    "color": "color.jpg"
+  }
+}

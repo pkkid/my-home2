@@ -1,0 +1,25 @@
+{
+ "id": "ground-light-solar-disc",
+ "name": "Solar light, flat steel disc in the ground, facing up",
+ "size": [
+  0.118,
+  0.118,
+  0.016
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 1500
+ },
+ "origin": "floor",
+ "status": "done",
+ "seen": [
+  "video-outside 0.5",
+  "video-outside 1.0",
+  "video-outside 1.5"
+ ],
+ "estimated": [
+  "cell and light ring under the glass"
+ ],
+ "moving": []
+}

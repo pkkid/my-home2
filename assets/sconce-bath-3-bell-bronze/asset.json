@@ -1,0 +1,26 @@
+{
+  "id": "sconce-bath-3-bell-bronze",
+  "name": "Bath light, dark bronze, three square flared frosted shades",
+  "size": [
+    0.576,
+    0.203,
+    0.244
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 7000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 111.9",
+    "video-upstairs 112.5"
+  ],
+  "estimated": [
+    "distance from the wall",
+    "bulbs"
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "wall"
+}

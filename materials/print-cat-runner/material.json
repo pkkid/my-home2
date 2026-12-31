@@ -1,0 +1,17 @@
+{
+  "id": "print-cat-runner",
+  "license": "made for this project",
+  "source": "drawn by materials/print-cat-runner/make.py",
+  "about": "Runner with a row of cats and paw prints. One picture",
+  "size_m": [
+    1.15,
+    0.4
+  ],
+  "roughness": 0.96,
+  "normal_strength": 0.6,
+  "sheen": 0.3,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

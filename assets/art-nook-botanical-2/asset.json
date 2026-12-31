@@ -1,0 +1,25 @@
+{
+  "id": "art-nook-botanical-2",
+  "name": "Botanical print, orange, in a weathered wood frame",
+  "size": [
+    0.302,
+    0.02,
+    0.388
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, from a straight-on photo, cropped to the picture. License of the picture: owner's artwork, only for this walkthrough",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "the owner's photo in reference/artwork/",
+    "video-downstairs 62.0",
+    "video-downstairs 61.2 to 64.2"
+  ],
+  "estimated": [
+    "frame depth"
+  ],
+  "moving": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "leaf-geranium",
+  "source": "drawn by materials/petal-pansy/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Round geranium leaves, two in one picture, stem in the middle",
+  "size_m": [
+    0.12,
+    0.06
+  ],
+  "roughness": 0.66,
+  "translucency": 0.16,
+  "normal_strength": 0.7,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

@@ -1,0 +1,150 @@
+/* A book that somebody reads (reader.ts). --k is one unit of its paper: the text of a page is 430 x 590 of them. */
+#reader {
+  --k: 1px;
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding-bottom: 44px;
+  background: radial-gradient(#0c0a0755, #0c0a07a8);
+  pointer-events: none;
+  user-select: none;
+}
+#reader[hidden],
+body.shot #reader {
+  display: none;
+}
+body:has(#start:not(.gone)) #reader {
+  visibility: hidden;
+}
+#reader .sheet {
+  position: relative;
+  width: calc(506 * var(--k));
+  height: calc(690 * var(--k));
+  background: #efe6d0;
+  box-shadow:
+    0 calc(12 * var(--k)) calc(30 * var(--k)) #000a,
+    inset 0 0 calc(60 * var(--k)) #b99a6240,
+    inset 0 0 0 calc(1 * var(--k)) #cbb88d;
+  border-radius: calc(4 * var(--k));
+}
+#reader.two .sheet {
+  width: calc(1012 * var(--k));
+}
+#reader .sheet::before {
+  content: "";
+  position: absolute;
+  inset: calc(-7 * var(--k));
+  z-index: -1;
+  background: #6d3a2c;
+  border-radius: calc(7 * var(--k));
+  box-shadow: inset 0 0 calc(16 * var(--k)) #2c120c;
+}
+#reader.two .sheet::after {
+  content: "";
+  position: absolute;
+  inset: 0 46%;
+  background: linear-gradient(90deg, #0000, #6b512a30 40%, #3c2a1266 50%, #6b512a30 60%, #0000);
+}
+#reader .window {
+  position: absolute;
+  left: calc(38 * var(--k));
+  right: calc(38 * var(--k));
+  top: calc(46 * var(--k));
+  height: calc(590 * var(--k));
+  overflow: hidden;
+}
+#reader .flow {
+  height: 100%;
+  column-width: calc(430 * var(--k));
+  column-gap: calc(76 * var(--k));
+  column-fill: auto;
+  color: #2d2419;
+  font:
+    400 calc(18.5 * var(--k)) / 1.5 "Iowan Old Style",
+    "Palatino Linotype",
+    Palatino,
+    "P052",
+    Georgia,
+    serif;
+  hyphens: auto;
+  text-align: justify;
+}
+#reader .flow p {
+  margin: 0;
+  text-indent: 1.3em;
+  orphans: 2;
+  widows: 2;
+}
+#reader .flow h2 {
+  margin: calc(70 * var(--k)) 0 calc(10 * var(--k));
+  font-weight: 600;
+  font-size: calc(33 * var(--k));
+  line-height: 1.15;
+  text-align: center;
+  text-wrap: balance;
+  hyphens: none;
+}
+#reader .flow .by {
+  text-align: center;
+  text-indent: 0;
+  font-style: italic;
+  margin-bottom: calc(46 * var(--k));
+}
+#reader .flow .first {
+  text-indent: 0;
+}
+#reader .flow .first::first-letter {
+  font-size: 3.1em;
+  float: left;
+  line-height: 0.82;
+  padding: 0.06em 0.08em 0 0;
+  color: #7c2f22;
+}
+#reader .flow .end {
+  margin-top: 1.4em;
+  text-align: center;
+  text-indent: 0;
+  font-style: italic;
+  color: #6a5a42;
+}
+#reader .nr {
+  position: absolute;
+  bottom: calc(20 * var(--k));
+  font:
+    400 calc(14 * var(--k)) / 1 Georgia,
+    serif;
+  color: #6a5a42;
+}
+#reader .nr.left {
+  left: calc(38 * var(--k));
+}
+#reader .nr.right {
+  right: calc(38 * var(--k));
+}
+#reader button {
+  pointer-events: auto;
+  font:
+    500 17px / 1 "Suburbia Text",
+    "Arial Narrow",
+    system-ui,
+    sans-serif;
+  height: 46px;
+  padding: 0 18px;
+  border: 0;
+  background: #171511c4;
+  color: #ece6da;
+}
+#reader button[hidden] {
+  display: none;
+}
+body.reading :is(#dot, #jump, #duck, #pose, #wave, #rest, #daytime, #putdown, #getoff, #more, #stick, #mown, #cleaned) {
+  visibility: hidden;
+}
+body.reading #words {
+  z-index: 3;
+}

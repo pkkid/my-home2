@@ -1,0 +1,12 @@
+{
+  "id": "desk-light-wood-black",
+  "name": "Bamboo desk on black steel legs",
+  "size": [1.18, 0.55, 0.76],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 4000},
+  "status": "done",
+  "seen": ["video-upstairs 216", "video-upstairs 217.7"],
+  "estimated": ["legs, mostly hidden"],
+  "moving": []
+}

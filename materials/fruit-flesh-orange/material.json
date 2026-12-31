@@ -1,0 +1,22 @@
+{
+  "id": "fruit-flesh-orange",
+  "source": "drawn by materials/fruit-flesh-apple/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "One segment of a peeled orange",
+  "size_m": [
+    1,
+    1
+  ],
+  "roughness_range": [
+    0.32,
+    0.6
+  ],
+  "normal_strength": 0.5,
+  "texels_per_m": 2048,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

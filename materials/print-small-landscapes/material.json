@@ -1,0 +1,13 @@
+{
+  "id": "print-small-landscapes",
+  "source": "cropped from media/tv-slides (Poly Haven panoramas: sunflowers, cape_hill, secluded_beach, kiara_8_sunset, simons_town_rocks) by materials/wood-black-brown-foil/make.py",
+  "license": "CC0-1.0",
+  "size_m": [
+    0.6,
+    0.3
+  ],
+  "roughness": 0.35,
+  "files": {
+    "color": "color.jpg"
+  }
+}

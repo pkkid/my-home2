@@ -1,0 +1,29 @@
+{
+  "id": "suede-beige",
+  "source": "https://polyhaven.com/a/velour_velvet",
+  "license": "CC0-1.0",
+  "authors": [
+    "Rico Cilliers",
+    "colormass"
+  ],
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  },
+  "size_m": [
+    0.284,
+    0.273
+  ],
+  "resolution": "2k",
+  "dyed": "#cab29c",
+  "sheen": 0.1,
+  "sheen_color": "#e8d3b4",
+  "sheen_roughness": 0.45,
+  "roughness_range": [
+    0.78,
+    1.0
+  ],
+  "normal_strength": 0.28,
+  "note": "Beige microsuede of the chaise, from the velour scan, with soft brush marks"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "enamel-blue-gray",
+  "source": "made for this project (materials/steel-brushed/make_kitchen.py)",
+  "license": "Original work",
+  "color": "#566769",
+  "roughness": 0.38,
+  "roughness_range": [
+    0.3,
+    0.46
+  ],
+  "size_m": [
+    0.2,
+    0.2
+  ],
+  "texels_per_m": 1300,
+  "about": "Satin blue gray enamel",
+  "files": {
+    "roughness": "roughness.jpg"
+  }
+}

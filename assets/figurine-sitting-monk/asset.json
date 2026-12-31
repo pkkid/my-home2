@@ -1,0 +1,27 @@
+{
+  "id": "figurine-sitting-monk",
+  "name": "Small ceramic monk in a green and yellow robe",
+  "size": [
+    0.08,
+    0.06,
+    0.09
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4500
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 152.4",
+    "video-downstairs 155"
+  ],
+  "estimated": [
+    "back"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02,
+  "hold": {"kind": "thing", "say": "figurine"}
+}

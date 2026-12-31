@@ -1,0 +1,18 @@
+{
+  "id": "eggshell-brown",
+  "source": "made for this project (materials/label-food-fridge/make.py)",
+  "license": "Original work",
+  "color": "#c08a60",
+  "roughness": 0.52,
+  "size_m": [
+    0.06,
+    0.06
+  ],
+  "normal_strength": 0.4,
+  "texels_per_m": 8533,
+  "about": "Brown eggs",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

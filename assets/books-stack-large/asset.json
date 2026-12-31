@@ -1,0 +1,24 @@
+{
+  "id": "books-stack-large",
+  "name": "Three large picture books, stacked",
+  "size": [
+    0.33,
+    0.275,
+    0.089
+  ],
+  "loose": true,
+  "size_tolerance": 0.02,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "status": "done",
+  "seen": [],
+  "estimated": [
+    "everything: chosen for staging, not in the video"
+  ],
+  "seats": [],
+  "moving": [],
+  "hold": {"kind": "armful", "say": "books"}
+}

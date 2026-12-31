@@ -1,0 +1,15 @@
+{
+  "id": "glass-shower-haze",
+  "source": "made for this project (materials/paint-cabinet-teal/make.py)",
+  "license": "Original work",
+  "roughness": 0.3,
+  "size_m": [
+    0.25,
+    0.25
+  ],
+  "files": {},
+  "kind": "glass",
+  "color": "#e3ebe6",
+  "milky": 0.06,
+  "about": "Almost clear glass with a light haze (owner). A panel has two faces, so it hides about 12% of what is behind it"
+}

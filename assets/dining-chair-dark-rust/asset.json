@@ -1,0 +1,7 @@
+{
+  "id": "dining-chair-dark-rust", "name": "Dining chair, dark wood with a curved back, one wide splat, and a rust-red seat with small sprigs", "size": [0.43, 0.5, 0.98],
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 9000 }, "status": "done",
+  "seen": ["video-downstairs 2 to 6", "video-downstairs 14.9 to 16", "video-downstairs 22.5 to 23", "video-downstairs 176.2"],
+  "estimated": ["front legs", "seat cloth pattern from blurred frames"],
+  "seats": [{ "position": [0, -0.03, 0.47], "facing": 0, "eye": 1.18, "stand": [0, -0.6] }], "moving": []
+}

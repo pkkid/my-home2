@@ -1,0 +1,35 @@
+{
+ "id": "tv-55in",
+ "name": "Wall-mounted TV, 55 inch class, screen off",
+ "size": [
+  1.23,
+  0.05,
+  0.705
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 3000
+ },
+ "status": "done",
+ "origin": "custom",
+ "about": "Origin: middle of the lower edge of the back, on the wall, like the other TVs",
+ "seen": [
+  "video-upstairs 73",
+  "video-upstairs 74",
+  "video-upstairs 83",
+  "video-upstairs 117"
+ ],
+ "estimated": [
+  "back and bracket, never seen",
+  "width of the black strip below the picture"
+ ],
+ "picture": {
+  "object": "screen",
+  "size": [
+   1.2096,
+   0.6804
+  ]
+ },
+ "moving": []
+}

@@ -1,0 +1,21 @@
+{
+ "id": "house-gambrel-red",
+ "name": "Barn red Dutch colonial with a long dormer and a small garage beside it",
+ "size": [
+  15.8,
+  12.27,
+  9.112
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 8000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [],
+ "estimated": [
+  "Invented design. Only its size, distance, and place follow the video, about 1 to 2 m either way"
+ ],
+ "moving": []
+}

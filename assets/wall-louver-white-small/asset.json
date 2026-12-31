@@ -1,0 +1,23 @@
+{
+ "id": "wall-louver-white-small",
+ "name": "Small white wall louver with three flaps",
+ "size": [
+  0.15,
+  0.03,
+  0.15
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 2000
+ },
+ "origin": "wall",
+ "status": "done",
+ "seen": [
+  "video-outside 42"
+ ],
+ "estimated": [
+  "size"
+ ],
+ "moving": []
+}

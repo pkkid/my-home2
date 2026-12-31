@@ -1,0 +1,24 @@
+{
+  "id": "books-row-three",
+  "name": "Three novels standing upright",
+  "size": [
+    0.125,
+    0.148,
+    0.205
+  ],
+  "loose": true,
+  "size_tolerance": 0.02,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "status": "done",
+  "seen": [],
+  "estimated": [
+    "everything: chosen for staging, not in the video"
+  ],
+  "seats": [],
+  "moving": [],
+  "hold": {"kind": "thing", "say": "books"}
+}

@@ -1,0 +1,26 @@
+{
+ "id": "string-lights-edison",
+ "name": "String of clear bulbs, long run with 4 bulbs",
+ "size": [
+  3.14,
+  0.05,
+  0.161
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 11500
+ },
+ "origin": "ceiling",
+ "status": "done",
+ "seen": [
+  "video-outside 100",
+  "video-outside 101",
+  "video-outside 104"
+ ],
+ "estimated": [
+  "hooks",
+  "exact number of bulbs"
+ ],
+ "moving": []
+}

@@ -1,0 +1,82 @@
+{
+  "id": "bar-glass-highball",
+  "name": "Highball glass, empty or with one of three drinks",
+  "size": [
+    0.092,
+    0.077,
+    0.165
+  ],
+  "size_tolerance": 0.02,
+  "loose": true,
+  "budget": {
+    "triangles": 4000
+  },
+  "estimated": [
+    "everything"
+  ],
+  "about": "Origin: middle of the bottom. At home it is empty. state 1 to 3: which drink is in it",
+  "show": {
+    "drink-1": {
+      "state": [
+        1
+      ]
+    },
+    "garnish-1": {
+      "state": [
+        1
+      ]
+    },
+    "drink-2": {
+      "state": [
+        2
+      ]
+    },
+    "garnish-2": {
+      "state": [
+        2
+      ]
+    },
+    "drink-3": {
+      "state": [
+        3
+      ]
+    },
+    "bottom-3": {
+      "state": [
+        3
+      ]
+    },
+    "garnish-3": {
+      "state": [
+        3
+      ]
+    },
+    "ice-1": {
+      "state": [
+        1,
+        2,
+        3
+      ]
+    },
+    "ice-2": {
+      "state": [
+        1,
+        2,
+        3
+      ]
+    },
+    "ice-3": {
+      "state": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "source": "build.py",
+  "license": "made for this project",
+  "origin": "custom",
+  "status": "done",
+  "seen": [],
+  "moving": []
+}

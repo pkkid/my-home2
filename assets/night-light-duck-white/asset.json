@@ -1,0 +1,13 @@
+{
+  "id": "night-light-duck-white",
+  "name": "White duck night light",
+  "size": [0.128, 0.13, 0.105],
+  "size_tolerance": 0.015,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 8000},
+  "status": "done",
+  "seen": ["video-upstairs 258.4"],
+  "estimated": ["back"],
+  "moving": []
+}

@@ -1,0 +1,15 @@
+{
+  "id": "game-controller-black",
+  "name": "Black game controller",
+  "size": [0.152, 0.11, 0.05],
+  "loose": true,
+  "size_tolerance": 0.02,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 11000},
+  "status": "done",
+  "seen": ["no reference, asked for in the room spec"],
+  "estimated": ["all"],
+  "moving": [],
+  "hold": {"kind": "book", "say": "controller"}
+}

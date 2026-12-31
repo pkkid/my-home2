@@ -1,0 +1,25 @@
+{
+  "id": "art-dining-blossom-2",
+  "name": "Blossom tree on canvas, part 2 of 3",
+  "size": [
+    0.403,
+    0.035,
+    0.592
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, from a straight-on photo, cropped to the picture. License of the picture: owner's artwork, only for this walkthrough",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "the owner's photo in reference/artwork/",
+    "video-downstairs 8.8",
+    "video-downstairs 7.8 to 9.8"
+  ],
+  "estimated": [
+    "depth"
+  ],
+  "moving": []
+}

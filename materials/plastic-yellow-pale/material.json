@@ -1,0 +1,22 @@
+{
+  "id": "plastic-yellow-pale",
+  "source": "made for this project (materials/enamel-black-cabinet/make.py)",
+  "license": "made for this project",
+  "about": "Pale yellow plastic of a ruler or a tool part",
+  "color": "#ead65a",
+  "roughness": 0.4,
+  "roughness_range": [
+    0.34,
+    0.46
+  ],
+  "normal_strength": 0.7,
+  "size_m": [
+    0.08,
+    0.08
+  ],
+  "texels_per_m": 6400.0,
+  "files": {
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

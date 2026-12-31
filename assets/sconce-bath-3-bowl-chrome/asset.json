@@ -1,0 +1,26 @@
+{
+  "id": "sconce-bath-3-bowl-chrome",
+  "name": "Bath light, chrome bar on a beveled mirror plate, three frosted ribbed bowls",
+  "size": [
+    0.87,
+    0.198,
+    0.13
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 26000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 41.0",
+    "video-upstairs 53.5"
+  ],
+  "estimated": [
+    "how the bowls are held",
+    "bulbs"
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "wall"
+}

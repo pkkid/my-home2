@@ -1,0 +1,20 @@
+{
+  "id": "wire-basket-black",
+  "name": "Empty black wire basket for the tool rail",
+  "size": [
+    0.6,
+    0.15,
+    0.155
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 14000
+  },
+  "origin": "custom",
+  "seen": "video-downstairs 3:23, 3:47 to 3:51",
+  "estimated": "size +/- 0.05",
+  "moving": [],
+  "status": "done",
+  "about": "Back at y = 0 (the wall), underside at z = 0. Hangs by two clips whose middle is 0.119 above the underside"
+}

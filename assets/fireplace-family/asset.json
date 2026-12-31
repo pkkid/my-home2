@@ -1,0 +1,42 @@
+{
+  "id": "fireplace-family",
+  "name": "Family room fireplace: brick, white mantel, black insert with logs, granite hearth",
+  "size": [
+    1.93,
+    1.124,
+    2.439
+  ],
+  "source": "build.py",
+  "license": "made for this project; log bark CC0 (Poly Haven)",
+  "budget": {
+    "triangles": 36000
+  },
+  "origin": "custom",
+  "seen": "video-downstairs 2:01 to 2:17",
+  "estimated": "inside of the insert, how deep the dark recess right of it is (5 cm)",
+  "moving": [],
+  "status": "done",
+  "fire": {
+    "say": "fireplace",
+    "at": [
+      -0.0435,
+      -0.303,
+      0.202
+    ],
+    "size": [
+      0.6,
+      0.3,
+      0.42
+    ],
+    "rows": 0.11,
+    "tall": 0.92,
+    "touch": [
+      "glass",
+      "insert",
+      "logs",
+      "grate",
+      "embers",
+      "firebox"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "fabric-sofa-gray",
+  "source": "drawn by make.py in this folder",
+  "license": "made for this project",
+  "files": { "color": "color.jpg", "normal": "normal.jpg", "roughness": "roughness.jpg" },
+  "size_m": [0.6, 0.6],
+  "texels_per_m": 3200,
+  "sheen": 0.25, "sheen_color": "#c9c6c2", "sheen_roughness": 0.45
+}

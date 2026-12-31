@@ -1,0 +1,26 @@
+{
+  "id": "box-drawers-gray-small",
+  "name": "Small desk drawers, black with three clear gray drawers",
+  "size": [
+    0.16,
+    0.24,
+    0.2
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1800
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 146.5",
+    "video-downstairs 152.4",
+    "video-downstairs 155"
+  ],
+  "estimated": [
+    "depth",
+    "back"
+  ],
+  "moving": []
+}

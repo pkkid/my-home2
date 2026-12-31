@@ -1,0 +1,58 @@
+{
+  "id": "sofa-charcoal-3seat",
+  "name": "Charcoal sofa, two wide seat cushions, slab arms, upholstered back",
+  "size": [
+    2.06,
+    0.95,
+    0.87
+  ],
+  "size_tolerance": 0.02,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 25000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 126.8",
+    "video-upstairs 129.7",
+    "video-upstairs 131.4",
+    "video-upstairs 132.6",
+    "video-upstairs 146.3",
+    "video-upstairs 156.4"
+  ],
+  "estimated": [
+    "feet",
+    "lower part of the rear side",
+    "thickness of the seat cushions"
+  ],
+  "seats": [
+    {
+      "position": [
+        -0.42,
+        -0.14,
+        0.45
+      ],
+      "facing": 0,
+      "eye": 1.16,
+      "stand": [
+        -0.42,
+        -0.82
+      ]
+    },
+    {
+      "position": [
+        0.42,
+        -0.14,
+        0.45
+      ],
+      "facing": 0,
+      "eye": 1.16,
+      "stand": [
+        0.42,
+        -0.82
+      ]
+    }
+  ],
+  "moving": []
+}

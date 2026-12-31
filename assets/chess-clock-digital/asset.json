@@ -1,0 +1,7 @@
+{
+  "id": "chess-clock-digital", "name": "Digital chess clock with a rocker", "size": [0.18, 0.09, 0.06], "loose": true, "source": "build.py", "license": "made for this project",
+  "budget": { "triangles": 2500 }, "status": "done", "seen": ["video-downstairs 248.5", "video-downstairs 269", "video-downstairs 270", "video-downstairs 285"],
+  "estimated": ["the whole front: display, bezel, and buttons were never in view"], "seats": [],
+  "moving": [{ "object": "rocker", "type": "hinge", "axis": [0, 1, 0], "travel": -3.2, "default": 0 }],
+  "display": { "object": "display", "size": [0.112, 0.0245], "note": "uv 0 to 1 over the face, u to the right and v up as seen from the front" }
+}

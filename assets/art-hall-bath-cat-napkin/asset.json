@@ -1,0 +1,24 @@
+{
+  "id": "art-hall-bath-cat-napkin",
+  "name": "Framed cat poster, cat with a paper roll",
+  "size": [
+    0.24,
+    0.02,
+    0.345
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, cleaned up from several video frames, cropped to the picture. License of the picture: owner's artwork, only for this walkthrough",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-upstairs 35.0",
+    "video-upstairs 33 to 37.3"
+  ],
+  "estimated": [
+    "frame depth"
+  ],
+  "moving": []
+}

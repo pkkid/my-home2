@@ -1,0 +1,22 @@
+{
+ "id": "book-cloth-sage",
+ "name": "Cloth-bound book lying flat, no title",
+ "size": [
+  0.215,
+  0.145,
+  0.026
+ ],
+ "loose": true,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 1500
+ },
+ "status": "done",
+ "seen": [],
+ "estimated": [
+  "not in the video: a small staging touch"
+ ],
+ "moving": [],
+  "hold": {"kind": "book", "say": "book"}
+}

@@ -1,0 +1,23 @@
+{
+ "id": "rug-black-border",
+ "name": "Small black rug with ivory bands",
+ "size": [
+  0.9,
+  0.5,
+  0.009
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 3000
+ },
+ "status": "done",
+ "seen": [
+  "video-upstairs 77",
+  "video-upstairs 78"
+ ],
+ "estimated": [
+  "the end hidden in the video"
+ ],
+ "moving": []
+}

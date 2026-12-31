@@ -1,0 +1,25 @@
+{
+  "id": "light-fan-square-white",
+  "name": "Exhaust fan with light, white, square, sloped frame",
+  "size": [
+    0.36,
+    0.39,
+    0.0434
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2500
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 96.7",
+    "video-upstairs 106.1"
+  ],
+  "estimated": [
+    "louvers"
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "ceiling"
+}

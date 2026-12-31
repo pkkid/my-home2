@@ -1,0 +1,8 @@
+{
+ "name": "my-home-together-dev",
+ "main": "worker.ts",
+ "compatibility_date": "2026-12-01",
+ "durable_objects": { "bindings": [{ "name": "HOUSE", "class_name": "House" }, { "name": "CHANNELS", "class_name": "Channels" }] },
+ "migrations": [{ "tag": "v1", "new_sqlite_classes": ["House"] }, { "tag": "v2", "new_sqlite_classes": ["Channels"] }],
+ "triggers": { "crons": ["23 9 * * 1"] }
+}

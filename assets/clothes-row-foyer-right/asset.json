@@ -1,0 +1,31 @@
+{
+  "id": "clothes-row-foyer-right",
+  "name": "Two jackets and a flannel shirt on hangers",
+  "size": [
+    0.526,
+    0.532,
+    0.898
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 15000
+  },
+  "origin": "custom",
+  "about": "Origin: the top of the rod, in the middle of the row. The rod runs along y",
+  "estimated": "everything, the closets are never seen open",
+  "moving": [],
+  "status": "done",
+  "bounds": {
+    "min": [
+      -0.264,
+      -0.279,
+      -0.895
+    ],
+    "max": [
+      0.262,
+      0.253,
+      0.003
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "picture-frame-tabletop-dark",
+  "name": "Dark picture frame with a misty lake",
+  "size": [
+    0.25,
+    0.057,
+    0.204
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 29.4"
+  ],
+  "estimated": [
+    "own picture instead of the family photo"
+  ],
+  "moving": [],
+  "hold": {"kind": "thing", "say": "picture"}
+}

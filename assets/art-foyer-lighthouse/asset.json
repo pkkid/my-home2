@@ -1,0 +1,25 @@
+{
+  "id": "art-foyer-lighthouse",
+  "name": "Panorama of a lighthouse with a white mat",
+  "size": [
+    0.93,
+    0.022,
+    0.33
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, from a straight-on photo and video frames, cropped to the picture. License of the picture: owner's artwork, only for this walkthrough",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "the owner's photo in reference/artwork/",
+    "video-downstairs 188.33",
+    "video-downstairs 186.4 to 189.2"
+  ],
+  "estimated": [
+    "frame depth"
+  ],
+  "moving": []
+}

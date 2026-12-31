@@ -1,0 +1,21 @@
+{
+  "id": "wood-russet-varnished",
+  "about": "Reddish brown stained and varnished hardwood",
+  "source": "made for this project (materials/paint-cabinet-teal/make.py), stained by materials/paint-furniture-graphite/make.py",
+  "license": "Original work",
+  "size_m": [
+    0.8,
+    0.8
+  ],
+  "roughness": 0.27,
+  "roughness_range": [
+    0.2,
+    0.46
+  ],
+  "normal_strength": 0.3,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

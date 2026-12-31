@@ -1,0 +1,18 @@
+{
+  "id": "asphalt-patch-gray",
+  "note": "Younger, finer, slightly darker asphalt of a repaired strip in a road. Made by materials/asphalt-patch-gray/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    2.0,
+    2.0
+  ],
+  "texels_per_m": 600,
+  "normal_strength": 0.7,
+  "untile": 1.9,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

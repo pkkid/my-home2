@@ -1,0 +1,23 @@
+{
+  "id": "brick-built-ship",
+  "name": "Sailing ship built of toy bricks",
+  "size": [
+    0.201,
+    0.07,
+    0.184
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 10000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": "Original design. The video shows toy brick models in these places; none is copied",
+  "estimated": [
+    "Everything: the design is ours"
+  ],
+  "moving": [],
+  "hold": {"kind": "thing", "say": "brick ship"}
+}

@@ -1,0 +1,16 @@
+{
+  "id": "concrete-floor-basement",
+  "note": "Troweled basement floor, bare and clean, soft clouds. Made by materials/insulation-kraft/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    2.4,
+    2.4
+  ],
+  "texels_per_m": 427,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

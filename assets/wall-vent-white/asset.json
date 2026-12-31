@@ -1,0 +1,23 @@
+{
+ "id": "wall-vent-white",
+ "name": "White dryer hood on a wall plate",
+ "size": [
+  0.2,
+  0.08,
+  0.2
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 3000
+ },
+ "origin": "wall",
+ "status": "done",
+ "seen": [
+  "video-outside 42"
+ ],
+ "estimated": [
+  "flap"
+ ],
+ "moving": []
+}

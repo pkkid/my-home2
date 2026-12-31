@@ -1,0 +1,18 @@
+{
+  "id": "storage-box-lid-tan",
+  "name": "Tan cloth box with a lid and a label holder",
+  "size": [
+    0.42,
+    0.32,
+    0.26
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1200
+  },
+  "origin": "floor",
+  "estimated": "everything. The owner said that there are more shelves with boxes",
+  "moving": [],
+  "status": "done"
+}

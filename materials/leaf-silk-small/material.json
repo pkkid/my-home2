@@ -1,0 +1,16 @@
+{
+  "id": "leaf-silk-small",
+  "source": "drawn by materials/petal-silk-mixed/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "The same cloth leaves for small ones",
+  "size_m": [
+    0.03,
+    0.068
+  ],
+  "roughness": 0.66,
+  "translucency": 0.14,
+  "files": {
+    "color": "color.jpg"
+  }
+}

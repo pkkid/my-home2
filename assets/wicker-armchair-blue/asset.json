@@ -1,0 +1,41 @@
+{
+ "id": "wicker-armchair-blue",
+ "name": "Brown wicker armchair with a sky blue seat pad",
+ "size": [
+  0.57,
+  0.58,
+  0.88
+ ],
+ "size_tolerance": 0.015,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 15000
+ },
+ "status": "done",
+ "seen": [
+  "video-outside 164",
+  "video-outside 167",
+  "video-outside 168"
+ ],
+ "estimated": [
+  "the back side",
+  "height of the arms"
+ ],
+ "moving": [],
+ "seats": [
+  {
+   "position": [
+    0,
+    -0.04,
+    0.44
+   ],
+   "facing": 0,
+   "eye": 1.13,
+   "stand": [
+    0,
+    -0.72
+   ]
+  }
+ ]
+}

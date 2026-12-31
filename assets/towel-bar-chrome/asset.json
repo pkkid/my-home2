@@ -1,0 +1,27 @@
+{
+  "id": "towel-bar-chrome",
+  "name": "Towel bar, chrome, with a beige ribbed hand towel",
+  "size": [
+    0.49,
+    0.066,
+    0.385
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 14000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 28.5",
+    "video-upstairs 40.7",
+    "video-upstairs 52.5"
+  ],
+  "estimated": [
+    "back side"
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "custom",
+  "size_tolerance": 0.03
+}

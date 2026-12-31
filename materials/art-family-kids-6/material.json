@@ -1,0 +1,17 @@
+{
+  "id": "art-family-kids-6",
+  "color": "#ffffff",
+  "roughness": 0.75,
+  "metallic": 0,
+  "size_m": [
+    0.3,
+    0.23
+  ],
+  "texels_per_m": 1024,
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "the owner's wall art, cleaned up from several video frames, cropped to the picture, drawings in the white band left out",
+  "license": "owner's artwork, only for this walkthrough",
+  "note": "white band emptied"
+}

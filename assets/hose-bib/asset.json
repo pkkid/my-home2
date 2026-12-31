@@ -1,0 +1,23 @@
+{
+ "id": "hose-bib",
+ "name": "Brass tap with a dark green wheel",
+ "size": [
+  0.063,
+  0.103,
+  0.102
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 5000
+ },
+ "origin": "wall",
+ "status": "done",
+ "seen": [
+  "video-outside 112"
+ ],
+ "estimated": [
+  "size within 2 cm"
+ ],
+ "moving": []
+}

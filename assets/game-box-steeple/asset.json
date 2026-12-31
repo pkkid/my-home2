@@ -1,0 +1,14 @@
+{
+  "id": "game-box-steeple",
+  "name": "Box of the tile game",
+  "size": [0.29, 0.29, 0.072],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": { "triangles": 800 },
+  "origin": "floor",
+  "estimated": "everything, our own design",
+  "moving": [],
+  "status": "done",
+  "hold": { "kind": "armful", "say": "Field and Steeple" }
+}

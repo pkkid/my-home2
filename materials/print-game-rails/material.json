@@ -1,0 +1,9 @@
+{
+  "id": "print-game-rails",
+  "source": "drawn by materials/print-game-rails/make.mjs, all of it our own drawing",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "size_m": [0.40, 0.40],
+  "roughness": 0.42,
+  "files": { "color": "color.jpg" }
+}

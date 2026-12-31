@@ -1,0 +1,6 @@
+{
+  "id": "shed-ramp", "name": "Wooden ramp of the shed", "size": [1.60, 1.11, 0.26], "size_tolerance": 0.03,
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 6000 }, "origin": "custom",
+  "seen": "video-outside 1:15, 1:57", "estimated": "Stringers, screws", "place": "Same mount and rotation as shed-shell",
+  "moving": [], "seats": [], "status": "done"
+}

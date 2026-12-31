@@ -1,0 +1,23 @@
+{
+ "id": "line-set-cover-run",
+ "name": "White pipe cover, level run with a black boot at its left end",
+ "size": [
+  1.8,
+  0.085,
+  0.137
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 3000
+ },
+ "origin": "wall",
+ "status": "done",
+ "seen": [
+  "video-outside 133"
+ ],
+ "estimated": [
+  "length"
+ ],
+ "moving": []
+}

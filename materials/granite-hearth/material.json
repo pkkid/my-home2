@@ -1,0 +1,17 @@
+{
+  "id": "granite-hearth",
+  "note": "Polished gray granite tile with black specks and curls, 0.305 pitch, a joint crossing at uv 0, 0. Hearth in the family room. Made by materials/granite-hearth/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    2.44,
+    2.44
+  ],
+  "texels_per_m": 850,
+  "screen_reflections": true,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

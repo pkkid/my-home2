@@ -1,0 +1,36 @@
+{
+  "id": "curtain-grommet-blue-lattice-narrow",
+  "name": "Curtain panel on grommets, blue-gray lattice, left half of the window",
+  "size": [
+    0.4,
+    0.13,
+    2.24
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 12000
+  },
+  "origin": "floor",
+  "size_tolerance": 0.03,
+  "status": "done",
+  "seen": [
+    "video-downstairs 11.5 to 13"
+  ],
+  "estimated": [
+    "number of folds"
+  ],
+  "covers": {
+    "say": "curtain",
+    "kind": "slide",
+    "parts": [
+      "cloth",
+      "rings"
+    ],
+    "area": [
+      1.53,
+      1.15
+    ]
+  },
+  "moving": []
+}

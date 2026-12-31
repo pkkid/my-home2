@@ -1,0 +1,18 @@
+{
+  "id": "leaf-pansy",
+  "source": "drawn by materials/petal-pansy/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Pansy leaves, four in one picture",
+  "size_m": [
+    0.072,
+    0.045
+  ],
+  "roughness": 0.52,
+  "translucency": 0.18,
+  "normal_strength": 0.7,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

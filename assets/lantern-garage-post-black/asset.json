@@ -1,0 +1,25 @@
+{
+ "id": "lantern-garage-post-black",
+ "name": "Small flat lantern, black frame with pale panes",
+ "size": [
+  0.117,
+  0.087,
+  0.25
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 5000
+ },
+ "origin": "wall",
+ "status": "done",
+ "seen": [
+  "video-outside 149"
+ ],
+ "estimated": [
+  "read as a light",
+  "depth",
+  "back"
+ ],
+ "moving": []
+}

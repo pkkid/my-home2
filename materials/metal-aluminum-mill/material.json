@@ -1,0 +1,23 @@
+{
+  "id": "metal-aluminum-mill",
+  "source": "made for this project (the maps of metal-aluminum-extruded)",
+  "license": "made for this project",
+  "about": "Raw aluminum of a ladder that has been outdoors: the draw lines of metal-aluminum-extruded with a dull, slightly oxidized skin",
+  "metallic": 1.0,
+  "roughness": 0.52,
+  "roughness_range": [
+    0.44,
+    0.6
+  ],
+  "normal_strength": 0.4,
+  "size_m": [
+    0.12,
+    0.12
+  ],
+  "texels_per_m": 4266.666666666667,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

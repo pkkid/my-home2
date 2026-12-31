@@ -1,0 +1,38 @@
+{
+ "id": "mini-split-outdoor-large",
+ "name": "Outdoor heat pump, one fan, on a white tube stand",
+ "size": [
+  0.975,
+  0.407,
+  1.1
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 22000
+ },
+ "origin": "floor",
+ "status": "done",
+ "seen": [
+  "video-outside 131",
+  "video-outside 133"
+ ],
+ "estimated": [
+  "back",
+  "coil",
+  "depth"
+ ],
+ "moving": [
+  {
+   "object": "fan",
+   "type": "spin",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "travel": 360,
+   "default": 0
+  }
+ ]
+}

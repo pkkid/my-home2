@@ -1,0 +1,11 @@
+{
+  "id": "liquid-orange",
+  "source": "made for this project (materials/label-bar/make.py)",
+  "license": "Original work",
+  "kind": "glass",
+  "color": "#f0891c",
+  "roughness": 0.05,
+  "milky": 0.85,
+  "about": "Orange juice and soda in a glass",
+  "files": {}
+}

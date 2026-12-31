@@ -1,0 +1,34 @@
+{
+ "id": "pot-saucepan-steel",
+ "name": "Saucepan with a lid",
+ "size": [
+  0.171,
+  0.333,
+  0.128
+ ],
+ "size_tolerance": 0.03,
+ "loose": true,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 3000
+ },
+ "origin": "custom",
+ "seen": "The owner said that it is there. Own shapes",
+ "estimated": "all",
+ "moving": [],
+ "grip": [
+  0,
+  -0.17,
+  0.085
+ ],
+ "show": {
+  "lid": {
+   "state": [
+    0
+   ]
+  }
+ },
+ "about": "The handle points toward -Y",
+ "status": "done"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "plant-shelf-black-slat-3tier",
+  "name": "Small black slatted plant shelf, three tiers",
+  "size": [
+    0.34,
+    0.32,
+    0.9
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 71 to 74"
+  ],
+  "estimated": [
+    "number of slats"
+  ],
+  "shelves": [
+    {
+      "name": "tier-1",
+      "z": 0.28,
+      "min": [
+        -0.14,
+        -0.13
+      ],
+      "max": [
+        0.14,
+        0.13
+      ],
+      "clear": 0.25
+    },
+    {
+      "name": "tier-2",
+      "z": 0.58,
+      "min": [
+        -0.14,
+        -0.13
+      ],
+      "max": [
+        0.14,
+        0.13
+      ],
+      "clear": 0.27
+    },
+    {
+      "name": "tier-3",
+      "z": 0.9,
+      "min": [
+        -0.14,
+        -0.13
+      ],
+      "max": [
+        0.14,
+        0.13
+      ],
+      "clear": 0.8
+    }
+  ]
+}

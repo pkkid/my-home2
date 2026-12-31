@@ -1,0 +1,17 @@
+{
+  "id": "rubber-tire-tread",
+  "source": "made for this project (materials/enamel-black-cabinet/make.py)",
+  "license": "made for this project",
+  "about": "Black tire tread. Texture runs along the tire in u, v 0 to 1 goes across",
+  "roughness": 0.8,
+  "normal_strength": 1.0,
+  "size_m": [
+    0.055,
+    0.0756
+  ],
+  "texels_per_m": 18600,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

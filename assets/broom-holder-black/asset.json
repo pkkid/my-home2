@@ -1,0 +1,25 @@
+{
+  "id": "broom-holder-black",
+  "name": "Broom holder, black, three grips and two hooks",
+  "size": [
+    0.25,
+    0.076,
+    0.078
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 88.7"
+  ],
+  "estimated": [
+    "everything but place and color"
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "custom",
+  "size_tolerance": 0.015
+}

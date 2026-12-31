@@ -1,0 +1,17 @@
+{
+  "id": "panel-print-kitchen",
+  "source": "made for this project (materials/steel-brushed/make_kitchen.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.1,
+  "size_m": [
+    0.32,
+    0.32
+  ],
+  "texels_per_m": 6400,
+  "about": "Sheet of printed control panels. Places are in PANELS in the script",
+  "files": {
+    "color": "color.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "wall-shelf-glass-chrome",
+  "name": "Glass wall shelf on chrome posts",
+  "size": [
+    0.59,
+    0.13,
+    0.046
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 98.9",
+    "video-downstairs 99.5"
+  ],
+  "estimated": [
+    "thickness of the glass"
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "custom",
+  "surfaces": {
+    "top": 0.031
+  },
+  "size_tolerance": 0.012
+}

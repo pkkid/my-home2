@@ -1,0 +1,23 @@
+{
+  "id": "flowers-sunflower-mosaic-vase",
+  "name": "Cloth sunflowers in a white mosaic vase",
+  "size": [
+    0.219,
+    0.136,
+    0.276
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 12000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 63.6"
+  ],
+  "estimated": [
+    "the back"
+  ],
+  "moving": []
+}

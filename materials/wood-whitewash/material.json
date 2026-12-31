@@ -1,0 +1,17 @@
+{
+  "id": "wood-whitewash",
+  "source": "made for this project (make.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.72,
+  "normal_strength": 0.8,
+  "size_m": [
+    0.24,
+    0.24
+  ],
+  "texels_per_m": 3000,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

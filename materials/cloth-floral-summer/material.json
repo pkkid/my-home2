@@ -1,0 +1,19 @@
+{
+  "id": "cloth-floral-summer",
+  "about": "Light cotton with small scattered flowers",
+  "source": "made for this project (assets/closet-kit/cloths.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "size_m": [
+    0.24,
+    0.24
+  ],
+  "texels_per_m": 4267,
+  "roughness": 0.82,
+  "normal_strength": 0.6,
+  "translucency": 0.1,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

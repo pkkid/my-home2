@@ -1,0 +1,19 @@
+{
+  "id": "garage-locker-black",
+  "name": "Tall black steel cabinet with two doors",
+  "size": [
+    0.86,
+    0.46,
+    1.85
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 8000
+  },
+  "origin": "floor",
+  "seen": "video-downstairs 3:23 to 3:43",
+  "estimated": "width, depth, foot",
+  "moving": [],
+  "status": "done"
+}

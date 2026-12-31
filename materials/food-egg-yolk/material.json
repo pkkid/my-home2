@@ -1,0 +1,9 @@
+{
+  "id": "food-egg-yolk",
+  "source": "made for this project (materials/food-egg-cooked/make.py)",
+  "license": "Original work",
+  "color": "#ec9410",
+  "roughness": 0.1,
+  "about": "The yolk of a raw egg",
+  "files": {}
+}

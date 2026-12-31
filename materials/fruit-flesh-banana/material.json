@@ -1,0 +1,22 @@
+{
+  "id": "fruit-flesh-banana",
+  "source": "drawn by materials/fruit-flesh-apple/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Peeled banana, u along it",
+  "size_m": [
+    0.08,
+    0.08
+  ],
+  "roughness_range": [
+    0.42,
+    0.65
+  ],
+  "normal_strength": 0.5,
+  "texels_per_m": 6400,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

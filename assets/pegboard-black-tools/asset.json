@@ -1,0 +1,25 @@
+{
+  "id": "pegboard-black-tools",
+  "name": "Black pegboard with ledges, trays, and neatly hung hand tools",
+  "size": [
+    0.76,
+    0.118,
+    0.73
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 26000
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-upstairs 152.9",
+    "video-upstairs 156.4"
+  ],
+  "estimated": [
+    "tools' small parts",
+    "screwdrivers in the cup"
+  ],
+  "moving": []
+}

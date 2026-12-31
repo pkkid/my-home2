@@ -1,0 +1,25 @@
+{
+ "id": "through-wall-heater-hood",
+ "name": "Metal hood on the back of a wall heater",
+ "size": [
+  0.62,
+  0.3,
+  0.45
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 12000
+ },
+ "origin": "wall",
+ "status": "done",
+ "seen": [
+  "video-outside 96",
+  "video-outside 101"
+ ],
+ "estimated": [
+  "left side, hidden behind the railing",
+  "embossed word left out"
+ ],
+ "moving": []
+}

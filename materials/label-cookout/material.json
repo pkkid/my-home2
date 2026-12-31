@@ -1,0 +1,21 @@
+{
+  "id": "label-cookout",
+  "source": "made for this project (materials/label-bar/make.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.4,
+  "roughness_range": [
+    0.3,
+    0.5
+  ],
+  "size_m": [
+    0.4,
+    0.4
+  ],
+  "texels_per_m": 5120,
+  "about": "Labels of buns, cheese, patties, marshmallows, graham crackers, and chocolate, made-up names",
+  "files": {
+    "color": "color.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "wall-shelf-wood-narrow",
+  "name": "Narrow wood shelf board on two black metal brackets",
+  "size": [
+    0.48,
+    0.12,
+    0.115
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2200
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-downstairs 122.9 to 132",
+    "video-downstairs 165.6"
+  ],
+  "estimated": [
+    "bracket size"
+  ],
+  "moving": [],
+  "shelves": [
+    {
+      "name": "top",
+      "z": 0.02,
+      "min": [
+        -0.24,
+        -0.12
+      ],
+      "max": [
+        0.24,
+        0
+      ],
+      "clear": 0.2
+    }
+  ]
+}

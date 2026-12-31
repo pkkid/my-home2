@@ -1,0 +1,29 @@
+{
+  "id": "wall-shelf-dark-wood-rail-bar",
+  "name": "Wall shelf, dark wood with a black steel rail and a towel bar below",
+  "size": [
+    0.59,
+    0.14,
+    0.093
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3500
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 95.8",
+    "video-downstairs 99.5"
+  ],
+  "estimated": [
+    "thickness of the board"
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "custom",
+  "surfaces": {
+    "top": 0.058
+  },
+  "size_tolerance": 0.005
+}

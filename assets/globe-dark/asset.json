@@ -1,0 +1,40 @@
+{
+  "id": "globe-dark",
+  "name": "Desk globe, black oceans, rose and smoky land",
+  "size": [
+    0.279,
+    0.279,
+    0.38
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 260.07",
+    "video-downstairs 261.4",
+    "video-downstairs 272.1"
+  ],
+  "estimated": [
+    "meridian arm",
+    "foot"
+  ],
+  "size_tolerance": 0.014,
+  "moving": [
+    {
+      "object": "globe-ball",
+      "type": "spin",
+      "axis": [
+        -0.3253,
+        0.2278,
+        0.9178
+      ],
+      "travel": 360,
+      "default": 0
+    }
+  ],
+  "loose": true,
+  "hold": {"kind": "armful", "say": "globe"}
+}

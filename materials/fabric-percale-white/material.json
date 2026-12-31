@@ -1,0 +1,22 @@
+{
+  "id": "fabric-percale-white",
+  "source": "made for this project (materials/fabric-sateen-gray/make.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "size_m": [
+    0.13,
+    0.13
+  ],
+  "roughness": 0.72,
+  "normal_strength": 0.4,
+  "sheen": 0.08,
+  "sheen_color": "#ffffff",
+  "sheen_roughness": 0.5,
+  "translucency": 0.06,
+  "texels_per_m": 7876,
+  "about": "Plain white bed linen",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "dresser-6drawer-weathered",
+  "name": "Dresser of light acacia planks with six drawers and black bar pulls",
+  "size": [1.58, 0.42, 0.934],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 24000},
+  "status": "done",
+  "seen": ["video-upstairs 205.8", "video-upstairs 221.6", "video-upstairs 223.2"],
+  "estimated": ["depth", "sides and back"],
+  "moving": [],
+  "surfaces": {"top": 0.934}
+}

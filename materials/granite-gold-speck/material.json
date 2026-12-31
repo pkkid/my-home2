@@ -1,0 +1,24 @@
+{
+  "id": "granite-gold-speck",
+  "source": "made for this project (materials/steel-brushed/make.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.12,
+  "roughness_range": [
+    0.05,
+    0.2
+  ],
+  "normal_strength": 0.3,
+  "size_m": [
+    1.1,
+    1.1
+  ],
+  "texels_per_m": 1860,
+  "screen_reflections": true,
+  "about": "Polished granite, tan and gold with dark brown specks. Bands run along u",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

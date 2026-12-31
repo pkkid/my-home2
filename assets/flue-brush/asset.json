@@ -1,0 +1,27 @@
+{
+  "id": "flue-brush",
+  "name": "Flue brush with a twisted wire handle",
+  "size": [
+    0.055,
+    0.055,
+    0.52
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "origin": "custom",
+  "loose": true,
+  "estimated": "everything",
+  "moving": [],
+  "status": "done",
+  "works": [
+    "brush"
+  ],
+  "grip": [
+    0,
+    -0.0275,
+    -0.24
+  ]
+}

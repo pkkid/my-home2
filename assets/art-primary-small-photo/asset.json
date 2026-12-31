@@ -1,0 +1,24 @@
+{
+  "id": "art-primary-small-photo",
+  "name": "Dark frame with a landscape",
+  "size": [
+    0.27,
+    0.018,
+    0.31
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: part of media/tv-slides/landscape-09, see slides.json there. Neutral landscape in place of a private photo. License of the picture: CC0-1.0",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-upstairs 82"
+  ],
+  "estimated": [
+    "frame depth",
+    "picture: neutral landscape in place of a private photo"
+  ],
+  "moving": []
+}

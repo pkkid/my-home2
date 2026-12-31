@@ -1,0 +1,20 @@
+{
+  "id": "towels-folded-stack-white",
+  "name": "Four folded white bath towels",
+  "size": [
+    0.344,
+    0.284,
+    0.174
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "floor",
+  "estimated": "everything, the closets are never seen open",
+  "moving": [],
+  "status": "done",
+  "hold": {"kind": "armful", "say": "towels"}
+}

@@ -1,0 +1,32 @@
+{
+  "id": "sky-midday",
+  "source": "https://polyhaven.com/a/qwantani_noon_puresky",
+  "license": "CC0-1.0",
+  "authors": [
+    "Greg Zaal",
+    "Jarod Guest"
+  ],
+  "files": {
+    "sky": "sky.hdr"
+  },
+  "resolution": "4k",
+  "sun": {
+    "direction": [
+      0.52066,
+      -0.38076,
+      0.76416
+    ],
+    "elevation_deg": 49.83,
+    "irradiance": [
+      7.57755,
+      7.33928,
+      7.08118
+    ],
+    "disc_deg": 2.75
+  },
+  "sky_irradiance_up": [
+    0.32944,
+    0.49315,
+    0.81157
+  ]
+}

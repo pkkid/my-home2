@@ -1,0 +1,16 @@
+{
+  "id": "art-foyer-frame-2",
+  "color": "#ffffff",
+  "roughness": 0.5,
+  "metallic": 0,
+  "size_m": [
+    0.178,
+    0.098
+  ],
+  "texels_per_m": 2048,
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "made for this project: the characters of the game (assets/people/) in a scene of their own, rendered by assets/art-kit/family.py",
+  "license": "Original work"
+}

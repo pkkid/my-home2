@@ -1,0 +1,9 @@
+{
+  "id": "drink-gold",
+  "source": "made for this project (materials/label-bar/make.py)",
+  "license": "Original work",
+  "color": "#c99a3e",
+  "roughness": 0.05,
+  "about": "Tequila or ginger ale seen through a bottle",
+  "files": {}
+}

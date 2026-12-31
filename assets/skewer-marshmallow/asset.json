@@ -1,0 +1,45 @@
+{
+  "id": "skewer-marshmallow",
+  "name": "Skewer with a marshmallow",
+  "size": [
+    0.034,
+    0.808,
+    0.034
+  ],
+  "loose": true,
+  "budget": {
+    "triangles": 3500
+  },
+  "estimated": [
+    "everything"
+  ],
+  "about": "Origin: where the hand holds it. The point is ahead, along +Y. state 0: a clean skewer, 1 to 4: how far the marshmallow is toasted",
+  "source": "build.py",
+  "license": "made for this project",
+  "origin": "custom",
+  "status": "done",
+  "seen": [],
+  "moving": [],
+  "show": {
+    "marshmallow-0": {
+      "state": [
+        1
+      ]
+    },
+    "marshmallow-1": {
+      "state": [
+        2
+      ]
+    },
+    "marshmallow-2": {
+      "state": [
+        3
+      ]
+    },
+    "marshmallow-3": {
+      "state": [
+        4
+      ]
+    }
+  }
+}

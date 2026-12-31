@@ -1,0 +1,15 @@
+{
+ "id": "nail-hand",
+ "about": "One fingernail, texture coordinates from 0 to 1",
+ "source": "painted by make.py in this folder",
+ "license": "made for this project",
+ "files": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "roughness": "roughness.jpg"
+ },
+ "size_m": [
+  0.0115,
+  0.0142
+ ]
+}

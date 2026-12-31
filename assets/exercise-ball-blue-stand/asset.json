@@ -1,0 +1,20 @@
+{
+  "id": "exercise-ball-blue-stand",
+  "name": "Blue exercise ball on a low dark wood stand",
+  "size": [
+    0.6,
+    0.6,
+    0.86
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "floor",
+  "seen": "video-basement and photos of the basement",
+  "estimated": "sizes, within a few cm",
+  "moving": [],
+  "size_tolerance": 0.04,
+  "status": "done"
+}

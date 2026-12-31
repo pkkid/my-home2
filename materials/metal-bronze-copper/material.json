@@ -1,0 +1,21 @@
+{
+  "id": "metal-bronze-copper",
+  "source": "made for this project (materials/paint-cabinet-teal/make.py)",
+  "license": "Original work",
+  "roughness": 0.34,
+  "roughness_range": [
+    0.2,
+    0.5
+  ],
+  "metallic": 0.75,
+  "normal_strength": 0.2,
+  "size_m": [
+    0.2,
+    0.2
+  ],
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

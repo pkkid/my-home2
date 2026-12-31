@@ -1,0 +1,15 @@
+{
+  "id": "name-tag-hulkbuster",
+  "name": "Little black name tag with a toy person",
+  "size": [0.101, 0.023, 0.046],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 2500},
+  "origin": "floor",
+  "status": "done",
+  "seen": "Owner's photo family-room-mantel, D 2:05 and 2:15",
+  "estimated": ["Its back"],
+  "moving": [],
+  "loose": true,
+  "hold": {"kind": "thing", "say": "name tag"}
+}

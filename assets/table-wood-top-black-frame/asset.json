@@ -1,0 +1,24 @@
+{
+ "id": "table-wood-top-black-frame",
+ "name": "Outdoor table, dark plank top on a black steel frame",
+ "size": [
+  1.3,
+  0.82,
+  0.74
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 5000
+ },
+ "origin": "floor",
+ "status": "done",
+ "seen": [
+  "video-outside 42",
+  "video-outside 44"
+ ],
+ "estimated": [
+  "clean finish of the wood, weathered in the video"
+ ],
+ "moving": []
+}

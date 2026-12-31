@@ -1,0 +1,120 @@
+/* What there is to find in the sky, on the black beside the round view of the telescope. Quiet on purpose. --side: how wide the black is there */
+#finds {
+  --side: calc(50vw - 47vmin);
+  position: absolute;
+  inset: 0;
+  color: rgb(236 232 220 / 62%);
+  font:
+    400 14px / 1.45 "Suburbia Text",
+    "Arial Narrow",
+    system-ui,
+    sans-serif;
+}
+#finds[hidden] {
+  display: none;
+}
+#finds section {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  translate: 0 -50%;
+  box-sizing: border-box;
+  width: var(--side);
+  max-width: 300px;
+  padding: 0 14px 0 max(26px, env(safe-area-inset-left));
+}
+#finds .told {
+  left: auto;
+  right: 0;
+  padding: 0 max(26px, env(safe-area-inset-right)) 0 14px;
+  opacity: 0;
+  transition: opacity 1.2s;
+}
+#finds .told.on {
+  opacity: 1;
+  transition-duration: 0.5s;
+}
+#finds h2 {
+  margin: 0 0 0.5em;
+  font:
+    400 21px / 1.15 "Suburbia Hand",
+    cursive;
+  color: rgb(236 232 220 / 80%);
+}
+#finds p {
+  margin: 0;
+  text-wrap: pretty;
+}
+#finds section:not(.told) p {
+  padding: 0.55em 0;
+  border-top: 1px solid rgb(236 232 220 / 12%);
+}
+#finds .dots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 10px;
+}
+#finds .dots i {
+  position: static;
+  inset: auto;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: rgb(236 232 220 / 22%);
+}
+#finds .dots i.on {
+  background: #ffe2a6;
+  box-shadow: 0 0 4px #ffcf7a;
+}
+#finds svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  clip-path: circle(43vmin at center);
+}
+#finds path {
+  fill: none;
+  stroke: rgb(176 200 236 / 38%);
+  stroke-width: 1;
+}
+/* The side where the first clue leads glows a little when somebody is stuck. It points to the right, and code turns it */
+#finds b {
+  position: absolute;
+  left: calc(50% - 47vmin);
+  top: calc(50% - 47vmin);
+  width: 94vmin;
+  height: 94vmin;
+  border-radius: 50%;
+  background: radial-gradient(ellipse 7vmin 17vmin at 95% 50%, #ffcf8a, transparent);
+  mask: radial-gradient(circle, transparent 41vmin, #000 44vmin, transparent 46.5vmin);
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+/* Upright phones have the black above and below */
+@media (max-aspect-ratio: 5 / 4) {
+  #finds section {
+    top: max(12px, env(safe-area-inset-top));
+    left: 0;
+    translate: none;
+    width: 100%;
+    max-width: 460px;
+    max-height: calc(50vh - 47vmin - 18px);
+    overflow: hidden;
+  }
+  #finds .told {
+    top: auto;
+    right: auto;
+    bottom: 74px;
+  }
+  #finds section:not(.told) p {
+    padding: 0.3em 0;
+  }
+  #finds section:not(.told) p:nth-of-type(n + 4) {
+    display: none;
+  }
+  #finds h2 {
+    font-size: 18px;
+  }
+}

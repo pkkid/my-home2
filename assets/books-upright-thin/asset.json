@@ -1,0 +1,28 @@
+{
+  "id": "books-upright-thin",
+  "name": "Twenty-five thin picture books standing upright",
+  "size": [
+    0.27,
+    0.21,
+    0.27
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1800
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 146.5",
+    "video-downstairs 152.4",
+    "video-downstairs 155"
+  ],
+  "estimated": [
+    "designs of the spines"
+  ],
+  "moving": [],
+  "size_tolerance": 0.03,
+  "hold": {"kind": "armful", "say": "books"}
+}

@@ -1,0 +1,28 @@
+{
+  "id": "padlock-dial-3",
+  "name": "Black padlock with three number wheels",
+  "size": [
+    0.068,
+    0.024,
+    0.085
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "custom",
+  "estimated": "everything, our own design",
+  "moving": [],
+  "works": [
+    "body",
+    "shackle",
+    "wheel-1",
+    "wheel-2",
+    "wheel-3",
+    "staple",
+    "bolt"
+  ],
+  "size_tolerance": 0.012,
+  "status": "done"
+}

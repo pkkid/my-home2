@@ -1,0 +1,39 @@
+{
+  "id": "office-chair-black-mesh",
+  "name": "Black office chair with a mesh back",
+  "size": [
+    0.58,
+    0.55,
+    0.96
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 152 to 159, partly under a jacket"
+  ],
+  "estimated": [
+    "Foot, casters, and seat, hidden by the desk",
+    "Mesh back, mostly covered"
+  ],
+  "moving": [],
+  "seats": [
+    {
+      "position": [
+        0,
+        -0.03,
+        0.48
+      ],
+      "facing": 0,
+      "eye": 1.2,
+      "stand": [
+        0.6,
+        0
+      ]
+    }
+  ]
+}

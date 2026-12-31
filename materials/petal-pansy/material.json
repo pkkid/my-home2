@@ -1,0 +1,19 @@
+{
+  "id": "petal-pansy",
+  "source": "drawn by materials/petal-pansy/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Pansy petals: upper, side, lower in violet, then the same in yellow",
+  "size_m": [
+    0.15,
+    0.028
+  ],
+  "roughness": 0.7,
+  "sheen": 0.25,
+  "sheen_color": "#c9b8ff",
+  "sheen_roughness": 0.4,
+  "translucency": 0.22,
+  "files": {
+    "color": "color.jpg"
+  }
+}

@@ -1,0 +1,30 @@
+{
+ "id": "cabinet-base-front",
+ "name": "Front lower cabinet with granite counter and tile",
+ "size": [
+  1.417,
+  0.658,
+  1.365
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 8000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-downstairs 48.8",
+  "video-downstairs 49.4",
+  "video-downstairs 116.8"
+ ],
+ "estimated": [
+  "steel sheet behind the range"
+ ],
+ "surfaces": {
+  "counter": 0.914
+ },
+ "about": "Origin: the layout position. The tile and the steel sheet behind the range reach past the cabinet",
+ "seats": [],
+ "moving": []
+}

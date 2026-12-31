@@ -1,0 +1,25 @@
+{
+  "id": "bottle-sage-round-cork",
+  "name": "Round sage green bottle with a cork and jute twine",
+  "size": [
+    0.128,
+    0.08,
+    0.185
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 29.4"
+  ],
+  "estimated": [
+    "depth",
+    "how the twine is tied"
+  ],
+  "moving": []
+}

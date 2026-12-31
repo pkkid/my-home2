@@ -1,0 +1,9 @@
+{
+  "id": "lens-led-white",
+  "source": "made for this project",
+  "license": "made for this project",
+  "about": "Milky cover of a strip of LEDs",
+  "kind": "emissive",
+  "color": "#f1f1ec",
+  "roughness": 0.4
+}

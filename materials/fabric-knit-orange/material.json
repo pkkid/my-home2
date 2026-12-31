@@ -1,0 +1,17 @@
+{
+  "id": "fabric-knit-orange",
+  "license": "made for this project",
+  "source": "drawn by materials/fish-orange/make.py",
+  "about": "Orange knitted wool",
+  "size_m": [
+    0.075,
+    0.075
+  ],
+  "roughness": 0.95,
+  "normal_strength": 0.9,
+  "sheen": 0.5,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

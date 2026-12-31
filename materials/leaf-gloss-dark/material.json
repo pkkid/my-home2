@@ -1,0 +1,24 @@
+{
+  "id": "leaf-gloss-dark",
+  "source": "made for this project (materials/rug-floral-gray/make_small.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.42,
+  "roughness_range": [
+    0.34,
+    0.55
+  ],
+  "size_m": [
+    0.026,
+    0.052
+  ],
+  "normal_strength": 0.8,
+  "translucency": 0.12,
+  "texels_per_m": 19000,
+  "about": "Picture of one leaf, uv 0 to 1, tip at the top",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

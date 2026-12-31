@@ -1,0 +1,19 @@
+{
+  "id": "fabric-seat-taupe",
+  "source": "drawn by materials/fabric-lattice-blue/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.14,
+    0.14
+  ],
+  "roughness": 0.92,
+  "normal_strength": 0.7,
+  "texels_per_m": 4000,
+  "sheen": 0.12,
+  "sheen_color": "#9c8c7c",
+  "sheen_roughness": 0.5,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

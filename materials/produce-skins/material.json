@@ -1,0 +1,19 @@
+{
+  "id": "produce-skins",
+  "source": "made for this project (materials/label-food-fridge/make.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.4,
+  "size_m": [
+    0.6,
+    0.6
+  ],
+  "normal_strength": 0.8,
+  "texels_per_m": 3413,
+  "about": "Sixteen skins in a 4 x 4 sheet, bottom row first: apple, orange, lemon, grape, pepper-red, pepper-yellow, carrot, cucumber, broccoli, broccoli-stalk, lettuce, stem, soup, rice, berries, pasta",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

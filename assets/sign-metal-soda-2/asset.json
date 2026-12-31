@@ -1,0 +1,25 @@
+{
+  "id": "sign-metal-soda-2",
+  "name": "Vintage style metal sign, dark with rusty corners",
+  "size": [
+    0.203,
+    0.0032,
+    0.305
+  ],
+  "size_tolerance": 0.004,
+  "source": "build.py",
+  "license": "sheet made for this project. Picture: the owner's metal sign, from the owner's photo, used as it is by the owner's decision",
+  "budget": {
+    "triangles": 1200
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "reference/artwork/garage-dew-posters",
+    "reference/photos/garage-cabinets"
+  ],
+  "estimated": [
+    "size: 8 x 12 inches, the usual size. Fits the door beside it"
+  ],
+  "moving": []
+}

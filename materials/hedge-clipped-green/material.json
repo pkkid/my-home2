@@ -1,0 +1,16 @@
+{
+  "id": "hedge-clipped-green",
+  "note": "The dense outside of a clipped hedge, leaves of about 2 cm. Made by materials/hedge-clipped-green/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    0.64,
+    0.64
+  ],
+  "texels_per_m": 1600,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

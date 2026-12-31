@@ -1,0 +1,13 @@
+{
+  "id": "dresser-7drawer-espresso",
+  "name": "Dresser in dark espresso acacia with seven drawers and slim silver pulls",
+  "size": [1.57, 0.45, 0.88],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 22000},
+  "status": "done",
+  "seen": ["video-upstairs 251.5", "video-upstairs 261.7"],
+  "estimated": ["height and depth", "back"],
+  "moving": [],
+  "surfaces": {"top": 0.88}
+}

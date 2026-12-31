@@ -1,0 +1,18 @@
+{
+  "id": "box-carton-taped-small",
+  "name": "Small closed moving box with paper tape",
+  "size": [
+    0.321,
+    0.26,
+    0.19
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1000
+  },
+  "origin": "floor",
+  "estimated": "everything. The owner said that there are more shelves with boxes",
+  "moving": [],
+  "status": "done"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "pasta-bags",
+  "name": "Bags of penne, spaghetti, and lentils",
+  "size": [
+    0.416,
+    0.087,
+    0.28
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 8000
+  },
+  "origin": "floor",
+  "estimated": "everything, the pantry is never seen open",
+  "moving": [],
+  "status": "done"
+}

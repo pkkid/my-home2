@@ -1,0 +1,6 @@
+{
+  "id": "side-table-plank", "name": "Side table, stained knotty pine top and shelf on flat black steel legs", "size": [0.71, 0.45, 0.62],
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 6000 }, "status": "done",
+  "seen": ["owner photo living-side-table-right", "video-downstairs 261.3", "video-downstairs 265.5"],
+  "estimated": ["size, within 3 cm from a camera fitted to the photo", "back legs", "how the shelf is held"], "seats": [], "moving": [], "surfaces": { "top": 0.62, "shelf": 0.165 }
+}

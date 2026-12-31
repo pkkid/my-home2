@@ -1,0 +1,25 @@
+{
+ "id": "food-freezer-stack",
+ "name": "Pizza boxes and waffles, lying",
+ "size": [
+  0.268,
+  0.266,
+  0.129
+ ],
+ "loose": true,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 500
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [],
+ "estimated": [
+  "everything: staging"
+ ],
+ "seats": [],
+ "moving": [],
+ "about": "For the freezer in the garage",
+ "size_tolerance": 0.02
+}

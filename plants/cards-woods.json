@@ -1,0 +1,15 @@
+{
+ "note": "Trees of the woods behind the house, photographed for flat cards",
+ "trees": [
+  "tree-woods-a",
+  "tree-woods-b",
+  "tree-woods-c"
+ ],
+ "turns": [
+  0,
+  100
+ ],
+ "width": 10,
+ "height": 18,
+ "texels_per_m": 64
+}

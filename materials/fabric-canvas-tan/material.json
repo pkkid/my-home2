@@ -1,0 +1,24 @@
+{
+  "id": "fabric-canvas-tan",
+  "source": "https://polyhaven.com/a/rough_linen, dyed by materials/enamel-black-cabinet/make.py",
+  "license": "CC0-1.0",
+  "about": "Plain tan cloth stretched over a board",
+  "roughness_range": [
+    0.75,
+    0.98
+  ],
+  "normal_strength": 0.6,
+  "size_m": [
+    0.271,
+    0.271
+  ],
+  "texels_per_m": 7000,
+  "sheen": 0.08,
+  "sheen_color": "#e2cdb0",
+  "sheen_roughness": 0.5,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

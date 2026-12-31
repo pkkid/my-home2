@@ -1,0 +1,138 @@
+{
+ "garden": true,
+ "name": "Tall arborvitae",
+ "seed": 9,
+ "bark": "bark-juniper",
+ "gloss": 0.35,
+ "form": {
+  "step": 0.1,
+  "stem_radius": 0.06,
+  "tip": 0.0024,
+  "pipe": 2.5,
+  "bark_m": 0.5,
+  "heart": 0.35,
+  "dense": 0.5,
+  "stems": [
+   {
+    "count": 3,
+    "angle": [
+     1,
+     5
+    ],
+    "spread": 0.16,
+    "length": [
+     2.6,
+     3.8
+    ],
+    "up": 0.05,
+    "wiggle": 0.03
+   }
+  ],
+  "clouds": [
+   {
+    "kind": "flames",
+    "points": 13000,
+    "flames": [
+     [
+      0,
+      0,
+      0.25,
+      0.72,
+      5.5
+     ],
+     [
+      0.3,
+      0.12,
+      0.3,
+      0.52,
+      4.5
+     ],
+     [
+      -0.32,
+      0.05,
+      0.3,
+      0.5,
+      4.8
+     ],
+     [
+      0.02,
+      -0.32,
+      0.25,
+      0.5,
+      3.9
+     ],
+     [
+      -0.05,
+      0.34,
+      0.3,
+      0.5,
+      4.2
+     ]
+    ],
+    "profile": [
+     0.75,
+     1.0,
+     0.86,
+     0.52,
+     0.06
+    ],
+    "shell": 0.36,
+    "lumps": 0.12
+   }
+  ],
+  "fill": {
+   "reach": 0.95,
+   "kill": 0.15,
+   "momentum": 0.35,
+   "rise": 0.35,
+   "wiggle": 0.1
+  }
+ },
+ "sprigs": [
+  {
+   "type": "fan",
+   "cells": [
+    "arborvitae-1",
+    "arborvitae-2"
+   ],
+   "twig": 0.13,
+   "count": 5,
+   "tint": [
+    1.2,
+    1.12,
+    1.0
+   ],
+   "spacing": 0.046,
+   "max_radius": 0.012,
+   "twig_angle": 40,
+   "reach_up": 0.45,
+   "reach_out": 0.55,
+   "face": "side",
+   "free": 0.45,
+   "variants": 4,
+   "droop": 0.45,
+   "sizes": [
+    0.75,
+    1.2
+   ]
+  }
+ ],
+ "steps": {
+  "lod": [
+   5,
+   45
+  ],
+  "thin": [
+   30,
+   90,
+   0.35
+  ]
+ },
+ "sway": {
+  "trunk": 0.006,
+  "limb": 0.02,
+  "side": 0.025,
+  "leaf": 0.06,
+  "speed": 0.45
+ }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "switch-plate-toggle-toggle-rocker",
+  "name": "Triple wall plate, two toggles and a rocker",
+  "size": [
+    0.162,
+    0.018,
+    0.1144
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5700
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-downstairs 166"
+  ],
+  "estimated": [],
+  "moving": [
+    {
+      "object": "rocker",
+      "type": "hinge",
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "travel": 44,
+      "default": 0
+    },
+    {
+      "object": "rocker-2",
+      "type": "hinge",
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "travel": 44,
+      "default": 0
+    },
+    {
+      "object": "rocker-3",
+      "type": "hinge",
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "travel": 6,
+      "default": 0
+    }
+  ],
+  "size_tolerance": 0.008
+}

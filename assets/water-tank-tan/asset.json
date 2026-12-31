@@ -1,0 +1,20 @@
+{
+  "id": "water-tank-tan",
+  "name": "Tall tan water tank with a gray lid",
+  "size": [
+    0.52,
+    0.52,
+    1.56
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "floor",
+  "seen": "video-basement and photos of the basement",
+  "estimated": "sizes, within a few cm",
+  "moving": [],
+  "size_tolerance": 0.02,
+  "status": "done"
+}

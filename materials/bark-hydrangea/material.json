@@ -1,0 +1,16 @@
+{
+ "id": "bark-hydrangea",
+ "source": "drawn by materials/bark-twigs/make.py",
+ "license": "made for this project",
+ "about": "Tan hydrangea canes that peel lengthwise",
+ "color": "#ffffff",
+ "size_m": [
+  0.12,
+  0.12
+ ],
+ "roughness": 0.85,
+ "files": {
+  "color": "color.jpg",
+  "normal": "normal.jpg"
+ }
+}

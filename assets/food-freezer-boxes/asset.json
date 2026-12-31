@@ -1,0 +1,24 @@
+{
+ "id": "food-freezer-boxes",
+ "name": "Frozen peas, waffles, pizza, and ice cream",
+ "size": [
+  0.361,
+  0.195,
+  0.255
+ ],
+ "loose": true,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 3000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [],
+ "estimated": [
+  "everything: the owner's rules ask for tidy contents, the video shows none"
+ ],
+ "seats": [],
+ "moving": [],
+ "about": "For the shelf freezer-basket"
+}

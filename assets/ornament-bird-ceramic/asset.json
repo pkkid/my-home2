@@ -1,0 +1,24 @@
+{
+  "id": "ornament-bird-ceramic",
+  "name": "Small ceramic bird",
+  "size": [
+    0.07,
+    0.05,
+    0.07
+  ],
+  "loose": true,
+  "size_tolerance": 0.012,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2000
+  },
+  "status": "done",
+  "seen": [],
+  "estimated": [
+    "everything: chosen for staging"
+  ],
+  "seats": [],
+  "moving": [],
+  "hold": {"kind": "thing", "say": "bird"}
+}

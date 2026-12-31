@@ -1,0 +1,23 @@
+{
+  "id": "velvet-black",
+  "about": "Black velvet",
+  "source": "https://polyhaven.com/a/velour_velvet, stained by materials/paint-furniture-graphite/make.py",
+  "license": "CC0-1.0",
+  "size_m": [
+    0.284,
+    0.273
+  ],
+  "roughness_range": [
+    0.7,
+    1.0
+  ],
+  "normal_strength": 0.45,
+  "sheen": 0.1,
+  "sheen_color": "#5a5a66",
+  "sheen_roughness": 0.35,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

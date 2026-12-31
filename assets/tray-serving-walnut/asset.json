@@ -1,0 +1,48 @@
+{
+ "id": "tray-serving-walnut",
+ "name": "Walnut serving tray",
+ "size": [
+  0.46,
+  0.3,
+  0.03
+ ],
+ "loose": true,
+ "budget": {
+  "triangles": 2500
+ },
+ "estimated": [
+  "everything"
+ ],
+ "about": "Origin: middle of the underside. slots: where the packages go",
+ "source": "build.py",
+ "license": "made for this project",
+ "origin": "floor",
+ "status": "done",
+ "seen": [],
+ "moving": [],
+ "grip": [
+  0.23,
+  0,
+  0.012
+ ],
+ "slots": [
+  [
+   -0.075,
+   0.0,
+   0.0115,
+   0
+  ],
+  [
+   0.135,
+   -0.075,
+   0.0115,
+   0
+  ],
+  [
+   0.115,
+   0.075,
+   0.0115,
+   0
+  ]
+ ]
+}

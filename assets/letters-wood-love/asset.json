@@ -1,0 +1,23 @@
+{
+  "id": "letters-wood-love",
+  "name": "Small gray wood letters that say Love",
+  "size": [
+    0.26,
+    0.03,
+    0.095
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 29.4"
+  ],
+  "estimated": [
+    "depth"
+  ],
+  "hold": {"kind": "thing", "say": "wooden letters"}
+}

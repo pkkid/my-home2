@@ -1,0 +1,88 @@
+{
+ "garden": true,
+ "name": "Low golden spirea with coppery tips",
+ "seed": 2,
+ "bark": "bark-twig-gray",
+ "gloss": 0.7,
+ "form": {
+  "step": 0.04,
+  "stem_radius": 0.0045,
+  "tip": 0.0012,
+  "pipe": 2.6,
+  "bark_m": 0.1,
+  "heart": 0.35,
+  "dense": 0.6,
+  "stems": [
+   {
+    "count": 24,
+    "angle": [
+     4,
+     52
+    ],
+    "spread": 0.14,
+    "length": [
+     0.2,
+     0.36
+    ],
+    "up": 0.04,
+    "wiggle": 0.07,
+    "side": [
+     {
+      "every": 0.075,
+      "ratio": 0.42,
+      "angle": 38,
+      "up": 0.12,
+      "wiggle": 0.08,
+      "from": 0.3,
+      "deeper": false
+     }
+    ]
+   }
+  ]
+ },
+ "sprigs": [
+  {
+   "type": "shoot",
+   "cells": [
+    "spirea-1"
+   ],
+   "twig": 0.07,
+   "count": 11,
+   "order": "spiral",
+   "leaf": 0.03,
+   "tint": [
+    0.72,
+    0.76,
+    0.72
+   ],
+   "angle": 55,
+   "light": 0.7,
+   "lift": 0.8,
+   "droop": 0.35,
+   "fold": 0.2,
+   "rows": 2,
+   "cols": 2,
+   "stalk": 0.05,
+   "new": [
+    "spirea-2"
+   ],
+   "new_from": 0.8,
+   "new_size": 0.75,
+   "spacing": 0.04,
+   "max_radius": 0.0035,
+   "twig_angle": 36,
+   "reach_up": 0.55,
+   "reach_out": 0.25,
+   "variants": 4,
+   "stem": "#96703f",
+   "twig_radius": 0.001
+  }
+ ],
+ "sway": {
+  "trunk": 0.008,
+  "limb": 0.05,
+  "side": 0.05,
+  "leaf": 0.4,
+  "speed": 0.55
+ }
+}

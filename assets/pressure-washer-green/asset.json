@@ -1,0 +1,9 @@
+{
+  "id": "pressure-washer-green", "name": "Small electric pressure washer, green", "size": [0.41, 0.335, 1.08], "size_tolerance": 0.05,
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 32000 }, "origin": "custom",
+  "place": "Origin: on the floor between the wheels and the feet. Front at -Y",
+  "seen": "not in the videos", "estimated": "Owner: green, kept in the shed. Everything else is assumed. Sized like common small ones. Our own design, without a brand",
+  "moving": [], "loose": true,
+  "tool": { "kind": "washer", "lance": ["lance"], "unit": ["washer"], "grip": [0.212, -0.099, 1.029], "bar": [0, -0.86, 0.51], "fore": [0.212, -0.030, 0.680], "nozzle": [0.212, -0.030, 0.034], "tail": [0.212, -0.166, 1.069], "reel": [0.06, -0.03, 0.565], "axle": [0, 0.072, 0.095], "handle": [0, 0.098, 0.880] },
+  "status": "done"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "art-family-night-sky",
+  "name": "Swirling night sky in a thin black frame",
+  "size": [
+    0.95,
+    0.02,
+    0.65
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: painting of 1889, scan: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg, toned like the print in the video. License of the picture: Public domain",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-downstairs 125.5",
+    "video-downstairs 127.6"
+  ],
+  "estimated": [
+    "frame depth"
+  ],
+  "moving": []
+}

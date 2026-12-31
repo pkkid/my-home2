@@ -1,0 +1,84 @@
+{
+ "id": "patio-umbrella-red",
+ "name": "Patio umbrella, coral red, opens and closes",
+ "size": [
+  0.458,
+  0.425,
+  2.45
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 21000
+ },
+ "origin": "floor",
+ "status": "done",
+ "seen": [
+  "video-outside 42",
+  "video-outside 67",
+  "video-outside 96",
+  "video-outside 104"
+ ],
+ "estimated": [
+  "pole foot",
+  "back",
+  "everything about it when open: 2.7 m across, the hem 2.35 m above the ground"
+ ],
+ "moving": [
+  {
+   "object": "canopy",
+   "type": "unfold",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": 0.46,
+   "default": 0
+  },
+  {
+   "object": "frame",
+   "type": "unfold",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": 0.46,
+   "default": 0
+  },
+  {
+   "object": "strap",
+   "type": "loosen",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": 0,
+   "default": 0
+  },
+  {
+   "object": "pole",
+   "type": "stay",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": 0,
+   "default": 0
+  }
+ ],
+ "opens": [
+  {
+   "say": "umbrella",
+   "parts": [
+    "canopy",
+    "frame",
+    "strap",
+    "pole"
+   ]
+  }
+ ]
+}

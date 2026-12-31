@@ -1,0 +1,27 @@
+{
+  "id": "vanity-white-24in",
+  "name": "Bathroom vanity, white, one door over a drawer, one-piece white top with basin",
+  "size": [
+    0.6,
+    0.44,
+    0.84
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 98.0",
+    "video-downstairs 98.9"
+  ],
+  "estimated": [
+    "depth of the basin",
+    "inside, not visible"
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "custom",
+  "surfaces": {}
+}

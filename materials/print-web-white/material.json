@@ -1,0 +1,15 @@
+{
+  "id": "print-web-white",
+  "about": "Red cotton with thin white webs",
+  "source": "made for this project (materials/print-web-red/make.py)",
+  "license": "made for this project",
+  "roughness": 0.86,
+  "size_m": [
+    0.6,
+    0.6
+  ],
+  "sheen": 0.12,
+  "files": {
+    "color": "color.jpg"
+  }
+}

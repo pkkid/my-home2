@@ -1,0 +1,12 @@
+{
+  "id": "box-drawers-wood-small",
+  "name": "Small light wood chest with little drawers",
+  "size": [0.27, 0.2, 0.24],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 6000},
+  "status": "done",
+  "seen": ["video-upstairs 205.8", "video-upstairs 223.2"],
+  "estimated": ["number of drawers"],
+  "moving": []
+}

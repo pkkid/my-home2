@@ -1,0 +1,9 @@
+{
+  "id": "metal-copper-pipe",
+  "note": "Copper pipe, a little dull.",
+  "source": "made for this project",
+  "license": "Original work",
+  "color": "#b06f4a",
+  "roughness": 0.36,
+  "metallic": 1.0
+}

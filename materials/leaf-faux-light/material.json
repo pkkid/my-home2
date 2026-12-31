@@ -1,0 +1,19 @@
+{
+  "id": "leaf-faux-light",
+  "source": "made for this project (materials/paint-cabinet-teal/make.py)",
+  "license": "Original work",
+  "roughness": 0.42,
+  "roughness_range": [
+    0.3,
+    0.58
+  ],
+  "translucency": 0.25,
+  "size_m": [
+    0.012,
+    0.0165
+  ],
+  "files": {
+    "color": "color.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

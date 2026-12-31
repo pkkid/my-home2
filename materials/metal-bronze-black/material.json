@@ -1,0 +1,21 @@
+{
+  "id": "metal-bronze-black",
+  "source": "made for this project (materials/paint-cabinet-teal/make.py)",
+  "license": "Original work",
+  "roughness": 0.27,
+  "roughness_range": [
+    0.18,
+    0.4
+  ],
+  "metallic": 0.6,
+  "normal_strength": 0.2,
+  "size_m": [
+    0.2,
+    0.2
+  ],
+  "files": {
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  },
+  "color": "#1b1614"
+}

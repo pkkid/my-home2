@@ -1,0 +1,24 @@
+{
+ "id": "fence-wood-dogear",
+ "name": "Wooden fence, three panels",
+ "size": [
+  7.4,
+  0.155,
+  2.28
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 2500
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "reference/video-outside.mp4 2:15 to 2:20"
+ ],
+ "estimated": [
+  "Size of the boards",
+  "length"
+ ],
+ "moving": []
+}

@@ -1,0 +1,19 @@
+{
+  "id": "workbench-wood-top",
+  "name": "Work bench with a bamboo top and black steel legs",
+  "size": [
+    1.68,
+    0.55,
+    0.94
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 10000
+  },
+  "origin": "floor",
+  "seen": "video-downstairs 3:23 to 3:43",
+  "estimated": "depth, frame below the top",
+  "moving": [],
+  "status": "done"
+}

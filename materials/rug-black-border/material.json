@@ -1,0 +1,21 @@
+{
+ "id": "rug-black-border",
+ "source": "made for this project (materials/rug-taupe-quatrefoil/make.py)",
+ "license": "Original work",
+ "about": "Whole small rug, uv 0 to 1: black loops with ivory bands",
+ "color": "#ffffff",
+ "size_m": [
+  0.9,
+  0.5
+ ],
+ "roughness": 0.94,
+ "normal_strength": 0.6,
+ "sheen": 0.1,
+ "sheen_color": "#b9b4ab",
+ "sheen_roughness": 0.6,
+ "texels_per_m": 2276,
+ "files": {
+  "color": "color.jpg",
+  "normal": "normal.jpg"
+ }
+}

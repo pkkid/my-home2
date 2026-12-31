@@ -1,0 +1,25 @@
+{
+ "id": "stand-mixer-white",
+ "name": "Tilt-head stand mixer, white",
+ "size": [
+  0.244,
+  0.36,
+  0.358
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 17000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-downstairs 65.0",
+  "video-downstairs 71.0"
+ ],
+ "estimated": [
+  "size, from the usual household model"
+ ],
+ "seats": [],
+ "moving": []
+}

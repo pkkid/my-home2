@@ -1,0 +1,21 @@
+{
+  "id": "plush-gray-brushed",
+  "source": "made for this project (materials/fabric-sateen-gray/make.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "size_m": [
+    0.9,
+    0.9
+  ],
+  "roughness": 0.95,
+  "normal_strength": 0.55,
+  "sheen": 0.8,
+  "sheen_color": "#dedce2",
+  "sheen_roughness": 0.34,
+  "texels_per_m": 1300,
+  "about": "Smooth gray fleece blanket, the nap brushed in soft clouds",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

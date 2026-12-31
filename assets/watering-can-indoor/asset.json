@@ -1,0 +1,17 @@
+{
+  "id": "watering-can-indoor",
+  "name": "Watering can for houseplants",
+  "size": [0.352, 0.128, 0.235],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 9000},
+  "origin": "floor",
+  "seen": "not in the videos. Staged for the chore, no brand",
+  "estimated": "all",
+  "moving": [],
+  "grip": [0.110, 0, 0.222],
+  "show": {"water": {"state": [1, 2, 3, 4, 5]}},
+  "status": "done",
+  "size_tolerance": 0.03
+}

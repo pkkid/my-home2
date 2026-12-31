@@ -1,0 +1,23 @@
+{
+  "id": "pegboard-screwdriver-green",
+  "name": "Screwdriver with a green handle in a wire ring on the pegboard",
+  "size": [
+    0.034,
+    0.05,
+    0.235
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "origin": "custom",
+  "seen": "video-downstairs 3:26, 3:42",
+  "estimated": "shape",
+  "moving": [],
+  "status": "done",
+  "size_tolerance": 0.06,
+  "about": "Origin: face of the pegboard, middle of the two pegs",
+  "hold": {"kind": "lying", "say": "screwdriver"}
+}

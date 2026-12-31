@@ -1,0 +1,25 @@
+{
+  "id": "attic-hatch-white",
+  "name": "White attic hatch",
+  "size": [
+    0.68,
+    1.29,
+    0.02
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 800
+  },
+  "origin": "ceiling",
+  "status": "done",
+  "seen": [
+    "video-upstairs 188",
+    "video-upstairs 196"
+  ],
+  "estimated": [
+    "width of the trim"
+  ],
+  "moving": [],
+  "size_tolerance": 0.01
+}

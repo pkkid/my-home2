@@ -1,0 +1,22 @@
+{
+  "id": "stones-field-row",
+  "name": "Loose row of field stones",
+  "size": [
+    2.95,
+    0.43,
+    0.2
+  ],
+  "size_tolerance": 0.15,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "origin": "custom",
+  "seen": "video-outside 1:57, 2:00",
+  "estimated": "Every stone",
+  "place": "Origin: middle of the row at ground height. Runs along x",
+  "moving": [],
+  "seats": [],
+  "status": "done"
+}

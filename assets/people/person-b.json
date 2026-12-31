@@ -1,0 +1,724 @@
+{
+ "id": "person-b",
+ "about": "A grown woman, cartoon style (toon.py)",
+ "body": {
+  "height_m": 1.575,
+  "macro": {
+   "gender": 0,
+   "age": 0.53,
+   "muscle": 0.55,
+   "weight": 0.45,
+   "height": 0.5,
+   "proportions": 0.75,
+   "race": {
+    "caucasian": 0.12,
+    "asian": 0.85,
+    "african": 0.03
+   }
+  },
+  "shapes": {
+   "eyes/eye-scale-incr": 0.3,
+   "eyes/eye-height2-incr": 1.0,
+   "eyes/eye-height1-incr": 0.9,
+   "mouthSmileLeft": 0.8,
+   "mouthSmileRight": 0.8,
+   "cheekSquintLeft": 0.25,
+   "cheekSquintRight": 0.25,
+   "mouth/mouth-scale-vert-decr": 0.0,
+   "head/head-oval": 0.0,
+   "nose/nose-scale-horiz-decr": 0.1,
+   "nose/nose-scale-vert-decr": 0.2,
+   "nose/nose-point-up": 0.2,
+   "cheek/cheek-volume-incr": 0.3,
+   "chin/chin-width-decr": 0.0,
+   "eyes/eye-height3-incr": 0.8,
+   "head/head-round": 0.6,
+   "torso/torso-scale-horiz-decr": 0.35,
+   "torso/measure-shoulder-dist-decr": 0.5,
+   "torso/measure-waist-circ-decr": 0.35,
+   "torso/torso-scale-vert-decr": 0.25,
+   "arms/measure-upperarm-circ-decr": 0.4
+  }
+ },
+ "skin": {
+  "tone": "#e2ac86",
+  "blush": "#de6f5c",
+  "lips": "#c96a62",
+  "cheeks": 2.3,
+  "freckles": 0,
+  "shadow": 0,
+  "hair_root": "#241b18",
+  "lash": "#1c1412",
+  "seed": 2
+ },
+ "brow": {
+  "color": "#35251f",
+  "thick": 1.15,
+  "arch": 1.6,
+  "full": 1.0,
+  "up_mm": 3.5,
+  "length": 0.95
+ },
+ "eyes": {
+  "iris": [
+   "#1d0e07",
+   "#7a4524"
+  ],
+  "lashes": 0.3
+ },
+ "hair": {
+  "style": "bob",
+  "color": "#2e2422",
+  "hairline": {
+   "front": 2
+  },
+  "smooth": true,
+  "locks": 8,
+  "tuck_mm": 14,
+  "puff_mm": 11,
+  "swing_mm": 2,
+  "front_deg": 50
+ },
+ "clothes": {
+  "name": "Striped shirt and cargo pants",
+  "top": {
+   "cut": "long",
+   "loose_mm": 9,
+   "large": 0.05,
+   "color": "#f4ecdc",
+   "cloth": "jersey",
+   "bend": 0.8,
+   "soft": 7,
+   "trim": "rib",
+   "hem_mm": -15,
+   "taper": 0.04,
+   "collar_mm": 9,
+   "neck_mm": 8,
+   "band_mm": 34,
+   "sleeve_mm": 45,
+   "bars": {
+    "color": "#2f5a78",
+    "every_mm": 30,
+    "wide_mm": 11
+   },
+   "necklace": true
+  },
+  "bottom": {
+   "cut": "jeans",
+   "loose_mm": 3,
+   "large": 0.01,
+   "cloth": "denim",
+   "bend": 1.6,
+   "mass": 0.4,
+   "color": "#7f8a5c",
+   "thread": "#7f8a5c",
+   "faded": 0,
+   "leg_mm": [
+    58,
+    77,
+    82,
+    86,
+    90
+   ],
+   "end_mm": 8,
+   "soft": 6,
+   "crumple": 1,
+   "cargo": true
+  },
+  "shoes": {
+   "color": "#f7f2e8",
+   "sole": "#f4f0e6",
+   "laces": "#f4f0e6",
+   "socks": "#f4f0e6",
+   "chunky_mm": 9,
+   "accent": "#2f5a78"
+  },
+  "metal": "#e0b45f"
+ },
+ "glasses": {
+  "size": 1.0,
+  "width_mm": 61,
+  "height_mm": 52,
+  "round": 0.62,
+  "frame_mm": 3.1,
+  "color": "#ecd3bf"
+ },
+ "toon": {
+  "jaw": 0.95,
+  "ears": 0.35,
+  "eyes": 1.4,
+  "eyes_tilt_mm": 0.0
+ },
+ "outfits": [
+  {
+   "name": "Striped shirt and cargo pants",
+   "top": {
+    "cut": "long",
+    "loose_mm": 9,
+    "large": 0.05,
+    "color": "#f4ecdc",
+    "cloth": "jersey",
+    "bend": 0.8,
+    "soft": 7,
+    "trim": "rib",
+    "hem_mm": -15,
+    "taper": 0.04,
+    "collar_mm": 9,
+    "neck_mm": 8,
+    "band_mm": 34,
+    "sleeve_mm": 45,
+    "bars": {
+     "color": "#2f5a78",
+     "every_mm": 30,
+     "wide_mm": 11
+    },
+    "necklace": true
+   },
+   "bottom": {
+    "cut": "jeans",
+    "loose_mm": 3,
+    "large": 0.01,
+    "cloth": "denim",
+    "bend": 1.6,
+    "mass": 0.4,
+    "color": "#7f8a5c",
+    "thread": "#7f8a5c",
+    "faded": 0,
+    "leg_mm": [
+     58,
+     77,
+     82,
+     86,
+     90
+    ],
+    "end_mm": 8,
+    "soft": 6,
+    "crumple": 1,
+    "cargo": true
+   },
+   "shoes": {
+    "color": "#f7f2e8",
+    "sole": "#f4f0e6",
+    "laces": "#f4f0e6",
+    "socks": "#f4f0e6",
+    "chunky_mm": 9,
+    "accent": "#2f5a78"
+   },
+   "metal": "#e0b45f"
+  },
+  {
+   "name": "Cream sherpa jacket",
+   "top": {
+    "cut": "long",
+    "loose_mm": 11,
+    "large": 0.05,
+    "color": "#efe3cb",
+    "cloth": "sherpa",
+    "bend": 0.8,
+    "soft": 7,
+    "trim": "rib",
+    "hem_mm": -10,
+    "taper": 0.04,
+    "collar_mm": 26,
+    "neck_mm": 8,
+    "band_mm": 34,
+    "sleeve_mm": 45,
+    "open": {
+     "inner": "#c65a45",
+     "wide_mm": [
+      36,
+      36,
+      40,
+      48
+     ],
+     "band": "#c9a57a",
+     "band_mm": 18,
+     "zip": true,
+     "bars": {
+      "color": "#f6e9d2",
+      "every_mm": 26,
+      "wide_mm": 9
+     }
+    }
+   },
+   "bottom": {
+    "cut": "jeans",
+    "loose_mm": 3,
+    "large": 0.01,
+    "cloth": "denim",
+    "bend": 1.6,
+    "mass": 0.4,
+    "color": "#3f6592",
+    "thread": "#c9924f",
+    "faded": 0.9,
+    "leg_mm": [
+     57,
+     79,
+     91,
+     91,
+     88
+    ],
+    "end_mm": 26,
+    "soft": 6,
+    "crumple": 0.8,
+    "stack": 0.6,
+    "jean": true,
+    "pale": "#b9cde0"
+   },
+   "shoes": {
+    "color": "#c79a6a",
+    "sole": "#f7f2e8",
+    "laces": "#f4f0e6",
+    "socks": "#f4f0e6",
+    "chunky_mm": 7,
+    "accent": "#a97a4c"
+   },
+   "metal": "#e0b45f"
+  },
+  {
+   "name": "Pink hoodie and wide jeans",
+   "top": {
+    "cut": "long",
+    "loose_mm": 10,
+    "large": 0.05,
+    "color": "#e58f8a",
+    "cloth": "fleece",
+    "bend": 0.8,
+    "soft": 7,
+    "trim": "rib",
+    "hem_mm": -10,
+    "taper": 0.04,
+    "collar_mm": 9,
+    "neck_mm": 8,
+    "band_mm": 34,
+    "sleeve_mm": 45,
+    "hood": true,
+    "collar_gap": 0.5,
+    "pocket": true,
+    "prints": [
+     {
+      "art": "flower",
+      "wide_mm": 165
+     }
+    ]
+   },
+   "bottom": {
+    "cut": "jeans",
+    "loose_mm": 3,
+    "large": 0.01,
+    "cloth": "denim",
+    "bend": 1.6,
+    "mass": 0.4,
+    "color": "#6d95be",
+    "thread": "#c9924f",
+    "faded": 1,
+    "leg_mm": [
+     78,
+     80,
+     77,
+     79,
+     84
+    ],
+    "end_mm": 0,
+    "soft": 6,
+    "crumple": 0.8,
+    "drape": 0.8,
+    "stack": 0.7,
+    "jean": true,
+    "pale": "#b9cde0"
+   },
+   "shoes": {
+    "color": "#f7f2e8",
+    "sole": "#f4f0e6",
+    "laces": "#f4f0e6",
+    "socks": "#f4f0e6",
+    "chunky_mm": 9,
+    "accent": "#e58f8a",
+    "sole_line": "#e58f8a"
+   },
+   "metal": "#e0b45f"
+  },
+  {
+   "name": "Lilac cable cardigan",
+   "top": {
+    "cut": "long",
+    "loose_mm": 10,
+    "large": 0.05,
+    "color": "#b6a0d6",
+    "cloth": "knit",
+    "bend": 0.8,
+    "soft": 7,
+    "trim": "rib",
+    "hem_mm": -5,
+    "taper": 0.04,
+    "collar_mm": 9,
+    "neck_mm": 8,
+    "band_mm": 34,
+    "sleeve_mm": 45,
+    "cables": {
+     "every_mm": 56,
+     "long_mm": 46
+    },
+    "necklace": true,
+    "open": {
+     "inner": "#fbf6ea",
+     "wide_mm": [
+      42,
+      44,
+      50,
+      58
+     ],
+     "band": "#a48dc6",
+     "band_mm": 26,
+     "cloth": "rib",
+     "buttons": 5
+    }
+   },
+   "bottom": {
+    "cut": "jeans",
+    "loose_mm": 3,
+    "large": 0.01,
+    "cloth": "denim",
+    "bend": 1.6,
+    "mass": 0.4,
+    "color": "#e9e2d2",
+    "thread": "#cbb995",
+    "faded": 0.2,
+    "leg_mm": [
+     78,
+     80,
+     77,
+     79,
+     84
+    ],
+    "end_mm": 0,
+    "soft": 6,
+    "crumple": 0.8,
+    "drape": 0.8,
+    "stack": 0.7,
+    "jean": true,
+    "pale": "#ffffff",
+    "slub": 0.2
+   },
+   "shoes": {
+    "color": "#b6a0d6",
+    "sole": "#f4f0e6",
+    "laces": "#f4f0e6",
+    "socks": "#f4f0e6",
+    "chunky_mm": 7,
+    "accent": "#f7f2e8"
+   },
+   "metal": "#e0b45f"
+  },
+  {
+   "name": "Tie-dye T-shirt",
+   "top": {
+    "cut": "short",
+    "loose_mm": 10,
+    "large": 0.05,
+    "color": "#f6efe0",
+    "cloth": "jersey",
+    "bend": 0.3,
+    "soft": 7,
+    "trim": "rib",
+    "hem_mm": -25,
+    "taper": 0.04,
+    "collar_mm": 9,
+    "neck_mm": 10,
+    "band_mm": 16,
+    "sleeve_mm": 45,
+    "dye": {
+     "kind": "spiral",
+     "colors": [
+      "#ef7d6a",
+      "#f3b94c"
+     ]
+    }
+   },
+   "bottom": {
+    "cut": "jeans",
+    "loose_mm": 3,
+    "large": 0.01,
+    "cloth": "denim",
+    "bend": 1.6,
+    "mass": 0.4,
+    "color": "#567fab",
+    "thread": "#c9924f",
+    "faded": 0.9,
+    "leg_mm": [
+     64,
+     64,
+     66,
+     72,
+     80
+    ],
+    "end_mm": 8,
+    "soft": 7,
+    "crumple": 1,
+    "jean": true,
+    "pale": "#b9cde0"
+   },
+   "shoes": {
+    "color": "#f7f2e8",
+    "sole": "#f4f0e6",
+    "laces": "#f4f0e6",
+    "socks": "#f4f0e6",
+    "chunky_mm": 7,
+    "accent": "#f3b94c",
+    "sole_line": "#ef7d6a"
+   }
+  },
+  {
+   "name": "Cloud pajamas",
+   "top": {
+    "cut": "long",
+    "loose_mm": 10,
+    "large": 0.05,
+    "color": "#a9cbe0",
+    "cloth": "waffle",
+    "bend": 0.8,
+    "soft": 7,
+    "trim": "rib",
+    "hem_mm": -20,
+    "taper": 0.04,
+    "collar_mm": 9,
+    "neck_mm": 8,
+    "band_mm": 34,
+    "sleeve_mm": 45
+   },
+   "bottom": {
+    "cut": "jeans",
+    "loose_mm": 3,
+    "large": 0.01,
+    "cloth": "jersey",
+    "bend": 1.6,
+    "mass": 0.4,
+    "color": "#a9cbe0",
+    "thread": "#a9cbe0",
+    "faded": 0,
+    "leg_mm": [
+     68,
+     74,
+     75,
+     79,
+     85
+    ],
+    "end_mm": 4,
+    "soft": 5,
+    "crumple": 0.9,
+    "drape": 0.5,
+    "dots": {
+     "color": "#fdf8ec",
+     "every_mm": 46,
+     "wide_mm": 17
+    }
+   },
+   "shoes": {
+    "color": "#f3e6da",
+    "sole": "#d9c4b2",
+    "laces": null,
+    "socks": "#f3e6da",
+    "chunky_mm": 3,
+    "cloth": "sherpa"
+   }
+  },
+  {
+   "name": "Green track jacket",
+   "top": {
+    "cut": "long",
+    "loose_mm": 10,
+    "large": 0.05,
+    "color": "#1f7a5c",
+    "cloth": "jersey",
+    "bend": 0.8,
+    "soft": 7,
+    "trim": "rib",
+    "hem_mm": -10,
+    "taper": 0.04,
+    "collar_mm": 26,
+    "neck_mm": 8,
+    "band_mm": 34,
+    "sleeve_mm": 45,
+    "blocks": [
+     {
+      "at": [
+       0.7,
+       1.4
+      ],
+      "color": "#f4ecdc"
+     }
+    ],
+    "cuff_color": "#f4ecdc",
+    "hem_color": "#f4ecdc",
+    "open": {
+     "inner": "#f3b94c",
+     "wide_mm": [
+      26,
+      28,
+      34,
+      42
+     ],
+     "band": "#17644a",
+     "band_mm": 16,
+     "zip": true
+    }
+   },
+   "bottom": {
+    "cut": "jeans",
+    "loose_mm": 3,
+    "large": 0.01,
+    "cloth": "jersey",
+    "bend": 1.6,
+    "mass": 0.4,
+    "color": "#1f7a5c",
+    "thread": "#1f7a5c",
+    "faded": 0,
+    "leg_mm": [
+     78,
+     80,
+     77,
+     79,
+     84
+    ],
+    "end_mm": 0,
+    "soft": 6,
+    "crumple": 0.8,
+    "drape": 0.8,
+    "stack": 0.7,
+    "side": {
+     "color": "#f4ecdc",
+     "wide_mm": 9,
+     "at_mm": [
+      -10,
+      10
+     ]
+    }
+   },
+   "shoes": {
+    "color": "#f7f2e8",
+    "sole": "#f4f0e6",
+    "laces": "#f4f0e6",
+    "socks": "#f4f0e6",
+    "chunky_mm": 7,
+    "accent": "#f3b94c",
+    "sole_line": "#1f7a5c"
+   }
+  },
+  {
+   "name": "Berry quilted jacket",
+   "top": {
+    "cut": "long",
+    "loose_mm": 11,
+    "large": 0.05,
+    "color": "#a63a5e",
+    "cloth": "jersey",
+    "bend": 0.8,
+    "soft": 7,
+    "trim": "rib",
+    "hem_mm": -5,
+    "taper": 0.04,
+    "collar_mm": 28,
+    "neck_mm": 8,
+    "band_mm": 34,
+    "sleeve_mm": 45,
+    "quilt": {
+     "every_mm": 60
+    },
+    "open": {
+     "inner": "#f4ecdc",
+     "wide_mm": [
+      36,
+      36,
+      40,
+      48
+     ],
+     "band": "#8e2f4f",
+     "band_mm": 18,
+     "zip": true
+    }
+   },
+   "bottom": {
+    "cut": "jeans",
+    "loose_mm": 3,
+    "large": 0.01,
+    "cloth": "denim",
+    "bend": 1.6,
+    "mass": 0.4,
+    "color": "#2d3b52",
+    "thread": "#c9924f",
+    "faded": 0.6,
+    "ankle_mm": 45,
+    "ease_mm": 7,
+    "end_mm": 22,
+    "soft": 8,
+    "crumple": 0.9,
+    "stack": 1.1,
+    "jean": true,
+    "pale": "#b9cde0"
+   },
+   "shoes": {
+    "color": "#f7f2e8",
+    "sole": "#f4f0e6",
+    "laces": "#f4f0e6",
+    "socks": "#f4f0e6",
+    "chunky_mm": 9,
+    "accent": "#a63a5e"
+   }
+  },
+  {
+   "name": "Sporty two-piece",
+   "for": "shower",
+   "top": {
+    "cut": "short",
+    "loose_mm": 11,
+    "large": 0.05,
+    "color": "#d9705f",
+    "cloth": "jersey",
+    "bend": 0.3,
+    "soft": 7,
+    "trim": "rib",
+    "hem_mm": -25,
+    "taper": 0.04,
+    "collar_mm": 9,
+    "neck_mm": 10,
+    "band_mm": 16,
+    "sleeve_mm": 45,
+    "swim": "top",
+    "stripes_": {
+     "every_mm": 38,
+     "wide_mm": 10
+    }
+   },
+   "bottom": {
+    "cut": "jeans",
+    "short": 1.32,
+    "loose_mm": 3,
+    "large": 0.01,
+    "cloth": "jersey",
+    "bend": 1.6,
+    "mass": 0.4,
+    "color": "#f3ead6",
+    "thread": "#22304f",
+    "faded": 0,
+    "leg_mm": [
+     84,
+     87,
+     92
+    ],
+    "soft": 6,
+    "crumple": 0.7,
+    "drape": 0.5,
+    "swim": "high"
+   },
+   "shoes": {
+    "color": "#f7f2e8",
+    "sole": "#f4f0e6",
+    "laces": "#22304f",
+    "socks": "#f3ead6",
+    "chunky_mm": 9,
+    "accent": "#2f5a78"
+   },
+   "barefoot": true
+  }
+ ]
+}

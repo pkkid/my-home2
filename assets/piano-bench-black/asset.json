@@ -1,0 +1,6 @@
+{
+  "id": "piano-bench-black", "name": "Piano bench, black lacquer with a padded top", "size": [0.66, 0.34, 0.47],
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 6000 }, "status": "example",
+  "seen": ["video-downstairs 246", "video-downstairs 248.5"], "estimated": ["leg taper", "cushion thickness"],
+  "seats": [{ "position": [0, 0, 0.47], "facing": 0, "eye": 1.18, "stand": [0, -0.55] }], "moving": []
+}

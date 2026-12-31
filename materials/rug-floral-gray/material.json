@@ -1,0 +1,19 @@
+{
+  "id": "rug-floral-gray",
+  "source": "made for this project (materials/rug-floral-gray/make.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.92,
+  "normal_strength": 0.5,
+  "size_m": [
+    1.565,
+    0.62
+  ],
+  "texels_per_m": 1309,
+  "sheen": 0.15,
+  "about": "Picture of half the runner, uv 0 to 1. The other half mirrors it",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

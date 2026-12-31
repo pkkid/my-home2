@@ -1,0 +1,28 @@
+{
+  "id": "table-lamp-crystal-bell",
+  "name": "Table lamp, flat bronze box with a clear flared block and a tan square bell shade",
+  "size": [
+    0.36,
+    0.36,
+    0.83
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 12000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "owner photo living-nightstand-corner",
+    "video-downstairs 259",
+    "video-downstairs 261.8",
+    "video-downstairs 262.3",
+    "video-downstairs 286"
+  ],
+  "estimated": [
+    "depth of the block",
+    "bulb and inside parts"
+  ],
+  "moving": []
+}

@@ -1,0 +1,15 @@
+{
+  "id": "fish-food-tin",
+  "name": "Small tin of fish food with a shaker lid",
+  "size": [0.066, 0.066, 0.073],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 4000},
+  "origin": "floor",
+  "seen": "not in the videos. Staged for the chore, made-up label",
+  "estimated": "all",
+  "moving": [],
+  "grip": [0, 0, -0.024],
+  "status": "done"
+}

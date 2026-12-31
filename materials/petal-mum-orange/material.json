@@ -1,0 +1,16 @@
+{
+  "id": "petal-mum-orange",
+  "source": "drawn by materials/leaf-snake-gold/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Petals of an orange chrysanthemum, four in one picture",
+  "size_m": [
+    0.016,
+    0.06
+  ],
+  "roughness": 0.6,
+  "translucency": 0.35,
+  "files": {
+    "color": "color.jpg"
+  }
+}

@@ -1,0 +1,24 @@
+{
+ "id": "basket-plaited-charcoal",
+ "name": "Low basket plaited from charcoal and gray strips",
+ "size": [
+  0.27,
+  0.3,
+  0.118
+ ],
+ "loose": true,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 18000
+ },
+ "status": "done",
+ "seen": [
+  "video-upstairs 72"
+ ],
+ "estimated": [
+  "size and height, only its front is seen in the chest"
+ ],
+ "moving": [],
+  "hold": {"kind": "armful", "say": "basket"}
+}

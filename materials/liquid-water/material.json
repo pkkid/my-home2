@@ -1,0 +1,10 @@
+{
+ "id": "liquid-water",
+ "source": "made for this project",
+ "license": "Original work",
+ "kind": "glass",
+ "milky": 0.12,
+ "color": "#dbe9ec",
+ "roughness": 0.04,
+ "about": "Tap water in a drinking glass"
+}

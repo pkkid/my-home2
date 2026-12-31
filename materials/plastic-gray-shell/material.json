@@ -1,0 +1,21 @@
+{
+  "id": "plastic-gray-shell",
+  "about": "Metallic gray molded housing",
+  "source": "drawn by materials/paint-furniture-graphite/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.2,
+    0.2
+  ],
+  "color": "#74767a",
+  "roughness_range": [
+    0.34,
+    0.48
+  ],
+  "normal_strength": 0.6,
+  "metallic": 0.25,
+  "files": {
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

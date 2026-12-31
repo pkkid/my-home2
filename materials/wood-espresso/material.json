@@ -1,0 +1,20 @@
+{
+  "id": "wood-espresso",
+  "source": "https://polyhaven.com/a/wood_table_001",
+  "size_m": [
+    0.75,
+    0.75
+  ],
+  "roughness_range": [
+    0.2,
+    0.5
+  ],
+  "normal_strength": 0.35,
+  "dyed": "#331711",
+  "license": "CC0-1.0",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

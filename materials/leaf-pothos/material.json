@@ -1,0 +1,17 @@
+{
+  "id": "leaf-pothos",
+  "source": "drawn by materials/leaf-pothos/make.py",
+  "license": "made for this project",
+  "color": "#b9cb74",
+  "size_m": [
+    0.12,
+    0.12
+  ],
+  "translucency": 0.22,
+  "normal_strength": 0.8,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

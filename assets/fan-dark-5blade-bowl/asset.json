@@ -1,0 +1,35 @@
+{
+  "id": "fan-dark-5blade-bowl",
+  "name": "Ceiling fan close to the ceiling, five dark blades, frosted bowl",
+  "size": [
+    1.226,
+    1.2,
+    0.31
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 13000
+  },
+  "origin": "ceiling",
+  "status": "done",
+  "seen": [
+    "video-downstairs 139, 153, 154"
+  ],
+  "estimated": [
+    "Span, bulb count, and the motor above the blades"
+  ],
+  "moving": [
+    {
+      "object": "spin",
+      "type": "spin",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "travel": 360,
+      "default": 0
+    }
+  ]
+}

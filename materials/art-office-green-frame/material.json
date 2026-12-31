@@ -1,0 +1,16 @@
+{
+  "id": "art-office-green-frame",
+  "color": "#ffffff",
+  "roughness": 0.5,
+  "metallic": 0,
+  "size_m": [
+    0.132,
+    0.1325
+  ],
+  "texels_per_m": 4096,
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "the owner's photo, from two photos of it on the wall, cropped to the picture. The owner approved this one picture",
+  "license": "owner's artwork, only for this walkthrough"
+}

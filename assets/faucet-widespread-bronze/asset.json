@@ -1,0 +1,71 @@
+{
+  "id": "faucet-widespread-bronze",
+  "name": "Faucet, oil-rubbed bronze, arched spout and two curved levers",
+  "size": [
+    0.27,
+    0.15,
+    0.15
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 12000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 93.9",
+    "video-upstairs 93.0"
+  ],
+  "estimated": [
+    "which lever is hot"
+  ],
+  "seats": [],
+  "moving": [
+    {
+      "object": "lever-left",
+      "type": "hinge",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "travel": 75,
+      "default": 0
+    },
+    {
+      "object": "lever-right",
+      "type": "hinge",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "travel": 75,
+      "default": 0
+    }
+  ],
+  "origin": "custom",
+  "size_tolerance": 0.02,
+  "water": [
+    {
+      "say": "faucet",
+      "lever": "lever-left",
+      "levers": [
+        "lever-left",
+        "lever-right"
+      ],
+      "from": [
+        0,
+        -0.099,
+        0.098
+      ],
+      "way": [
+        0,
+        -0.14,
+        -0.99
+      ],
+      "radius": 0.006,
+      "kind": "stream"
+    }
+  ]
+}

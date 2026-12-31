@@ -1,0 +1,20 @@
+{
+  "id": "wood-walnut-warm",
+  "source": "https://polyhaven.com/a/walnut_veneer_02",
+  "size_m": [
+    1.0,
+    1.0
+  ],
+  "roughness_range": [
+    0.38,
+    0.58
+  ],
+  "normal_strength": 0.4,
+  "dyed": "#875b3c",
+  "license": "CC0-1.0",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "light-tube-garage",
+  "name": "Garage ceiling light, two tubes behind a white lens",
+  "size": [
+    1.22,
+    0.12,
+    0.07
+  ],
+  "size_tolerance": 0.012,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2500
+  },
+  "origin": "ceiling",
+  "status": "done",
+  "seen": [
+    "video-downstairs 190",
+    "video-downstairs 200"
+  ],
+  "estimated": [
+    "everything but the size, the lens is overexposed"
+  ],
+  "moving": []
+}

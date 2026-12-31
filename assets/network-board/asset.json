@@ -1,0 +1,77 @@
+{
+  "id": "network-board",
+  "name": "Sheet of old plywood with plain network boxes, tidy white cables, and two old cards",
+  "size": [
+    0.8,
+    0.07,
+    1.08
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 14000
+  },
+  "origin": "wall",
+  "seen": "photo of the corner of the basement",
+  "estimated": "depth of the boxes. No brands and no labels. The cards are our own design",
+  "moving": [],
+  "size_tolerance": 0.02,
+  "status": "done",
+  "points": {
+    "led-0": [
+      -0.104,
+      -0.0651,
+      -0.076
+    ],
+    "led-1": [
+      -0.0875,
+      -0.0651,
+      -0.076
+    ],
+    "led-2": [
+      -0.071,
+      -0.0651,
+      -0.076
+    ],
+    "led-3": [
+      -0.0545,
+      -0.0651,
+      -0.076
+    ],
+    "led-4": [
+      -0.038,
+      -0.0651,
+      -0.076
+    ],
+    "led-5": [
+      -0.0215,
+      -0.0651,
+      -0.076
+    ],
+    "led-6": [
+      -0.005,
+      -0.0651,
+      -0.076
+    ],
+    "led-7": [
+      0.0115,
+      -0.0651,
+      -0.076
+    ],
+    "led-8": [
+      0.028,
+      -0.0651,
+      -0.076
+    ],
+    "led-9": [
+      -0.215,
+      -0.0604,
+      -0.222
+    ],
+    "led-10": [
+      0.066,
+      -0.0484,
+      -0.318
+    ]
+  }
+}

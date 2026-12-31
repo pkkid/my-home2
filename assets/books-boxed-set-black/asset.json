@@ -1,0 +1,15 @@
+{
+  "id": "books-boxed-set-black",
+  "name": "Boxed set of fourteen books",
+  "size": [0.26, 0.125, 0.196],
+  "loose": true,
+  "size_tolerance": 0.01,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 5400},
+  "status": "done",
+  "seen": ["video-upstairs 213.5"],
+  "estimated": ["the print is our own"],
+  "moving": [],
+  "hold": {"kind": "thing", "say": "books"}
+}

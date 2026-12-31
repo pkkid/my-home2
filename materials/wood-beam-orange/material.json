@@ -1,0 +1,11 @@
+{
+  "id": "wood-beam-orange",
+  "note": "Orange-brown varnished timber, grain along u. Beams of the nook. Made by materials/wood-beam-orange/make.sh",
+  "source": "https://polyhaven.com/a/walnut_veneer_02, stained",
+  "license": "CC0-1.0",
+  "size_m": [1.3, 1.3],
+  "roughness_range": [0.42, 0.6],
+  "normal_strength": 0.5,
+  "texels_per_m": 1150,
+  "files": { "color": "color.jpg", "normal": "normal.jpg", "roughness": "roughness.jpg" }
+}

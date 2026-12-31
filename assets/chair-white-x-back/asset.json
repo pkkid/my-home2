@@ -1,0 +1,38 @@
+{
+  "id": "chair-white-x-back",
+  "name": "Cream white X-back chair with a brown wood seat",
+  "size": [
+    0.45,
+    0.48,
+    0.98
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 59 to 74"
+  ],
+  "estimated": [
+    "seat height, about 0.46",
+    "seat shape, seen from behind and from the side"
+  ],
+  "seats": [
+    {
+      "position": [
+        0,
+        0.0,
+        0.457
+      ],
+      "facing": 0,
+      "eye": 1.18,
+      "stand": [
+        0,
+        0.5
+      ]
+    }
+  ],
+  "moving": []
+}

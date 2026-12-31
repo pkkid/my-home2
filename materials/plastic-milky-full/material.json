@@ -1,0 +1,10 @@
+{
+  "id": "plastic-milky-full",
+  "note": "Cloudy see-through plastic with folded cloth behind it. Made by materials/plastic-milky-full/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [1.68, 0.22],
+  "texels_per_m": 1219,
+  "roughness": 0.3,
+  "files": {"color": "color.jpg"}
+}

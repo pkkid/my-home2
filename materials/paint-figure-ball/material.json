@@ -1,0 +1,19 @@
+{
+  "id": "paint-figure-ball",
+  "source": "drawn by materials/paint-figure-red/make.py",
+  "license": "made for this project",
+  "size_m": [
+    1,
+    1
+  ],
+  "roughness": 0.42,
+  "roughness_range": [
+    0.28,
+    0.6
+  ],
+  "note": "Once around the ball. The red has rubbed off to yellow on one side",
+  "files": {
+    "color": "color.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

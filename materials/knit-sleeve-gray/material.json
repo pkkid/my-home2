@@ -1,0 +1,17 @@
+{
+ "id": "knit-sleeve-gray",
+ "source": "drawn by make.py in this folder",
+ "license": "made for this project",
+ "files": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "roughness": "roughness.jpg"
+ },
+ "size_m": [
+  0.08,
+  0.08
+ ],
+ "sheen": 0.35,
+ "sheen_color": "#c9c9cc",
+ "sheen_roughness": 0.55
+}

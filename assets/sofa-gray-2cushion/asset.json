@@ -1,0 +1,59 @@
+{
+  "id": "sofa-gray-2cushion",
+  "name": "Gray tweed sofa, two seat cushions, rolled arms",
+  "size": [
+    2.1,
+    0.945,
+    0.89
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 23000
+  },
+  "status": "done",
+  "size_tolerance": 0.02,
+  "seen": [
+    "video-downstairs 245",
+    "video-downstairs 246",
+    "video-downstairs 248.5",
+    "video-downstairs 263",
+    "video-downstairs 266",
+    "video-downstairs 278"
+  ],
+  "estimated": [
+    "back panel and underside",
+    "foot size",
+    "depth of the seat under the back cushions",
+    "exact cloth color, compared against white trim in several frames"
+  ],
+  "seats": [
+    {
+      "position": [
+        -0.43,
+        -0.16,
+        0.45
+      ],
+      "facing": 0,
+      "eye": 1.16,
+      "stand": [
+        -0.43,
+        -0.8
+      ]
+    },
+    {
+      "position": [
+        0.43,
+        -0.16,
+        0.45
+      ],
+      "facing": 0,
+      "eye": 1.16,
+      "stand": [
+        0.43,
+        -0.8
+      ]
+    }
+  ],
+  "moving": []
+}

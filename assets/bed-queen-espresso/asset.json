@@ -1,0 +1,13 @@
+{
+  "id": "bed-queen-espresso",
+  "name": "Queen bed in dark espresso acacia with a panel headboard",
+  "size": [1.66, 2.2, 1.286],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 16000},
+  "status": "done",
+  "seen": ["video-upstairs 231.4", "video-upstairs 247.4", "video-upstairs 248.2", "video-upstairs 251.5"],
+  "estimated": ["footboard, hidden by the comforter", "back of the headboard", "slats"],
+  "moving": [],
+  "seats": [{"position": [-0.38, 0.45, 0.6], "facing": 0, "kind": "lie", "eye": 1.02, "stand": [-1.15, 0.0]}, {"position": [0.38, 0.45, 0.6], "facing": 0, "kind": "lie", "eye": 1.02, "stand": [-1.15, 0.0]}]
+}

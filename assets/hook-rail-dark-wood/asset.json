@@ -1,0 +1,27 @@
+{
+  "id": "hook-rail-dark-wood",
+  "name": "Hook rail, dark wood, five black double hooks",
+  "size": [
+    0.71,
+    0.07,
+    0.123
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 8000
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 89.5",
+    "video-downstairs 89.7",
+    "video-downstairs 90.0"
+  ],
+  "estimated": [
+    "lower prong of the hooks"
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "custom",
+  "size_tolerance": 0.02
+}

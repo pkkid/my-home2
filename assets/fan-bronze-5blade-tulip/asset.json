@@ -1,0 +1,40 @@
+{
+  "id": "fan-bronze-5blade-tulip",
+  "name": "Ceiling fan, dark bronze with five walnut blades and four frosted tulip shades",
+  "size": [
+    1.262,
+    1.246,
+    0.58
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 25000
+  },
+  "origin": "ceiling",
+  "status": "done",
+  "seen": [
+    "video-upstairs 124.8",
+    "video-upstairs 125.2",
+    "video-upstairs 125.6"
+  ],
+  "estimated": [
+    "span",
+    "fourth shade",
+    "pattern of the pierced band"
+  ],
+  "moving": [
+    {
+      "object": "spin",
+      "type": "spin",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "travel": 360,
+      "default": 0
+    }
+  ],
+  "size_tolerance": 0.02
+}

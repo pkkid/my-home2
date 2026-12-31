@@ -1,0 +1,42 @@
+{
+  "id": "garage-opener-rail",
+  "name": "Ceiling rail of the garage door opener, with chain, arm, and pull cord",
+  "size": [
+    0.098,
+    2.652,
+    0.46
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 7000
+  },
+  "origin": "custom",
+  "seen": "video-downstairs 3:19 to 3:51",
+  "estimated": "sizes from common chain drives",
+  "moving": [
+    {
+      "object": "trolley",
+      "type": "track",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "travel": 2.08,
+      "default": 0
+    },
+    {
+      "object": "arm",
+      "type": "track",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "travel": 2.08,
+      "default": 0
+    }
+  ],
+  "status": "done"
+}

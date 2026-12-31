@@ -1,0 +1,23 @@
+{
+  "id": "metal-table-gray",
+  "source": "made for this project (materials/enamel-black-cabinet/make.py)",
+  "license": "made for this project",
+  "about": "Gray coated cast aluminum of a saw table, finely machined along u",
+  "metallic": 0.55,
+  "roughness": 0.4,
+  "roughness_range": [
+    0.32,
+    0.5
+  ],
+  "normal_strength": 0.6,
+  "size_m": [
+    0.25,
+    0.25
+  ],
+  "texels_per_m": 4096.0,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

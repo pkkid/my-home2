@@ -1,0 +1,24 @@
+{
+  "id": "ornament-vase-mini",
+  "name": "Tiny glazed bottle vase",
+  "size": [
+    0.05,
+    0.05,
+    0.09
+  ],
+  "loose": true,
+  "size_tolerance": 0.012,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1500
+  },
+  "status": "done",
+  "seen": [],
+  "estimated": [
+    "everything: chosen for staging"
+  ],
+  "seats": [],
+  "moving": [],
+  "hold": {"kind": "thing", "say": "vase"}
+}

@@ -1,0 +1,20 @@
+{
+  "id": "leaf-snake-plant",
+  "source": "drawn by materials/leaf-pothos-green/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.12,
+    0.8
+  ],
+  "roughness_range": [
+    0.3,
+    0.55
+  ],
+  "normal_strength": 0.5,
+  "texels_per_m": 6000,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

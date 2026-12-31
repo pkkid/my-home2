@@ -1,0 +1,65 @@
+{
+ "id": "nightstand-1drawer-shelf-cherry",
+ "name": "Nightstand in dark cherry, one drawer over open shelves",
+ "size": [
+  0.75,
+  0.47,
+  0.71
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 10000
+ },
+ "status": "done",
+ "seen": [
+  "video-upstairs 77 to 80"
+ ],
+ "estimated": [
+  "inner shelf, mostly covered in the video",
+  "feet",
+  "back"
+ ],
+ "moving": [],
+ "shelves": [
+  {
+   "name": "top",
+   "z": 0.71,
+   "min": [
+    -0.355,
+    -0.21
+   ],
+   "max": [
+    0.355,
+    0.22
+   ],
+   "clear": 1.0
+  },
+  {
+   "name": "shelf",
+   "z": 0.316,
+   "min": [
+    -0.3,
+    -0.15
+   ],
+   "max": [
+    0.3,
+    0.21
+   ],
+   "clear": 0.18
+  },
+  {
+   "name": "floor",
+   "z": 0.116,
+   "min": [
+    -0.28,
+    -0.18
+   ],
+   "max": [
+    0.28,
+    0.21
+   ],
+   "clear": 0.18
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "id": "grill-patty",
+ "name": "Patty on the grate",
+ "size": [
+  0.104,
+  0.104,
+  0.019
+ ],
+ "loose": true,
+ "budget": {
+  "triangles": 12000
+ },
+ "estimated": [
+  "everything"
+ ],
+ "about": "state 0: nothing, 1 raw, 2 brown below, 3 done, 4 done with cheese, 5 with soft cheese, 6 burnt, 7 burnt with cheese",
+ "source": "build.py",
+ "license": "made for this project",
+ "origin": "custom",
+ "status": "done",
+ "seen": [],
+ "moving": [],
+ "show": {
+  "raw": {
+   "state": [
+    1
+   ]
+  },
+  "half": {
+   "state": [
+    2
+   ]
+  },
+  "done": {
+   "state": [
+    3,
+    4,
+    5
+   ]
+  },
+  "burnt": {
+   "state": [
+    6,
+    7
+   ]
+  },
+  "cheese-flat": {
+   "state": [
+    4
+   ]
+  },
+  "cheese-soft": {
+   "state": [
+    5,
+    7
+   ]
+  }
+ }
+}

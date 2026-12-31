@@ -1,0 +1,21 @@
+{
+  "id": "pegboard-white-garage",
+  "name": "White pegboard, 1.25 m",
+  "size": [
+    1.25,
+    0.02,
+    0.51
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 900
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-downstairs 206, 222"
+  ],
+  "estimated": [],
+  "moving": []
+}

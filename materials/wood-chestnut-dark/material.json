@@ -1,0 +1,20 @@
+{
+  "id": "wood-chestnut-dark",
+  "source": "https://polyhaven.com/a/walnut_veneer_02, stained by materials/wood-walnut-espresso/make.py",
+  "license": "CC0-1.0",
+  "size_m": [
+    1.0,
+    1.0
+  ],
+  "roughness_range": [
+    0.3,
+    0.52
+  ],
+  "normal_strength": 0.4,
+  "texels_per_m": 1200,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

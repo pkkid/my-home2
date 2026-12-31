@@ -1,0 +1,19 @@
+{
+  "id": "rug-paisley-black",
+  "note": "Black wool rug with an original paisley pattern in tan, green, and dark red. Made by materials/insulation-kraft/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    2.3,
+    1.6
+  ],
+  "texels_per_m": 800,
+  "roughness": 0.95,
+  "sheen": 0.2,
+  "sheen_color": "#b7a88c",
+  "sheen_roughness": 0.6,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

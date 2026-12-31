@@ -1,0 +1,26 @@
+{
+ "id": "laundry-load",
+ "name": "Armful of crumpled clothes",
+ "size": [
+  0.29,
+  0.24,
+  0.17
+ ],
+ "loose": true,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 26000
+ },
+ "origin": "floor",
+ "seen": "white basket in video-downstairs 76, own shapes",
+ "estimated": "all",
+ "moving": [],
+ "grip": [
+  0.13,
+  0,
+  0.03
+ ],
+ "status": "done",
+ "size_tolerance": 0.12
+}

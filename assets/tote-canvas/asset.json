@@ -1,0 +1,31 @@
+{
+  "id": "tote-canvas",
+  "name": "Canvas tote on a small nickel hook",
+  "size": [
+    0.38,
+    0.063,
+    0.726
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "custom",
+  "about": "Hangs on a side wall. Origin: on the wall, at the hook, where the handles rest",
+  "estimated": "everything, the closets are never seen open",
+  "moving": [],
+  "status": "done",
+  "bounds": {
+    "min": [
+      -0.19,
+      -0.063,
+      -0.7
+    ],
+    "max": [
+      0.19,
+      0.0,
+      0.026
+    ]
+  }
+}

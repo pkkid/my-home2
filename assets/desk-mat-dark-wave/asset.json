@@ -1,0 +1,24 @@
+{
+  "id": "desk-mat-dark-wave",
+  "name": "Dark desk mat with light fish and wave lines",
+  "size": [
+    0.8,
+    0.3,
+    0.004
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 700
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 139"
+  ],
+  "estimated": [
+    "thickness",
+    "drawing is our own"
+  ],
+  "moving": []
+}

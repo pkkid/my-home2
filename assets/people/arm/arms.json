@@ -1,0 +1,8 @@
+{
+ "about": "How strong each arm is. girth: how far around it, in mm, at the places in at (0 shoulder, 1 elbow, 2 wrist). From body measurements of adults and teenagers, a little smaller because the heads of the drawn characters take more of their height",
+ "at": [0.35, 0.50, 0.65, 0.85, 1.00, 1.15, 1.25, 1.35, 1.50, 1.65, 1.80, 1.90, 1.97],
+ "person-a": { "girth": [328, 320, 306, 280, 274, 290, 290, 276, 244, 208, 181, 171, 168], "shapes": { "arms/upperarm-muscle-incr": 0.6, "arms/lowerarm-muscle-incr": 0.7, "arms/upperarm-shoulder-muscle-incr": 0.4 } },
+ "person-b": { "girth": [256, 247, 235, 219, 215, 226, 224, 212, 189, 165, 149, 144, 143], "shapes": { "arms/lowerarm-muscle-incr": 0.2 } },
+ "person-c": { "girth": [255, 246, 238, 230, 232, 241, 238, 227, 204, 179, 160, 153, 151], "shapes": { "arms/lowerarm-muscle-incr": 0.4, "arms/upperarm-muscle-incr": 0.3 } },
+ "person-d": { "girth": [228, 220, 212, 204, 204, 214, 211, 201, 182, 160, 144, 138, 137], "shapes": { "arms/lowerarm-muscle-incr": 0.2 } }
+}

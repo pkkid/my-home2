@@ -1,0 +1,19 @@
+{
+ "id": "waste-basket-kitchen",
+ "name": "Gray kitchen waste basket with a white bag",
+ "size": [
+  0.231,
+  0.325,
+  0.4
+ ],
+ "loose": true,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 6000
+ },
+ "origin": "floor",
+ "estimated": "everything: the owner said only that it is under the kitchen sink, on the right",
+ "moving": [],
+ "status": "done"
+}

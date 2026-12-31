@@ -1,0 +1,16 @@
+{
+  "id": "label-wine-red",
+  "source": "drawn by materials/banana-skin/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.08,
+    0.09
+  ],
+  "roughness": 0.72,
+  "normal_strength": 0.3,
+  "texels_per_m": 12800,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

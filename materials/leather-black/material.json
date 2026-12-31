@@ -1,0 +1,2 @@
+{ "id": "leather-black", "source": "made for this project (draw.py)", "license": "made for this project", "files": { "color": "color.jpg", "normal": "normal.jpg", "roughness": "roughness.jpg" },
+  "size_m": [0.18, 0.18], "roughness_range": [0.26, 0.52], "normal_strength": 0.8, "texels_per_m": 3000 }

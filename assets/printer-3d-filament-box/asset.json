@@ -1,0 +1,25 @@
+{
+  "id": "printer-3d-filament-box",
+  "name": "Filament box with a smoked lid and four spools",
+  "size": [
+    0.37,
+    0.28,
+    0.24
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 20000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 152.9",
+    "video-upstairs 164.7"
+  ],
+  "estimated": [
+    "spools' colors",
+    "rollers"
+  ],
+  "moving": []
+}

@@ -1,0 +1,24 @@
+{
+  "id": "lamp-wood-base-bell",
+  "name": "Desk lamp, black stem on a round wood base, clear bulb with visible filaments",
+  "size": [
+    0.148,
+    0.2,
+    0.422
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 131.4",
+    "video-upstairs 137"
+  ],
+  "estimated": [
+    "height"
+  ],
+  "moving": []
+}

@@ -1,0 +1,17 @@
+{
+  "id": "art-office-beach",
+  "color": "#ffffff",
+  "roughness": 0.35,
+  "metallic": 0,
+  "size_m": [
+    0.51,
+    0.345
+  ],
+  "texels_per_m": 2048,
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "the owner's wall art, from a straight-on photo and video frames, cropped to the picture",
+  "license": "owner's artwork, only for this walkthrough",
+  "note": "the small figure is gone"
+}

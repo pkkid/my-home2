@@ -1,0 +1,31 @@
+{
+  "id": "closet-shelves-white-46",
+  "name": "Four white shelves of the linen closet",
+  "size": [
+    0.458,
+    0.4,
+    1.196
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "origin": "custom",
+  "about": "Origin: on the back wall, in the middle, at floor height",
+  "estimated": "everything, the closets are never seen open",
+  "moving": [],
+  "status": "done",
+  "bounds": {
+    "min": [
+      -0.229,
+      -0.4,
+      0.364
+    ],
+    "max": [
+      0.229,
+      0.0,
+      1.56
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "asphalt-driveway",
+ "note": "Dark gray asphalt with small stones, clean, no stains. Made by materials/asphalt-driveway/make.py",
+ "source": "made for this project",
+ "license": "Original work",
+ "size_m": [
+  2.0,
+  2.0
+ ],
+ "texels_per_m": 600,
+ "normal_strength": 0.8,
+ "files": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "roughness": "roughness.jpg"
+ },
+ "untile": 1.6
+}

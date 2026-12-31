@@ -1,0 +1,24 @@
+{
+  "id": "fabric-folded-stack",
+  "name": "Three folded pieces of cotton: blue, cream, green",
+  "size": [
+    0.24,
+    0.24,
+    0.12
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [],
+  "estimated": [
+    "everything: stands in for loose things in the video"
+  ],
+  "moving": [],
+  "size_tolerance": 0.012,
+  "hold": {"kind": "armful", "say": "fabric"}
+}

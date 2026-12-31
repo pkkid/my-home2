@@ -1,0 +1,164 @@
+{
+ "garden": true,
+ "name": "Pieris with bronze new shoots and the last white flowers",
+ "seed": 6,
+ "bark": "bark-twig-gray",
+ "gloss": 1.1,
+ "form": {
+  "step": 0.055,
+  "stem_radius": 0.018,
+  "tip": 0.0021,
+  "pipe": 2.6,
+  "bark_m": 0.15,
+  "heart": 0.35,
+  "dense": 0.6,
+  "stems": [
+   {
+    "count": 7,
+    "angle": [
+     4,
+     30
+    ],
+    "spread": 0.12,
+    "length": [
+     0.35,
+     0.7
+    ],
+    "up": 0.04,
+    "wiggle": 0.07
+   }
+  ],
+  "clouds": [
+   {
+    "kind": "turned",
+    "points": 2300,
+    "base": 0.16,
+    "top": 1.5,
+    "radius": 0.62,
+    "profile": [
+     0.62,
+     0.92,
+     1.0,
+     0.9,
+     0.7,
+     0.36
+    ],
+    "shell": 0.42,
+    "lumps": 0.18,
+    "turn": 1.0
+   }
+  ],
+  "fill": {
+   "reach": 0.5,
+   "kill": 0.078,
+   "momentum": 0.4,
+   "rise": 0.22,
+   "wiggle": 0.12
+  }
+ },
+ "sprigs": [
+  {
+   "type": "shoot",
+   "cells": [
+    "pieris"
+   ],
+   "twig": 0.055,
+   "rod": 1,
+   "count": 11,
+   "order": "whorl",
+   "whorl": 0.55,
+   "leaf": 0.081,
+   "tint": [
+    0.977,
+    0.997,
+    1.05
+   ],
+   "angle": 78,
+   "toward": 0.12,
+   "light": 0.35,
+   "lift": 1.0,
+   "droop": 0.5,
+   "fold": 0.28,
+   "rows": 2,
+   "cols": 2,
+   "rows1": 1,
+   "stalk": 0.06,
+   "small": 0.8,
+   "spacing": 0.066,
+   "max_radius": 0.005,
+   "twig_angle": 40,
+   "reach_up": 0.55,
+   "reach_out": 0.35,
+   "variants": 4,
+   "stem": "#77804a",
+   "sizes": [
+    0.8,
+    1.15
+   ]
+  },
+  {
+   "type": "shoot",
+   "where": "ends",
+   "share": 0.38,
+   "cells": [
+    "pieris-new"
+   ],
+   "twig": 0.045,
+   "count": 9,
+   "order": "whorl",
+   "whorl": 0.5,
+   "leaf": 0.062,
+   "tint": [
+    1.0,
+    0.9,
+    0.85
+   ],
+   "angle": 48,
+   "light": 0.3,
+   "lift": 1.0,
+   "droop": 0.5,
+   "fold": 0.3,
+   "rows": 1,
+   "stalk": 0.05,
+   "max_radius": 0.004,
+   "reach_up": 0.9,
+   "variants": 3,
+   "stem": "#a86a40",
+   "outside": 0.35
+  },
+  {
+   "type": "shoot",
+   "where": "ends",
+   "share": 0.1,
+   "cells": [
+    "pieris"
+   ],
+   "twig": 0.03,
+   "count": 4,
+   "order": "whorl",
+   "leaf": 0.05,
+   "angle": 60,
+   "rows": 1,
+   "max_radius": 0.004,
+   "reach_up": 0.8,
+   "outside": 0.42,
+   "variants": 3,
+   "bloom": {
+    "type": "strings",
+    "cells": [
+     "pieris-flower"
+    ],
+    "radius": 0.085,
+    "count": 4,
+    "droop": 1.5
+   }
+  }
+ ],
+ "sway": {
+  "trunk": 0.004,
+  "limb": 0.03,
+  "side": 0.05,
+  "leaf": 0.2,
+  "speed": 0.55
+ }
+}

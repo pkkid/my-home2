@@ -1,0 +1,51 @@
+{
+  "id": "door-pantry-leaf",
+  "name": "Pair of narrow pantry doors",
+  "size": [
+    0.82,
+    0.145,
+    2.07
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 12000
+  },
+  "origin": "custom",
+  "seen": "video-downstairs 1:14 to 1:18",
+  "estimated": "split of the panels (3 cm)",
+  "moving": [
+    {
+      "object": "leaf-left",
+      "type": "hinge",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "travel": -90,
+      "default": 0
+    },
+    {
+      "object": "leaf-right",
+      "type": "hinge",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "travel": 90,
+      "default": 0
+    }
+  ],
+  "opens": [
+    {
+      "say": "pantry",
+      "parts": [
+        "leaf-left",
+        "leaf-right"
+      ]
+    }
+  ],
+  "status": "done"
+}

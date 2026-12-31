@@ -1,0 +1,46 @@
+{
+ "garden": true,
+ "name": "Daffodil",
+ "seed": 2,
+ "gloss": 0.5,
+ "fill": 0.1,
+ "clump": {
+  "radius": 0,
+  "lean": 0
+ },
+ "herbs": [
+  {
+   "id": "daffodil",
+   "type": "blades",
+   "count": 13,
+   "height": 0.3,
+   "wide": 0.26,
+   "tilt": [
+    4,
+    38
+   ],
+   "length": 0.38,
+   "crown": 0.02,
+   "cells": [
+    "daffodil"
+   ],
+   "tint": [
+    0.8,
+    0.817,
+    0.86
+   ],
+   "droop": 1.1,
+   "fold": 0.12,
+   "rows": 5,
+   "rib": false,
+   "thin": 0.62,
+   "variants": 1,
+   "thick": 0.2
+  }
+ ],
+ "sway": {
+  "stem": 0.1,
+  "leaf": 0.25,
+  "speed": 0.7
+ }
+}

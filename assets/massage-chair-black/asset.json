@@ -1,0 +1,7 @@
+{
+  "id": "massage-chair-black", "name": "Massage chair, black, hooded shell, upright", "size": [0.76, 1.48, 1.19],
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 40000 }, "status": "done",
+  "seen": ["video-downstairs 246.4", "video-downstairs 251.5", "video-downstairs 262", "video-downstairs 264.2", "video-downstairs 266.1", "video-downstairs 266.6", "video-downstairs 282.7", "video-downstairs 283.4", "video-downstairs 285.1"],
+  "estimated": ["back of the shell and plinth, mostly hidden", "remote pocket with its cable left out"],
+  "seats": [{ "position": [0, -0.12, 0.44], "facing": 0, "eye": 1.12, "stand": [0, -1.05] }], "moving": []
+}

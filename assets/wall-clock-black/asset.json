@@ -1,0 +1,53 @@
+{
+  "id": "wall-clock-black",
+  "name": "Round wall clock with a black frame",
+  "size": [
+    0.38,
+    0.04,
+    0.38
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 12000
+  },
+  "origin": "wall",
+  "seen": "video-downstairs 3:23, 3:44",
+  "estimated": "depth",
+  "moving": [
+    {
+      "object": "hand-hour",
+      "type": "spin",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "travel": 360,
+      "default": 0
+    },
+    {
+      "object": "hand-minute",
+      "type": "spin",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "travel": 360,
+      "default": 0
+    },
+    {
+      "object": "hand-second",
+      "type": "spin",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "travel": 360,
+      "default": 0
+    }
+  ],
+  "status": "done"
+}

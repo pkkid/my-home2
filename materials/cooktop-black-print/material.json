@@ -1,0 +1,18 @@
+{
+  "id": "cooktop-black-print",
+  "source": "made for this project (materials/steel-brushed/make_kitchen.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.06,
+  "size_m": [
+    0.7,
+    0.52
+  ],
+  "texels_per_m": 2900,
+  "screen_reflections": true,
+  "about": "Picture of the whole glass, uv 0 to 1",
+  "files": {
+    "color": "color.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

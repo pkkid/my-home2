@@ -1,0 +1,27 @@
+{
+  "id": "chandelier-stairs",
+  "name": "Chandelier with four square shades",
+  "size": [
+    0.72,
+    0.72,
+    1.02
+  ],
+  "size_tolerance": 0.012,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 18000
+  },
+  "origin": "ceiling",
+  "status": "done",
+  "seen": [
+    "video-downstairs 290",
+    "video-downstairs 296",
+    "video-upstairs 5"
+  ],
+  "estimated": [
+    "canopy",
+    "length of the chain"
+  ],
+  "moving": []
+}

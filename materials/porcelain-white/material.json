@@ -1,0 +1,18 @@
+{
+  "id": "porcelain-white",
+  "source": "made for this project (materials/paint-cabinet-teal/make.py)",
+  "license": "Original work",
+  "roughness": 0.08,
+  "roughness_range": [
+    0.04,
+    0.14
+  ],
+  "size_m": [
+    0.35,
+    0.35
+  ],
+  "files": {
+    "roughness": "roughness.jpg"
+  },
+  "color": "#eceae4"
+}

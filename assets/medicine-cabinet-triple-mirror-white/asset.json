@@ -1,0 +1,26 @@
+{
+  "id": "medicine-cabinet-triple-mirror-white",
+  "name": "Mirror cabinet, white frame, three frameless mirror doors",
+  "size": [
+    0.94,
+    0.08,
+    0.815
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 25.9",
+    "video-upstairs 40.7",
+    "video-upstairs 53.5"
+  ],
+  "estimated": [
+    "depth of the mirrors behind the frame"
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "custom"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "brick-red-mixed",
+  "note": "Sandy red brick with white slurry on many and a few dark ones, gray mortar, running bond. Front of the house. A bed joint is centered on v = 0. Made by materials/brick-red-mixed/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    2.448,
+    2.412
+  ],
+  "texels_per_m": 720,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

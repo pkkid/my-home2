@@ -1,0 +1,22 @@
+{
+  "id": "plant-low-bowl",
+  "name": "Golden pothos in a low stoneware bowl",
+  "size": [
+    0.3,
+    0.25,
+    0.2
+  ],
+  "size_tolerance": 0.03,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 12000
+  },
+  "status": "done",
+  "seen": [],
+  "estimated": [
+    "everything: chosen for staging, not in the video"
+  ],
+  "seats": [],
+  "moving": []
+}

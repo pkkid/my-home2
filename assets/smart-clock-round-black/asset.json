@@ -1,0 +1,35 @@
+{
+ "id": "smart-clock-round-black",
+ "name": "Round bedside clock, dark glass over dark cloth",
+ "size": [
+  0.11,
+  0.1,
+  0.105
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 8000
+ },
+ "status": "done",
+ "seen": [
+  "video-upstairs 66",
+  "video-upstairs 77",
+  "video-upstairs 79"
+ ],
+ "estimated": [
+  "lower part of the face",
+  "back",
+  "buttons"
+ ],
+ "display": {
+  "object": "display",
+  "size": [
+   0.0972,
+   0.0581
+  ],
+  "digits": "blue-white #BFE6FF, thin rounded, 12 hour",
+  "note": "uv 0 to 1 over the rectangle around the glass, which is a circle cut off at the bottom. Keep the digits inside u 0.12 to 0.88, v 0.12 to 0.70; the middle of the round face is v 0.16"
+ },
+ "moving": []
+}

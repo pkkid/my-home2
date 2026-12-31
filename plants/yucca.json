@@ -1,0 +1,57 @@
+{
+ "garden": true,
+ "name": "Yucca",
+ "seed": 1,
+ "gloss": 0.6,
+ "fill": 0.1,
+ "steps": {
+  "lod": [
+   2.5,
+   9
+  ],
+  "thin": [
+   14,
+   50,
+   0.6
+  ]
+ },
+ "clump": {
+  "radius": 0.0,
+  "lean": 0
+ },
+ "herbs": [
+  {
+   "id": "yucca",
+   "type": "blades",
+   "variants": 1,
+   "count": 88,
+   "thin": 0.65,
+   "height": 0.78,
+   "wide": 0.55,
+   "tilt": [
+    4,
+    82
+   ],
+   "length": 0.7,
+   "crown": 0.05,
+   "cells": [
+    "yucca"
+   ],
+   "tint": [
+    0.763,
+    0.779,
+    0.82
+   ],
+   "droop": 0.35,
+   "fold": 0.45,
+   "rows": 4,
+   "thick": 0.45,
+   "shorter": 0.12
+  }
+ ],
+ "sway": {
+  "stem": 0.03,
+  "leaf": 0.05,
+  "speed": 0.6
+ }
+}

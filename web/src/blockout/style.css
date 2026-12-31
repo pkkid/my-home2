@@ -1,0 +1,193 @@
+@import "../style.css";
+:root {
+  --glass: rgb(30 31 33 / 74%);
+}
+#prompt {
+  text-align: center;
+  line-height: 1.3;
+}
+#prompt b {
+  font-weight: 550;
+}
+#prompt small {
+  display: block;
+  opacity: 0.75;
+  font-size: 12.5px;
+}
+#prompt small:empty {
+  display: none;
+}
+#dot.aim {
+  width: 13px;
+  height: 13px;
+  margin: -6.5px;
+  scale: 1;
+  background: none;
+  border: 2px solid #ffd9a0;
+}
+#drop {
+  position: fixed;
+  right: 26px;
+  bottom: 100px;
+  font: inherit;
+  padding: 11px 16px;
+  border: 0;
+  border-radius: 9px;
+  background: var(--glass);
+  color: inherit;
+}
+#here {
+  position: fixed;
+  top: max(12px, env(safe-area-inset-top));
+  left: max(12px, env(safe-area-inset-left));
+  padding: 6px 12px;
+  border-radius: 9px;
+  background: var(--glass);
+  backdrop-filter: blur(10px);
+  font-size: 12.5px;
+  max-width: calc(100vw - 190px);
+}
+#here b {
+  font-weight: 650;
+  margin-right: 5px;
+}
+#tags {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  font-size: 11.5px;
+  line-height: 17px;
+}
+#tags span {
+  position: absolute;
+  left: 0;
+  top: 0;
+  padding: 0 6px;
+  border-radius: 5px;
+  background: rgb(255 255 255 / 84%);
+  color: #232426;
+  white-space: nowrap;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 18%);
+}
+[hidden] {
+  display: none !important;
+}
+#rooms[hidden] {
+  display: none;
+}
+#rooms {
+  position: fixed;
+  top: 54px;
+  right: 12px;
+  z-index: 2;
+  width: 292px;
+  max-width: calc(100vw - 24px);
+  max-height: calc(100vh - 68px);
+  overflow: auto;
+  padding: 6px 12px 12px;
+  border-radius: 12px;
+  background: rgb(30 31 33 / 92%);
+  font-size: 13px;
+}
+#rooms h2 {
+  margin: 10px 2px 5px;
+  font-size: 12px;
+  font-weight: 600;
+  opacity: 0.65;
+}
+.places {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+}
+.places button {
+  font: inherit;
+  text-align: left;
+  color: inherit;
+  border: 0;
+  border-radius: 7px;
+  padding: 6px 9px;
+  background: rgb(255 255 255 / 9%);
+  cursor: pointer;
+}
+.places button:hover {
+  background: rgb(255 255 255 / 20%);
+}
+#start {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  background: rgb(20 20 18 / 58%);
+  backdrop-filter: blur(7px);
+  transition: opacity 0.5s;
+  z-index: 1;
+  overflow: auto;
+}
+#start.gone {
+  opacity: 0;
+  pointer-events: none;
+}
+#start h1 {
+  font-weight: 600;
+  font-size: 34px;
+  letter-spacing: -0.01em;
+  margin: 0 0 8px;
+}
+#start p {
+  opacity: 0.8;
+  text-wrap: balance;
+}
+#start button {
+  font: inherit;
+  font-weight: 600;
+  padding: 11px 24px;
+  border: 0;
+  border-radius: 10px;
+  background: #f4f1ea;
+  color: #1c1c1a;
+  cursor: pointer;
+}
+#start > div {
+  max-width: 520px;
+  padding: 24px;
+}
+#start p {
+  margin: 0 0 18px;
+}
+#keys {
+  margin: 20px 0 0 !important;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 16px;
+  font-size: 13.5px;
+}
+#keys kbd {
+  font: inherit;
+  font-weight: 650;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: rgb(255 255 255 / 16%);
+}
+@media (pointer: coarse) {
+  .places button {
+    padding: 11px 10px;
+  }
+  #rooms {
+    top: 64px;
+    max-height: calc(100vh - 78px);
+  }
+}
+body.shot #dot,
+body.shot #prompt,
+body.shot #bar,
+body.shot #start,
+body.shot #here {
+  display: none;
+}
+#start:not(.gone) ~ #stick {
+  visibility: hidden;
+}

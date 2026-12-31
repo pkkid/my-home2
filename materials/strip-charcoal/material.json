@@ -1,0 +1,18 @@
+{
+ "id": "strip-charcoal",
+ "about": "Flat strip of a plaited basket, charcoal, fibers along u",
+ "source": "made for this project (materials/cloth-bound-sage/make.py)",
+ "license": "Original work",
+ "color": "#ffffff",
+ "roughness": 0.62,
+ "normal_strength": 0.5,
+ "size_m": [
+  0.08,
+  0.08
+ ],
+ "texels_per_m": 6400,
+ "files": {
+  "color": "color.jpg",
+  "normal": "normal.jpg"
+ }
+}

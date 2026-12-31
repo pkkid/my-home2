@@ -1,0 +1,25 @@
+{
+  "id": "attic-hatch-wood",
+  "name": "Attic hatch, stained plywood in a white casing",
+  "size": [
+    0.83,
+    0.62,
+    0.026
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 500
+  },
+  "origin": "ceiling",
+  "status": "done",
+  "seen": [
+    "video-downstairs 80",
+    "video-downstairs 86"
+  ],
+  "estimated": [
+    "depth"
+  ],
+  "moving": [],
+  "size_tolerance": 0.01
+}

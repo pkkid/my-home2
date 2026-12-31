@@ -1,0 +1,26 @@
+{
+  "id": "art-kitchen-sunflowers",
+  "name": "Small sunflower canvas",
+  "size": [
+    0.21,
+    0.02,
+    0.261
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, from a straight-on photo, cropped to the picture. License of the picture: owner's artwork, only for this walkthrough",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "the owner's photo in reference/artwork/",
+    "video-downstairs 45.6",
+    "video-downstairs 45 to 46.8",
+    "video-downstairs 42.9 to 43.4"
+  ],
+  "estimated": [
+    "depth"
+  ],
+  "moving": []
+}

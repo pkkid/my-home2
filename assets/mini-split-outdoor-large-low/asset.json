@@ -1,0 +1,39 @@
+{
+ "id": "mini-split-outdoor-large-low",
+ "name": "Outdoor heat pump, one fan, on a low stand",
+ "size": [
+  0.925,
+  0.407,
+  0.85
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 22000
+ },
+ "origin": "floor",
+ "status": "done",
+ "seen": [
+  "video-outside 42",
+  "video-outside 43",
+  "video-outside 44"
+ ],
+ "estimated": [
+  "back",
+  "coil",
+  "depth"
+ ],
+ "moving": [
+  {
+   "object": "fan",
+   "type": "spin",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "travel": 360,
+   "default": 0
+  }
+ ]
+}

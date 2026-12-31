@@ -1,0 +1,22 @@
+{
+ "id": "ground-lawn",
+ "color": "#ffffff",
+ "roughness": 0.95,
+ "size_m": [
+  2.0,
+  2.0
+ ],
+ "normal_strength": 0.6,
+ "files": {
+  "color": "color.jpg",
+  "normal": "normal.jpg"
+ },
+ "mean": [
+  0.0346,
+  0.0658,
+  0.0115
+ ],
+ "source": "Rendered by pipeline/bl/lawn.py from modeled blades",
+ "license": "Original work",
+ "untile": 2.6
+}

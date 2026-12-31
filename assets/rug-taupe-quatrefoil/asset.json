@@ -1,0 +1,24 @@
+{
+ "id": "rug-taupe-quatrefoil",
+ "name": "Small taupe rug with an ivory lattice and flowers",
+ "size": [
+  1.12,
+  0.68,
+  0.01
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 3000
+ },
+ "status": "done",
+ "seen": [
+  "video-upstairs 63",
+  "video-upstairs 64",
+  "video-upstairs 65"
+ ],
+ "estimated": [
+  "edges"
+ ],
+ "moving": []
+}

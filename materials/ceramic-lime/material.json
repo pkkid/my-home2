@@ -1,0 +1,19 @@
+{
+  "id": "ceramic-lime",
+  "source": "drawn by materials/porcelain-lotus-blue/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Glazed earthenware",
+  "size_m": [
+    0.12,
+    0.12
+  ],
+  "roughness_range": [
+    0.22000000000000003,
+    0.34
+  ],
+  "files": {
+    "color": "color.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

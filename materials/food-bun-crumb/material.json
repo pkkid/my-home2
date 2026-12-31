@@ -1,0 +1,19 @@
+{
+  "id": "food-bun-crumb",
+  "source": "made for this project (materials/label-bar/make.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.85,
+  "normal_strength": 0.7,
+  "size_m": [
+    0.1,
+    0.1
+  ],
+  "texels_per_m": 5120,
+  "about": "Toasted cut side of a bun",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

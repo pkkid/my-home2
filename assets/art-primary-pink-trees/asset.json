@@ -1,0 +1,26 @@
+{
+  "id": "art-primary-pink-trees",
+  "name": "Painted pink trees in a thin black frame",
+  "size": [
+    0.85,
+    0.018,
+    0.645
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, from a straight-on photo and video frames, cropped to the picture. License of the picture: owner's artwork, only for this walkthrough",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "the owner's photo in reference/artwork/",
+    "video-upstairs 79.33",
+    "video-upstairs 65.3 to 69.4",
+    "video-upstairs 77.8 to 80.6"
+  ],
+  "estimated": [
+    "frame depth"
+  ],
+  "moving": []
+}

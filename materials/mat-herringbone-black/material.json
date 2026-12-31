@@ -1,0 +1,15 @@
+{
+  "id": "mat-herringbone-black",
+  "source": "drawn by materials/fabric-linen-charcoal/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.2,
+    0.2
+  ],
+  "texels_per_m": 3500,
+  "roughness": 0.93,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

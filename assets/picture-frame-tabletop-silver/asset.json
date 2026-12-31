@@ -1,0 +1,28 @@
+{
+  "id": "picture-frame-tabletop-silver",
+  "name": "Narrow silver frame with a hill above the clouds",
+  "size": [
+    0.18,
+    0.05,
+    0.13
+  ],
+  "source": "build.py",
+  "license": "made for this project. Picture: materials/print-small-landscapes-2, CC0",
+  "budget": {
+    "triangles": 500
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-downstairs 152.4",
+    "video-downstairs 155"
+  ],
+  "estimated": [
+    "picture: a neutral landscape instead of the photo in the video",
+    "leg"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02,
+  "loose": true,
+  "hold": {"kind": "thing", "say": "picture"}
+}

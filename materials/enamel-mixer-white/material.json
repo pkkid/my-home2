@@ -1,0 +1,22 @@
+{
+  "id": "enamel-mixer-white",
+  "source": "made for this project (materials/rug-floral-gray/make_small.py)",
+  "license": "Original work",
+  "color": "#f0efec",
+  "roughness": 0.17,
+  "roughness_range": [
+    0.12,
+    0.24
+  ],
+  "normal_strength": 0.2,
+  "size_m": [
+    0.25,
+    0.25
+  ],
+  "texels_per_m": 2048,
+  "about": "Glossy white powder coat with a faint orange peel",
+  "files": {
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

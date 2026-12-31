@@ -1,0 +1,16 @@
+{
+  "id": "mat-desk-wave",
+  "about": "Cloth desk mat, dark violet gray with an original fish and wave pattern. One picture",
+  "source": "drawn by materials/paint-furniture-graphite/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.8,
+    0.3
+  ],
+  "roughness": 0.88,
+  "normal_strength": 0.7,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

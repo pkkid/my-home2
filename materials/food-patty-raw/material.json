@@ -1,0 +1,23 @@
+{
+  "id": "food-patty-raw",
+  "source": "made for this project (materials/label-bar/make.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.45,
+  "roughness_range": [
+    0.3,
+    0.6
+  ],
+  "normal_strength": 0.8,
+  "size_m": [
+    0.1,
+    0.1
+  ],
+  "texels_per_m": 5120,
+  "about": "Raw ground beef",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

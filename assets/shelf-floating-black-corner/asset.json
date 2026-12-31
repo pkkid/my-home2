@@ -1,0 +1,35 @@
+{
+  "id": "shelf-floating-black-corner",
+  "name": "Thin black floating shelf for a corner",
+  "size": [
+    0.25,
+    0.25,
+    0.03
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 400
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 152.9",
+    "video-upstairs 157.9"
+  ],
+  "estimated": [],
+  "shelves": [
+    {
+      "name": "top",
+      "z": 0.03,
+      "min": [
+        -0.115,
+        -0.115
+      ],
+      "max": [
+        0.115,
+        0.115
+      ],
+      "clear": 0.5
+    }
+  ]
+}

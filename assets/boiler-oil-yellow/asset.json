@@ -1,0 +1,48 @@
+{
+  "id": "boiler-oil-yellow",
+  "name": "Cream yellow boiler on concrete blocks with its burner, controls, expansion tank, copper pipes, and the smoke pipe with its draft fan and clay flue tile. A cover plate on its side comes off for service",
+  "size": [
+    0.919,
+    1.486,
+    2.255
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 40000
+  },
+  "origin": "custom",
+  "seen": "video-basement and photos of the basement",
+  "estimated": "sizes, within a few cm. The cover plate, and what is behind it",
+  "moving": [],
+  "size_tolerance": 0.04,
+  "status": "done",
+  "works": [
+    "cover",
+    "nut-1",
+    "nut-2",
+    "nut-3",
+    "nut-4",
+    "switch",
+    "needle",
+    "soot",
+    "ash"
+  ],
+  "points": {
+    "plate": [
+      -0.301,
+      0.036,
+      0.7
+    ],
+    "switch": [
+      0.024,
+      -0.3,
+      0.872
+    ],
+    "burner": [
+      0.02,
+      -0.35,
+      0.46
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "fabric-sateen-gray",
+  "source": "made for this project (materials/fabric-sateen-gray/make.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "size_m": [
+    0.13,
+    0.13
+  ],
+  "roughness": 0.5,
+  "normal_strength": 0.35,
+  "sheen": 0.22,
+  "sheen_color": "#e4e0de",
+  "sheen_roughness": 0.38,
+  "texels_per_m": 7876,
+  "about": "Fine gray cotton sateen with a soft shine",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

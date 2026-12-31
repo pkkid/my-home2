@@ -1,0 +1,25 @@
+{
+  "id": "wall-thermostat-black-rounded",
+  "name": "Smart thermostat, very round, blue digits",
+  "size": [
+    0.11,
+    0.025,
+    0.11
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-upstairs 72",
+    "video-upstairs 119"
+  ],
+  "estimated": [
+    "depth",
+    "the small icons"
+  ],
+  "moving": []
+}

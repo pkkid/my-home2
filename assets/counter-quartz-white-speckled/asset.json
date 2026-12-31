@@ -1,0 +1,27 @@
+{
+  "id": "counter-quartz-white-speckled",
+  "name": "Counter, white quartz with fine tan speckle, cut-out for the sink, splash at the wall",
+  "size": [
+    1.23,
+    0.59,
+    0.155
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1500
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 27.9",
+    "video-upstairs 52.5"
+  ],
+  "estimated": [
+    "thickness of the splash"
+  ],
+  "seats": [],
+  "moving": [],
+  "surfaces": {
+    "top": 0.03
+  }
+}

@@ -1,0 +1,53 @@
+{
+ "id": "deck-settee-brown",
+ "name": "Slatted deck bench for two, dark brown plastic lumber",
+ "size": [
+  1.25,
+  0.75,
+  0.85
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 14000
+ },
+ "origin": "floor",
+ "status": "done",
+ "seen": [
+  "video-outside 104",
+  "video-outside 105",
+  "video-outside 106"
+ ],
+ "estimated": [
+  "width"
+ ],
+ "moving": [],
+ "seats": [
+  {
+   "position": [
+    -0.29,
+    -0.05,
+    0.36
+   ],
+   "facing": 0,
+   "eye": 1.08,
+   "stand": [
+    -0.29,
+    -0.85
+   ]
+  },
+  {
+   "position": [
+    0.29,
+    -0.05,
+    0.36
+   ],
+   "facing": 0,
+   "eye": 1.08,
+   "stand": [
+    0.29,
+    -0.85
+   ]
+  }
+ ]
+}

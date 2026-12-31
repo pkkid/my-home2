@@ -1,0 +1,22 @@
+{
+  "id": "plastic-orange",
+  "source": "made for this project (materials/enamel-black-cabinet/make.py)",
+  "license": "made for this project",
+  "about": "Orange tool housing with a fine molded texture",
+  "color": "#d8561a",
+  "roughness": 0.41000000000000003,
+  "roughness_range": [
+    0.34,
+    0.48
+  ],
+  "normal_strength": 0.7,
+  "size_m": [
+    0.08,
+    0.08
+  ],
+  "texels_per_m": 6400.0,
+  "files": {
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

@@ -1,0 +1,21 @@
+{
+ "id": "house-colonial-bluegray",
+ "name": "Blue gray two-story house with a small porch and a one-car garage, for the far side of the street",
+ "size": [
+  13.94,
+  10.165,
+  9.812
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 8000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [],
+ "estimated": [
+  "Invented design. Only its size, distance, and place follow the video, about 1 to 2 m either way"
+ ],
+ "moving": []
+}

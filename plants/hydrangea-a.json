@@ -1,0 +1,136 @@
+{
+ "garden": true,
+ "name": "Hydrangea in leaf, first green buds",
+ "seed": 4,
+ "bark": "bark-hydrangea",
+ "gloss": 0.8,
+ "form": {
+  "step": 0.07,
+  "taper": 0.7,
+  "stem_radius": 0.0065,
+  "tip": 0.0024,
+  "pipe": 3.0,
+  "bark_m": 0.12,
+  "heart": 0.35,
+  "dense": 0.7,
+  "stems": [
+   {
+    "count": 40,
+    "angle": [
+     3,
+     42
+    ],
+    "spread": 0.3,
+    "length": [
+     0.85,
+     1.22
+    ],
+    "up": 0.03,
+    "wiggle": 0.03,
+    "shorter": 0.28
+   }
+  ]
+ },
+ "sprigs": [
+  {
+   "type": "shoot",
+   "cells": [
+    "hydrangea-1",
+    "hydrangea-2"
+   ],
+   "twig": 0.05,
+   "count": 2,
+   "order": "pair",
+   "tip": false,
+   "leaf": 0.13,
+   "tint": [
+    0.7,
+    0.71,
+    0.74
+   ],
+   "fold": 0.12,
+   "stalk": 0.22,
+   "angle": 74,
+   "light": 1.2,
+   "lift": 0.5,
+   "droop": 0.55,
+   "rows": 4,
+   "rows1": 2,
+   "fold1": true,
+   "spacing": 0.075,
+   "above": 0.12,
+   "max_radius": 0.02,
+   "twig_angle": 20,
+   "ends": false,
+   "reach_up": 0.4,
+   "reach_out": 0.1,
+   "variants": 5,
+   "stem": "#9aa06a",
+   "small": 0.8,
+   "twig_radius": 0.0018,
+   "sizes": [
+    0.65,
+    1.12
+   ]
+  },
+  {
+   "type": "shoot",
+   "where": "ends",
+   "share": 1.0,
+   "max_radius": 0.02,
+   "cells": [
+    "hydrangea-1",
+    "hydrangea-2"
+   ],
+   "twig": 0.07,
+   "count": 6,
+   "order": "pair",
+   "tip": false,
+   "leaf": 0.105,
+   "tint": [
+    0.74,
+    0.75,
+    0.78
+   ],
+   "fold": 0.12,
+   "stalk": 0.16,
+   "angle": 52,
+   "light": 0.9,
+   "lift": 0.9,
+   "droop": 0.45,
+   "rows": 4,
+   "rows1": 2,
+   "fold1": true,
+   "reach_up": 0.5,
+   "variants": 4,
+   "stem": "#93a862",
+   "small": 0.6,
+   "new": [
+    "hydrangea-2"
+   ],
+   "new_from": 0.55,
+   "new_size": 0.8,
+   "sizes": [
+    0.85,
+    1.15
+   ],
+   "bloom": {
+    "type": "head",
+    "cells": [
+     "hydrangea-bud"
+    ],
+    "radius": 0.03,
+    "stalk": 0.03,
+    "dome": 0.5,
+    "stem": "#8ea85c"
+   }
+  }
+ ],
+ "sway": {
+  "trunk": 0.02,
+  "limb": 0.03,
+  "side": 0.05,
+  "leaf": 0.5,
+  "speed": 0.55
+ }
+}

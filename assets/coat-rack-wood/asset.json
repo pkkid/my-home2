@@ -1,0 +1,19 @@
+{
+  "id": "coat-rack-wood",
+  "name": "Dark wood board with four black hooks",
+  "size": [
+    0.75,
+    0.04,
+    0.2
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 7000
+  },
+  "origin": "wall",
+  "seen": "video-downstairs 3:31, 3:35",
+  "estimated": "hook shape. Lettering left off",
+  "moving": [],
+  "status": "done"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "shade-cellular-granite-narrow",
+  "name": "Granite gray cellular shade that darkens the room, front kids' room",
+  "size": [
+    0.53,
+    0.04,
+    0.15
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 248",
+    "video-upstairs 252"
+  ],
+  "estimated": [
+    "headrail",
+    "stack height"
+  ],
+  "covers": {
+    "say": "shade",
+    "kind": "drop",
+    "parts": [
+      "cloth",
+      "rail"
+    ],
+    "area": [
+      0.53,
+      1.13
+    ]
+  },
+  "moving": []
+}

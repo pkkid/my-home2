@@ -1,0 +1,21 @@
+{
+  "id": "garage-door-opener",
+  "name": "Motor unit of a garage door opener with hangers",
+  "size": [
+    0.36,
+    0.45,
+    0.27
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "origin": "custom",
+  "seen": "video-downstairs 3:21, 3:51",
+  "estimated": "hangers are shorter than in the video, back of the unit",
+  "moving": [],
+  "status": "done",
+  "size_tolerance": 0.02,
+  "about": "Origin: middle of the footprint at the underside. The rail (garage-opener-rail) enters the cover at the front, x = 0, its underside 0.160 above this origin"
+}

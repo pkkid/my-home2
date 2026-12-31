@@ -1,0 +1,13 @@
+{
+  "id": "cardboard-gray",
+  "source": "made for this project (materials/paint-cabinet-teal/make.py)",
+  "license": "Original work",
+  "roughness": 0.9,
+  "size_m": [
+    0.1,
+    0.1
+  ],
+  "files": {
+    "color": "color.jpg"
+  }
+}

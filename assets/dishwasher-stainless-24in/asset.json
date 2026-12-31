@@ -1,0 +1,184 @@
+{
+ "id": "dishwasher-stainless-24in",
+ "name": "Built-in dishwasher, brushed steel, pocket handle, opens",
+ "size": [
+  0.597,
+  0.595,
+  0.866
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 22000
+ },
+ "origin": "floor",
+ "status": "done",
+ "seen": [
+  "video-downstairs 36.8",
+  "video-downstairs 40.7",
+  "video-downstairs 53.8"
+ ],
+ "estimated": [
+  "control marks",
+  "inside",
+  "racks"
+ ],
+ "seats": [],
+ "moving": [
+  {
+   "object": "door",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "travel": 90
+  },
+  {
+   "object": "rack-lower",
+   "type": "track",
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "travel": 0.4,
+   "frames": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     -0.056,
+     0,
+     0
+    ],
+    [
+     -0.2,
+     0,
+     0
+    ],
+    [
+     -0.344,
+     0,
+     0
+    ],
+    [
+     -0.4,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "object": "rack-upper",
+   "type": "track",
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "travel": 0.17,
+   "frames": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     -0.0238,
+     0,
+     0
+    ],
+    [
+     -0.085,
+     0,
+     0
+    ],
+    [
+     -0.1462,
+     0,
+     0
+    ],
+    [
+     -0.17,
+     0,
+     0
+    ]
+   ]
+  }
+ ],
+ "opens": [
+  {
+   "say": "dishwasher",
+   "parts": [
+    "door",
+    "rack-lower",
+    "rack-upper"
+   ],
+   "free": true
+  }
+ ]
+}

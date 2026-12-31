@@ -1,0 +1,23 @@
+{
+  "id": "mini-split-white",
+  "name": "Wall air conditioner, white, curved front",
+  "size": [
+    0.97,
+    0.21,
+    0.28
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 29.4",
+    "video-downstairs 29.5",
+    "video-downstairs 30.3"
+  ],
+  "estimated": [
+    "back and top"
+  ]
+}

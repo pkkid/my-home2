@@ -1,0 +1,15 @@
+{
+  "id": "leaf-peony",
+  "source": "drawn by materials/petal-peony/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "files": {
+    "color": "color.jpg"
+  },
+  "size_m": [
+    0.03,
+    0.053
+  ],
+  "roughness": 0.52,
+  "translucency": 0.15
+}

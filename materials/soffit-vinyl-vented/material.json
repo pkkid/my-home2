@@ -1,0 +1,16 @@
+{
+  "id": "soffit-vinyl-vented",
+  "note": "Vented white vinyl soffit: ribs of 0.10 m along v with rows of small holes. Made by materials/soffit-vinyl-vented/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    0.3048,
+    0.3048
+  ],
+  "texels_per_m": 1680,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

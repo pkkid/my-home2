@@ -1,0 +1,20 @@
+{
+  "id": "enamel-ivory-outdoor",
+  "source": "drawn by materials/wicker-resin-brown/make.py",
+  "license": "made for this project",
+  "color": "#d5d1c4",
+  "about": "Off-white powder paint of outdoor units",
+  "roughness_range": [
+    0.29,
+    0.511
+  ],
+  "size_m": [
+    0.25,
+    0.25
+  ],
+  "texels_per_m": 4096,
+  "files": {
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

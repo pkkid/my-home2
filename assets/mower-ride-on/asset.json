@@ -1,0 +1,24 @@
+{
+  "id": "mower-ride-on", "name": "Ride-on lawn mower, bright green with yellow seat, rims, and side stripe", "size": [1.10, 1.80, 1.10], "size_tolerance": 0.03,
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 45000 }, "origin": "custom",
+  "place": "Origin: on the ground, on the center line, in the middle of its length. The driver looks to -Y, so the driver's left is +x. The deck chute stands out at -x",
+  "seen": "not in the videos", "estimated": "Everything. An invented model without a brand, in the bright green and yellow the owner asked for, sized like a common 42 inch lawn tractor",
+  "moving": [
+    { "object": "mower-wheel-rear-left", "type": "spin", "axis": [1, 0, 0], "travel": 360, "default": 0 },
+    { "object": "mower-wheel-rear-right", "type": "spin", "axis": [1, 0, 0], "travel": 360, "default": 0 },
+    { "object": "mower-knuckle-left", "type": "hinge", "axis": [0, 0, 1], "travel": 35, "default": 0 },
+    { "object": "mower-knuckle-right", "type": "hinge", "axis": [0, 0, 1], "travel": 35, "default": 0 },
+    { "object": "mower-wheel-front-left", "type": "spin", "axis": [1, 0, 0], "travel": 360, "default": 0 },
+    { "object": "mower-wheel-front-right", "type": "spin", "axis": [1, 0, 0], "travel": 360, "default": 0 },
+    { "object": "mower-steering-wheel", "type": "spin", "axis": [0, 0.5, 0.8660254], "travel": 360, "default": 0 },
+    { "object": "mower-deck", "type": "slide", "axis": [0, 0, 1], "travel": 0.06, "default": 0 },
+    { "object": "mower-lift-lever", "type": "hinge", "axis": [1, 0, 0], "travel": -28, "default": 0 },
+    { "object": "mower-pedal-drive", "type": "hinge", "axis": [1, 0, 0], "travel": 14, "default": 0 },
+    { "object": "mower-pedal-brake", "type": "hinge", "axis": [1, 0, 0], "travel": 18, "default": 0 },
+    { "object": "mower-seat", "type": "slide", "axis": [0, -1, 0], "travel": 0.08, "default": 0 }
+  ],
+  "seats": [{ "position": [0, 0.43, 0.72], "facing": 0, "eye": 1.46, "stand": [0.95, 0.10] }],
+  "cup_holder": { "position": [-0.405, 0.43, 0.553], "diameter": 0.076, "depth": 0.066, "note": "Position is the middle of its floor. A 66 mm can stands in it, its lower half hidden" },
+  "hands": { "left": [0.165, 0.060, 0.930], "right": [-0.165, 0.060, 0.930], "note": "On the rim of the steering wheel" },
+  "status": "done"
+}

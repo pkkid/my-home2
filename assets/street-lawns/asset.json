@@ -1,0 +1,21 @@
+{
+ "id": "street-lawns",
+ "name": "Lawns across the road and beyond both sides of the yard",
+ "size": [
+  250.0,
+  202.162,
+  2.675
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 6000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [],
+ "estimated": [
+  "Everything beyond the measured ground"
+ ],
+ "moving": []
+}

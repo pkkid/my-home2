@@ -1,0 +1,20 @@
+{
+  "id": "plastic-black-gloss",
+  "source": "made for this project (materials/steel-brushed/make_kitchen.py)",
+  "license": "Original work",
+  "color": "#0c0c0d",
+  "roughness": 0.18,
+  "roughness_range": [
+    0.1,
+    0.26
+  ],
+  "size_m": [
+    0.2,
+    0.2
+  ],
+  "texels_per_m": 1300,
+  "about": "Glossy black plastic",
+  "files": {
+    "roughness": "roughness.jpg"
+  }
+}

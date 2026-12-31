@@ -1,0 +1,12 @@
+{
+  "id": "desk-mat-waves",
+  "name": "Desk mat with waves",
+  "size": [0.8, 0.35, 0.004],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 1200},
+  "status": "done",
+  "seen": ["video-upstairs 259.3", "video-upstairs 261.7"],
+  "estimated": ["the drawing is our own"],
+  "moving": []
+}

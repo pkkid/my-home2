@@ -1,0 +1,24 @@
+{
+ "id": "food-fridge-eggs",
+ "name": "A dozen brown eggs in a paper tray",
+ "size": [
+  0.302,
+  0.112,
+  0.066
+ ],
+ "loose": true,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 10000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [],
+ "estimated": [
+  "everything: the owner's rules ask for tidy contents, the video shows none"
+ ],
+ "seats": [],
+ "moving": [],
+ "about": "For the shelf middle or low"
+}

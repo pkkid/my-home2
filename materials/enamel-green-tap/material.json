@@ -1,0 +1,20 @@
+{
+  "id": "enamel-green-tap",
+  "source": "drawn by materials/wicker-resin-brown/make.py",
+  "license": "made for this project",
+  "color": "#1f4a37",
+  "about": "Dark green paint on a cast tap wheel",
+  "roughness_range": [
+    0.31,
+    0.535
+  ],
+  "size_m": [
+    0.25,
+    0.25
+  ],
+  "texels_per_m": 4096,
+  "files": {
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "fabric-shower-liner",
+  "source": "made for this project (materials/paint-cabinet-teal/make.py)",
+  "license": "Original work",
+  "roughness": 0.6,
+  "normal_strength": 0.6,
+  "translucency": 0.35,
+  "size_m": [
+    0.12,
+    0.12
+  ],
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

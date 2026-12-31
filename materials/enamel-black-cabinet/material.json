@@ -1,0 +1,23 @@
+{
+  "id": "enamel-black-cabinet",
+  "source": "made for this project (materials/enamel-black-cabinet/make.py)",
+  "license": "made for this project",
+  "about": "Smooth glossy black powder coat of garage cabinets, with a very fine orange peel",
+  "color": "#0c0c0d",
+  "roughness": 0.17,
+  "roughness_range": [
+    0.14,
+    0.21
+  ],
+  "normal_strength": 1.0,
+  "size_m": [
+    0.3,
+    0.3
+  ],
+  "texels_per_m": 3413.3333333333335,
+  "screen_reflections": true,
+  "files": {
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "gravel-crushed-gray",
+ "note": "Gray crushed stone of 1 to 3 cm. Made by materials/gravel-crushed-gray/make.py",
+ "source": "made for this project",
+ "license": "Original work",
+ "size_m": [
+  1.0,
+  1.0
+ ],
+ "texels_per_m": 1024,
+ "normal_strength": 0.9,
+ "files": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "roughness": "roughness.jpg"
+ },
+ "untile": 0.8
+}

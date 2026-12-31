@@ -1,0 +1,48 @@
+{
+ "garden": true,
+ "name": "Hosta green",
+ "seed": 2,
+ "gloss": 0.5,
+ "fill": 0.1,
+ "clump": {
+  "radius": 0,
+  "lean": 0
+ },
+ "herbs": [
+  {
+   "id": "hosta-green",
+   "type": "rosette",
+   "count": 23,
+   "height": 0.27,
+   "wide": 0.38,
+   "tilt": [
+    6,
+    80
+   ],
+   "leaf": 0.185,
+   "crown": 0.03,
+   "cells": [
+    "hosta-green"
+   ],
+   "tint": [
+    0.688,
+    0.703,
+    0.74
+   ],
+   "flat": 0.72,
+   "droop": 0.95,
+   "fold": 0.16,
+   "rows": 4,
+   "stalk": 0.85,
+   "stalk_radius": 0.0034,
+   "stem": "#7f9f55",
+   "variants": 1,
+   "loose": 0.12
+  }
+ ],
+ "sway": {
+  "stem": 0.1,
+  "leaf": 0.25,
+  "speed": 0.7
+ }
+}

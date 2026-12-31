@@ -1,0 +1,20 @@
+{
+  "id": "wood-pine-walnut",
+  "source": "https://polyhaven.com/a/coated_pine_02, dyed by make.py; end grain drawn by code",
+  "size_m": [
+    1.05,
+    1.05
+  ],
+  "roughness_range": [
+    0.36,
+    0.62
+  ],
+  "normal_strength": 0.6,
+  "dyed": "#6f4a31",
+  "license": "CC0-1.0",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

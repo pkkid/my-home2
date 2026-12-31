@@ -1,0 +1,38 @@
+{
+  "id": "centerpiece-live-edge-tray",
+  "name": "Long live-edge serving board with black handles and a cane basket of bananas",
+  "size": [
+    1.2,
+    0.25,
+    0.21
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 30000
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 6.8",
+    "video-downstairs 12.6",
+    "video-downstairs 15.3 to 16"
+  ],
+  "estimated": [
+    "length, from the angle in 6.8"
+  ],
+  "shelves": [
+    {
+      "name": "top",
+      "z": 0.024,
+      "min": [
+        -0.42,
+        -0.065
+      ],
+      "max": [
+        0.18,
+        0.065
+      ],
+      "clear": 0.5
+    }
+  ]
+}

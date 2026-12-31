@@ -1,0 +1,19 @@
+{
+  "id": "beam-nook-ridge",
+  "name": "Dark brown timber under the ridge of the nook",
+  "size": [
+    2.489,
+    0.2,
+    0.09
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 14000
+  },
+  "origin": "floor",
+  "seen": "video-downstairs 1:06 to 1:08",
+  "estimated": "cracks and knots are our own",
+  "moving": [],
+  "status": "done"
+}

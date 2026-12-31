@@ -1,0 +1,16 @@
+{
+ "id": "bark-twig-gray",
+ "source": "drawn by materials/bark-twigs/make.py",
+ "license": "made for this project",
+ "about": "Smooth gray-brown stems of garden shrubs with pale pores",
+ "color": "#ffffff",
+ "size_m": [
+  0.12,
+  0.12
+ ],
+ "roughness": 0.75,
+ "files": {
+  "color": "color.jpg",
+  "normal": "normal.jpg"
+ }
+}

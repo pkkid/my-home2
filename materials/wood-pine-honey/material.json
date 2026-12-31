@@ -1,0 +1,21 @@
+{
+  "id": "wood-pine-honey",
+  "source": "https://polyhaven.com/a/coated_pine_02",
+  "license": "CC0-1.0",
+  "authors": [
+    "Charlotte Baglioni",
+    "Jenelle van Heerden"
+  ],
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  },
+  "size_m": [
+    1.05,
+    1.05
+  ],
+  "resolution": "2k",
+  "dyed": "honey, see make.py",
+  "normal_strength": 0.45
+}

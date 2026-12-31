@@ -1,0 +1,23 @@
+{
+  "id": "bath-mat-gray",
+  "name": "Bath mat, gray cloudy velvet",
+  "size": [
+    0.93,
+    0.55,
+    0.014
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 7000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 93.0",
+    "video-upstairs 100.9"
+  ],
+  "estimated": [],
+  "seats": [],
+  "moving": [],
+  "size_tolerance": 0.01
+}

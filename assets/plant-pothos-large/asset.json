@@ -1,0 +1,23 @@
+{
+  "id": "plant-pothos-large",
+  "name": "Large pothos in a black dimpled pot",
+  "size": [
+    0.542,
+    0.486,
+    0.503
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 30000
+  },
+  "size_tolerance": 0.03,
+  "status": "done",
+  "seen": [
+    "video-downstairs 73.5"
+  ],
+  "estimated": [
+    "leaf count"
+  ],
+  "origin": "custom"
+}

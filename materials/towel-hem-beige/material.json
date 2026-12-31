@@ -1,0 +1,15 @@
+{
+  "id": "towel-hem-beige",
+  "source": "made for this project (materials/paint-cabinet-teal/make.py)",
+  "license": "Original work",
+  "roughness": 0.9,
+  "normal_strength": 0.6,
+  "size_m": [
+    0.06,
+    0.06
+  ],
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

@@ -1,0 +1,43 @@
+{
+ "garden": true,
+ "same_as": "viburnum-a",
+ "seed": 21,
+ "form": {
+  "stems": [
+   {
+    "count": 8,
+    "angle": [
+     3,
+     24
+    ],
+    "spread": 0.13,
+    "length": [
+     0.6,
+     1.0
+    ],
+    "up": 0.03,
+    "wiggle": 0.05
+   }
+  ],
+  "clouds": [
+   {
+    "kind": "turned",
+    "points": 720,
+    "base": 0.28,
+    "top": 1.55,
+    "radius": 0.76,
+    "profile": [
+     0.45,
+     0.8,
+     1.0,
+     0.98,
+     0.8,
+     0.42
+    ],
+    "shell": 0.5,
+    "lumps": 0.2,
+    "turn": 2.2
+   }
+  ]
+ }
+}

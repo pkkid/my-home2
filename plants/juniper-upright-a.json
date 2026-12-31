@@ -1,0 +1,134 @@
+{
+ "garden": true,
+ "name": "Upright juniper",
+ "seed": 3,
+ "bark": "bark-juniper",
+ "gloss": 0.35,
+ "form": {
+  "step": 0.06,
+  "stem_radius": 0.024,
+  "tip": 0.0018,
+  "pipe": 2.5,
+  "bark_m": 0.4,
+  "heart": 0.35,
+  "dense": 0.5,
+  "stems": [
+   {
+    "count": 8,
+    "angle": [
+     2,
+     15
+    ],
+    "spread": 0.12,
+    "length": [
+     1.0,
+     1.7
+    ],
+    "up": 0.05,
+    "wiggle": 0.05
+   }
+  ],
+  "clouds": [
+   {
+    "kind": "flames",
+    "points": 3400,
+    "flames": [
+     [
+      0.0,
+      0.02,
+      0.15,
+      0.33,
+      3.0
+     ],
+     [
+      0.34,
+      0.1,
+      0.1,
+      0.27,
+      2.65
+     ],
+     [
+      -0.3,
+      0.2,
+      0.1,
+      0.27,
+      2.78
+     ],
+     [
+      0.08,
+      -0.33,
+      0.08,
+      0.27,
+      2.45
+     ],
+     [
+      -0.33,
+      -0.18,
+      0.12,
+      0.25,
+      2.2
+     ],
+     [
+      0.34,
+      -0.24,
+      0.1,
+      0.24,
+      1.85
+     ],
+     [
+      0.02,
+      0.36,
+      0.12,
+      0.25,
+      2.05
+     ]
+    ],
+    "shell": 0.42,
+    "lumps": 0.16
+   }
+  ],
+  "fill": {
+   "reach": 0.42,
+   "kill": 0.095,
+   "momentum": 0.3,
+   "rise": 0.55,
+   "wiggle": 0.1
+  }
+ },
+ "sprigs": [
+  {
+   "type": "plume",
+   "cells": [
+    "juniper-1",
+    "juniper-2",
+    "juniper-3"
+   ],
+   "twig": 0.19,
+   "count": 7,
+   "tint": [
+    1.12,
+    1.18,
+    1.15
+   ],
+   "angle": 30,
+   "spacing": 0.052,
+   "max_radius": 0.0075,
+   "twig_angle": 34,
+   "reach_up": 0.75,
+   "reach_out": 0.45,
+   "variants": 4,
+   "sizes": [
+    0.75,
+    1.2
+   ],
+   "curl": 0.4
+  }
+ ],
+ "sway": {
+  "trunk": 0.004,
+  "limb": 0.02,
+  "side": 0.025,
+  "leaf": 0.05,
+  "speed": 0.5
+ }
+}

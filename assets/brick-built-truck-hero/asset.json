@@ -1,0 +1,15 @@
+{
+  "id": "brick-built-truck-hero",
+  "name": "Large robot of toy bricks built from a truck, red chest and blue legs",
+  "size": [0.297, 0.088, 0.383],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 22000},
+  "origin": "floor",
+  "status": "done",
+  "seen": "Owner's photo family-room-mantel, D 2:05 and 2:15",
+  "estimated": ["Its back"],
+  "moving": [],
+  "loose": true,
+  "hold": {"kind": "thing", "say": "brick robot"}
+}

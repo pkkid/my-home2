@@ -1,0 +1,19 @@
+{
+  "id": "glass-frosted-white",
+  "source": "made for this project (materials/paint-cabinet-teal/make.py)",
+  "license": "Original work",
+  "roughness": 0.42,
+  "roughness_range": [
+    0.34,
+    0.5
+  ],
+  "translucency": 0.5,
+  "size_m": [
+    0.2,
+    0.2
+  ],
+  "files": {
+    "roughness": "roughness.jpg"
+  },
+  "color": "#f4f1ea"
+}

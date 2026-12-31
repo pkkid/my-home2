@@ -1,0 +1,7 @@
+{
+  "id": "bench-tufted-gray", "name": "Upholstered bench, charcoal linen with button tufting", "size": [1.13, 0.40, 0.45], "size_tolerance": 0.015,
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 15000 }, "status": "done",
+  "seen": ["video-downstairs 168", "video-downstairs 169", "video-downstairs 179.5", "video-downstairs 298.8"],
+  "estimated": ["underside"], "moving": [],
+  "seats": [{ "position": [-0.28, -0.02, 0.44], "facing": 0, "eye": 1.17, "stand": [-0.28, -0.55] }, { "position": [0.28, -0.02, 0.44], "facing": 0, "eye": 1.17, "stand": [0.28, -0.55] }]
+}

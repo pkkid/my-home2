@@ -1,0 +1,107 @@
+{
+  "id": "toilet-white-elongated-dual-flush",
+  "name": "Toilet, white, two pieces, two-part push button",
+  "size": [
+    0.38,
+    0.72,
+    0.741
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 22000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 92.1",
+    "video-upstairs 92.9",
+    "video-upstairs 93.9",
+    "video-upstairs 114.7"
+  ],
+  "estimated": [
+    "inside of the bowl",
+    "lid shape, seen open only"
+  ],
+  "seats": [
+    {
+      "position": [
+        0,
+        -0.14,
+        0.445
+      ],
+      "facing": 0,
+      "eye": 1.15,
+      "stand": [
+        0,
+        -0.58
+      ]
+    }
+  ],
+  "moving": [
+    {
+      "object": "lid",
+      "type": "hinge",
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "travel": 96,
+      "default": 0
+    },
+    {
+      "object": "seat",
+      "type": "hinge",
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "travel": 94,
+      "default": 0
+    },
+    {
+      "object": "button-full",
+      "type": "slide",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "travel": 0.003,
+      "default": 0
+    },
+    {
+      "object": "button-half",
+      "type": "slide",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "travel": 0.003,
+      "default": 0
+    }
+  ],
+  "opens": [
+    {
+      "say": "lid",
+      "unlit": true,
+      "parts": [
+        "lid"
+      ]
+    }
+  ],
+  "water": [
+    {
+      "say": "toilet",
+      "kind": "flush",
+      "lever": "button-full",
+      "lid": "lid",
+      "surface": "water"
+    }
+  ],
+  "surfaces": {
+    "top": 0.735
+  }
+}

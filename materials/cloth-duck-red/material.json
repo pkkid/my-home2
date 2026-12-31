@@ -1,0 +1,19 @@
+{
+  "id": "cloth-duck-red",
+  "about": "Brick red duck cloth, washed a few times",
+  "source": "made for this project (materials/cloth-duck-red/make.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "size_m": [
+    0.055,
+    0.055
+  ],
+  "texels_per_m": 9309,
+  "roughness": 0.92,
+  "normal_strength": 0.7,
+  "sheen": 0.12,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

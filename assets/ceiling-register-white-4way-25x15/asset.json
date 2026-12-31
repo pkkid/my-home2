@@ -1,0 +1,24 @@
+{
+  "id": "ceiling-register-white-4way-25x15",
+  "name": "White four-way ceiling register, 25 x 15 cm",
+  "size": [
+    0.25,
+    0.15,
+    0.02
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "ceiling",
+  "status": "done",
+  "seen": [
+    "video-upstairs 118"
+  ],
+  "estimated": [
+    "how the blades slope",
+    "shape, badly blurred"
+  ],
+  "moving": []
+}

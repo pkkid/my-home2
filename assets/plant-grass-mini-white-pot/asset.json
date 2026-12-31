@@ -1,0 +1,28 @@
+{
+  "id": "plant-grass-mini-white-pot",
+  "name": "Very small artificial grass plant, round white pot",
+  "size": [
+    0.075,
+    0.075,
+    0.095
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 95.8",
+    "video-downstairs 99.5"
+  ],
+  "estimated": [
+    "number of leaves"
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "custom",
+  "size_tolerance": 0.03,
+  "loose": true,
+  "hold": {"kind": "thing", "say": "plant"}
+}

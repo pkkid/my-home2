@@ -1,0 +1,16 @@
+{
+  "id": "petal-blossom-pink",
+  "source": "drawn by materials/petal-silk-mixed/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Petals of pink cloth blossom, four in one picture",
+  "size_m": [
+    0.028,
+    0.032
+  ],
+  "roughness": 0.7,
+  "translucency": 0.3,
+  "files": {
+    "color": "color.jpg"
+  }
+}

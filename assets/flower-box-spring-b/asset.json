@@ -1,0 +1,6 @@
+{
+  "id": "flower-box-spring-b", "name": "Cream window box with geraniums, daisies, and pansies", "size": [0.66, 0.22, 0.38], "size_tolerance": 0.05,
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 40000 }, "origin": "custom",
+  "seen": "video-outside 1:57 (empty)", "estimated": "All flowers", "place": "Origin: middle of the underside of the box, back on the wall line. Front to -Y",
+  "wind": "Plants carry _SWAY (bend, flutter, phase, 0) per point", "moving": [], "seats": [], "status": "done"
+}

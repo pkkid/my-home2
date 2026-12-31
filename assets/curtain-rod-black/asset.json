@@ -1,0 +1,5 @@
+{
+  "id": "curtain-rod-black", "name": "Curtain rod, black, with ball finials and three brackets", "size": [3.88, 0.115, 0.115],
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 5000 }, "origin": "custom", "status": "done",
+  "seen": ["video-downstairs 4.6", "video-downstairs 11.5 to 14", "video-downstairs 28.9 to 30.7"], "estimated": ["bracket plate"], "moving": []
+}

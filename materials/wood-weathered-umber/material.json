@@ -1,0 +1,16 @@
+{
+  "id": "wood-weathered-umber",
+  "note": "Dark stained old barn wood with cracks and worn streaks, four boards along v, grain along u. Made by materials/wood-weathered-umber/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    0.24,
+    0.16
+  ],
+  "texels_per_m": 2400,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

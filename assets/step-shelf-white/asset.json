@@ -1,0 +1,14 @@
+{
+  "id": "step-shelf-white",
+  "name": "White step shelves with an open tray, for models",
+  "size": [0.397, 0.335, 0.505],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 2000},
+  "origin": "floor",
+  "status": "done",
+  "seen": "Owner's photo family-room-mantel, D 2:05",
+  "estimated": ["Depth of the shelves"],
+  "moving": [],
+  "loose": true
+}

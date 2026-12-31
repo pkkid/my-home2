@@ -1,0 +1,22 @@
+{
+  "id": "paint-cabinet-kitchen",
+  "source": "made for this project (materials/steel-brushed/make.py)",
+  "license": "Original work",
+  "color": "#eeece6",
+  "roughness": 0.34,
+  "roughness_range": [
+    0.25,
+    0.45
+  ],
+  "normal_strength": 0.35,
+  "size_m": [
+    0.4,
+    0.4
+  ],
+  "texels_per_m": 1024,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

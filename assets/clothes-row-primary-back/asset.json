@@ -1,0 +1,31 @@
+{
+  "id": "clothes-row-primary-back",
+  "name": "Two blouses, a summer dress, and trousers on hangers",
+  "size": [
+    0.464,
+    0.436,
+    1.201
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 20000
+  },
+  "origin": "custom",
+  "about": "Origin: the top of the rod, in the middle of the row. The rod runs along y",
+  "estimated": "everything, the closets are never seen open",
+  "moving": [],
+  "status": "done",
+  "bounds": {
+    "min": [
+      -0.229,
+      -0.228,
+      -1.198
+    ],
+    "max": [
+      0.235,
+      0.208,
+      0.003
+    ]
+  }
+}

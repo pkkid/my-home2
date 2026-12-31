@@ -1,0 +1,14 @@
+{
+  "id": "track-3head-white",
+  "name": "White ceiling track with three small spotlights",
+  "size": [1.14, 0.08, 0.15],
+  "size_tolerance": 0.03,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 7000},
+  "origin": "ceiling",
+  "status": "done",
+  "seen": ["video-upstairs 230.8"],
+  "estimated": ["shape of the heads, overexposed"],
+  "moving": []
+}

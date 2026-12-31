@@ -1,0 +1,16 @@
+{
+  "id": "terracotta-carved",
+  "note": "Hand carved terracotta, once around the pot. Made by materials/terracotta-carved/make.py",
+  "source": "drawn by materials/terracotta-carved/make.py",
+  "license": "Original work",
+  "size_m": [
+    1.28,
+    0.28
+  ],
+  "texels_per_m": 2400,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

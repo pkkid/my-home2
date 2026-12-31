@@ -1,0 +1,22 @@
+{
+  "id": "doormat-gray-wood-welcome",
+  "name": "Doormat printed with gray planks and WELCOME",
+  "size": [
+    0.76,
+    0.42,
+    0.008
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 900
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 73.8",
+    "video-downstairs 74.9"
+  ],
+  "estimated": [
+    "scrolls, only partly sharp in the video"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "wall-thermostat-white",
+  "name": "White thermostat with a dark display",
+  "size": [
+    0.12,
+    0.02,
+    0.11
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-downstairs 144",
+    "video-downstairs 165"
+  ],
+  "estimated": [
+    "buttons"
+  ],
+  "moving": []
+}

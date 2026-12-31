@@ -1,0 +1,25 @@
+{
+ "id": "lantern-porch-leaded",
+ "name": "Porch lantern on a chain, dark metal hood, leaded glass",
+ "size": [
+  0.24,
+  0.24,
+  0.96
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 14000
+ },
+ "origin": "ceiling",
+ "status": "done",
+ "seen": [
+  "video-outside 155",
+  "video-outside 12"
+ ],
+ "estimated": [
+  "inside of the hood",
+  "bulb"
+ ],
+ "moving": []
+}

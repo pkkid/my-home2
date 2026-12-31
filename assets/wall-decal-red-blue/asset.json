@@ -1,0 +1,14 @@
+{
+  "id": "wall-decal-red-blue",
+  "name": "Wall sticker, a red and blue gecko",
+  "size": [0.159, 0.001, 0.157],
+  "size_tolerance": 0.01,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 1000},
+  "origin": "wall",
+  "status": "done",
+  "seen": ["video-upstairs 247.4"],
+  "estimated": ["the drawing is our own"],
+  "moving": []
+}

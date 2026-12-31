@@ -1,0 +1,20 @@
+{
+  "id": "enamel-white-outdoor",
+  "source": "drawn by materials/wicker-resin-brown/make.py",
+  "license": "made for this project",
+  "color": "#e4e4df",
+  "about": "White paint on outdoor steel and pipe covers",
+  "roughness_range": [
+    0.222,
+    0.441
+  ],
+  "size_m": [
+    0.25,
+    0.25
+  ],
+  "texels_per_m": 4096,
+  "files": {
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

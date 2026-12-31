@@ -1,0 +1,178 @@
+{
+ "id": "cabinet-run-base-back",
+ "name": "Back lower cabinets with granite counter and tile",
+ "size": [
+  3.752,
+  0.626,
+  1.65
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 20000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-downstairs 36.8",
+  "video-downstairs 40.7",
+  "video-downstairs 53.8",
+  "video-downstairs 54.8"
+ ],
+ "estimated": [
+  "toe kick color",
+  "bevel depths",
+  "insides. The owner said what they hold, and that the waste basket is under the sink on the right. The other cabinets have none"
+ ],
+ "surfaces": {
+  "counter": 0.914
+ },
+ "about": "Origin: the layout position. Objects: cabinets, hardware, counter (with splash), backsplash (tile, 8 mm in front of the wall at y 6.18, open around the pass-through). Hide backsplash if the room tiles its own wall. silver-front is a flat, empty strip at the front of the silverware drawer, for a small note",
+ "seats": [],
+ "moving": [
+  {
+   "object": "door-pots-left",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": -88,
+   "default": 0
+  },
+  {
+   "object": "door-pots-right",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": 95,
+   "default": 0
+  },
+  {
+   "object": "door-sink-right",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": 100,
+   "default": 0
+  },
+  {
+   "object": "drawer-silver",
+   "type": "slide",
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "travel": 0.36,
+   "default": 0
+  }
+ ],
+ "opens": [
+  {
+   "say": "pot cupboard",
+   "parts": [
+    "door-pots-left",
+    "door-pots-right"
+   ],
+   "free": true,
+   "unlit": true
+  },
+  {
+   "say": "cupboard under the sink",
+   "parts": [
+    "door-sink-right"
+   ],
+   "free": true,
+   "unlit": true
+  },
+  {
+   "say": "silverware drawer",
+   "parts": [
+    "drawer-silver"
+   ],
+   "free": true
+  }
+ ],
+ "shelves": [
+  {
+   "name": "pots-low",
+   "z": 0.101,
+   "min": [
+    -1.803,
+    -0.28
+   ],
+   "max": [
+    -1.092,
+    0.29
+   ],
+   "clear": 0.268,
+   "behind": "pot cupboard"
+  },
+  {
+   "name": "pots-middle",
+   "z": 0.385,
+   "min": [
+    -1.803,
+    -0.04
+   ],
+   "max": [
+    -1.092,
+    0.289
+   ],
+   "clear": 0.279,
+   "behind": "pot cupboard"
+  },
+  {
+   "name": "under-sink",
+   "z": 0.101,
+   "min": [
+    -0.028,
+    -0.275
+   ],
+   "max": [
+    0.33,
+    0.285
+   ],
+   "clear": 0.5,
+   "behind": "cupboard under the sink"
+  },
+  {
+   "name": "silver",
+   "z": 0.718,
+   "min": [
+    0.392,
+    -0.268
+   ],
+   "max": [
+    0.773,
+    0.178
+   ],
+   "clear": 0.1,
+   "on": "drawer-silver",
+   "behind": "silverware drawer"
+  },
+  {
+   "name": "silver-front",
+   "z": 0.718,
+   "min": [
+    0.392,
+    -0.262
+   ],
+   "max": [
+    0.773,
+    -0.15
+   ],
+   "clear": 0.1,
+   "on": "drawer-silver",
+   "behind": "silverware drawer"
+  }
+ ]
+}

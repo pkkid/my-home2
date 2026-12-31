@@ -1,0 +1,26 @@
+{
+ "id": "knife-block-wood",
+ "name": "Slanted knife block, reddish wood",
+ "size": [
+  0.114,
+  0.194,
+  0.241
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 11000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-downstairs 43.0"
+ ],
+ "estimated": [
+  "everything but color and shape"
+ ],
+ "seats": [],
+ "moving": [],
+  "loose": true,
+  "hold": {"kind": "thing", "say": "knife block"}
+}

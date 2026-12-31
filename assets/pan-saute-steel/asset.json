@@ -1,0 +1,79 @@
+{
+ "id": "pan-saute-steel",
+ "name": "Steel frying pan",
+ "size": [
+  0.26,
+  0.427,
+  0.066
+ ],
+ "size_tolerance": 0.03,
+ "loose": true,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 8000
+ },
+ "origin": "custom",
+ "seen": "The owner said that it is there. Own shapes",
+ "estimated": "all",
+ "moving": [],
+ "grip": [
+  0,
+  -0.22,
+  0.056
+ ],
+ "about": "State 5: used. From 30: what cooks in it, see web/src/engine/tableware.ts. The handle points toward -Y",
+ "status": "done",
+ "show": {
+  "leftovers": {
+   "state": [
+    5
+   ]
+  },
+  "eggs": {
+   "state": [
+    31
+   ]
+  },
+  "batter": {
+   "state": [
+    32,
+    33,
+    42,
+    43
+   ]
+  },
+  "peppers": {
+   "state": [
+    32,
+    42
+   ]
+  },
+  "omelet": {
+   "state": [
+    33,
+    34,
+    43,
+    44
+   ]
+  },
+  "cheese": {
+   "state": [
+    42,
+    43,
+    44
+   ]
+  },
+  "rest": {
+   "state": [
+    35,
+    45
+   ]
+  },
+  "rest-cheese": {
+   "state": [
+    45
+   ]
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "nightstand-3drawer-espresso",
+  "name": "Nightstand in dark espresso acacia with three drawers and slim silver pulls",
+  "size": [0.56, 0.46, 0.71],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 14000},
+  "status": "done",
+  "seen": ["video-upstairs 251.5", "video-upstairs 256.7", "video-upstairs 258.4"],
+  "estimated": ["depth", "back"],
+  "moving": [],
+  "surfaces": {"top": 0.71}
+}

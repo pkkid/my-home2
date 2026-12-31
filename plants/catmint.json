@@ -1,0 +1,41 @@
+{
+ "garden": true,
+ "name": "Catmint in flower",
+ "seed": 2,
+ "gloss": 0.5,
+ "fill": 0.1,
+ "clump": {
+  "radius": 0.05,
+  "lean": 16
+ },
+ "herbs": [
+  {
+   "id": "catmint",
+   "type": "catmint",
+   "count": 22,
+   "height": 0.34,
+   "wide": 0.36,
+   "leaf": 0.026,
+   "spike": 0.135,
+   "cells": [
+    "catmint"
+   ],
+   "spikes": [
+    "catmint-1",
+    "catmint-2"
+   ],
+   "tint": [
+    0.763,
+    0.779,
+    0.82
+   ],
+   "variants": 3,
+   "parts": 3
+  }
+ ],
+ "sway": {
+  "stem": 0.1,
+  "leaf": 0.25,
+  "speed": 0.7
+ }
+}

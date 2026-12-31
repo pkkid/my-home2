@@ -1,0 +1,16 @@
+{
+  "id": "paver-concrete-mixed",
+  "note": "Concrete pavers: muted red in the left meter, gray in the right one. Every paver takes its own spot. Made by materials/paver-concrete-mixed/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    2.0,
+    1.0
+  ],
+  "texels_per_m": 1024,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

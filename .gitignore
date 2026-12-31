@@ -1,0 +1,26 @@
+# Private: videos, floor plan, listing. Never commit.
+reference/
+
+.tools/
+build/
+node_modules/
+dist/
+# full-size source skies, fetched again with pipeline/fetch_polyhaven.py
+materials/*/sky.hdr
+__pycache__/
+*.blend1
+# links to build/pack
+web/public/data
+web/public/blockout
+# in a worktree these are links
+/reference
+/.tools
+/build
+# Notes and screenshots sent from the game with F1
+.devnotes/
+# Vite cache, when a tool runs from the root
+.vite/
+.wrangler/
+
+# Owner originals: plans and videos. Private, never commit.
+/resources

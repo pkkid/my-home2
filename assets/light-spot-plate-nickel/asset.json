@@ -1,0 +1,25 @@
+{
+  "id": "light-spot-plate-nickel",
+  "name": "Ceiling plate with three small spots",
+  "size": [
+    0.27,
+    0.27,
+    0.13
+  ],
+  "size_tolerance": 0.03,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "ceiling",
+  "status": "done",
+  "seen": [
+    "video-downstairs 77",
+    "video-downstairs 78.5"
+  ],
+  "estimated": [
+    "all details, blurred"
+  ],
+  "moving": []
+}

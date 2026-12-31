@@ -1,0 +1,24 @@
+{
+  "id": "ball-white-small",
+  "name": "Small white ball with a flat foot",
+  "size": [
+    0.04,
+    0.04,
+    0.04
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 152.4",
+    "video-downstairs 155"
+  ],
+  "estimated": [],
+  "moving": [],
+  "hold": {"kind": "thing", "say": "ball"}
+}

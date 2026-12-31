@@ -1,0 +1,23 @@
+{
+  "id": "art-family-kids-8",
+  "name": "Child's painting, lighthouse at sunset",
+  "size": [
+    0.145,
+    0.004,
+    0.205
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, from the owner's photo, cropped to the picture. License of the picture: owner's artwork, only for this walkthrough",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "owner photo family-room-front-wall"
+  ],
+  "estimated": [
+    "depth"
+  ],
+  "moving": []
+}

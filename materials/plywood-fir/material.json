@@ -1,0 +1,16 @@
+{
+  "id": "plywood-fir",
+  "note": "One sheet of sheathing plywood, grain along u. Made by materials/plywood-fir/make.py",
+  "source": "drawn by materials/lumber-treated-tan/make.py",
+  "license": "Original work",
+  "size_m": [
+    2.441,
+    1.2205
+  ],
+  "texels_per_m": 839,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

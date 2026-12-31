@@ -1,0 +1,28 @@
+{
+  "id": "succulent-small-white-pot",
+  "name": "Small succulent in a square white pot",
+  "size": [
+    0.082,
+    0.082,
+    0.095
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 7000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 25.9",
+    "video-upstairs 30.0",
+    "video-upstairs 40.7"
+  ],
+  "estimated": [
+    "leaf count"
+  ],
+  "seats": [],
+  "moving": [],
+  "size_tolerance": 0.03,
+  "hold": {"kind": "thing", "say": "succulent"}
+}

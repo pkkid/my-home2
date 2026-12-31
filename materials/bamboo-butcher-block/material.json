@@ -1,0 +1,22 @@
+{
+  "id": "bamboo-butcher-block",
+  "source": "https://polyhaven.com/a/bamboo_veneer, cut into strips by materials/enamel-black-cabinet/make.py",
+  "license": "CC0-1.0",
+  "about": "Oiled bamboo work top of 20 mm strips, grain along u",
+  "roughness_range": [
+    0.28,
+    0.5
+  ],
+  "normal_strength": 0.6,
+  "size_m": [
+    1.2,
+    1.2
+  ],
+  "texels_per_m": 1000,
+  "screen_reflections": true,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

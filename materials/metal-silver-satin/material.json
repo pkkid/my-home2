@@ -1,0 +1,21 @@
+{
+  "id": "metal-silver-satin",
+  "source": "made for this project (materials/paint-cabinet-teal/make.py)",
+  "license": "Original work",
+  "roughness": 0.36,
+  "roughness_range": [
+    0.26,
+    0.48
+  ],
+  "metallic": 0.4,
+  "normal_strength": 0.2,
+  "size_m": [
+    0.3,
+    0.3
+  ],
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

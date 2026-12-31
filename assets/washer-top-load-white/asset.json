@@ -1,0 +1,48 @@
+{
+ "id": "washer-top-load-white",
+ "name": "Washer, white top loader, smoked glass lid, silver console, opens",
+ "size": [
+  0.69,
+  0.756,
+  1.1
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 22000
+ },
+ "status": "done",
+ "seen": [
+  "video-downstairs 78.8",
+  "video-downstairs 81.7",
+  "video-downstairs 82.5"
+ ],
+ "estimated": [
+  "front, mostly hidden",
+  "inside"
+ ],
+ "seats": [],
+ "moving": [
+  {
+   "object": "lid",
+   "type": "hinge",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "travel": 86
+  }
+ ],
+ "origin": "custom",
+ "surfaces": {},
+ "opens": [
+  {
+   "say": "washer",
+   "parts": [
+    "lid"
+   ],
+   "free": true
+  }
+ ]
+}

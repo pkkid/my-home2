@@ -1,0 +1,21 @@
+{
+  "id": "terracotta-clay",
+  "source": "drawn by materials/wicker-resin-brown/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Orange fired clay of a flower pot, wheel rings along u",
+  "roughness_range": [
+    0.7,
+    0.93
+  ],
+  "size_m": [
+    0.24,
+    0.24
+  ],
+  "texels_per_m": 4267,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "lens-opener-light",
+  "source": "made for this project",
+  "license": "made for this project",
+  "about": "Milky lens of the light on a garage door opener",
+  "kind": "emissive",
+  "color": "#f4f3ef",
+  "roughness": 0.34
+}

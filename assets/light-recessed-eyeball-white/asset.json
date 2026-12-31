@@ -1,0 +1,25 @@
+{
+  "id": "light-recessed-eyeball-white",
+  "name": "Recessed eyeball light, white",
+  "size": [
+    0.192,
+    0.192,
+    0.039
+  ],
+  "size_tolerance": 0.012,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3500
+  },
+  "origin": "ceiling",
+  "status": "done",
+  "seen": [
+    "video-downstairs 64",
+    "video-downstairs 68"
+  ],
+  "estimated": [
+    "how the ball is turned"
+  ],
+  "moving": []
+}

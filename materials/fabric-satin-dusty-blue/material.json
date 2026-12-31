@@ -1,0 +1,20 @@
+{
+  "id": "fabric-satin-dusty-blue",
+  "source": "drawn by materials/wood-black-brown-foil/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.6,
+    0.6
+  ],
+  "roughness": 0.62,
+  "normal_strength": 0.45,
+  "sheen": 0.18,
+  "sheen_color": "#d5dfeb",
+  "sheen_roughness": 0.45,
+  "translucency": 0.08,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  },
+  "sheet": true
+}

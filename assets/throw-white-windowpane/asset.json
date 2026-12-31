@@ -1,0 +1,25 @@
+{
+  "id": "throw-white-windowpane",
+  "name": "White plush throw with a dark check, over the back of the charcoal sofa",
+  "size": [
+    0.65,
+    0.4,
+    0.45
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6500
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 126.8",
+    "video-upstairs 131.4",
+    "video-upstairs 132.6",
+    "video-upstairs 146.3"
+  ],
+  "estimated": [
+    "the side toward the desk"
+  ],
+  "size_tolerance": 0.06
+}

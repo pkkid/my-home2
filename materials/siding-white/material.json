@@ -1,0 +1,7 @@
+{
+  "id": "siding-white",
+  "source": "made for this project",
+  "color": "#e9e9e5",
+  "roughness": 0.45,
+  "laps": { "pitch": 0.115, "bottom": -0.12, "depth": 0.014 }
+}

@@ -1,0 +1,24 @@
+{
+ "id": "electric-meter-box",
+ "name": "Gray meter box with a round glass meter",
+ "size": [
+  0.25,
+  0.15,
+  0.8
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 6000
+ },
+ "origin": "wall",
+ "status": "done",
+ "seen": [
+  "video-outside 133"
+ ],
+ "estimated": [
+  "dial face, no figures",
+  "depth"
+ ],
+ "moving": []
+}

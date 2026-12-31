@@ -1,0 +1,21 @@
+{
+  "id": "hose-green-dark",
+  "source": "drawn by materials/wicker-resin-brown/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Garden hose, u along it, v once around",
+  "roughness_range": [
+    0.28,
+    0.443
+  ],
+  "size_m": [
+    0.06,
+    0.06
+  ],
+  "texels_per_m": 8533,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

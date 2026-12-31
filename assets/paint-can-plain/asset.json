@@ -1,0 +1,21 @@
+{
+  "id": "paint-can-plain",
+  "name": "Paint can with a plain pale label and a wire handle",
+  "size": [
+    0.17,
+    0.17,
+    0.195
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2600
+  },
+  "origin": "floor",
+  "seen": "video-basement and photos of the basement",
+  "estimated": "sizes, within a few cm",
+  "moving": [],
+  "status": "done",
+  "loose": true,
+  "hold": {"kind": "thing", "say": "paint can"}
+}

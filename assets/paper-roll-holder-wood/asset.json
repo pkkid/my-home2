@@ -1,0 +1,24 @@
+{
+  "id": "paper-roll-holder-wood",
+  "name": "Wood tabletop holder with a roll of white paper",
+  "size": [
+    0.42,
+    0.18,
+    0.24
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 152.9",
+    "video-upstairs 156.4"
+  ],
+  "estimated": [
+    "sides"
+  ],
+  "moving": []
+}

@@ -1,0 +1,9 @@
+{
+  "id": "drink-dark-brown",
+  "source": "made for this project (materials/label-bar/make.py)",
+  "license": "Original work",
+  "color": "#2a1006",
+  "roughness": 0.05,
+  "about": "Dark rum seen through a bottle",
+  "files": {}
+}

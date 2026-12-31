@@ -1,0 +1,19 @@
+{
+  "id": "apple-skin-gala",
+  "source": "drawn by materials/porcelain-lotus-blue/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Skin of a red and yellow apple",
+  "size_m": [
+    0.2,
+    0.085
+  ],
+  "roughness_range": [
+    0.32,
+    0.42
+  ],
+  "files": {
+    "color": "color.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

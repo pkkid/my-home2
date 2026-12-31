@@ -1,0 +1,21 @@
+{
+  "id": "mosaic-shards-white",
+  "source": "drawn by materials/porcelain-lotus-blue/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Broken white glass and mirror in light grout",
+  "size_m": [
+    0.09,
+    0.09
+  ],
+  "roughness_range": [
+    0.1,
+    0.7
+  ],
+  "normal_strength": 0.7,
+  "files": {
+    "color": "color.jpg",
+    "roughness": "roughness.jpg",
+    "normal": "normal.jpg"
+  }
+}

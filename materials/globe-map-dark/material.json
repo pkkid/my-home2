@@ -1,0 +1,14 @@
+{
+  "id": "globe-map-dark",
+  "source": "made for this project (draw.py), land outlines from Natural Earth 1:110m",
+  "license": "made for this project, outlines public domain",
+  "files": {
+    "color": "color.jpg"
+  },
+  "size_m": [
+    0.877,
+    0.438
+  ],
+  "roughness": 0.16,
+  "texels_per_m": 2340
+}

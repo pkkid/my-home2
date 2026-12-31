@@ -1,0 +1,25 @@
+{
+  "id": "desk-walnut-butcher-block-long",
+  "name": "Wall to wall desk top, two walnut butcher block boards",
+  "size": [
+    3.27,
+    0.71,
+    0.083
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1500
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 128.0",
+    "video-upstairs 137.2",
+    "video-upstairs 139.2",
+    "video-upstairs 164.7"
+  ],
+  "estimated": [
+    "a thin steel rail under the rear edge, which nobody saw"
+  ],
+  "origin": "custom"
+}

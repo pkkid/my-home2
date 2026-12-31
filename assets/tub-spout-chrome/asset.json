@@ -1,0 +1,54 @@
+{
+  "id": "tub-spout-chrome",
+  "name": "Tub spout, chrome",
+  "size": [
+    0.06,
+    0.146,
+    0.0745
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 44.7",
+    "video-upstairs 43.8"
+  ],
+  "estimated": [],
+  "seats": [],
+  "moving": [
+    {
+      "object": "diverter",
+      "type": "slide",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "travel": 0.012,
+      "default": 0
+    }
+  ],
+  "origin": "custom",
+  "water": [
+    {
+      "say": "tub",
+      "lever": "shower-valve-oval-chrome:lever",
+      "from": [
+        0,
+        -0.053,
+        0.001
+      ],
+      "way": [
+        0,
+        0,
+        -1
+      ],
+      "radius": 0.012,
+      "kind": "stream",
+      "knob": "diverter"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "propane-tank-tall",
+ "name": "Tall white propane cylinder with collar and lid",
+ "size": [
+  0.75,
+  0.75,
+  1.2
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 15000
+ },
+ "origin": "floor",
+ "status": "done",
+ "seen": [
+  "video-outside 92",
+  "video-outside 131"
+ ],
+ "estimated": [
+  "valve side hidden by the lid"
+ ],
+ "moving": []
+}

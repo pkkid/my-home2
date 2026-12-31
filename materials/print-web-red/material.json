@@ -1,0 +1,16 @@
+{
+  "id": "print-web-red",
+  "about": "Cotton comforter cover, a big pale gray spider of our own on a web of slate lines, red fading to slate blue. One picture, uv from 0 to 1",
+  "source": "made for this project (materials/print-web-red/make.py)",
+  "license": "made for this project",
+  "roughness": 0.86,
+  "size_m": [
+    2.2,
+    1.95
+  ],
+  "color": "#e6dede",
+  "sheen": 0.12,
+  "files": {
+    "color": "color.jpg"
+  }
+}

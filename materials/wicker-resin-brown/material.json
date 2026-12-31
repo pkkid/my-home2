@@ -1,0 +1,22 @@
+{
+  "id": "wicker-resin-brown",
+  "source": "drawn by materials/wicker-resin-brown/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "normal_strength": 1.0,
+  "about": "Flat brown resin strands, woven. Strands run along u",
+  "roughness_range": [
+    0.34,
+    0.62
+  ],
+  "size_m": [
+    0.352,
+    0.352
+  ],
+  "texels_per_m": 5818,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

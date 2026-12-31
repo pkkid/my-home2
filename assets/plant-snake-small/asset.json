@@ -1,0 +1,26 @@
+{
+  "id": "plant-snake-small",
+  "name": "Yellow-edged snake plant in a white pot",
+  "size": [
+    0.36,
+    0.3,
+    0.55
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 131",
+    "video-upstairs 137",
+    "video-upstairs 139"
+  ],
+  "estimated": [
+    "back leaves"
+  ],
+  "moving": [],
+  "size_tolerance": 0.03
+}

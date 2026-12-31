@@ -1,0 +1,22 @@
+{
+ "id": "plates-stack-small",
+ "name": "Stack of seven dessert plates",
+ "size": [
+  0.188,
+  0.188,
+  0.054
+ ],
+ "size_tolerance": 0.03,
+ "loose": true,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 6500
+ },
+ "origin": "floor",
+ "seen": "The owner said that it is there. Own shapes",
+ "estimated": "all",
+ "moving": [],
+ "about": "",
+ "status": "done"
+}

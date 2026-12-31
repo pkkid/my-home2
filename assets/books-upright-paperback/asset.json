@@ -1,0 +1,28 @@
+{
+  "id": "books-upright-paperback",
+  "name": "Fourteen paperbacks",
+  "size": [
+    0.29,
+    0.155,
+    0.22
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1100
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 146.5",
+    "video-downstairs 152.4",
+    "video-downstairs 155"
+  ],
+  "estimated": [
+    "designs of the spines"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02,
+  "hold": {"kind": "armful", "say": "books"}
+}

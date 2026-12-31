@@ -1,0 +1,19 @@
+{
+  "id": "window-slider-side",
+  "name": "Side window of the back left bedroom",
+  "size": [
+    1.346,
+    0.227,
+    0.967
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "custom",
+  "seen": "video-upstairs 3:12 to 3:32",
+  "estimated": "sash grid, half hidden by shades (3 x 2 each)",
+  "moving": [],
+  "status": "done"
+}

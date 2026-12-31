@@ -1,0 +1,44 @@
+{
+  "id": "chaise-cream-tufted",
+  "name": "Armless chaise in beige microsuede with diamond tufting",
+  "size": [
+    0.8,
+    1.54,
+    0.82
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 30000
+  },
+  "status": "done",
+  "size_tolerance": 0.02,
+  "seen": [
+    "owner's side drawing",
+    "owner's photo from the front",
+    "video-downstairs 247",
+    "video-downstairs 283.4"
+  ],
+  "estimated": [
+    "size: fitted to the photo, about 3 percent",
+    "outside of the back",
+    "rear legs"
+  ],
+  "seats": [
+    {
+      "position": [
+        0,
+        0.55,
+        0.35
+      ],
+      "facing": 0,
+      "kind": "lie",
+      "eye": 1.0,
+      "stand": [
+        0.7,
+        -0.3
+      ]
+    }
+  ],
+  "moving": []
+}

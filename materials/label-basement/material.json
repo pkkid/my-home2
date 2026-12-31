@@ -1,0 +1,16 @@
+{
+  "id": "label-basement",
+  "note": "Old cards and the list of circuits, our own design. Made by materials/label-basement/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.7,
+  "size_m": [
+    0.42,
+    0.32
+  ],
+  "texels_per_m": 2600,
+  "files": {
+    "color": "color.jpg"
+  }
+}

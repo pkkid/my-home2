@@ -1,0 +1,24 @@
+{
+  "id": "book-single",
+  "name": "Novel, lying flat",
+  "size": [
+    0.24,
+    0.17,
+    0.029
+  ],
+  "loose": true,
+  "size_tolerance": 0.012,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1500
+  },
+  "status": "done",
+  "seen": [],
+  "estimated": [
+    "everything: chosen for staging, not in the video"
+  ],
+  "seats": [],
+  "moving": [],
+  "hold": {"kind": "book", "say": "book"}
+}

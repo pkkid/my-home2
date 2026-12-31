@@ -1,0 +1,9 @@
+{
+  "id": "food-egg-raw",
+  "source": "made for this project (materials/food-egg-cooked/make.py)",
+  "license": "Original work",
+  "color": "#eeae2e",
+  "roughness": 0.12,
+  "about": "Beaten egg",
+  "files": {}
+}

@@ -1,0 +1,25 @@
+{
+ "id": "remote-small-black",
+ "name": "Remote of the adjustable bed: head up and down, feet up and down, flat",
+ "size": [
+  0.045,
+  0.13,
+  0.02
+ ],
+ "loose": true,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 4000
+ },
+ "status": "done",
+ "size_tolerance": 0.012,
+ "seen": [
+  "video-upstairs 77",
+  "video-upstairs 79"
+ ],
+ "estimated": [
+  "buttons, because the video shows only a slim dark remote"
+ ],
+ "moving": []
+}

@@ -1,0 +1,28 @@
+{
+ "id": "plant-green-vase",
+ "name": "Glossy leafy stems in a green glass vase",
+ "size": [
+  0.341,
+  0.242,
+  0.408
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 17000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-downstairs 36.8",
+  "video-downstairs 41.0"
+ ],
+ "estimated": [
+  "depth"
+ ],
+ "seats": [],
+ "moving": [],
+ "about": "Origin: middle of the vase",
+  "loose": true,
+  "hold": {"kind": "armful", "say": "plant"}
+}

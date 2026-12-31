@@ -1,0 +1,111 @@
+{
+ "garden": true,
+ "name": "Japanese holly",
+ "seed": 7,
+ "bark": "bark-twig-gray",
+ "gloss": 1.2,
+ "form": {
+  "step": 0.06,
+  "stem_radius": 0.026,
+  "tip": 0.0017,
+  "pipe": 2.35,
+  "bark_m": 0.2,
+  "heart": 0.55,
+  "dense": 0.6,
+  "stems": [
+   {
+    "count": 8,
+    "angle": [
+     12,
+     44
+    ],
+    "spread": 0.16,
+    "length": [
+     0.45,
+     0.75
+    ],
+    "up": 0.06,
+    "wiggle": 0.09
+   }
+  ],
+  "clouds": [
+   {
+    "kind": "turned",
+    "points": 2300,
+    "base": 0.42,
+    "top": 1.5,
+    "radius": 0.9,
+    "profile": [
+     0.62,
+     0.95,
+     1.0,
+     0.94,
+     0.76,
+     0.42
+    ],
+    "shell": 0.4,
+    "lumps": 0.16,
+    "turn": 2.0
+   }
+  ],
+  "fill": {
+   "reach": 0.55,
+   "kill": 0.088,
+   "momentum": 0.35,
+   "rise": 0.18,
+   "wiggle": 0.14
+  }
+ },
+ "sprigs": [
+  {
+   "type": "shoot",
+   "cells": [
+    "holly-1"
+   ],
+   "twig": 0.075,
+   "count": 9,
+   "order": "spiral",
+   "leaf": 0.04,
+   "tint": [
+    1.023,
+    1.045,
+    1.1
+   ],
+   "angle": 58,
+   "toward": 0.1,
+   "light": 0.9,
+   "lift": 0.6,
+   "droop": 0.25,
+   "fold": 0.12,
+   "rows": 1,
+   "cols": 2,
+   "rod": 1,
+   "stalk": 0.06,
+   "small": 0.75,
+   "new": [
+    "holly-2"
+   ],
+   "new_from": 0.8,
+   "new_size": 0.8,
+   "spacing": 0.026,
+   "max_radius": 0.0042,
+   "twig_angle": 42,
+   "reach_up": 0.35,
+   "reach_out": 0.4,
+   "variants": 4,
+   "stem": "#6a7443",
+   "twig_radius": 0.0012,
+   "sizes": [
+    0.8,
+    1.2
+   ]
+  }
+ ],
+ "sway": {
+  "trunk": 0.004,
+  "limb": 0.025,
+  "side": 0.05,
+  "leaf": 0.12,
+  "speed": 0.55
+ }
+}

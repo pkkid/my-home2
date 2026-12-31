@@ -1,0 +1,9 @@
+{
+  "id": "drink-dark-red",
+  "source": "made for this project (materials/label-bar/make.py)",
+  "license": "Original work",
+  "color": "#4a0c12",
+  "roughness": 0.05,
+  "about": "Sweet vermouth or grenadine seen through a bottle",
+  "files": {}
+}

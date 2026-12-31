@@ -1,0 +1,26 @@
+{
+ "id": "planter-pink-round",
+ "name": "Magenta plastic pot with white daisies",
+ "size": [
+  0.328,
+  0.346,
+  0.447
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 36000
+ },
+ "origin": "floor",
+ "status": "done",
+ "seen": [
+  "video-outside 150",
+  "video-outside 155"
+ ],
+ "estimated": [
+  "the plant",
+  "pot profile"
+ ],
+ "moving": [],
+ "size_tolerance": 0.03
+}

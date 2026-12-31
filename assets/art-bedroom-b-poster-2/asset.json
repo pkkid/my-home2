@@ -1,0 +1,25 @@
+{
+  "id": "art-bedroom-b-poster-2",
+  "name": "Hero poster in a clip frame, 2 of 3",
+  "size": [
+    0.28,
+    0.0113,
+    0.445
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, from a straight-on photo, cropped to the picture. License of the picture: owner's artwork, only for this walkthrough",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "the owner's photo in reference/artwork/",
+    "video-upstairs 239.33",
+    "video-upstairs 239 to 248"
+  ],
+  "estimated": [
+    "thickness of glass and back board"
+  ],
+  "moving": []
+}

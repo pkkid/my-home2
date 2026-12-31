@@ -1,0 +1,40 @@
+{
+  "id": "tub-alcove-white-60in",
+  "name": "Alcove tub, white enamel, recessed apron",
+  "size": [
+    1.48,
+    0.735,
+    0.35
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 8000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 30.0",
+    "video-upstairs 44.7",
+    "video-upstairs 48.9",
+    "video-upstairs 50.5"
+  ],
+  "estimated": [
+    "inside depth",
+    "slope of the back rest"
+  ],
+  "wash": [
+    [
+      -0.665,
+      -0.27
+    ],
+    [
+      0.665,
+      0.295
+    ]
+  ],
+  "seats": [],
+  "moving": [],
+  "surfaces": {
+    "rim": 0.35
+  }
+}

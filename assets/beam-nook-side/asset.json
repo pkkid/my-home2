@@ -1,0 +1,19 @@
+{
+  "id": "beam-nook-side",
+  "name": "Orange-brown timber along the side walls of the nook",
+  "size": [
+    2.489,
+    0.13,
+    0.13
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 14000
+  },
+  "origin": "floor",
+  "seen": "video-downstairs 0:58 to 1:12",
+  "estimated": "cracks and knots are our own",
+  "moving": [],
+  "status": "done"
+}

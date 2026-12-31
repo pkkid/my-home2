@@ -1,0 +1,19 @@
+{
+ "id": "fabric-elastic-gray",
+ "about": "Ribbed elastic band, light gray, ribs along u",
+ "source": "made for this project (make.py)",
+ "license": "Original work",
+ "color": "#c4c4c2",
+ "roughness": 0.9,
+ "normal_strength": 0.6,
+ "sheen": 0.15,
+ "size_m": [
+  0.025,
+  0.025
+ ],
+ "texels_per_m": 20480,
+ "files": {
+  "color": "color.jpg",
+  "normal": "normal.jpg"
+ }
+}

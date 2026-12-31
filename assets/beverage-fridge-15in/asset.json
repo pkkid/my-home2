@@ -1,0 +1,104 @@
+{
+ "id": "beverage-fridge-15in",
+ "name": "Built-in beverage fridge with a glass door",
+ "size": [
+  0.372,
+  0.632,
+  0.861
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 16000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-downstairs 33.8",
+  "video-downstairs 36.8",
+  "video-downstairs 37.1"
+ ],
+ "estimated": [
+  "inside depth",
+  "shelf wire",
+  "light",
+  "opening angle"
+ ],
+ "seats": [],
+ "moving": [
+  {
+   "object": "door",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": 110,
+   "default": 0
+  },
+  {
+   "object": "door-glass",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": 110,
+   "default": 0
+  }
+ ],
+ "about": "Origin: the layout position, the handle reaches 0.036 in front of it",
+ "opens": [
+  {
+   "say": "beverage fridge",
+   "parts": [
+    "door",
+    "door-glass"
+   ]
+  }
+ ],
+ "display_note": "`temperature` is a small blue readout, not a clock",
+ "shelves": [
+  {
+   "name": "top",
+   "z": 0.605,
+   "min": [
+    -0.145,
+    -0.212
+   ],
+   "max": [
+    0.145,
+    0.178
+   ],
+   "clear": 0.18
+  },
+  {
+   "name": "middle",
+   "z": 0.335,
+   "min": [
+    -0.145,
+    -0.212
+   ],
+   "max": [
+    0.145,
+    0.178
+   ],
+   "clear": 0.255
+  },
+  {
+   "name": "bottom",
+   "z": 0.17,
+   "min": [
+    -0.148,
+    -0.2
+   ],
+   "max": [
+    0.148,
+    0.185
+   ],
+   "clear": 0.15
+  }
+ ]
+}

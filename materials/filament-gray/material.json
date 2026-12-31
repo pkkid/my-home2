@@ -1,0 +1,16 @@
+{
+  "id": "filament-gray",
+  "about": "Gray printing filament",
+  "source": "drawn by materials/paint-furniture-graphite/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.05,
+    0.028000000000000004
+  ],
+  "roughness": 0.4,
+  "normal_strength": 0.8,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

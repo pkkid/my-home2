@@ -1,0 +1,16 @@
+{
+  "id": "print-waves-navy",
+  "license": "made for this project",
+  "source": "drawn by materials/print-cat-runner/make.py",
+  "about": "Desk mat with waves drawn in white ink on dark navy. One picture",
+  "size_m": [
+    0.8,
+    0.35
+  ],
+  "roughness": 0.9,
+  "normal_strength": 0.4,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

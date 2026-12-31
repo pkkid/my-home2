@@ -1,0 +1,23 @@
+{
+ "id": "conduit-gray-meter",
+ "name": "Gray pipe from the meter box up to the roof",
+ "size": [
+  0.096,
+  0.073,
+  2.76
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 2500
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-outside 133"
+ ],
+ "estimated": [
+  "length"
+ ],
+ "moving": []
+}

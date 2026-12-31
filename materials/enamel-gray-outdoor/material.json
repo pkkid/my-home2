@@ -1,0 +1,20 @@
+{
+  "id": "enamel-gray-outdoor",
+  "source": "drawn by materials/wicker-resin-brown/make.py",
+  "license": "made for this project",
+  "color": "#8d9192",
+  "about": "Gray paint of an electric meter box",
+  "roughness_range": [
+    0.366,
+    0.582
+  ],
+  "size_m": [
+    0.25,
+    0.25
+  ],
+  "texels_per_m": 4096,
+  "files": {
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "brick-built-mech-gray",
+  "name": "Gray armored suit of toy bricks with a cannon on its shoulder",
+  "size": [0.144, 0.049, 0.16],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 9000},
+  "origin": "floor",
+  "status": "done",
+  "seen": "Owner's photo family-room-mantel, D 2:05 and 2:15",
+  "estimated": ["Its back"],
+  "moving": [],
+  "loose": true,
+  "hold": {"kind": "thing", "say": "brick robot"}
+}

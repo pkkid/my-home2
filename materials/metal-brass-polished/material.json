@@ -1,0 +1,20 @@
+{
+  "id": "metal-brass-polished",
+  "source": "made for this project (materials/plastic-black-satin/draw.py)",
+  "license": "made for this project",
+  "color": "#d6b981",
+  "roughness": 0.25,
+  "roughness_range": [
+    0.16,
+    0.34
+  ],
+  "files": {
+    "roughness": "roughness.jpg"
+  },
+  "size_m": [
+    0.2,
+    0.2
+  ],
+  "metallic": 1.0,
+  "texels_per_m": 1200
+}

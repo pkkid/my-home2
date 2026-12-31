@@ -1,0 +1,26 @@
+{
+  "id": "art-office-small-dark",
+  "name": "Moss, leaves, and berries in a deep black frame",
+  "size": [
+    0.305,
+    0.045,
+    0.305
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, from a straight-on photo, cropped to the picture. License of the picture: owner's artwork, only for this walkthrough",
+  "budget": {
+    "triangles": 24000
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "the owner's photo in reference/artwork/",
+    "video-upstairs 130.5",
+    "video-upstairs 130.2 to 135"
+  ],
+  "estimated": [
+    "depth of the frame and of the moss"
+  ],
+  "moving": [],
+  "size_tolerance": 0.012
+}

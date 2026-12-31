@@ -1,0 +1,26 @@
+{
+  "id": "art-loft-tree-clouds",
+  "name": "Tree against clouds, clipped glass",
+  "size": [
+    0.48,
+    0.0073,
+    0.33
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, from a straight-on photo and video frames, cropped to the picture. License of the picture: owner's artwork, only for this walkthrough",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "the owner's photo in reference/artwork/",
+    "video-upstairs 21.0",
+    "video-upstairs 3.3 to 6",
+    "video-upstairs 19.3 to 21.75"
+  ],
+  "estimated": [
+    "thickness of glass and back board"
+  ],
+  "moving": []
+}

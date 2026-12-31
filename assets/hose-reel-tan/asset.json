@@ -1,0 +1,26 @@
+{
+ "id": "hose-reel-tan",
+ "name": "Tan hose reel cart with a dark green hose",
+ "size": [
+  0.52,
+  0.453,
+  0.942
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 27000
+ },
+ "origin": "floor",
+ "status": "done",
+ "seen": [
+  "video-outside 131",
+  "video-outside 132",
+  "video-outside 133"
+ ],
+ "estimated": [
+  "back",
+  "crank"
+ ],
+ "moving": []
+}

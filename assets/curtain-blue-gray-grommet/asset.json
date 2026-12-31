@@ -1,0 +1,36 @@
+{
+  "id": "curtain-blue-gray-grommet",
+  "name": "Blue-gray satin curtain on grommets for the sliding door",
+  "size": [
+    0.6,
+    0.1,
+    2.215
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 13000
+  },
+  "origin": "floor",
+  "size_tolerance": 0.03,
+  "status": "done",
+  "seen": [
+    "video-downstairs 137, 139, 157 to 160"
+  ],
+  "estimated": [
+    "number of folds"
+  ],
+  "covers": {
+    "say": "curtain",
+    "kind": "slide",
+    "parts": [
+      "cloth",
+      "rings"
+    ],
+    "area": [
+      1.83,
+      2.03
+    ]
+  },
+  "moving": []
+}

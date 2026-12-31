@@ -1,0 +1,27 @@
+"""A brown ukulele. It hangs in ukulele-hook-pine. Origin: middle of its back, where it is thickest."""
+from kidkit import *
+
+
+def build():
+    W = "wood-mahogany-satin"; z0 = -0.285; f, b = -0.066, -0.008; parts = []                     # front and back of the body
+    half = [(0.0, 0.0), (0.040, 0.0022), (0.068, 0.014), (0.084, 0.038), (0.0885, 0.066), (0.083, 0.094), (0.069, 0.116), (0.0565, 0.134), (0.0530, 0.150), (0.0560, 0.168), (0.0640, 0.186), (0.0665, 0.204), (0.0600, 0.222), (0.043, 0.236), (0.022, 0.2415), (0.0, 0.2425)]
+    side = smooth_line(half, 40); ring = [(x, z) for x, z in side] + [(-x, z) for x, z in side[-2:0:-1]]; shift = lambda e: [((abs(x) - e * min(1, abs(x) / 0.03)) * (1 if x >= 0 else -1), 0.12 + (z - 0.12) * (1 - e / 0.12)) for x, z in ring]
+    o = loft("body", [[(x, y, z0 + z) for x, z in shift(e)] for y, e in ((b, 0.0020), (b - 0.0012, 0.0004), (b - 0.0022, 0.0), (f + 0.0022, 0.0), (f + 0.0012, 0.0004), (f, 0.0018))], W, angle=32); grain(o, "z", 4); parts.append(o)
+    for y in (f + 0.0006, b - 0.0006): parts.append(rod("binding", [(x, y, z0 + z) for x, z in shift(0.0002)][::2], 0.0011, "wood-antique-dark", 5, closed=True))
+    hz = z0 + 0.158; h = lathe("hole", [(0.0245, 0), (0, 0.0)], "rubber-black", segments=32); place(h, (0, f - 0.0004, hz), (0, -1, 0)); parts.append(h)
+    for r0, r1, m in ((0.0245, 0.0275, W), (0.0275, 0.0288, "wood-pine-pale"), (0.0288, 0.0312, "wood-ebony"), (0.0312, 0.0322, "wood-pine-pale")): t = turned("ring", [(r0, 0), (r0, 0.0010), (r1, 0.0010), (r1, 0)], m, 32); place(t, (0, f - 0.0001, hz), (0, -1, 0)); parts.append(t)
+    top = f - 0.0075; nut = z0 + 0.445                                                            # neck, fingerboard, frets
+    parts.append(loft("neck", [[(x * w, y, z) for x, y in ((-1, top + 0.0040), (-0.96, top + 0.0100), (-0.72, top + 0.0100 + d * 0.62), (-0.36, top + 0.0100 + d * 0.93), (0, top + 0.0100 + d), (0.36, top + 0.0100 + d * 0.93), (0.72, top + 0.0100 + d * 0.62), (0.96, top + 0.0100), (1, top + 0.0040))] for z, w, d in ((z0 + 0.228, 0.0225, 0.040), (z0 + 0.242, 0.0222, 0.030), (z0 + 0.262, 0.0216, 0.0165), (z0 + 0.34, 0.0200, 0.0120), (nut, 0.0180, 0.0110), (nut + 0.010, 0.0180, 0.0085))], W, angle=40)); grain(parts[-1], "z", 6)
+    parts.append(loft("board", [[(-w, top + 0.0045, z), (-w, top + 0.0008, z), (-w + 0.001, top, z), (w - 0.001, top, z), (w, top + 0.0008, z), (w, top + 0.0045, z)] for z, w in ((z0 + 0.192, 0.0232), (z0 + 0.193, 0.0234), (nut - 0.0005, 0.0180))], "wood-ebony", angle=30)); scale = 0.343
+    for i in range(1, 15): z = nut - scale * (1 - 2 ** (-i / 12)); w = 0.0180 + (nut - z) / (nut - z0 - 0.193) * 0.0053; parts.append(rod("fret", [(-w + 0.0004, top - 0.0002, z), (w - 0.0004, top - 0.0002, z)], 0.0008, "metal-nickel", 6))
+    for i in (5, 7, 10, 12): z = nut - scale * (1 - 2 ** (-(i - 0.5) / 12)); parts.append(turned("dot", [(0.0024, 0), (0.0024, 0.0002), (0, 0.0002)], "plastic-ivory-gloss", 12)); place(parts[-1], (0, top - 0.00005, z), (0, -1, 0))
+    parts.append(box("nut", (-0.0180, top - 0.0022, nut - 0.0004), (0.0180, top + 0.004, nut + 0.0034), "plastic-ivory-gloss", 0.0007)); bz = nut - scale
+    parts += [board("bridge", (-0.040, f - 0.0075, bz - 0.0140), (0.040, f, bz + 0.0060), "wood-ebony", "x", 0.0024, 3), box("saddle", (-0.0290, f - 0.0100, bz - 0.0013), (0.0290, f - 0.006, bz + 0.0013), "plastic-ivory-gloss", 0.0006)]
+    head = [(-0.0180, 0.445), (-0.0205, 0.462), (-0.0275, 0.478), (-0.0290, 0.500), (-0.0300, 0.545), (-0.0230, 0.558), (-0.0100, 0.561), (0.0, 0.5640), (0.0100, 0.561), (0.0230, 0.558), (0.0300, 0.545), (0.0290, 0.500), (0.0275, 0.478), (0.0205, 0.462), (0.0180, 0.445)]
+    q = extrude("head", [(x, z0 + z) for x, z in head], 0.0125, W, "y", top + 0.003, 0.0014); q.data.transform(Matrix.Translation((0, top + 0.004, nut)) @ Matrix.Rotation(math.radians(-10), 4, "X") @ Matrix.Translation((0, -top - 0.004, -nut))); grain(q, "z", 9); parts.append(q); back = lambda z: math.tan(math.radians(10)) * (z - nut)
+    for s in (-1, 1):
+        for k, z in enumerate((z0 + 0.492, z0 + 0.532)):
+            y = top + 0.003 + back(z); parts.append(turned("post", [(0.0048, 0), (0.0048, 0.0014), (0.0030, 0.0020), (0.0027, 0.0050), (0.0031, 0.0080), (0.0031, 0.0105), (0, 0.0110)], "metal-nickel", 14)); place(parts[-1], (s * 0.0165, y, z), (0, -1, 0.17)); parts.append(rod("shaft", [(s * 0.024, y + 0.017, z), (s * 0.038, y + 0.017, z)], 0.0022, "metal-nickel", 8)); parts.append(box("gear", (s * 0.0165 - 0.0085, y + 0.0124, z - 0.0075), (s * 0.0165 + 0.0085, y + 0.0205, z + 0.0075), "plastic-black-satin", 0.002))
+            parts.append(prism("knob", [(0, 0.0030, 0.0062), (0.002, 0.0040, 0.0085), (0.012, 0.0036, 0.0098), (0.0145, 0.0026, 0.0085)], "plastic-black-gloss", 0.0025, 3)); place(parts[-1], (s * 0.0365, y + 0.017, z), (s, 0, 0))
+            x = s * (0.0045 if k else 0.0135) * 1.0; xb = s * (0.0070 if k else 0.0210); parts.append(rod("string", [(xb, f - 0.0060, bz - 0.0100), (xb, f - 0.0104, bz), (x, top - 0.0028, nut + 0.0015), (s * 0.0140, y - 0.0055, z)], 0.00042, "plastic-ivory-gloss", 5)); parts.append(rod("tie", [(xb - 0.0022, f - 0.0070, bz - 0.0100), (xb + 0.0022, f - 0.0070, bz - 0.0100)], 0.0011, "plastic-ivory-gloss", 6))
+    o = fuse("ukulele", parts); o.data.transform(Matrix.Translation((0, 0.0082, 0)))      # modeled where it hangs, 8 mm in front of the wall

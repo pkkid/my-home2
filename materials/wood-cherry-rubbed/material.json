@@ -1,0 +1,20 @@
+{
+  "id": "wood-cherry-rubbed",
+  "source": "made for this project (materials/paint-cabinet-teal/make.py)",
+  "license": "Original work",
+  "roughness": 0.32,
+  "roughness_range": [
+    0.2,
+    0.46
+  ],
+  "normal_strength": 0.3,
+  "size_m": [
+    0.8,
+    0.8
+  ],
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

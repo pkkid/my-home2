@@ -1,0 +1,576 @@
+{
+ "street": {
+  "eye": [
+   -6.5,
+   -15.5,
+   0.75
+  ],
+  "target": [
+   -0.8,
+   0,
+   1.9
+  ],
+  "fov": 50,
+  "with": "hall,dining,garage,bedroom-b,office,primary-bedroom"
+ },
+ "front": {
+  "eye": [
+   -3.2,
+   -9.5,
+   1.2
+  ],
+  "target": [
+   -1.6,
+   0,
+   1.9
+  ],
+  "fov": 58,
+  "with": "hall,dining,garage,bedroom-b,office"
+ },
+ "walk": {
+  "eye": [
+   -3.3,
+   -6.6,
+   1.2
+  ],
+  "target": [
+   -0.6,
+   -2.0,
+   0.2
+  ],
+  "fov": 58,
+  "with": "hall,dining"
+ },
+ "porch": {
+  "eye": [
+   -0.6,
+   -3.6,
+   1.35
+  ],
+  "target": [
+   0.5,
+   0,
+   1.35
+  ],
+  "fov": 66,
+  "with": "hall,dining"
+ },
+ "door": {
+  "eye": [
+   0.15,
+   -1.75,
+   1.45
+  ],
+  "target": [
+   0.15,
+   0,
+   0.6
+  ],
+  "fov": 70,
+  "with": "hall"
+ },
+ "brick": {
+  "eye": [
+   1.75,
+   -1.2,
+   1.3
+  ],
+  "target": [
+   2.3,
+   -0.085,
+   0.75
+  ],
+  "fov": 50,
+  "with": "dining"
+ },
+ "drive": {
+  "eye": [
+   -7.0,
+   -4.2,
+   1.35
+  ],
+  "target": [
+   -5.2,
+   0,
+   1.3
+  ],
+  "fov": 62,
+  "with": "garage,hall"
+ },
+ "right": {
+  "eye": [
+   13.0,
+   -2.6,
+   1.3
+  ],
+  "target": [
+   7.5,
+   2.8,
+   2.2
+  ],
+  "fov": 62,
+  "with": "dining,nook"
+ },
+ "gable": {
+  "eye": [
+   12.6,
+   1.6,
+   1.3
+  ],
+  "target": [
+   9.2,
+   5.2,
+   2.6
+  ],
+  "fov": 62,
+  "with": "nook"
+ },
+ "nook-corner": {
+  "eye": [
+   11.4,
+   8.4,
+   1.4
+  ],
+  "target": [
+   8.0,
+   6.2,
+   2.5
+  ],
+  "fov": 62,
+  "with": "nook,laundry"
+ },
+ "back": {
+  "eye": [
+   5.2,
+   18.8,
+   1.2
+  ],
+  "target": [
+   4.3,
+   10.5,
+   1.5
+  ],
+  "fov": 58,
+  "with": "family-room,nook,laundry,living,hall-bath"
+ },
+ "deck": {
+  "eye": [
+   0.2,
+   15.2,
+   1.75
+  ],
+  "target": [
+   4.6,
+   11.4,
+   1.1
+  ],
+  "fov": 60,
+  "with": "family-room,laundry,nook"
+ },
+ "deck-side": {
+  "eye": [
+   9.4,
+   14.2,
+   1.55
+  ],
+  "target": [
+   6.0,
+   9.5,
+   0.9
+  ],
+  "fov": 66,
+  "with": "family-room,laundry,nook"
+ },
+ "deck-close": {
+  "eye": [
+   2.0,
+   12.6,
+   1.6
+  ],
+  "target": [
+   4.6,
+   11.0,
+   0.3
+  ],
+  "fov": 62,
+  "with": "family-room"
+ },
+ "rail": {
+  "eye": [
+   0.4,
+   13.2,
+   1.5
+  ],
+  "target": [
+   1.4,
+   11.4,
+   0.6
+  ],
+  "fov": 55,
+  "with": "family-room"
+ },
+ "living": {
+  "eye": [
+   -2.0,
+   17.2,
+   1.25
+  ],
+  "target": [
+   -1.9,
+   11.2,
+   1.3
+  ],
+  "fov": 58,
+  "with": "living,family-room"
+ },
+ "left": {
+  "eye": [
+   -9.4,
+   13.4,
+   1.3
+  ],
+  "target": [
+   -6.4,
+   6.5,
+   1.3
+  ],
+  "fov": 60,
+  "with": "living,garage,bedroom-a"
+ },
+ "garage-corner": {
+  "eye": [
+   -9.6,
+   -2.4,
+   1.4
+  ],
+  "target": [
+   -7.3,
+   0.2,
+   1.2
+  ],
+  "fov": 60,
+  "with": "garage"
+ },
+ "roof": {
+  "eye": [
+   14.0,
+   17.0,
+   9.5
+  ],
+  "target": [
+   2.0,
+   6.0,
+   3.0
+  ],
+  "fov": 50,
+  "with": "nook"
+ },
+ "spout": {
+  "eye": [
+   10.6,
+   8.6,
+   1.7
+  ],
+  "target": [
+   9.3,
+   7.3,
+   2.1
+  ],
+  "fov": 40,
+  "with": "nook"
+ },
+ "cellar": {
+  "eye": [
+   -4.2,
+   13.4,
+   0.9
+  ],
+  "target": [
+   -4.4,
+   11.0,
+   0.5
+  ],
+  "fov": 62,
+  "with": "living"
+ },
+ "cap": {
+  "eye": [
+   1.9,
+   -1.0,
+   1.35
+  ],
+  "target": [
+   2.5,
+   -0.085,
+   1.0
+  ],
+  "fov": 38,
+  "with": "dining"
+ },
+ "return": {
+  "eye": [
+   8.4,
+   -1.6,
+   1.4
+  ],
+  "target": [
+   6.8,
+   -0.1,
+   1.0
+  ],
+  "fov": 45,
+  "with": "dining"
+ },
+ "porch-up": {
+  "eye": [
+   0.9,
+   -3.0,
+   1.4
+  ],
+  "target": [
+   -0.3,
+   -0.9,
+   2.6
+  ],
+  "fov": 70,
+  "with": "hall"
+ },
+ "v-front": {
+  "eye": [
+   -1.9,
+   -13.2,
+   1.05
+  ],
+  "target": [
+   -1.0,
+   0,
+   2.2
+  ],
+  "fov": 52,
+  "with": "hall,dining,garage,bedroom-b,office,primary-bedroom"
+ },
+ "edge": {
+  "eye": [
+   -3.9,
+   -6.2,
+   1.3
+  ],
+  "target": [
+   -1.9,
+   -4.4,
+   -0.35
+  ],
+  "fov": 55,
+  "with": "hall"
+ },
+ "stones": {
+  "eye": [
+   -8.6,
+   12.2,
+   1.3
+  ],
+  "target": [
+   -6.3,
+   7.6,
+   -0.2
+  ],
+  "fov": 64,
+  "with": "living,garage"
+ },
+ "m-190": {
+  "eye": [
+   12.0,
+   7.6,
+   1.35
+  ],
+  "target": [
+   9.0,
+   5.9,
+   3.0
+  ],
+  "fov": 60,
+  "with": "nook"
+ },
+ "m-264": {
+  "eye": [
+   7.6,
+   19.6,
+   1.0
+  ],
+  "target": [
+   6.6,
+   10.0,
+   1.7
+  ],
+  "fov": 50,
+  "with": "nook,family-room,laundry,hall-bath"
+ },
+ "m-353": {
+  "eye": [
+   -6.0,
+   17.6,
+   1.15
+  ],
+  "target": [
+   1.2,
+   11.8,
+   1.6
+  ],
+  "fov": 50,
+  "with": "living,family-room,laundry,hall-bath"
+ },
+ "m-620": {
+  "eye": [
+   -2.4,
+   -3.6,
+   1.15
+  ],
+  "target": [
+   0.2,
+   -0.6,
+   1.9
+  ],
+  "fov": 46,
+  "with": "hall,dining"
+ },
+ "m-401": {
+  "eye": [
+   0.9,
+   13.0,
+   1.75
+  ],
+  "target": [
+   1.5,
+   10.8,
+   0.7
+  ],
+  "fov": 42,
+  "with": "family-room"
+ },
+ "skylight": {
+  "eye": [
+   8.6,
+   11.6,
+   3.2
+  ],
+  "target": [
+   7.6,
+   6.4,
+   3.4
+  ],
+  "fov": 45,
+  "with": "nook"
+ },
+ "shutter": {
+  "eye": [
+   -1.9,
+   14.0,
+   2.3
+  ],
+  "target": [
+   -0.92,
+   11.25,
+   2.2
+  ],
+  "fov": 34,
+  "with": "living"
+ },
+ "side-deck": {
+  "eye": [
+   10.2,
+   12.9,
+   1.6
+  ],
+  "target": [
+   8.4,
+   8.4,
+   -0.1
+  ],
+  "fov": 66,
+  "with": "nook,laundry"
+ },
+ "step-off": {
+  "eye": [
+   7.2,
+   18.2,
+   1.1
+  ],
+  "target": [
+   6.8,
+   13.0,
+   -0.3
+  ],
+  "fov": 60,
+  "with": "nook,laundry"
+ },
+ "gravel": {
+  "eye": [
+   -3.6,
+   15.6,
+   1.2
+  ],
+  "target": [
+   -1.2,
+   11.0,
+   -0.2
+  ],
+  "fov": 64,
+  "with": "living,family-room"
+ },
+ "drive-line": {
+  "eye": [
+   -3.0,
+   -14.5,
+   0.8
+  ],
+  "target": [
+   -3.6,
+   -2.0,
+   -0.2
+  ],
+  "fov": 60,
+  "with": "garage,hall"
+ },
+ "yard-right": {
+  "eye": [
+   36,
+   -10,
+   1
+  ],
+  "target": [
+   44,
+   6,
+   0.4
+  ],
+  "fov": 62,
+  "with": "garage"
+ },
+ "yard-left": {
+  "eye": [
+   -34,
+   -13,
+   0.7
+  ],
+  "target": [
+   -36,
+   10,
+   0
+  ],
+  "fov": 62,
+  "with": "garage"
+ },
+ "drive-discs": {
+  "eye": [
+   -7.2,
+   -1.2,
+   1
+  ],
+  "target": [
+   -8.4,
+   -6,
+   -0.6
+  ],
+  "fov": 62,
+  "with": "garage"
+ }
+}

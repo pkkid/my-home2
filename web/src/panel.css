@@ -1,0 +1,932 @@
+/* The bar in the upper right corner, the needs, the note on the fridge, the sheet with all chores, and the pointer (panel.ts). It was drawn for a window of 1440 x 810, and --p is one pixel of that drawing. */
+@font-face {
+  font-family: "Suburbia Hand";
+  src: url("./fonts/hand.woff2") format("woff2");
+  font-display: block;
+}
+:root {
+  --p: clamp(0.9px, min(100vw / 1440, 100dvh / 810), 2.4px);
+  --bone: #ece6da;
+  --low: #ffb45e;
+  --top: max(calc(14 * var(--p)), env(safe-area-inset-top));
+  --under: calc(var(--top) + 40 * var(--p));
+}
+body.fingers {
+  --p: 1px;
+  --top: max(10px, env(safe-area-inset-top));
+  --under: calc(var(--top) + 42px);
+}
+:is(#bar, #sheet) {
+  --g: calc(13 * var(--p));
+}
+#sheet {
+  max-width: 94vw;
+}
+@supports (width: round(1.5px, 1px)) {
+  :is(#bar, #sheet) {
+    --g: round(calc(13 * var(--p)), 1px);
+  }
+  #sheet {
+    max-width: round(down, 94vw, var(--g));
+  }
+} /* squares of whole pixels stay sharp */
+#bar {
+  position: fixed;
+  top: var(--top);
+  right: max(calc(16 * var(--p)), env(safe-area-inset-right));
+  --gap: calc(12 * var(--p));
+  --aside: 0px;
+  color: var(--bone);
+  font:
+    500 calc(15.5 * var(--p)) / 1.3 "Suburbia Text",
+    "Arial Narrow",
+    system-ui,
+    sans-serif;
+}
+.fingers #bar {
+  right: max(12px, env(safe-area-inset-right));
+  --gap: 10px;
+}
+:is(#bar, #sheet) button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  text-align: left;
+  white-space: nowrap;
+  -webkit-tap-highlight-color: transparent;
+}
+:is(#bar, #sheet) button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+:is(#bar, #sheet) [hidden] {
+  display: none;
+}
+#bar .i {
+  display: block;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+:is(#hud, #tabhint) kbd {
+  font:
+    600 calc(11.5 * var(--p)) "Suburbia Text",
+    system-ui,
+    sans-serif;
+  min-width: calc(17 * var(--p));
+  height: calc(17 * var(--p));
+  padding: 0 calc(4 * var(--p));
+  border: 1px solid #ece6da80;
+  display: inline-grid;
+  place-items: center;
+}
+#hud {
+  display: flex;
+  align-items: center;
+  gap: calc(2 * var(--p));
+  padding: calc(4 * var(--p)) calc(6 * var(--p));
+  font-size: calc(15 * var(--p));
+  background: #171511b0;
+  backdrop-filter: blur(12px);
+  transition: background 0.15s;
+}
+.free #hud {
+  background: #171511e6;
+  outline: 1px solid #ece6da70;
+}
+#hud button {
+  display: flex;
+  align-items: center;
+  gap: calc(5 * var(--p));
+  padding: calc(2 * var(--p)) calc(5 * var(--p));
+}
+#hud button.on {
+  background: #ece6da2b;
+}
+#hud button:is(:hover, .over) {
+  background: #ece6da1f;
+}
+#hud button.on:is(:hover, .over) {
+  background: #ece6da40;
+}
+#hud > button > .i {
+  width: calc(20 * var(--p));
+  height: calc(20 * var(--p));
+}
+#hud > i {
+  width: 1px;
+  height: calc(22 * var(--p));
+  background: #ece6da33;
+  margin: 0 calc(3 * var(--p));
+}
+#count {
+  min-width: calc(14 * var(--p));
+  font-variant-numeric: tabular-nums;
+}
+.ring {
+  position: relative;
+  width: calc(32 * var(--p));
+  height: calc(32 * var(--p));
+}
+.ring .c {
+  position: absolute;
+  inset: 0;
+  rotate: -90deg;
+}
+.ring .i {
+  position: absolute;
+  inset: calc(8 * var(--p));
+  width: calc(16 * var(--p));
+  height: calc(16 * var(--p));
+}
+.ring circle {
+  fill: none;
+  stroke-width: 3.4;
+}
+.ring .bg {
+  stroke: #ece6da30;
+}
+.ring .v {
+  stroke: var(--bone);
+  transition: stroke-dasharray 0.5s;
+}
+.ring.low .v {
+  stroke: var(--low);
+}
+.ring.low .i {
+  color: #ffc988;
+}
+.ring.low {
+  animation: low 2.4s ease-in-out infinite;
+}
+@keyframes low {
+  50% {
+    opacity: 0.62;
+  }
+}
+.ring.empty .bg {
+  stroke: #ff5a3c;
+}
+.ring.empty .v {
+  stroke: #ff5a3c;
+}
+.ring.empty .i {
+  color: #ff8a6e;
+}
+.ring.empty {
+  animation: empty 1.1s ease-in-out infinite;
+}
+@keyframes empty {
+  50% {
+    opacity: 0.55;
+    scale: 1.1;
+  }
+}
+.need.empty {
+  color: #ff8a6e;
+}
+.need.empty .track {
+  background: #ff5a3c66;
+}
+#wc {
+  position: relative;
+  width: calc(24 * var(--p));
+  height: calc(32 * var(--p));
+  color: #ffc988;
+}
+#wc .i {
+  position: absolute;
+  inset: calc(6 * var(--p)) calc(2 * var(--p));
+  width: calc(20 * var(--p));
+  height: calc(20 * var(--p));
+}
+#wc.urgent {
+  color: var(--low);
+  animation: go 1.1s ease-in-out infinite;
+}
+@keyframes go {
+  50% {
+    opacity: 0.5;
+    scale: 1.14;
+  }
+}
+#gorow .tip {
+  display: block;
+}
+.fingers .ring {
+  width: 34px;
+  height: 34px;
+}
+.fingers .ring .i {
+  width: 18px;
+  height: 18px;
+}
+.fingers #needsbutton {
+  gap: 4px;
+}
+.fingers #hud button {
+  align-self: stretch;
+  padding: 2px 6px;
+}
+.fingers #hud button:not(#needsbutton) {
+  min-width: 36px;
+  justify-content: center;
+}
+
+/* What opens. Hidden here means also hidden behind the first screen, so `inherit` instead of `visible` */
+#needs,
+#note {
+  position: absolute;
+  right: var(--aside);
+  top: 100%;
+  margin-top: var(--gap);
+  width: calc(20 * var(--g));
+}
+#needs,
+#note,
+#sheet {
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.22s ease,
+    visibility 0s 0.22s,
+    transform 0.38s cubic-bezier(0.3, 0.7, 0.2, 1);
+}
+:is(#needs, #note, #sheet).up {
+  opacity: 1;
+  visibility: inherit;
+  transition:
+    opacity 0.22s ease,
+    transform 0.38s cubic-bezier(0.3, 0.7, 0.2, 1);
+}
+#needs {
+  padding: calc(10 * var(--p)) calc(14 * var(--p)) calc(11 * var(--p));
+  background: #171511c4;
+  backdrop-filter: blur(12px);
+}
+.need {
+  display: grid;
+  grid-template-columns: calc(19 * var(--p)) calc(64 * var(--p)) 1fr;
+  gap: 0 calc(8 * var(--p));
+  align-items: center;
+  padding: calc(4 * var(--p)) 0;
+}
+.need .i {
+  width: calc(17 * var(--p));
+  height: calc(17 * var(--p));
+}
+.need .track {
+  height: calc(6 * var(--p));
+  background: #ece6da2e;
+}
+.need .track i {
+  display: block;
+  height: 100%;
+  background: var(--bone);
+}
+.need .tip {
+  display: none;
+  grid-column: 3;
+  font-size: calc(14 * var(--p));
+}
+.need.low {
+  color: #ffc988;
+}
+.need.low .track i {
+  background: var(--low);
+}
+.need.low .tip {
+  display: block;
+}
+.fingers #needs {
+  padding: 8px 14px;
+}
+.fingers .need {
+  padding: 3px 0;
+}
+
+/* Used graph paper (paper/make.py), its pictures set by panel.ts: --g is one square, and every row is two of them, so that the writing sits on the lines. The edges are cut by hand, and one corner is bent */
+#note,
+#sheet {
+  --ink: #2b3350;
+  color: var(--ink);
+  font:
+    400 calc(18 * var(--p)) / calc(2 * var(--g)) "Suburbia Hand",
+    "Comic Sans MS",
+    cursive;
+  filter: drop-shadow(0 1px 1px #0005) drop-shadow(0 calc(9 * var(--p)) calc(14 * var(--p)) #0007);
+}
+#note {
+  padding: calc(2 * var(--g)) var(--g) var(--g);
+  transform: translateY(var(--down, 0px));
+}
+:is(#note, #sheet):not(.seen) {
+  display: none;
+}
+.paper {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: #f8f6ee 100% 0 / calc(20 * var(--g)) auto no-repeat;
+  clip-path: polygon(
+    0 0.6px,
+    18% 0,
+    41% 0.9px,
+    67% 0.1px,
+    100% 0.8px,
+    calc(100% - 0.7px) 22%,
+    100% 58%,
+    calc(100% - 0.4px) calc(100% - 21px),
+    calc(100% - 23px) calc(100% - 0.3px),
+    70% 100%,
+    38% calc(100% - 0.9px),
+    0.5px 100%,
+    0 64%,
+    0.8px 31%
+  );
+}
+#sheet .paper {
+  background-size: calc(83 * var(--g)) auto;
+}
+.curl {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 23px;
+  height: 21px;
+  background: linear-gradient(137deg, #0000 12%, #cfcabb 40%, #f4f1e6 47%, #e2ddcd 50%, #0000 51%);
+  clip-path: polygon(0 100%, 3px 2px, 100% 0);
+}
+#note::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: calc(-9 * var(--p));
+  width: calc(22 * var(--p));
+  height: calc(22 * var(--p));
+  margin-left: calc(-11 * var(--p));
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #5b7690, #24384b);
+  box-shadow: 0 2px 4px #0006;
+}
+:is(#note, #sheet) :is(h1, h2) {
+  font: inherit;
+  font-size: calc(23 * var(--p));
+  margin: 0;
+}
+.chore {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--g) minmax(0, 1fr) auto;
+  gap: 0 calc(7 * var(--p));
+  height: calc(2 * var(--g));
+  align-items: center;
+}
+.chore > span:first-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: calc(16.5 * var(--p));
+}
+.chore .p {
+  font-size: calc(14 * var(--p));
+  color: #2b3350a6;
+}
+.chore::before {
+  content: "";
+  width: calc(14 * var(--p));
+  height: calc(14 * var(--p));
+  border: calc(1.6 * var(--p)) solid;
+  border-radius: 2px 3px 2px 4px;
+  align-self: start;
+  margin-top: calc(var(--g) / 2);
+}
+.chore.has {
+  height: calc(3 * var(--g));
+  align-items: start;
+}
+.chore .far {
+  position: absolute;
+  left: calc(var(--g) + 7 * var(--p));
+  right: 0;
+  bottom: calc(5 * var(--p));
+  height: calc(7 * var(--p));
+  background: #24283a26;
+  border-radius: 3px 2px 3px 2px;
+  overflow: hidden;
+}
+.chore .far i {
+  display: block;
+  height: 100%;
+  border-radius: 0 2px 1px 0;
+  background: repeating-linear-gradient(112deg, #3f8a56 0 2.5px, #4d9a64 2.5px 4.5px);
+}
+/* Nobody writes in a perfectly straight line. It depends only on the row, so nothing jumps when a list is written again */
+.w {
+  transform-origin: 0 70%;
+}
+.chore:nth-of-type(5n + 1) .w {
+  rotate: -0.7deg;
+  translate: 0 0.5px;
+}
+.chore:nth-of-type(5n + 2) .w {
+  rotate: 0.5deg;
+  letter-spacing: 0.012em;
+}
+.chore:nth-of-type(5n + 3) .w {
+  rotate: -0.2deg;
+  translate: 1.5px 1px;
+}
+.chore:nth-of-type(5n + 4) .w {
+  rotate: -1deg;
+  translate: -0.5px 1px;
+  letter-spacing: -0.012em;
+}
+.chore:nth-of-type(5n) .w {
+  rotate: 0.7deg;
+  translate: 1px -0.5px;
+}
+:is(#note, #sheet) :is(h1, h2) {
+  rotate: -0.8deg;
+  transform-origin: 0 100%;
+}
+#sheet section:nth-child(even) h2 {
+  rotate: 0.6deg;
+}
+#all {
+  rotate: -0.6deg;
+}
+.chore:nth-of-type(odd)::before {
+  border-radius: 3px 1px 4px 2px;
+  rotate: -2.5deg;
+}
+.chore:nth-of-type(3n)::before {
+  border-radius: 1px 4px 1px 3px;
+  rotate: 3deg;
+  translate: 0.6px -0.5px;
+}
+#all,
+#shutsheet {
+  height: calc(2 * var(--g));
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+:is(#all, #shutsheet):is(:hover, .over) {
+  text-decoration-thickness: 2px;
+}
+#all {
+  display: block;
+}
+#sheet {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+  z-index: 2;
+  width: calc(83 * var(--g));
+  max-height: 92dvh;
+  overflow: auto;
+}
+#sheet .page {
+  position: relative;
+  isolation: isolate;
+  padding: calc(3 * var(--g));
+}
+#sheet h1 {
+  font-size: calc(36 * var(--p));
+  line-height: calc(3 * var(--g));
+  margin-bottom: var(--g);
+}
+#sheet .list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(calc(16 * var(--g)), 1fr));
+  gap: calc(2 * var(--g));
+}
+#shutsheet {
+  margin-top: calc(2 * var(--g));
+}
+#sheet .done {
+  color: #2b335075;
+}
+#sheet .done > span:first-child {
+  text-decoration: line-through;
+}
+#sheet .done::before {
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M2.5 7.5c1 .8 2 2 2.800 3.500C6.500 7.500 8.500 4.500 11.800 2' fill='none' stroke='%233f6b4a' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E")
+    center / 120% no-repeat;
+}
+.fingers #note {
+  padding: var(--g) var(--g) 4px;
+}
+.fingers #note h2 {
+  display: none;
+}
+.fingers #sheet .page {
+  padding: calc(2 * var(--g));
+}
+.fingers #sheet h1 {
+  font-size: 25px;
+  line-height: calc(2 * var(--g));
+  margin: 0;
+}
+.fingers #all {
+  position: relative;
+  min-width: 120px;
+}
+.fingers #all::after {
+  content: "";
+  position: absolute;
+  inset: -7px 0 -9px;
+}
+.fingers #shutsheet {
+  min-width: 120px;
+  margin-top: var(--g);
+  height: calc(3 * var(--g));
+}
+
+/* The pointer while Tab is held, and what is said about it */
+#arrow {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 4;
+  width: calc(22 * var(--p));
+  height: calc(26 * var(--p));
+  pointer-events: none;
+  filter: drop-shadow(0 1px 2px #000a);
+}
+#arrow svg {
+  display: block;
+  margin: -1px 0 0 -2px;
+}
+body:not(.free) #arrow,
+body.free #dot {
+  display: none;
+}
+#tabhint {
+  order: 4;
+  padding: calc(7 * var(--p)) calc(14 * var(--p));
+  display: flex;
+  align-items: center;
+  gap: calc(6 * var(--p));
+  white-space: nowrap;
+  color: var(--bone);
+  font:
+    500 calc(17 * var(--p)) / 1.3 "Suburbia Text",
+    "Arial Narrow",
+    system-ui,
+    sans-serif;
+  background: #171511c4;
+  backdrop-filter: blur(12px);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.22s;
+}
+#tabhint.up {
+  opacity: 1;
+}
+
+/* What the house says about a need that nobody cares for, and tired eyes (woes.ts) */
+#mutter {
+  order: 5;
+  padding: calc(7 * var(--p)) calc(16 * var(--p));
+  max-width: min(92vw, 640px);
+  text-align: center;
+  text-wrap: balance;
+  color: var(--bone);
+  font:
+    italic 500 calc(17.5 * var(--p)) / 1.3 "Suburbia Text",
+    "Arial Narrow",
+    system-ui,
+    sans-serif;
+  background: #171511c4;
+  backdrop-filter: blur(12px);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+#mutter.up {
+  opacity: 1;
+}
+/* The edges go dark when something is empty */
+#ail {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: calc(var(--much, 0) * 1);
+  visibility: hidden;
+  background: radial-gradient(ellipse 72vw 74vh at 50% 50%, #0000 45%, #2a0a06a0 82%, #1a0503 115%);
+  transition:
+    opacity 1.5s,
+    visibility 0s 1.5s;
+}
+#ail.up {
+  visibility: visible;
+  transition: opacity 1.5s;
+  animation: ail 2.2s ease-in-out infinite;
+}
+#ail.near {
+  animation-duration: 1.1s;
+}
+@keyframes ail {
+  50% {
+    opacity: calc(var(--much, 0) * 0.6);
+  }
+}
+@property --shut {
+  syntax: "<number>";
+  inherits: false;
+  initial-value: 0;
+}
+#lids {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  --shut: 0;
+  background: radial-gradient(
+    ellipse 88vw calc((1 - var(--shut)) * 98vh) at 50% 60%,
+    #0000 48%,
+    #0a0605b0 74%,
+    #0a0605 100%
+  );
+  transition:
+    --shut 0.9s ease-in-out,
+    opacity 0.9s,
+    visibility 0s 0.9s;
+}
+#lids.up {
+  opacity: 1;
+  visibility: visible;
+  transition:
+    --shut 0.9s ease-in-out,
+    opacity 0.9s;
+}
+#lids.sleep {
+  transition: opacity 0.9s;
+}
+#slumber {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  opacity: 0;
+  background: #050303;
+  color: transparent;
+  font-size: 26px;
+  letter-spacing: 0.04em;
+  transition: color 1.2s;
+}
+#slumber.on {
+  color: #d8cfc0;
+  animation: breathe 4s ease-in-out infinite;
+}
+@keyframes breathe {
+  50% {
+    color: #8d8578;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #slumber.on {
+    animation: none;
+  }
+}
+body.shot :is(#mutter, #lids, #slumber, #ail),
+body:has(#start:not(.gone)) :is(#mutter, #lids, #slumber, #ail),
+body:is(.aside, .pc, .board, .chalking, .wiping, .scope, .vr) :is(#mutter, #lids, #slumber, #ail) {
+  visibility: hidden;
+}
+
+/* It steps aside for the first screen, pictures, the PCs, chess, the telescope, and hide and seek */
+body:is(.aside, .pc, .board, .chalking, .wiping, .scope) :is(#bar, #sheet, #tabhint),
+body.shot :is(#sheet, #tabhint, #arrow),
+body:has(#start:not(.gone)) :is(#sheet, #tabhint, #arrow) {
+  visibility: hidden;
+}
+body:has(#signs:not([hidden])) :is(#needs, #note) {
+  visibility: hidden;
+}
+/* Phones: the line of a game and the percent of the lawn stay left of the bar, or below it when the phone is upright. What is open keeps clear of them and of the buttons for the thumb */
+@media (max-width: 1100px) and (orientation: landscape) {
+  #game {
+    left: calc((100vw - 310 * var(--p)) / 2);
+  }
+  body:has(#game:not([hidden])) :is(#mown, #cleaned) {
+    top: calc(var(--under) + 4px);
+  }
+}
+@media (max-width: 560px) {
+  #game {
+    top: calc(var(--under) + 8px);
+  }
+  :is(#mown, #cleaned) {
+    top: calc(var(--under) + 8px);
+  }
+  body:has(#game:not([hidden])) :is(#mown, #cleaned) {
+    top: calc(var(--under) + 56px);
+  }
+  #bar:is(:has(~ #game:not([hidden])), :has(~ :is(#mown, #cleaned):not([hidden]))) {
+    --gap: 56px;
+  }
+  #bar:has(~ #game:not([hidden])):has(~ :is(#mown, #cleaned):not([hidden])) {
+    --gap: 104px;
+  }
+  #bar:has(~ #mown:not([hidden]) > :is(b, .runs)) {
+    --gap: 118px;
+  }
+}
+@media (max-height: 500px) and (orientation: landscape) {
+  .fingers #bar:has(~ :is(#putdown, #getoff, #more):not([hidden])) {
+    --aside: 210px;
+  }
+}
+@media (pointer: coarse), (max-width: 640px) {
+  body:has(#closet:not([hidden])) :is(#needs, #note) {
+    visibility: hidden;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ring.low,
+  .ring.empty,
+  #wc.urgent,
+  #ail {
+    animation: none;
+  }
+}
+
+/* Cornhole: the score on the same paper, in the upper left corner, and the word for a bag in the hole (engine/corn-score.ts) */
+#cornscore {
+  --g: calc(13 * var(--p));
+  --red: #b93d30;
+  --blue: #33619b;
+  position: fixed;
+  left: max(calc(16 * var(--p)), env(safe-area-inset-left));
+  top: var(--top);
+  width: calc(21 * var(--g));
+  padding: var(--g) calc(1.3 * var(--g));
+  color: #2b3350;
+  font:
+    400 calc(23 * var(--p)) / calc(2 * var(--g)) "Suburbia Hand",
+    "Comic Sans MS",
+    cursive;
+  isolation: isolate;
+  pointer-events: none;
+  filter: drop-shadow(0 1px 1px #0005) drop-shadow(0 calc(9 * var(--p)) calc(14 * var(--p)) #0007);
+}
+@supports (width: round(1.5px, 1px)) {
+  #cornscore {
+    --g: round(calc(13 * var(--p)), 1px);
+  }
+}
+#cornscore .paper {
+  background-image: url("./paper/note.webp");
+  background-size: calc(21 * var(--g)) auto;
+}
+#cornscore .side {
+  display: grid;
+  grid-template-columns: calc(4.6 * var(--g)) calc(5 * var(--g)) calc(3.4 * var(--g)) 1fr;
+  align-items: center;
+  height: calc(4 * var(--g));
+  padding: 0 calc(0.5 * var(--g));
+  margin: 0 calc(-0.5 * var(--g));
+  border-radius: 5px 8px 4px 9px;
+}
+#cornscore .side.red {
+  color: var(--red);
+}
+#cornscore .side.blue {
+  color: var(--blue);
+}
+#cornscore .side.on {
+  background: color-mix(in srgb, currentColor 14%, transparent);
+  box-shadow: inset 0 0 0 calc(2 * var(--p)) currentColor;
+}
+#cornscore .name {
+  font-size: calc(27 * var(--p));
+}
+#cornscore b {
+  font-weight: 400;
+  font-size: calc(56 * var(--p));
+  line-height: 1;
+  text-align: right;
+  padding-right: calc(0.6 * var(--g));
+  font-variant-numeric: tabular-nums;
+}
+#cornscore em {
+  font-style: normal;
+  font-size: calc(28 * var(--p));
+}
+#cornscore .sacks {
+  display: flex;
+  gap: calc(3 * var(--p));
+  justify-content: end;
+}
+#cornscore .sacks i {
+  width: calc(11 * var(--p));
+  height: calc(11 * var(--p));
+  border-radius: 3px 2px 3px 2px;
+  background: var(--red);
+  rotate: -4deg;
+}
+#cornscore .sacks .blue {
+  background: var(--blue);
+  rotate: 5deg;
+}
+#cornscore .sacks .gone {
+  opacity: 0.2;
+}
+#cornscore > div > .sacks {
+  display: inline-flex;
+  margin: calc(0.5 * var(--g)) calc(0.4 * var(--g)) 0 0;
+}
+#cornscore p {
+  margin: calc(0.4 * var(--g)) 0 0;
+  font-size: calc(26 * var(--p));
+}
+#cornscore p.red {
+  color: var(--red);
+}
+#cornscore p.blue {
+  color: var(--blue);
+}
+#cornscore[hidden],
+#inthehole[hidden] {
+  display: none;
+}
+#inthehole {
+  position: fixed;
+  left: 50%;
+  top: 19%;
+  translate: -50%;
+  padding: 0.1em 0.55em 0.16em;
+  font:
+    400 min(calc(62 * var(--p)), 11vw) / 1.1 "Suburbia Hand",
+    "Comic Sans MS",
+    cursive;
+  white-space: nowrap;
+  color: #fff;
+  background: var(--side);
+  border-radius: 9px 14px 8px 15px;
+  box-shadow: 0 6px 22px #0006;
+  pointer-events: none;
+  animation: inthehole 1.5s both;
+}
+#inthehole.quiet {
+  animation: none;
+}
+@keyframes inthehole {
+  0% {
+    opacity: 0;
+    transform: scale(0.5) rotate(-7deg);
+  }
+  14% {
+    opacity: 1;
+    transform: scale(1.09) rotate(-2deg);
+  }
+  24%,
+  78% {
+    opacity: 1;
+    transform: scale(1) rotate(-2deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-14px) rotate(-2deg);
+  }
+}
+body:is(.aside, .pc, .board, .chalking, .wiping, .scope, .vr, .shot) :is(#cornscore, #inthehole),
+body:has(#start:not(.gone)) :is(#cornscore, #inthehole) {
+  visibility: hidden;
+}
+@media (pointer: fine) and (min-width: 900px) {
+  body:not(.fingers) #cornscore {
+    zoom: 1.3;
+    left: calc(12 * var(--p));
+    top: calc(11 * var(--p));
+  }
+}
+.fingers #cornscore {
+  --p: 0.74px;
+  left: max(12px, env(safe-area-inset-left));
+}
+@media (max-width: 560px) {
+  #cornscore {
+    top: calc(var(--under) + 8px);
+  }
+  #bar:has(~ #cornscore:not([hidden])) {
+    --gap: 146px;
+  }
+}
+/* Nothing glows in the dark while somebody sleeps */
+body:has(#slumber.on) :is(#sheet, #bar, #dot, #mutter) {
+  opacity: 0;
+  transition: opacity 0.8s;
+}

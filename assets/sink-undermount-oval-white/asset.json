@@ -1,0 +1,24 @@
+{
+  "id": "sink-undermount-oval-white",
+  "name": "Undermount basin, white, oval, with a bronze pop-up drain",
+  "size": [
+    0.4,
+    0.29,
+    0.14
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 91.9",
+    "video-upstairs 93.0"
+  ],
+  "estimated": [
+    "depth of the basin"
+  ],
+  "seats": [],
+  "moving": []
+}

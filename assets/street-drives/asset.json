@@ -1,0 +1,21 @@
+{
+ "id": "street-drives",
+ "name": "Driveways, walks, and planting beds of the houses around",
+ "size": [
+  76.16,
+  37.528,
+  0.52
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 9000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [],
+ "estimated": [
+  "Invented with the houses"
+ ],
+ "moving": []
+}

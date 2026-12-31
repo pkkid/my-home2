@@ -1,0 +1,19 @@
+{
+  "id": "cloth-stripe-blue",
+  "about": "White shirting with fine blue stripes",
+  "source": "made for this project (assets/closet-kit/cloths.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "size_m": [
+    0.1,
+    0.1
+  ],
+  "texels_per_m": 5120,
+  "roughness": 0.9,
+  "normal_strength": 0.6,
+  "translucency": 0.05,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

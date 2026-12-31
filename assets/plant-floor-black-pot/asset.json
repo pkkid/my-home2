@@ -1,0 +1,24 @@
+{
+  "id": "plant-floor-black-pot",
+  "name": "Snake plant in a black dimpled floor pot",
+  "size": [
+    0.25,
+    0.25,
+    0.577
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 12000
+  },
+  "size_tolerance": 0.03,
+  "status": "done",
+  "seen": [
+    "video-downstairs 62.5",
+    "video-downstairs 65.3"
+  ],
+  "estimated": [
+    "species, a tall dark strap-leaved plant stands in that corner"
+  ],
+  "origin": "custom"
+}

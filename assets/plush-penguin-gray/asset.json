@@ -1,0 +1,15 @@
+{
+  "id": "plush-penguin-gray",
+  "name": "Stuffed gray penguin",
+  "size": [0.17, 0.15, 0.18],
+  "loose": true,
+  "size_tolerance": 0.03,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 11000},
+  "status": "done",
+  "seen": ["video-upstairs 241.9"],
+  "estimated": ["back"],
+  "moving": [],
+  "hold": {"kind": "thing", "say": "penguin"}
+}

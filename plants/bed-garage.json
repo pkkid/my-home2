@@ -1,0 +1,258 @@
+{
+ "garden": true,
+ "name": "Low plants along the garage wall",
+ "seed": 3,
+ "gloss": 0.5,
+ "fill": 0.12,
+ "bed": {
+  "outline": [
+   [
+    -8.95,
+    -0.9
+   ],
+   [
+    -8.102,
+    -0.9
+   ],
+   [
+    -8.102,
+    6.0
+   ],
+   [
+    -8.95,
+    6.0
+   ]
+  ],
+  "origin": [
+   -8.52,
+   2.5
+  ],
+  "keep_out": [
+   [
+    -8.5,
+    3.8,
+    0.42
+   ]
+  ],
+  "mix": [
+   {
+    "kind": "hosta-edge",
+    "groups": 2,
+    "each": [
+     2,
+     2
+    ],
+    "gap": 0.46,
+    "from_edge": [
+     0.2,
+     0.4
+    ]
+   },
+   {
+    "kind": "hosta-green",
+    "groups": 1,
+    "each": [
+     2,
+     2
+    ],
+    "gap": 0.5,
+    "from_edge": [
+     0.2,
+     0.4
+    ]
+   },
+   {
+    "kind": "daffodil",
+    "groups": 3,
+    "each": [
+     3,
+     5
+    ],
+    "gap": 0.15
+   },
+   {
+    "kind": "columbine",
+    "groups": 1,
+    "each": [
+     2,
+     3
+    ],
+    "gap": 0.28
+   },
+   {
+    "kind": "barren",
+    "cover": 0.22,
+    "gap": 0.13
+   }
+  ]
+ },
+ "herbs": [
+  {
+   "id": "hosta-edge",
+   "type": "rosette",
+   "count": 20,
+   "height": 0.23,
+   "wide": 0.38,
+   "tilt": [
+    6,
+    80
+   ],
+   "leaf": 0.155,
+   "crown": 0.03,
+   "cells": [
+    "hosta-edge"
+   ],
+   "tint": [
+    0.763,
+    0.779,
+    0.82
+   ],
+   "flat": 0.72,
+   "droop": 0.95,
+   "fold": 0.16,
+   "rows": 4,
+   "stalk": 0.85,
+   "stalk_radius": 0.0034,
+   "stem": "#7f9f55",
+   "variants": 2,
+   "loose": 0.12
+  },
+  {
+   "id": "hosta-green",
+   "type": "rosette",
+   "count": 23,
+   "height": 0.27,
+   "wide": 0.38,
+   "tilt": [
+    6,
+    80
+   ],
+   "leaf": 0.185,
+   "crown": 0.03,
+   "cells": [
+    "hosta-green"
+   ],
+   "tint": [
+    0.688,
+    0.703,
+    0.74
+   ],
+   "flat": 0.72,
+   "droop": 0.95,
+   "fold": 0.16,
+   "rows": 4,
+   "stalk": 0.85,
+   "stalk_radius": 0.0034,
+   "stem": "#7f9f55",
+   "variants": 2,
+   "loose": 0.12
+  },
+  {
+   "id": "daffodil",
+   "type": "blades",
+   "count": 13,
+   "height": 0.3,
+   "wide": 0.26,
+   "tilt": [
+    4,
+    38
+   ],
+   "length": 0.38,
+   "crown": 0.02,
+   "cells": [
+    "daffodil"
+   ],
+   "tint": [
+    0.8,
+    0.817,
+    0.86
+   ],
+   "droop": 1.1,
+   "fold": 0.12,
+   "rows": 5,
+   "rib": false,
+   "thin": 0.62,
+   "variants": 4,
+   "thick": 0.2
+  },
+  {
+   "id": "columbine",
+   "type": "columbine",
+   "count": 11,
+   "height": 0.24,
+   "wide": 0.28,
+   "tall": 0.52,
+   "stalks": 4,
+   "tilt": [
+    8,
+    66
+   ],
+   "leaf": 0.165,
+   "crown": 0.02,
+   "cells": [
+    "columbine-1"
+   ],
+   "tint": [
+    0.781,
+    0.798,
+    0.84
+   ],
+   "flat": 0.75,
+   "droop": 0.35,
+   "fold": 0.06,
+   "rows": 2,
+   "stalk": 0.8,
+   "stalk_radius": 0.0012,
+   "stem": "#8a7f68",
+   "flower_radius": 0.027,
+   "variants": 3
+  },
+  {
+   "id": "barren",
+   "type": "rosette",
+   "count": 6,
+   "height": 0.1,
+   "wide": 0.12,
+   "tilt": [
+    8,
+    62
+   ],
+   "leaf": 0.08,
+   "crown": 0.02,
+   "cells": [
+    "barren-1",
+    "barren-2"
+   ],
+   "tint": [
+    0.8,
+    0.817,
+    0.86
+   ],
+   "flat": 0.85,
+   "droop": 0.35,
+   "fold": 0.12,
+   "rows": 2,
+   "stalk": 0.75,
+   "stalk_radius": 0.0009,
+   "stem": "#84994f",
+   "variants": 5,
+   "loose": 0.2
+  }
+ ],
+ "sway": {
+  "stem": 0.1,
+  "leaf": 0.25,
+  "speed": 0.7
+ },
+ "steps": {
+  "lod": [
+   1.6,
+   6
+  ],
+  "thin": [
+   8,
+   34,
+   0.3
+  ]
+ }
+}

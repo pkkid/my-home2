@@ -1,0 +1,24 @@
+{
+ "id": "food-fridge-vegetables",
+ "name": "Romaine, carrots, broccoli, cucumbers, and peppers",
+ "size": [
+  0.298,
+  0.304,
+  0.108
+ ],
+ "loose": true,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 24000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [],
+ "estimated": [
+  "everything: the owner's rules ask for tidy contents, the video shows none"
+ ],
+ "seats": [],
+ "moving": [],
+ "about": "For the shelf crisper-left"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "food-fridge-milk",
+ "name": "Carton of milk",
+ "size": [
+  0.092,
+  0.092,
+  0.231
+ ],
+ "loose": true,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 2000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [],
+ "estimated": [
+  "everything: the owner's rules ask for tidy contents, the video shows none"
+ ],
+ "seats": [],
+ "moving": [],
+ "about": "For the shelf door-low. State 1: without its cap, while it is poured",
+ "grip": [
+  0,
+  0,
+  0.09
+ ],
+ "show": {
+  "cap": {
+   "state": [
+    0
+   ]
+  }
+ }
+}

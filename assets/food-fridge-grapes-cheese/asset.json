@@ -1,0 +1,21 @@
+{
+  "id": "food-fridge-grapes-cheese",
+  "name": "Grapes in a bowl, with cheddar and butter",
+  "size": [
+    0.33,
+    0.175,
+    0.092
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 18000
+  },
+  "size_tolerance": 0.012,
+  "status": "done",
+  "seen": [],
+  "estimated": [
+    "everything: staged, the fridge was closed in the videos"
+  ],
+  "moving": []
+}

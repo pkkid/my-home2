@@ -1,0 +1,10 @@
+{
+  "id": "glass-container",
+  "source": "made for this project (materials/label-food-fridge/make.py)",
+  "license": "Original work",
+  "color": "#eef3f2",
+  "roughness": 0.04,
+  "about": "Clear food boxes, one sheet with outward faces",
+  "kind": "glass",
+  "files": {}
+}

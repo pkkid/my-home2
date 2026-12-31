@@ -1,0 +1,20 @@
+{
+  "id": "basket-woven",
+  "name": "Woven sea grass basket with two handles",
+  "size": [
+    0.367,
+    0.27,
+    0.238
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 11000
+  },
+  "origin": "floor",
+  "estimated": "everything, the closets are never seen open",
+  "moving": [],
+  "status": "done",
+  "hold": {"kind": "armful", "say": "basket"}
+}

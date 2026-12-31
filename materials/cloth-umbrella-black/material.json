@@ -1,0 +1,21 @@
+{
+  "id": "cloth-umbrella-black",
+  "about": "Black umbrella cloth",
+  "source": "made for this project (assets/closet-kit/cloths.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "size_m": [
+    0.08,
+    0.08
+  ],
+  "texels_per_m": 6400,
+  "roughness": 0.62,
+  "normal_strength": 0.6,
+  "sheen": 0.08,
+  "sheen_color": "#6a6c74",
+  "sheen_roughness": 0.5,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

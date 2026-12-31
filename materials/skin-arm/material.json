@@ -1,0 +1,24 @@
+{
+ "id": "skin-arm",
+ "about": "Skin of everybody's arms and hands. Fits only the texture layout that assets/people/arm/dense.py makes",
+ "source": "painted by make.py in this folder, on a hand made from the MakeHuman base mesh (CC0)",
+ "license": "made for this project",
+ "files": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "roughness": "roughness.jpg"
+ },
+ "color": "#ffffff",
+ "roughness": 0.5,
+ "roughness_range": [
+  0.35,
+  0.7
+ ],
+ "size_m": [
+  0.621,
+  0.621
+ ],
+ "sheen": 0.22,
+ "sheen_color": "#d98a6c",
+ "sheen_roughness": 0.5
+}

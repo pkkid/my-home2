@@ -1,0 +1,12 @@
+{
+  "id": "rug-runner-cats",
+  "name": "Runner with a row of cats",
+  "size": [1.15, 0.4, 0.008],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 2500},
+  "status": "done",
+  "seen": ["video-upstairs 230.8"],
+  "estimated": ["the drawing is our own"],
+  "moving": []
+}

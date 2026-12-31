@@ -1,0 +1,19 @@
+{
+  "id": "skylight-nook",
+  "name": "Skylight of the nook, dark wood frame",
+  "size": [
+    1.43,
+    1.164,
+    1.187
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "origin": "custom",
+  "seen": "video-downstairs 1:06 to 1:08",
+  "estimated": "outside flashing",
+  "moving": [],
+  "status": "done"
+}

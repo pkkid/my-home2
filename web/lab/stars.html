@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><title>Stars</title><link rel="icon" href="data:,">
+<style>body { margin: 0; background: #000; } canvas { width: 100vw; height: 100vh; display: block; }</style><canvas></canvas>
+<script type="module">
+// The sky of the telescope alone, without the house. In the console: at(up, side, width), all in degrees. ?webgl for the other renderer.
+import * as THREE from 'three/webgpu';
+import { Heaven } from '../src/stars/heaven.ts';
+const renderer = new THREE.WebGPURenderer({ canvas: document.querySelector('canvas'), antialias: false, forceWebGL: location.search.includes('webgl') }); await renderer.init(); renderer.setSize(innerWidth, innerHeight, false);
+const h = await Heaven.open(renderer, [13.8, 200], true); window.heaven = h; h.draw(0);
+window.at = (up, side, fov) => { if (typeof up === 'string') { const { v } = h.known.find(k => k.name.startsWith(up)); fov = side; [up, side] = [Math.asin(v.z) * 180 / Math.PI, Math.atan2(-v.x, -v.y) * 180 / Math.PI]; } h.alt = up; h.az = (side + 360) % 360; h.fov = fov; h.draw(0); return h.name; };
+</script>

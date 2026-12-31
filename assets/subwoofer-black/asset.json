@@ -1,0 +1,24 @@
+{
+  "id": "subwoofer-black",
+  "name": "Subwoofer, black",
+  "size": [
+    0.25,
+    0.36,
+    0.38
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2500
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 272"
+  ],
+  "estimated": [
+    "cloth front",
+    "back",
+    "mostly hidden in the video"
+  ],
+  "moving": []
+}

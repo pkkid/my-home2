@@ -1,0 +1,21 @@
+{
+ "id": "gas-hose-fire-pit",
+ "name": "Short gas hose between the fire table and the tank box",
+ "size": [
+  0.1,
+  0.022,
+  0.031
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 1500
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [],
+ "estimated": [
+  "all of it: hidden in the video"
+ ],
+ "moving": []
+}

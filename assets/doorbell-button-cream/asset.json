@@ -1,0 +1,6 @@
+{
+  "id": "doorbell-button-cream", "name": "Doorbell, cream plate with a round button", "size": [0.042, 0.0135, 0.080], "size_tolerance": 0.002,
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 2500 }, "origin": "wall",
+  "seen": ["video-outside 165.8 to 166.2"], "estimated": ["thickness", "size, from the rows of siding beside it"],
+  "moving": [{ "object": "doorbell-push", "type": "slide", "axis": [0, 1, 0], "travel": 0.0022, "default": 0 }], "status": "done"
+}

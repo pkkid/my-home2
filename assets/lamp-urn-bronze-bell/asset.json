@@ -1,0 +1,27 @@
+{
+ "id": "lamp-urn-bronze-bell",
+ "name": "Table lamp: bronze urn with two handles, square bell shade in tan with cream tape",
+ "size": [
+  0.29,
+  0.22,
+  0.58
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 20000
+ },
+ "status": "done",
+ "seen": [
+  "video-upstairs 65",
+  "video-upstairs 66",
+  "video-upstairs 83",
+  "video-upstairs 85"
+ ],
+ "estimated": [
+  "back of the urn",
+  "harp",
+  "socket"
+ ],
+ "moving": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "leaf-mum",
+  "source": "drawn by materials/leaf-snake-gold/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Leaves of a chrysanthemum, four in one picture",
+  "size_m": [
+    0.055,
+    0.085
+  ],
+  "roughness": 0.6,
+  "normal_strength": 0.6,
+  "translucency": 0.18,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

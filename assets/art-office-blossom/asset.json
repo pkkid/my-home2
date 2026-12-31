@@ -1,0 +1,25 @@
+{
+  "id": "art-office-blossom",
+  "name": "Pink blossom on blue, small canvas",
+  "size": [
+    0.203,
+    0.02,
+    0.254
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, from a straight-on photo, cropped to the picture. License of the picture: owner's artwork, only for this walkthrough",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "the owner's photo in reference/artwork/",
+    "video-upstairs 152.67",
+    "video-upstairs 151 to 153.6"
+  ],
+  "estimated": [
+    "depth"
+  ],
+  "moving": []
+}

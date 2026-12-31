@@ -1,0 +1,23 @@
+{
+  "id": "cloth-canvas-coral",
+  "source": "drawn by materials/wicker-resin-brown/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "normal_strength": 0.8,
+  "about": "Coral red cloth of a patio umbrella",
+  "roughness": 0.78,
+  "sheen": 0.08,
+  "sheen_color": "#ffd9cc",
+  "sheen_roughness": 0.5,
+  "translucency": 0.16,
+  "thin": 0.3,
+  "size_m": [
+    0.064,
+    0.064
+  ],
+  "texels_per_m": 16000,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

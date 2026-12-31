@@ -1,0 +1,20 @@
+{
+  "id": "acrylic-white",
+  "source": "made for this project (materials/paint-cabinet-teal/make.py)",
+  "license": "Original work",
+  "roughness": 0.24,
+  "roughness_range": [
+    0.17,
+    0.33
+  ],
+  "normal_strength": 0.3,
+  "size_m": [
+    0.4,
+    0.4
+  ],
+  "files": {
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  },
+  "color": "#e9e7e1"
+}

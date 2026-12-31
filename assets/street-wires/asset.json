@@ -1,0 +1,24 @@
+{
+ "id": "street-wires",
+ "name": "Wires along the street, with sag, and one to a house",
+ "size": [
+  200.176,
+  38.499,
+  5.416
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 6000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "reference/video-outside.mp4 2:15 to 2:20"
+ ],
+ "estimated": [
+  "Number of cables, heights, and sag",
+  "lines to the houses"
+ ],
+ "moving": []
+}

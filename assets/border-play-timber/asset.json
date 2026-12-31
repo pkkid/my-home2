@@ -1,0 +1,22 @@
+{
+  "id": "border-play-timber",
+  "name": "Timber border of the play area with wood chips",
+  "size": [
+    6.3,
+    3.2,
+    0.42
+  ],
+  "size_tolerance": 0.05,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 20000
+  },
+  "origin": "custom",
+  "seen": "video-outside 1:17, 2:00",
+  "estimated": "Hidden courses, joints, number of pieces",
+  "place": "Same position and rotation as swing-set-timber. z = 0 is the top of the wood chips",
+  "moving": [],
+  "seats": [],
+  "status": "done"
+}

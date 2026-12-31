@@ -1,0 +1,15 @@
+{
+  "id": "clock-dial-arabic",
+  "source": "made for this project (materials/enamel-black-cabinet/make.py)",
+  "license": "made for this project",
+  "about": "Printed paper dial, plain serif numbers 1 to 12, no maker's name",
+  "roughness": 0.62,
+  "size_m": [
+    0.29,
+    0.29
+  ],
+  "texels_per_m": 7062.068965517242,
+  "files": {
+    "color": "color.jpg"
+  }
+}

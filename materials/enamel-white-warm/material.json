@@ -1,0 +1,21 @@
+{
+  "id": "enamel-white-warm",
+  "source": "made for this project (materials/metal-gold-distressed/make.py)",
+  "license": "Original work",
+  "color": "#ece8dd",
+  "roughness": 0.36,
+  "roughness_range": [
+    0.28,
+    0.46
+  ],
+  "normal_strength": 0.25,
+  "size_m": [
+    0.25,
+    0.25
+  ],
+  "texels_per_m": 1200,
+  "files": {
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "shingle-charcoal-shed",
+  "note": "Mineral granules in six shades of charcoal, bands of 0.17 m along v. Made by materials/shingle-charcoal-shed/make.py",
+  "source": "drawn by materials/wood-chips-tan/make.py",
+  "license": "Original work",
+  "size_m": [
+    1.024,
+    1.02
+  ],
+  "courses": {
+    "pitch": 0.17,
+    "average": "#434449"
+  },
+  "texels_per_m": 1000,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

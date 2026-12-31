@@ -1,0 +1,6 @@
+{
+  "id": "bar-base-navy", "name": "Bar base, navy tongue-and-groove boards with open shelves behind", "size": [1.56, 0.54, 1.045],
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 9000 }, "origin": "custom", "status": "done",
+  "seen": ["video-downstairs 20.4 to 25"], "estimated": ["shelf heights", "the inside of the shelves", "the two brackets that no frame shows"], "moving": [],
+  "shelves": [{ "name": "low", "z": 0.115, "min": [-0.74, -0.13], "max": [0.72, 0.19], "clear": 0.40 }, { "name": "middle", "z": 0.55, "min": [-0.74, -0.13], "max": [0.72, 0.19], "clear": 0.42 }]
+}

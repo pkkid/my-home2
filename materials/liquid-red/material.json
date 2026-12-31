@@ -1,0 +1,11 @@
+{
+  "id": "liquid-red",
+  "source": "made for this project (materials/label-bar/make.py)",
+  "license": "Original work",
+  "kind": "glass",
+  "color": "#cc1f22",
+  "roughness": 0.05,
+  "milky": 0.6,
+  "about": "Grenadine at the bottom of a glass",
+  "files": {}
+}

@@ -1,0 +1,12 @@
+{
+  "id": "desk-mat-sea-serpent",
+  "name": "Cloth gaming mat with a sea serpent and a ship",
+  "size": [0.8, 0.3, 0.004],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 1500},
+  "status": "done",
+  "seen": ["reference/photos/office-desk-mat"],
+  "estimated": ["the picture is our own, in the colors and mood of the real one"],
+  "moving": []
+}

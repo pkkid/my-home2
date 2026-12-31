@@ -1,0 +1,21 @@
+{
+  "id": "label-bar",
+  "source": "made for this project (materials/label-bar/make.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.5,
+  "roughness_range": [
+    0.4,
+    0.62
+  ],
+  "size_m": [
+    0.4,
+    0.2
+  ],
+  "texels_per_m": 5120,
+  "about": "Labels for the bottles of the bar, made-up names",
+  "files": {
+    "color": "color.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

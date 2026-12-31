@@ -1,0 +1,27 @@
+{
+ "id": "cabinet-end-panel",
+ "name": "End of the front lower cabinets with a sliver of counter and a towel bar",
+ "size": [
+  0.188,
+  0.642,
+  0.914
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 3000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-downstairs 21.9",
+  "video-downstairs 23.4",
+  "video-downstairs 114.2"
+ ],
+ "estimated": [
+  "towel bar length and height"
+ ],
+ "about": "Outer side is -X here, which is +x in the house. The tall part above is the side of the wall cabinets and belongs to cabinet-run-upper-front",
+ "seats": [],
+ "moving": []
+}

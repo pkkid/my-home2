@@ -1,0 +1,25 @@
+{
+  "id": "thermostat-square-black",
+  "name": "Thermostat, glossy black square",
+  "size": [
+    0.085,
+    0.025,
+    0.085
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 800
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 264",
+    "video-downstairs 265",
+    "video-downstairs 276"
+  ],
+  "estimated": [
+    "depth"
+  ],
+  "moving": []
+}

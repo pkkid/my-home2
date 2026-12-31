@@ -1,0 +1,44 @@
+{
+  "id": "hand-shower-chrome",
+  "name": "Hand shower on a wall arm, chrome, with a ribbed hose",
+  "size": [
+    0.106,
+    0.306,
+    0.88
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 43.8",
+    "video-upstairs 46.5",
+    "video-upstairs 47.0"
+  ],
+  "estimated": [
+    "reach of the arm"
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "custom",
+  "water": [
+    {
+      "say": "shower",
+      "lever": "shower-valve-oval-chrome:lever",
+      "from": [
+        0,
+        -0.111,
+        0.829
+      ],
+      "way": [
+        0,
+        -0.72,
+        -0.69
+      ],
+      "radius": 0.045,
+      "kind": "spray"
+    }
+  ]
+}

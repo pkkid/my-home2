@@ -1,0 +1,23 @@
+{
+  "id": "brick-built-animal-yellow",
+  "name": "Yellow hare built of toy bricks",
+  "size": [
+    0.096,
+    0.108,
+    0.241
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 11000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": "Original design. The video shows toy brick models in these places; none is copied",
+  "estimated": [
+    "Everything: the design is ours"
+  ],
+  "moving": [],
+  "hold": {"kind": "thing", "say": "brick hare"}
+}

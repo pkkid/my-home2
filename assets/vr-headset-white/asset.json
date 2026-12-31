@@ -1,0 +1,6 @@
+{
+  "id": "vr-headset-white", "name": "VR headset, light gray, with a soft strap", "size": [0.201, 0.203, 0.12], "size_tolerance": 0.02,
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 16000 }, "status": "done", "loose": true,
+  "seen": [], "estimated": ["The owner's headset is a well-known model of 2020. The visor has its published size, 191.5 x 102 mm; the strap lies as it falls. No logo"],
+  "moving": []
+}

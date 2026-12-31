@@ -1,0 +1,19 @@
+{
+  "id": "rug-paisley-black",
+  "name": "Black wool rug with a paisley pattern in tan and green",
+  "size": [
+    2.3,
+    1.6,
+    0.01
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "floor",
+  "seen": "video-basement and photos of the basement",
+  "estimated": "sizes, within a few cm",
+  "moving": [],
+  "status": "done"
+}

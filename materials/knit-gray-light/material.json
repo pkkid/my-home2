@@ -1,0 +1,9 @@
+{
+  "id": "knit-gray-light",
+  "source": "drawn by make.py in this folder",
+  "license": "made for this project",
+  "files": { "color": "color.jpg", "normal": "normal.jpg", "roughness": "roughness.jpg" },
+  "size_m": [0.24, 0.24],
+  "texels_per_m": 3000,
+  "sheen": 0.3, "sheen_color": "#dcdad6", "sheen_roughness": 0.5
+}

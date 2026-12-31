@@ -1,0 +1,22 @@
+{
+  "id": "can-art-citrus",
+  "source": "made for this project (materials/label-food-fridge/make.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.3,
+  "roughness_range": [
+    0.24,
+    0.4
+  ],
+  "metallic": 0.45,
+  "size_m": [
+    0.2079734336676443,
+    0.118
+  ],
+  "texels_per_m": 9847,
+  "about": "Wrap for a can of the owner's usual soda, uv 0 to 1. Drawn by us in retro.py",
+  "files": {
+    "color": "color.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

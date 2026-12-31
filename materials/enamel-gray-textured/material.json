@@ -1,0 +1,22 @@
+{
+  "id": "enamel-gray-textured",
+  "source": "made for this project (materials/steel-brushed/make_kitchen.py)",
+  "license": "Original work",
+  "color": "#55534f",
+  "roughness": 0.45,
+  "roughness_range": [
+    0.34,
+    0.56
+  ],
+  "normal_strength": 0.8,
+  "size_m": [
+    0.12,
+    0.12
+  ],
+  "texels_per_m": 4096,
+  "about": "Pebbled gray paint on the side of a refrigerator",
+  "files": {
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

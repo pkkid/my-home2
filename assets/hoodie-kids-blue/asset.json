@@ -1,0 +1,31 @@
+{
+  "id": "hoodie-kids-blue",
+  "name": "Blue children's hoodie on a hanger",
+  "size": [
+    0.389,
+    0.108,
+    0.643
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "origin": "custom",
+  "about": "Origin: the inside top of the hook, which rests on the top of the rod. The rod runs along y",
+  "estimated": "everything, the closets are never seen open",
+  "moving": [],
+  "status": "done",
+  "bounds": {
+    "min": [
+      -0.193,
+      -0.055,
+      -0.638
+    ],
+    "max": [
+      0.195,
+      0.053,
+      0.005
+    ]
+  }
+}

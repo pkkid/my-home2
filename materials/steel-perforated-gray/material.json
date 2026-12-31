@@ -1,0 +1,20 @@
+{
+  "id": "steel-perforated-gray",
+  "about": "Dark gray computer front with three-cornered holes, denser toward the bottom. One picture",
+  "size_m": [
+    0.19,
+    0.38
+  ],
+  "roughness_range": [
+    0.35,
+    0.95
+  ],
+  "normal_strength": 1.0,
+  "license": "made for this project",
+  "source": "drawn by materials/steel-perforated-gray/make.py",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

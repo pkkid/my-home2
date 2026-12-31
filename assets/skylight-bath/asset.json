@@ -1,0 +1,19 @@
+{
+  "id": "skylight-bath",
+  "name": "Skylight of the primary bath with the air register in its shaft",
+  "size": [
+    0.81,
+    1.207,
+    0.492
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "origin": "custom",
+  "seen": "video-upstairs 1:49 to 1:52",
+  "estimated": "outside flashing, height of the register (3 cm)",
+  "moving": [],
+  "status": "done"
+}

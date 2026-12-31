@@ -1,0 +1,6 @@
+{
+  "id": "aquarium-planted-75gal", "name": "Planted aquarium on a black stand, with fish and two small lamps", "size": [1.23, 0.47, 1.455], "size_tolerance": 0.03,
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 60000 }, "status": "done",
+  "seen": ["video-downstairs 168", "video-downstairs 184.7", "video-downstairs 239.3", "video-downstairs 298.8"],
+  "estimated": ["back side", "inside of the lamps", "number of fish", "door hinges"], "moving": []
+}

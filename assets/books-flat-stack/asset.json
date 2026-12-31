@@ -1,0 +1,29 @@
+{
+  "id": "books-flat-stack",
+  "name": "Four craft books lying flat",
+  "size": [
+    0.23,
+    0.17,
+    0.112
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 600
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 146.5",
+    "video-downstairs 152.4",
+    "video-downstairs 155"
+  ],
+  "estimated": [
+    "designs of the spines",
+    "the books: they stand in for cables and boxes"
+  ],
+  "moving": [],
+  "size_tolerance": 0.015,
+  "hold": {"kind": "book", "say": "books"}
+}

@@ -1,0 +1,6 @@
+{
+  "id": "sconce-bell-dark", "name": "Wall light, dark bronze with a frosted bell", "size": [0.126, 0.152, 0.2331],
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 5000 }, "origin": "wall", "status": "done",
+  "seen": ["video-downstairs 242", "video-downstairs 244.7", "video-downstairs 278", "video-downstairs 281", "video-downstairs 291"],
+  "estimated": ["distance from the wall", "bulb"], "moving": []
+}

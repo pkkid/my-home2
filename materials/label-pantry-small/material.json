@@ -1,0 +1,16 @@
+{
+  "id": "label-pantry-small",
+  "about": "Labels of cans, bags, bottles, jars, and spices with made-up designs. Each has its own place",
+  "source": "made for this project (assets/closet-kit/sheets.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.42,
+  "size_m": [
+    0.5,
+    0.5
+  ],
+  "texels_per_m": 4096,
+  "files": {
+    "color": "color.jpg"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "shade-cellular-white",
+  "name": "Cream cellular shade, see-through to light",
+  "size": [
+    0.685,
+    0.04,
+    0.15
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 137",
+    "video-upstairs 139"
+  ],
+  "estimated": [
+    "headrail",
+    "stack height"
+  ],
+  "covers": {
+    "say": "shade",
+    "kind": "drop",
+    "parts": [
+      "cloth",
+      "rail"
+    ],
+    "area": [
+      0.685,
+      1.13
+    ]
+  },
+  "moving": []
+}

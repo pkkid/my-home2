@@ -1,0 +1,28 @@
+{
+ "id": "curtain-rod-pewter",
+ "name": "Dark pewter curtain rod with ribbed trumpet ends and three brackets",
+ "size": [
+  1.95,
+  0.105,
+  0.07
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 9000
+ },
+ "status": "done",
+ "origin": "custom",
+ "seen": [
+  "video-upstairs 68",
+  "video-upstairs 71",
+  "video-upstairs 72",
+  "video-upstairs 75",
+  "video-upstairs 76"
+ ],
+ "estimated": [
+  "brackets",
+  "distance to the wall"
+ ],
+ "moving": []
+}

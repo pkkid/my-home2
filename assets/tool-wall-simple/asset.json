@@ -1,0 +1,60 @@
+{
+  "id": "tool-wall-simple",
+  "name": "Garden tools on a rail with a small shelf",
+  "size": [
+    1.2,
+    0.4,
+    1.65
+  ],
+  "size_tolerance": 0.06,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 22000
+  },
+  "origin": "custom",
+  "seen": "not seen",
+  "estimated": "Everything",
+  "place": "Origin: middle, on the floor. Back at y = +0.2 against the studs",
+  "shelves": [
+    {
+      "z": 0.122,
+      "from": [
+        -0.575,
+        -0.14
+      ],
+      "to": [
+        -0.125,
+        0.19
+      ],
+      "clear": 0.31
+    },
+    {
+      "z": 0.462,
+      "from": [
+        -0.575,
+        -0.14
+      ],
+      "to": [
+        -0.125,
+        0.19
+      ],
+      "clear": 0.31
+    },
+    {
+      "z": 0.8,
+      "from": [
+        -0.575,
+        -0.14
+      ],
+      "to": [
+        -0.125,
+        0.19
+      ],
+      "clear": 0.4
+    }
+  ],
+  "moving": [],
+  "seats": [],
+  "status": "done"
+}

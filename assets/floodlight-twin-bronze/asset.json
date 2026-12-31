@@ -1,0 +1,25 @@
+{
+ "id": "floodlight-twin-bronze",
+ "name": "Floodlight with two heads on a round plate, bronze",
+ "size": [
+  0.33,
+  0.185,
+  0.203
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 9000
+ },
+ "origin": "wall",
+ "status": "done",
+ "seen": [
+  "video-outside 149",
+  "video-outside 150"
+ ],
+ "estimated": [
+  "angles of the heads",
+  "no sensor"
+ ],
+ "moving": []
+}

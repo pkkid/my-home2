@@ -1,0 +1,19 @@
+{
+  "id": "enamel-oven-speckled",
+  "source": "made for this project (materials/steel-brushed/make_kitchen.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.24,
+  "normal_strength": 0.3,
+  "size_m": [
+    0.25,
+    0.25
+  ],
+  "texels_per_m": 3000,
+  "about": "Blue gray porcelain with white flecks, inside an oven",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

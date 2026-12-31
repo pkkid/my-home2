@@ -1,0 +1,122 @@
+{
+ "garden": true,
+ "name": "Yellowtwig dogwood",
+ "seed": 3,
+ "bark": "bark-twig-yellow",
+ "gloss": 0.8,
+ "form": {
+  "step": 0.06,
+  "taper": 0.8,
+  "stem_radius": 0.0075,
+  "tip": 0.0019,
+  "pipe": 2.8,
+  "bark_m": 0.12,
+  "heart": 0.4,
+  "dense": 0.55,
+  "stems": [
+   {
+    "count": 17,
+    "angle": [
+     4,
+     40
+    ],
+    "spread": 0.17,
+    "length": [
+     0.7,
+     1.18
+    ],
+    "up": 0.03,
+    "wiggle": 0.03,
+    "shorter": 0.2,
+    "side": [
+     {
+      "every": 0.22,
+      "ratio": 0.36,
+      "pairs": true,
+      "angle": 36,
+      "up": 0.1,
+      "wiggle": 0.04,
+      "from": 0.4,
+      "deeper": false
+     }
+    ]
+   }
+  ]
+ },
+ "sprigs": [
+  {
+   "type": "shoot",
+   "cells": [
+    "dogwood"
+   ],
+   "twig": 0.1,
+   "count": 5,
+   "order": "pair",
+   "leaf": 0.076,
+   "tint": [
+    0.707,
+    0.722,
+    0.76
+   ],
+   "angle": 58,
+   "light": 1.0,
+   "lift": 0.6,
+   "droop": 0.55,
+   "fold": 0.16,
+   "rows": 3,
+   "fold1": true,
+   "stalk": 0.13,
+   "spacing": 0.055,
+   "above": 0.2,
+   "max_radius": 0.0062,
+   "twig_angle": 40,
+   "reach_up": 0.35,
+   "reach_out": 0.25,
+   "variants": 5,
+   "stem": "#b0a84a"
+  },
+  {
+   "type": "shoot",
+   "where": "ends",
+   "share": 0.4,
+   "cells": [
+    "dogwood"
+   ],
+   "twig": 0.05,
+   "count": 4,
+   "order": "pair",
+   "tip": false,
+   "leaf": 0.064,
+   "tint": [
+    0.744,
+    0.76,
+    0.8
+   ],
+   "angle": 60,
+   "rows": 3,
+   "fold1": true,
+   "stalk": 0.12,
+   "max_radius": 0.004,
+   "above": 0.5,
+   "reach_up": 0.6,
+   "variants": 3,
+   "stem": "#a9ab52",
+   "bloom": {
+    "type": "head",
+    "cells": [
+     "cyme-3"
+    ],
+    "radius": 0.027,
+    "stalk": 0.03,
+    "dome": 0.12
+   }
+  }
+ ],
+ "sway": {
+  "trunk": 0.012,
+  "limb": 0.05,
+  "side": 0.05,
+  "leaf": 0.5,
+  "speed": 0.55
+ }
+}

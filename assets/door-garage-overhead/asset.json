@@ -1,0 +1,88 @@
+{
+  "id": "door-garage-overhead",
+  "name": "Overhead garage door that opens, with tracks and spring",
+  "size": [
+    2.648,
+    2.438,
+    2.549
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 15000
+  },
+  "origin": "custom",
+  "seen": "video-downstairs 3:19 to 3:51, video-outside 2:28",
+  "estimated": "hardware sizes from common 8 x 7 ft doors",
+  "moving": [
+    {
+      "object": "section-1",
+      "type": "track",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "travel": 2.08,
+      "default": 0
+    },
+    {
+      "object": "section-2",
+      "type": "track",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "travel": 2.08,
+      "default": 0
+    },
+    {
+      "object": "section-3",
+      "type": "track",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "travel": 2.08,
+      "default": 0
+    },
+    {
+      "object": "section-4",
+      "type": "track",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "travel": 2.08,
+      "default": 0
+    },
+    {
+      "object": "cables",
+      "type": "track",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "travel": 2.08,
+      "default": 0
+    }
+  ],
+  "status": "done",
+  "opens": [
+    {
+      "say": "garage door",
+      "parts": [
+        "section-1",
+        "section-2",
+        "section-3",
+        "section-4",
+        "cables"
+      ]
+    }
+  ],
+  "about": "Type track: a part follows the way that pipeline/bl/sectional.py works out for it. Origin: middle of the opening, garage floor, middle of the wall"
+}

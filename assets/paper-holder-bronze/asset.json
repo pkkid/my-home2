@@ -1,0 +1,25 @@
+{
+  "id": "paper-holder-bronze",
+  "name": "Paper holder, oil-rubbed bronze, with a full roll",
+  "size": [
+    0.205,
+    0.12,
+    0.11
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 115.7"
+  ],
+  "estimated": [
+    "exact height on the vanity"
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "custom",
+  "size_tolerance": 0.02
+}

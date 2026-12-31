@@ -1,0 +1,15 @@
+{
+  "id": "plush-duck-yellow",
+  "name": "Stuffed yellow duck",
+  "size": [0.2, 0.21, 0.219],
+  "loose": true,
+  "size_tolerance": 0.03,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 11000},
+  "status": "done",
+  "seen": ["video-upstairs 241.9"],
+  "estimated": ["back"],
+  "moving": [],
+  "hold": {"kind": "thing", "say": "duck"}
+}

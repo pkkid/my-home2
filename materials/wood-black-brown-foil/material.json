@@ -1,0 +1,20 @@
+{
+  "id": "wood-black-brown-foil",
+  "source": "drawn by materials/wood-black-brown-foil/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.8,
+    0.8
+  ],
+  "roughness": 0.42,
+  "roughness_range": [
+    0.28,
+    0.58
+  ],
+  "normal_strength": 0.5,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

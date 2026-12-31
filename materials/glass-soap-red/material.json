@@ -1,0 +1,19 @@
+{
+  "id": "glass-soap-red",
+  "source": "made for this project (materials/paint-cabinet-teal/make.py)",
+  "license": "Original work",
+  "roughness": 0.07,
+  "roughness_range": [
+    0.04,
+    0.12
+  ],
+  "translucency": 0.3,
+  "size_m": [
+    0.2,
+    0.2
+  ],
+  "files": {
+    "roughness": "roughness.jpg"
+  },
+  "color": "#8e1418"
+}

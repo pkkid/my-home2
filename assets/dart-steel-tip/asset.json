@@ -1,0 +1,20 @@
+{
+  "id": "dart-steel-tip",
+  "name": "Steel tip dart with red and black flights",
+  "size": [
+    0.026,
+    0.15,
+    0.026
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "origin": "custom",
+  "seen": "not in the video",
+  "estimated": "all",
+  "moving": [],
+  "status": "done",
+  "about": "Tip at the origin, pointing along +Y, so the body lies in y < 0"
+}

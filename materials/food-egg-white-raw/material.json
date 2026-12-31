@@ -1,0 +1,9 @@
+{
+  "id": "food-egg-white-raw",
+  "source": "made for this project (materials/food-egg-cooked/make.py)",
+  "license": "Original work",
+  "color": "#e9dfb8",
+  "roughness": 0.08,
+  "about": "The white of a raw egg on steel",
+  "files": {}
+}

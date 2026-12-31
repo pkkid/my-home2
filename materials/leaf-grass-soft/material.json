@@ -1,0 +1,16 @@
+{
+  "id": "leaf-grass-soft",
+  "source": "drawn by materials/petal-silk-mixed/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Blades of soft grass",
+  "size_m": [
+    0.0075,
+    0.18
+  ],
+  "roughness": 0.55,
+  "translucency": 0.25,
+  "files": {
+    "color": "color.jpg"
+  }
+}

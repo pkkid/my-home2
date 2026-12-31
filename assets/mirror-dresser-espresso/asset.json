@@ -1,0 +1,12 @@
+{
+  "id": "mirror-dresser-espresso",
+  "name": "Wide mirror in a dark espresso acacia frame",
+  "size": [1.247, 0.05, 1.0],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 7000},
+  "status": "done",
+  "seen": ["video-upstairs 251.5", "video-upstairs 264.3"],
+  "estimated": ["lower rail, hidden by things on the dresser", "back"],
+  "moving": []
+}

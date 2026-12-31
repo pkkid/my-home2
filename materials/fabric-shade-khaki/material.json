@@ -1,0 +1,20 @@
+{
+ "id": "fabric-shade-khaki",
+ "about": "Khaki gold ribbed cloth of a lampshade",
+ "source": "made for this project (materials/fabric-shade-khaki/make.py)",
+ "license": "Original work",
+ "color": "#ffffff",
+ "roughness": 0.72,
+ "translucency": 0.5,
+ "normal_strength": 0.4,
+ "sheen": 0.12,
+ "size_m": [
+  0.06,
+  0.06
+ ],
+ "texels_per_m": 8533,
+ "files": {
+  "color": "color.jpg",
+  "normal": "normal.jpg"
+ }
+}

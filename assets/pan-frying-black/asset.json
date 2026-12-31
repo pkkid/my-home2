@@ -1,0 +1,34 @@
+{
+  "id": "pan-frying-black",
+  "name": "Frying pan, used",
+  "size": [
+    0.242,
+    0.439,
+    0.062
+  ],
+  "size_tolerance": 0.03,
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "custom",
+  "seen": "dishes beside the sink, video-downstairs 41 to 47. Own shapes",
+  "estimated": "all",
+  "moving": [],
+  "grip": [
+    0,
+    -0.24,
+    0.05
+  ],
+  "show": {
+    "leftovers": {
+      "state": [
+        0
+      ]
+    }
+  },
+  "about": "State 0: used, 1: rinsed, 2: in the dishwasher. The handle points toward -Y",
+  "status": "done"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "tile-travertine",
+  "note": "Tan travertine-look tile, 0.342 pitch, stacked, a joint crossing at uv 0, 0. Shower walls and soffit of the primary bath. Made by materials/tile-travertine/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    2.736,
+    2.736
+  ],
+  "texels_per_m": 760,
+  "screen_reflections": false,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

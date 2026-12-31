@@ -1,0 +1,28 @@
+{
+ "id": "food-cheese-slices",
+ "name": "Sliced cheese",
+ "size": [
+  0.104,
+  0.104,
+  0.024
+ ],
+ "loose": true,
+ "budget": {
+  "triangles": 1500
+ },
+ "estimated": [
+  "everything"
+ ],
+ "about": "",
+ "source": "build.py",
+ "license": "made for this project",
+ "origin": "floor",
+ "status": "done",
+ "seen": [],
+ "moving": [],
+ "grip": [
+  0.052,
+  0,
+  0.012
+ ]
+}

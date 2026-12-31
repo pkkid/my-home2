@@ -1,0 +1,8 @@
+{
+  "id": "piano-upright-black", "name": "Upright piano, polished black, fallboard open", "size": [1.53, 0.61, 1.21],
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 30000 }, "status": "done",
+  "seen": ["video-downstairs 245.6", "video-downstairs 245.9", "video-downstairs 246.9", "video-downstairs 277.4", "video-downstairs 278.4", "video-downstairs 278.6", "video-downstairs 280.2", "video-downstairs 286.7"],
+  "estimated": ["lid is built closed, in the video it is propped open a few centimeters", "brass hinge along the top of the lid", "back frame, never seen", "caster size"],
+  "music_shelf": { "position": [0, -0.079, 0.8665], "lean": 11.5, "note": "where the lower back edge of a book rests, and how far it leans back from upright, in degrees" },
+  "moving": []
+}

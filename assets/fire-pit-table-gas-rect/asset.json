@@ -1,0 +1,49 @@
+{
+ "id": "fire-pit-table-gas-rect",
+ "name": "Low gas fire table, bronze metal, lava rock",
+ "size": [
+  0.95,
+  0.55,
+  0.6
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 26500
+ },
+ "origin": "floor",
+ "status": "done",
+ "seen": [
+  "video-outside 96 (under its cover)",
+  "video-outside 101",
+  "video-outside 104"
+ ],
+ "estimated": [
+  "the whole pit: only its cover is visible in the video",
+  "controls",
+  "burner"
+ ],
+ "moving": [],
+ "fire": {
+  "say": "fire pit",
+  "at": [
+   0,
+   0,
+   0.59
+  ],
+  "size": [
+   0.64,
+   0.2,
+   0.34
+  ],
+  "rows": 0,
+  "tall": 0.9,
+  "touch": [
+   "table",
+   "rocks",
+   "controls",
+   "burner"
+  ]
+ },
+ "size_tolerance": 0.22
+}

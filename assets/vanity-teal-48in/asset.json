@@ -1,0 +1,28 @@
+{
+  "id": "vanity-teal-48in",
+  "name": "Bathroom vanity, dark teal, two stacks of drawers and two doors",
+  "size": [
+    1.22,
+    0.604,
+    0.72
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 11000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 27.9",
+    "video-upstairs 28.5",
+    "video-upstairs 51.3",
+    "video-upstairs 52.5"
+  ],
+  "estimated": [
+    "height of the toe kick",
+    "back and inside, not visible"
+  ],
+  "seats": [],
+  "moving": [],
+  "surfaces": {}
+}

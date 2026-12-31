@@ -1,0 +1,38 @@
+{
+  "id": "shower-valve-round-bronze",
+  "name": "Shower handle, oil-rubbed bronze, round plate, one short lever",
+  "size": [
+    0.15,
+    0.066,
+    0.15
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 102.8",
+    "video-upstairs 103.2"
+  ],
+  "estimated": [
+    "direction of the lever when it is off"
+  ],
+  "seats": [],
+  "moving": [
+    {
+      "object": "lever",
+      "type": "hinge",
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "travel": -100,
+      "default": 0
+    }
+  ],
+  "origin": "custom",
+  "size_tolerance": 0.02
+}

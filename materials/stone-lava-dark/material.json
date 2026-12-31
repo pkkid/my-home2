@@ -1,0 +1,21 @@
+{
+  "id": "stone-lava-dark",
+  "source": "drawn by materials/wicker-resin-brown/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Dark porous lava rock",
+  "roughness_range": [
+    0.75,
+    0.97
+  ],
+  "size_m": [
+    0.12,
+    0.12
+  ],
+  "texels_per_m": 8533,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

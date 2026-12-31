@@ -1,0 +1,26 @@
+{
+  "id": "fabric-box-white",
+  "name": "White cloth storage box with a handle hole",
+  "size": [
+    0.32,
+    0.35,
+    0.31
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 900
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 130.7",
+    "video-downstairs 152.4",
+    "video-downstairs 155"
+  ],
+  "estimated": [
+    "the hole: no handle is visible in the video, asked for in the brief"
+  ],
+  "moving": [],
+  "size_tolerance": 0.015
+}

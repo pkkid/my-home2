@@ -1,0 +1,8 @@
+{
+ "note": "Trees of the deep woods, photographed for flat cards. pipeline/woods.py places them",
+ "trees": ["woods-maple-a", "woods-maple-b", "woods-oak-a", "woods-pine-a", "woods-pine-b"],
+ "turns": [20, 130],
+ "width": 10,
+ "height": 22.5,
+ "texels_per_m": 51.2
+}

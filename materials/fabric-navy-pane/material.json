@@ -1,0 +1,16 @@
+{
+  "id": "fabric-navy-pane",
+  "about": "Navy cotton with an off-white window-pane grid",
+  "source": "made for this project (materials/print-web-red/make.py)",
+  "license": "made for this project",
+  "roughness": 0.86,
+  "size_m": [
+    0.255,
+    0.255
+  ],
+  "sheen": 0.12,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

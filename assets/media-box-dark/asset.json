@@ -1,0 +1,4 @@
+{
+  "id": "media-box-dark", "name": "Matte black media box", "size": [0.3, 0.22, 0.05], "loose": true, "source": "build.py", "license": "made for this project",
+  "budget": { "triangles": 1500 }, "status": "done", "seen": ["video-downstairs 272"], "estimated": ["everything: only a dark shape was visible on the shelf"], "seats": [], "moving": []
+}

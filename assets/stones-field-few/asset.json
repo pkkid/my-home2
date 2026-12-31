@@ -1,0 +1,16 @@
+{
+  "id": "stones-field-few",
+  "name": "Four loose field stones",
+  "size": [0.82, 0.5, 0.19],
+  "size_tolerance": 0.15,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": { "triangles": 6000 },
+  "origin": "custom",
+  "seen": "video-outside 0:00",
+  "estimated": "Every stone",
+  "place": "Origin: middle of the group at ground height",
+  "moving": [],
+  "seats": [],
+  "status": "done"
+}

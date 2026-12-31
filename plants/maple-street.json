@@ -1,0 +1,60 @@
+{
+ "note": "The big maple on the left front lawn",
+ "form": "crown",
+ "seed": 4,
+ "bark": "bark-maple-gray",
+ "trunks": [
+  { "path": [ [  0,  0,  0 ], [  0.05,  0.02,  2 ], [  0.0,  0.1,  4.2 ], [  0.2,  -0.1,  8 ], [  0.3,  0.1,  12.0 ] ], "r": 0.3
+  }
+ ],
+ "crown": {
+  "base": 2.7,
+  "top": 14.8,
+  "radius": 4.65,
+  "profile": [ 0.45, 0.8, 0.97, 1, 0.92, 0.72, 0.34
+  ],
+  "points": 5200,
+  "step": 0.24,
+  "reach": 1.7,
+  "kill": 0.42,
+  "seed": 1
+ },
+ "limbs": {
+  "n": [ 8, 4, 4, 4, 4, 4
+  ],
+  "z": [ 2.6, 10.5
+  ],
+  "up": [ 22, 62
+  ],
+  "reach": 0.8,
+  "curl": 0.028
+ },
+ "leaves": {
+  "kind": "norway-maple",
+  "twigs": 3404,
+  "size": 1.22,
+  "cull": 0.12,
+  "inner": 0.5
+ },
+ "under": [
+  1.25,
+  1.2,
+  1.7
+ ],
+ "steps": {"lod": [6, 22], "thin": [9, 56, 0.3]},
+ "sway": {
+  "trunk": 0.012,
+  "limb": 0.034,
+  "side": 0.036,
+  "leaf": 0.7,
+  "speed": 0.38
+ },
+ "gloss": 0.7,
+ "leaders": {
+  "n": 5,
+  "z": [ 2.9, 4.4
+  ],
+  "spread": 0.55,
+  "turn": 0.4
+ }
+}

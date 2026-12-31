@@ -1,0 +1,32 @@
+{
+  "id": "sky-morning",
+  "source": "https://polyhaven.com/a/qwantani_mid_morning_puresky",
+  "license": "CC0-1.0",
+  "authors": [
+    "Greg Zaal",
+    "Jarod Guest"
+  ],
+  "files": {
+    "sky": "sky.hdr"
+  },
+  "resolution": "4k",
+  "sun": {
+    "direction": [
+      0.61801,
+      -0.44985,
+      0.64475
+    ],
+    "elevation_deg": 40.15,
+    "irradiance": [
+      8.46351,
+      7.8889,
+      7.13079
+    ],
+    "disc_deg": 2.5
+  },
+  "sky_irradiance_up": [
+    0.57257,
+    0.80383,
+    1.2053
+  ]
+}

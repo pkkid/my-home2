@@ -1,0 +1,25 @@
+{
+ "id": "planter-gray-square",
+ "name": "Gray square planter with violet and yellow pansies",
+ "size": [
+  0.333,
+  0.32,
+  0.482
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 34000
+ },
+ "origin": "floor",
+ "status": "done",
+ "seen": [
+  "video-outside 96",
+  "video-outside 101"
+ ],
+ "estimated": [
+  "the plants, the owner's planter was empty"
+ ],
+ "moving": [],
+ "size_tolerance": 0.03
+}

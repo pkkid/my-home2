@@ -1,0 +1,17 @@
+{
+  "id": "floor-garage-flake",
+  "note": "Gray garage floor coating with white, light gray, and black flakes, satin. Made by materials/floor-garage-flake/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    2.4,
+    2.4
+  ],
+  "texels_per_m": 850,
+  "screen_reflections": true,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

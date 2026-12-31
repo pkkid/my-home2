@@ -1,0 +1,23 @@
+{
+ "id": "line-set-cover",
+ "name": "White pipe cover, upright, with a cap that turns into the wall",
+ "size": [
+  0.1,
+  0.07,
+  1.9
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 3000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-outside 31"
+ ],
+ "estimated": [
+  "end on the ground"
+ ],
+ "moving": []
+}

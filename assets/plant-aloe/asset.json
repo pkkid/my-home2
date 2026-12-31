@@ -1,0 +1,24 @@
+{
+  "id": "plant-aloe",
+  "name": "Small aloe in a white ribbed pot",
+  "size": [
+    0.175,
+    0.169,
+    0.204
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 8000
+  },
+  "size_tolerance": 0.03,
+  "status": "done",
+  "seen": [
+    "video-downstairs 72.3",
+    "video-downstairs 73.8"
+  ],
+  "estimated": [
+    "species, a dark pointed rosette in the video"
+  ],
+  "origin": "custom"
+}

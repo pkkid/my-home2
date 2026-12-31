@@ -1,0 +1,16 @@
+{
+  "id": "concrete-slab-gray",
+  "note": "Smooth troweled concrete, light gray, clean. Porch slab and foundation. Made by materials/concrete-slab-gray/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    2.0,
+    2.0
+  ],
+  "texels_per_m": 600,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

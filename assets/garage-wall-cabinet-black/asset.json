@@ -1,0 +1,19 @@
+{
+  "id": "garage-wall-cabinet-black",
+  "name": "Black steel wall cabinet with two doors",
+  "size": [
+    0.74,
+    0.3,
+    0.83
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 8000
+  },
+  "origin": "wall",
+  "seen": "video-downstairs 3:23 to 3:43",
+  "estimated": "depth",
+  "moving": [],
+  "status": "done"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "display-clock-gray",
+  "license": "made for this project",
+  "source": "drawn by materials/fish-orange/make.py",
+  "about": "The front of a small clock in the color of its drum, before its digits are drawn. uv 0 to 1",
+  "color": "#a9aaac",
+  "roughness": 0.45,
+  "size_m": [
+    0.0589,
+    0.023
+  ],
+  "files": {}
+}

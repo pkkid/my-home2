@@ -1,0 +1,31 @@
+{
+  "id": "sweater-kids-mustard",
+  "name": "Mustard children's sweater on a hanger",
+  "size": [
+    0.384,
+    0.086,
+    0.613
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "origin": "custom",
+  "about": "Origin: the inside top of the hook, which rests on the top of the rod. The rod runs along y",
+  "estimated": "everything, the closets are never seen open",
+  "moving": [],
+  "status": "done",
+  "bounds": {
+    "min": [
+      -0.19,
+      -0.043,
+      -0.607
+    ],
+    "max": [
+      0.194,
+      0.043,
+      0.005
+    ]
+  }
+}

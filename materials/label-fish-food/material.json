@@ -1,0 +1,16 @@
+{
+  "id": "label-fish-food",
+  "source": "made for this project (materials/label-fish-food/make.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.38,
+  "size_m": [
+    0.196,
+    0.049
+  ],
+  "texels_per_m": 7800,
+  "about": "Label around a tin of fish food, made-up name",
+  "files": {
+    "color": "color.jpg"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "coat-rain-olive",
+  "name": "Olive rain coat with a hood on a hanger",
+  "size": [
+    0.5,
+    0.154,
+    0.997
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "origin": "custom",
+  "about": "Origin: the inside top of the hook, which rests on the top of the rod. The rod runs along y",
+  "estimated": "everything, the closets are never seen open",
+  "moving": [],
+  "status": "done",
+  "bounds": {
+    "min": [
+      -0.245,
+      -0.079,
+      -0.994
+    ],
+    "max": [
+      0.255,
+      0.075,
+      0.003
+    ]
+  }
+}

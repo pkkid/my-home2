@@ -1,0 +1,29 @@
+{
+ "id": "mattress-king-bending",
+ "name": "King mattress with a white fitted sheet",
+ "size": [
+  1.93,
+  2.03,
+  0.27
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 17000
+ },
+ "size_tolerance": 0.02,
+ "status": "done",
+ "seen": [
+  "video-upstairs 65",
+  "video-upstairs 66",
+  "video-upstairs 68",
+  "video-upstairs 77 to 80"
+ ],
+ "estimated": [
+  "one mattress, not a split pair",
+  "everything the duvet hides"
+ ],
+ "moving": [],
+ "bends": "Yes, by the rule in assets/bed-base-adjustable-king-black/bend.py. A ring of points every 3.5 cm along the bed.",
+ "seats": []
+}

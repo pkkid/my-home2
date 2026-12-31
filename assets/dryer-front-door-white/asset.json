@@ -1,0 +1,51 @@
+{
+ "id": "dryer-front-door-white",
+ "name": "Dryer, white, dark glass front door, silver console, opens",
+ "size": [
+  0.69,
+  0.78,
+  1.1
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 22000
+ },
+ "status": "done",
+ "seen": [
+  "video-downstairs 71.5",
+  "video-downstairs 81.3",
+  "video-downstairs 81.7"
+ ],
+ "estimated": [
+  "exact outline of the door",
+  "feet",
+  "inside"
+ ],
+ "seats": [],
+ "moving": [
+  {
+   "object": "door",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "travel": 115
+  }
+ ],
+ "origin": "custom",
+ "surfaces": {
+  "top": 1.0
+ },
+ "opens": [
+  {
+   "say": "dryer",
+   "parts": [
+    "door"
+   ],
+   "free": true
+  }
+ ]
+}

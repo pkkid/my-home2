@@ -1,0 +1,21 @@
+{
+  "id": "floor-plank-dark",
+  "note": "Dark brown wood-look planks, 180 mm wide, boards along x, matte. Kitchen, nook, laundry. Made by materials/floor-plank-dark/make.py",
+  "source": [
+    "https://polyhaven.com/a/oak_veneer_01",
+    "https://polyhaven.com/a/oak_veneer_05",
+    "https://polyhaven.com/a/silver_oak_veneer_01",
+    "https://polyhaven.com/a/natural_walnut_veneer"
+  ],
+  "license": "CC0-1.0",
+  "size_m": [
+    2.88,
+    2.88
+  ],
+  "texels_per_m": 720,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

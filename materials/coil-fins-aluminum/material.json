@@ -1,0 +1,22 @@
+{
+  "id": "coil-fins-aluminum",
+  "source": "drawn by materials/wicker-resin-brown/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "metallic": 0.35,
+  "about": "Fins of an outdoor coil, upright along v",
+  "roughness_range": [
+    0.4,
+    0.62
+  ],
+  "size_m": [
+    0.08,
+    0.08
+  ],
+  "texels_per_m": 12800,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

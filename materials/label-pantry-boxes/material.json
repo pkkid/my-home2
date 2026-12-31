@@ -1,0 +1,16 @@
+{
+  "id": "label-pantry-boxes",
+  "about": "Fronts and sides of four made-up cereal boxes. Each has its own place",
+  "source": "made for this project (assets/closet-kit/sheets.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.4,
+  "size_m": [
+    0.8,
+    0.8
+  ],
+  "texels_per_m": 2560,
+  "files": {
+    "color": "color.jpg"
+  }
+}

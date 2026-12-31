@@ -1,0 +1,27 @@
+{
+  "id": "corner-shelf-marble",
+  "name": "Corner shelf, white marble, 21 cm",
+  "size": [
+    0.21,
+    0.21,
+    0.02
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 600
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 25.0",
+    "video-upstairs 31.9"
+  ],
+  "estimated": [
+    "thickness"
+  ],
+  "seats": [],
+  "moving": [],
+  "surfaces": {
+    "top": 0.02
+  }
+}

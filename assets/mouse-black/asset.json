@@ -1,0 +1,25 @@
+{
+  "id": "mouse-black",
+  "name": "Black computer mouse",
+  "size": [
+    0.064,
+    0.114,
+    0.038
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2500
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "Named by the layout; not seen clearly"
+  ],
+  "estimated": [
+    "Everything"
+  ],
+  "moving": [],
+  "hold": {"kind": "thing", "say": "mouse"}
+}

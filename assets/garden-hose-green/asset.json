@@ -1,0 +1,25 @@
+{
+ "id": "garden-hose-green",
+ "name": "Green garden hose, coiled, one end up at the tap",
+ "size": [
+  1.01,
+  2.25,
+  1.054
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 14000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-outside 108",
+  "video-outside 112"
+ ],
+ "estimated": [
+  "coil",
+  "length"
+ ],
+ "moving": []
+}

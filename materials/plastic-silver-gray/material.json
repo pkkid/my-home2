@@ -1,0 +1,20 @@
+{
+  "id": "plastic-silver-gray",
+  "source": "made for this project (materials/plastic-black-satin/draw.py)",
+  "license": "made for this project",
+  "color": "#7a7e81",
+  "roughness": 0.31,
+  "roughness_range": [
+    0.24,
+    0.38
+  ],
+  "files": {
+    "roughness": "roughness.jpg"
+  },
+  "size_m": [
+    0.25,
+    0.25
+  ],
+  "metallic": 0.35,
+  "texels_per_m": 1200
+}

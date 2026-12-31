@@ -1,0 +1,9 @@
+{
+  "id": "food-chocolate",
+  "source": "made for this project (materials/label-bar/make.py)",
+  "license": "Original work",
+  "color": "#3d2013",
+  "roughness": 0.32,
+  "about": "Milk chocolate",
+  "files": {}
+}

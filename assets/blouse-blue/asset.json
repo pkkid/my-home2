@@ -1,0 +1,31 @@
+{
+  "id": "blouse-blue",
+  "name": "Pale blue blouse on a hanger",
+  "size": [
+    0.436,
+    0.081,
+    0.738
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "origin": "custom",
+  "about": "Origin: the inside top of the hook, which rests on the top of the rod. The rod runs along y",
+  "estimated": "everything, the closets are never seen open",
+  "moving": [],
+  "status": "done",
+  "bounds": {
+    "min": [
+      -0.217,
+      -0.046,
+      -0.735
+    ],
+    "max": [
+      0.219,
+      0.035,
+      0.003
+    ]
+  }
+}

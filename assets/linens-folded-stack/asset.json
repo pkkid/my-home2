@@ -1,0 +1,20 @@
+{
+  "id": "linens-folded-stack",
+  "name": "Folded sheets and pillowcases",
+  "size": [
+    0.347,
+    0.292,
+    0.172
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 8000
+  },
+  "origin": "floor",
+  "estimated": "everything, the closets are never seen open",
+  "moving": [],
+  "status": "done",
+  "hold": {"kind": "armful", "say": "linens"}
+}

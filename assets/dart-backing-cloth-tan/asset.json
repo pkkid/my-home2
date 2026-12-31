@@ -1,0 +1,19 @@
+{
+  "id": "dart-backing-cloth-tan",
+  "name": "Plywood sheet wrapped in tan cloth, behind the dart board",
+  "size": [
+    1.22,
+    0.02,
+    1.83
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "origin": "wall",
+  "seen": "video-downstairs 3:19 to 3:21, 3:50",
+  "estimated": "height and bottom edge",
+  "moving": [],
+  "status": "done"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "floor-oak-bold",
+  "note": "Orange-brown oak strip, 77 mm, bold arched grain, boards along x, satin. Family room. Made by materials/floor-oak-bold/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    2.772,
+    2.772
+  ],
+  "texels_per_m": 740,
+  "screen_reflections": true,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

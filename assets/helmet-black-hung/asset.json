@@ -1,0 +1,23 @@
+{
+  "id": "helmet-black-hung",
+  "name": "Matte black bicycle helmet hanging by its straps",
+  "size": [
+    0.29,
+    0.17,
+    0.31
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "custom",
+  "seen": "video-downstairs 3:24, 3:44",
+  "estimated": "straps, inside",
+  "moving": [],
+  "status": "done",
+  "size_tolerance": 0.03,
+  "about": "Hangs over a round grip of 36 mm that runs along Y. Middle of the grip at x = 0, z = 0.286. Rim plane at y = 0, dome toward -Y, lowest point at z = 0",
+  "loose": true,
+  "hold": {"kind": "lying", "say": "helmet"}
+}

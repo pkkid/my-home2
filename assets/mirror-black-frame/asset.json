@@ -1,0 +1,5 @@
+{
+  "id": "mirror-black-frame", "name": "Wall mirror in a wide black-brown frame with a rope edge", "size": [0.83, 0.04, 0.79],
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 9000 }, "origin": "wall", "status": "done",
+  "seen": ["video-downstairs 169", "video-downstairs 179.5", "video-downstairs 180", "video-downstairs 298.4"], "estimated": ["depth"], "moving": []
+}

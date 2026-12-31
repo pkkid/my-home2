@@ -1,0 +1,9 @@
+{
+  "id": "bark-stewartia",
+  "source": "painted by materials/bark-stewartia/make.py",
+  "license": "own work",
+  "files": { "color": "color.jpg", "normal": "normal.jpg", "roughness": "roughness.jpg" },
+  "size_m": [1.35, 1.35],
+  "resolution": "2k",
+  "texels_per_m": 1200
+}

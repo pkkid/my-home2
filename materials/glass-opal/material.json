@@ -1,0 +1,7 @@
+{
+  "id": "glass-opal",
+  "source": "made for this project",
+  "kind": "emissive",
+  "color": "#f1efe9",
+  "roughness": 0.25
+}

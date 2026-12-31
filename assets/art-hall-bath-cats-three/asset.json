@@ -1,0 +1,24 @@
+{
+  "id": "art-hall-bath-cats-three",
+  "name": "Framed cat poster, three cats",
+  "size": [
+    0.24,
+    0.02,
+    0.345
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, cleaned up from several video frames, cropped to the picture. License of the picture: owner's artwork, only for this walkthrough",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-upstairs 33.0",
+    "video-upstairs 31 to 33.6"
+  ],
+  "estimated": [
+    "frame depth"
+  ],
+  "moving": []
+}

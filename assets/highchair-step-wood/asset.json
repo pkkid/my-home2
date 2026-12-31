@@ -1,0 +1,20 @@
+{
+  "id": "highchair-step-wood",
+  "name": "Orange-brown wooden step chair for a child, seat and foot board",
+  "size": [
+    0.46,
+    0.49,
+    0.79
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "floor",
+  "seen": "video-basement and photos of the basement",
+  "estimated": "sizes, within a few cm",
+  "moving": [],
+  "size_tolerance": 0.05,
+  "status": "done"
+}

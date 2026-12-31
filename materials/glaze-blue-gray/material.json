@@ -1,0 +1,14 @@
+{
+  "id": "glaze-blue-gray",
+  "source": "drawn by materials/leaf-pothos/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "size_m": [
+    0.05,
+    0.05
+  ],
+  "files": {
+    "color": "color.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "fabric-canvas-white",
+  "source": "made for this project (materials/paint-cabinet-teal/make.py)",
+  "license": "Original work",
+  "roughness": 0.7,
+  "normal_strength": 0.55,
+  "translucency": 0.3,
+  "size_m": [
+    0.12,
+    0.12
+  ],
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

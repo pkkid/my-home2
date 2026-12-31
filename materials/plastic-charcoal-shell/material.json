@@ -1,0 +1,20 @@
+{
+  "id": "plastic-charcoal-shell",
+  "source": "made for this project (materials/plastic-black-satin/draw.py)",
+  "license": "made for this project",
+  "color": "#17181a",
+  "roughness": 0.33,
+  "roughness_range": [
+    0.27,
+    0.39
+  ],
+  "files": {
+    "roughness": "roughness.jpg",
+    "normal": "normal.jpg"
+  },
+  "size_m": [
+    0.1,
+    0.1
+  ],
+  "texels_per_m": 3000
+}

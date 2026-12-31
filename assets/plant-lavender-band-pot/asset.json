@@ -1,0 +1,21 @@
+{
+  "id": "plant-lavender-band-pot",
+  "name": "Lavender in a sand and blue pot",
+  "size": [
+    0.136,
+    0.132,
+    0.191
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 12000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 72"
+  ],
+  "estimated": [],
+  "moving": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "pegboard-black-square",
+  "name": "Black pegboard with a wire basket",
+  "size": [0.56, 0.088, 0.56],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 9000},
+  "origin": "wall",
+  "status": "done",
+  "seen": ["video-upstairs 209.2", "video-upstairs 217.7"],
+  "estimated": ["basket"],
+  "moving": []
+}

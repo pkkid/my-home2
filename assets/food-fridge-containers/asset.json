@@ -1,0 +1,24 @@
+{
+ "id": "food-fridge-containers",
+ "name": "Leftovers in clear boxes with blue lids",
+ "size": [
+  0.352,
+  0.146,
+  0.125
+ ],
+ "loose": true,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 6000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [],
+ "estimated": [
+  "everything: the owner's rules ask for tidy contents, the video shows none"
+ ],
+ "seats": [],
+ "moving": [],
+ "about": "For the shelf top or low"
+}

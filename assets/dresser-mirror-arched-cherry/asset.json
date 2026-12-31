@@ -1,0 +1,24 @@
+{
+ "id": "dresser-mirror-arched-cherry",
+ "name": "Arched dresser mirror in dark cherry, beveled glass",
+ "size": [
+  1.275,
+  0.05,
+  1.095
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 10000
+ },
+ "status": "done",
+ "seen": [
+  "video-upstairs 81 to 84"
+ ],
+ "estimated": [
+  "lower edge of the glass, always hidden",
+  "back"
+ ],
+ "moving": [],
+ "placement": "Stands on the back of dresser-7drawer-cherry, middle to middle"
+}

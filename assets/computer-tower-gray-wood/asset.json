@@ -1,0 +1,23 @@
+{
+  "id": "computer-tower-gray-wood",
+  "name": "Tall gray computer tower with a finger-jointed wood band around its top",
+  "size": [
+    0.2,
+    0.4,
+    0.41
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 139"
+  ],
+  "estimated": [
+    "back side"
+  ],
+  "moving": []
+}

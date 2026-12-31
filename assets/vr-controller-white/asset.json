@@ -1,0 +1,5 @@
+{
+  "id": "vr-controller-white", "name": "VR controller for the right hand, light gray", "size": [0.046, 0.113, 0.039], "size_tolerance": 0.02,
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 4000 }, "status": "done", "loose": true,
+  "seen": [], "estimated": ["Overall size within about 5 mm. `mirror: true` builds the one for the left hand, see vr-controller-white-left"], "moving": []
+}

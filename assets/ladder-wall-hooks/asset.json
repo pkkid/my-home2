@@ -1,0 +1,6 @@
+{
+  "id": "ladder-wall-hooks", "name": "Two steel brackets on the studs that carry a ladder lying on its side", "size": [1.83, 0.20, 0.14], "size_tolerance": 0.03,
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 3400 }, "origin": "custom",
+  "place": "Origin: at the studs (y = 0), in the middle, on the height where the ladder lies. The brackets reach to -Y",
+  "seen": "not in the videos", "estimated": "Everything", "moving": [], "status": "done"
+}

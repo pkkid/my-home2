@@ -1,0 +1,20 @@
+{
+  "id": "cooler-white",
+  "name": "White cooler with a lid, two latches, and a handle",
+  "size": [
+    0.62,
+    0.36,
+    0.38
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "origin": "floor",
+  "seen": "video-basement and photos of the basement",
+  "estimated": "sizes, within a few cm",
+  "moving": [],
+  "size_tolerance": 0.015,
+  "status": "done"
+}

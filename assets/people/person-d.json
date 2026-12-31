@@ -1,0 +1,887 @@
+{
+ "id": "person-d",
+ "about": "A teenager, cartoon style (toon.py)",
+ "body": {
+  "height_m": 1.499,
+  "macro": {
+   "gender": 0.8,
+   "age": 0.27,
+   "muscle": 0.5,
+   "weight": 0.48,
+   "height": 0.5,
+   "proportions": 0.6,
+   "race": {
+    "caucasian": 0.5,
+    "asian": 0.49,
+    "african": 0.01
+   }
+  },
+  "shapes": {
+   "eyes/eye-scale-incr": 0.3,
+   "eyes/eye-height2-incr": 1.0,
+   "eyes/eye-height1-incr": 0.9,
+   "mouthSmileLeft": 0.75,
+   "mouthSmileRight": 0.75,
+   "cheekSquintLeft": 0.2,
+   "cheekSquintRight": 0.2,
+   "mouth/mouth-scale-vert-decr": 0.0,
+   "head/head-oval": 0.0,
+   "nose/nose-scale-horiz-decr": 0.1,
+   "nose/nose-scale-vert-decr": 0.2,
+   "nose/nose-point-up": 0.2,
+   "cheek/cheek-volume-incr": 0.35,
+   "chin/chin-width-decr": 0.0,
+   "eyes/eye-height3-incr": 0.8,
+   "head/head-round": 0.7
+  }
+ },
+ "skin": {
+  "tone": "#e0ad88",
+  "blush": "#d87460",
+  "lips": "#cf8374",
+  "cheeks": 1.7,
+  "freckles": 0,
+  "shadow": 0,
+  "hair_root": "#221a17",
+  "lash": "#1c1412",
+  "seed": 4
+ },
+ "brow": {
+  "color": "#2e231f",
+  "thick": 0.95,
+  "arch": 0.7,
+  "full": 1.0,
+  "up_mm": 2.0,
+  "length": 0.95
+ },
+ "eyes": {
+  "iris": [
+   "#1d0e07",
+   "#754223"
+  ],
+  "lashes": 0.2
+ },
+ "hair": {
+  "style": "tousle",
+  "color": "#2a201d",
+  "hairline": {},
+  "crown": [
+   0.0,
+   0.25,
+   1
+  ],
+  "caps": [
+   {
+    "ends": [
+     [
+      0,
+      38
+     ],
+     [
+      45,
+      30
+     ],
+     [
+      65,
+      -6
+     ],
+     [
+      80,
+      -24
+     ],
+     [
+      95,
+      -34
+     ],
+     [
+      120,
+      -56
+     ],
+     [
+      180,
+      -76
+     ]
+    ],
+    "thick": [
+     [
+      0,
+      10
+     ],
+     [
+      80,
+      14
+     ],
+     [
+      180,
+      13
+     ]
+    ],
+    "rim_mm": 7,
+    "locks": 18,
+    "points_mm": 14,
+    "groove_mm": 4.5,
+    "flick_mm": 4,
+    "fine": 7
+   },
+   {
+    "ends": [
+     [
+      -180,
+      -34
+     ],
+     [
+      -90,
+      -10
+     ],
+     [
+      -62,
+      8
+     ],
+     [
+      -32,
+      33
+     ],
+     [
+      0,
+      37
+     ],
+     [
+      32,
+      31
+     ],
+     [
+      62,
+      6
+     ],
+     [
+      90,
+      -10
+     ],
+     [
+      180,
+      -34
+     ]
+    ],
+    "lean": [
+     [
+      -180,
+      0
+     ],
+     [
+      -60,
+      16
+     ],
+     [
+      0,
+      24
+     ],
+     [
+      60,
+      14
+     ],
+     [
+      180,
+      0
+     ]
+    ],
+    "thick": [
+     [
+      0,
+      17
+     ],
+     [
+      70,
+      18
+     ],
+     [
+      180,
+      18
+     ]
+    ],
+    "rim_mm": 11,
+    "locks": 16,
+    "points_mm": 20,
+    "groove_mm": 6,
+    "flick_mm": 5,
+    "stray": 6
+   }
+  ],
+  "tufts": [
+   [
+    20,
+    78,
+    36,
+    13,
+    17,
+    70
+   ],
+   [
+    2,
+    72,
+    34,
+    12,
+    14,
+    55
+   ],
+   [
+    -20,
+    80,
+    30,
+    11,
+    13,
+    85
+   ]
+  ]
+ },
+ "clothes": {
+  "name": "Teal and yellow windbreaker",
+  "top": {
+   "cut": "long",
+   "loose_mm": 12,
+   "large": 0.05,
+   "color": "#1f9c94",
+   "cloth": "jersey",
+   "bend": 0.8,
+   "soft": 7,
+   "trim": "rib",
+   "hem_mm": -25,
+   "taper": 0.04,
+   "collar_mm": 9,
+   "neck_mm": 8,
+   "band_mm": 34,
+   "sleeve_mm": 45,
+   "hood": true,
+   "collar_gap": 0.5,
+   "blocks": [
+    {
+     "at": [
+      0.66,
+      1.4
+     ],
+     "color": "#f3bd3e"
+    },
+    {
+     "at": [
+      0.6,
+      0.66
+     ],
+     "color": "#f7f1e3"
+    }
+   ],
+   "open": {
+    "inner": "#f7f1e3",
+    "wide_mm": [
+     36,
+     36,
+     42,
+     50
+    ],
+    "band": "#187f78",
+    "band_mm": 16,
+    "zip": true
+   }
+  },
+  "bottom": {
+   "cut": "jeans",
+   "loose_mm": 3,
+   "large": 0.01,
+   "cloth": "fleece",
+   "bend": 1.6,
+   "mass": 0.4,
+   "color": "#33405c",
+   "thread": "#33405c",
+   "faded": 0,
+   "leg_mm": [
+    41,
+    61,
+    66,
+    72,
+    80
+   ],
+   "end_mm": 24,
+   "soft": 5,
+   "crumple": 1.1,
+   "stack": 1.2
+  },
+  "shoes": {
+   "color": "#f3bd3e",
+   "sole": "#f4f0e6",
+   "laces": "#f4f0e6",
+   "socks": "#f4f0e6",
+   "chunky_mm": 7,
+   "accent": "#1f9c94"
+  }
+ },
+ "glasses": {
+  "size": 1.0,
+  "width_mm": 60,
+  "height_mm": 47,
+  "round": 0.5,
+  "frame_mm": 3.0,
+  "color": "#dbe6ea"
+ },
+ "toon": {
+  "jaw": 1.05,
+  "eyes": 1.42,
+  "ears": 0.6
+ },
+ "outfits": [
+  {
+   "name": "Teal and yellow windbreaker",
+   "top": {
+    "cut": "long",
+    "loose_mm": 12,
+    "large": 0.05,
+    "color": "#1f9c94",
+    "cloth": "jersey",
+    "bend": 0.8,
+    "soft": 7,
+    "trim": "rib",
+    "hem_mm": -25,
+    "taper": 0.04,
+    "collar_mm": 9,
+    "neck_mm": 8,
+    "band_mm": 34,
+    "sleeve_mm": 45,
+    "hood": true,
+    "collar_gap": 0.5,
+    "blocks": [
+     {
+      "at": [
+       0.66,
+       1.4
+      ],
+      "color": "#f3bd3e"
+     },
+     {
+      "at": [
+       0.6,
+       0.66
+      ],
+      "color": "#f7f1e3"
+     }
+    ],
+    "open": {
+     "inner": "#f7f1e3",
+     "wide_mm": [
+      36,
+      36,
+      42,
+      50
+     ],
+     "band": "#187f78",
+     "band_mm": 16,
+     "zip": true
+    }
+   },
+   "bottom": {
+    "cut": "jeans",
+    "loose_mm": 3,
+    "large": 0.01,
+    "cloth": "fleece",
+    "bend": 1.6,
+    "mass": 0.4,
+    "color": "#33405c",
+    "thread": "#33405c",
+    "faded": 0,
+    "leg_mm": [
+     41,
+     61,
+     66,
+     72,
+     80
+    ],
+    "end_mm": 24,
+    "soft": 5,
+    "crumple": 1.1,
+    "stack": 1.2
+   },
+   "shoes": {
+    "color": "#f3bd3e",
+    "sole": "#f4f0e6",
+    "laces": "#f4f0e6",
+    "socks": "#f4f0e6",
+    "chunky_mm": 7,
+    "accent": "#1f9c94"
+   }
+  },
+  {
+   "name": "Ghost T-shirt over stripes",
+   "top": {
+    "cut": "long",
+    "loose_mm": 12,
+    "large": 0.05,
+    "color": "#2b3a5c",
+    "cloth": "jersey",
+    "bend": 0.8,
+    "soft": 7,
+    "trim": "rib",
+    "hem_mm": -40,
+    "taper": 0.04,
+    "collar_mm": 9,
+    "neck_mm": 8,
+    "band_mm": 16,
+    "sleeve_mm": 45,
+    "layer": {
+     "color": "#f2ecdf",
+     "bars": {
+      "color": "#d23f35",
+      "every_mm": 24,
+      "wide_mm": 9
+     }
+    },
+    "prints": [
+     {
+      "art": "ghost",
+      "wide_mm": 175
+     }
+    ]
+   },
+   "bottom": {
+    "cut": "jeans",
+    "loose_mm": 3,
+    "large": 0.01,
+    "cloth": "denim",
+    "bend": 1.6,
+    "mass": 0.4,
+    "color": "#5d86b3",
+    "thread": "#c9924f",
+    "faded": 0.9,
+    "leg_mm": [
+     66,
+     76,
+     78,
+     82,
+     86
+    ],
+    "end_mm": -4,
+    "soft": 5,
+    "crumple": 1.1,
+    "stack": 1.3,
+    "jean": true,
+    "pale": "#b9cde0"
+   },
+   "shoes": {
+    "color": "#2f8f86",
+    "sole": "#f4f0e6",
+    "laces": "#f4f0e6",
+    "socks": "#f4f0e6",
+    "chunky_mm": 7,
+    "accent": "#f0b64a"
+   }
+  },
+  {
+   "name": "Red hoodie",
+   "top": {
+    "cut": "long",
+    "loose_mm": 12,
+    "large": 0.05,
+    "color": "#d23f35",
+    "cloth": "fleece",
+    "bend": 0.8,
+    "soft": 7,
+    "trim": "rib",
+    "hem_mm": -35,
+    "taper": 0.04,
+    "collar_mm": 9,
+    "neck_mm": 8,
+    "band_mm": 34,
+    "sleeve_mm": 45,
+    "hood": true,
+    "collar_gap": 0.5,
+    "pocket": true,
+    "prints": [
+     {
+      "art": "bolt",
+      "wide_mm": 135
+     }
+    ],
+    "cuff_color": "#2b3a5c",
+    "hem_color": "#2b3a5c"
+   },
+   "bottom": {
+    "cut": "jeans",
+    "loose_mm": 3,
+    "large": 0.01,
+    "cloth": "denim",
+    "bend": 1.6,
+    "mass": 0.4,
+    "color": "#4f7bab",
+    "thread": "#c9924f",
+    "faded": 1,
+    "leg_mm": [
+     64,
+     64,
+     66,
+     72,
+     80
+    ],
+    "end_mm": 8,
+    "soft": 7,
+    "crumple": 1,
+    "jean": true,
+    "pale": "#b9cde0"
+   },
+   "shoes": {
+    "color": "#f2ede3",
+    "sole": "#f4f0e6",
+    "laces": "#f4f0e6",
+    "socks": "#f4f0e6",
+    "chunky_mm": 8,
+    "accent": "#d23f35",
+    "sole_line": "#2b3a5c"
+   }
+  },
+  {
+   "name": "Tie-dye T-shirt",
+   "top": {
+    "cut": "short",
+    "loose_mm": 12,
+    "large": 0.05,
+    "color": "#eef3f3",
+    "cloth": "jersey",
+    "bend": 0.3,
+    "soft": 7,
+    "trim": "rib",
+    "hem_mm": -45,
+    "taper": 0.04,
+    "collar_mm": 9,
+    "neck_mm": 10,
+    "band_mm": 16,
+    "sleeve_mm": 45,
+    "dye": {
+     "kind": "spiral",
+     "colors": [
+      "#2c8fc9",
+      "#7a5bd0"
+     ]
+    }
+   },
+   "bottom": {
+    "cut": "jeans",
+    "loose_mm": 3,
+    "large": 0.01,
+    "cloth": "denim",
+    "bend": 1.6,
+    "mass": 0.4,
+    "color": "#a38e68",
+    "thread": "#a38e68",
+    "faded": 0,
+    "leg_mm": [
+     56,
+     74,
+     78,
+     82,
+     86
+    ],
+    "end_mm": 8,
+    "soft": 6,
+    "crumple": 1,
+    "cargo": true
+   },
+   "shoes": {
+    "color": "#f2ede3",
+    "sole": "#f4f0e6",
+    "laces": "#f4f0e6",
+    "socks": "#f4f0e6",
+    "chunky_mm": 7,
+    "accent": "#2c8fc9",
+    "sole_line": "#7a5bd0"
+   }
+  },
+  {
+   "name": "Gray hoodie, green joggers",
+   "top": {
+    "cut": "long",
+    "loose_mm": 12,
+    "large": 0.05,
+    "color": "#a7adb3",
+    "cloth": "fleece",
+    "bend": 0.8,
+    "soft": 7,
+    "trim": "rib",
+    "hem_mm": -35,
+    "taper": 0.04,
+    "collar_mm": 9,
+    "neck_mm": 8,
+    "band_mm": 34,
+    "sleeve_mm": 45,
+    "hood": true,
+    "collar_gap": 0.5,
+    "pocket": true,
+    "heather": 1,
+    "prints": [
+     {
+      "art": "planet",
+      "wide_mm": 190
+     }
+    ]
+   },
+   "bottom": {
+    "cut": "jeans",
+    "loose_mm": 3,
+    "large": 0.01,
+    "cloth": "fleece",
+    "bend": 1.6,
+    "mass": 0.4,
+    "color": "#4a7a50",
+    "thread": "#4a7a50",
+    "faded": 0,
+    "leg_mm": [
+     41,
+     61,
+     66,
+     72,
+     80
+    ],
+    "end_mm": 24,
+    "soft": 5,
+    "crumple": 1.1,
+    "stack": 1.2
+   },
+   "shoes": {
+    "color": "#f2ede3",
+    "sole": "#f4f0e6",
+    "laces": "#f4f0e6",
+    "socks": "#f4f0e6",
+    "chunky_mm": 7,
+    "accent": "#ef8f5a"
+   }
+  },
+  {
+   "name": "Space pajamas",
+   "top": {
+    "cut": "long",
+    "loose_mm": 11,
+    "large": 0.05,
+    "color": "#27366b",
+    "cloth": "waffle",
+    "bend": 0.8,
+    "soft": 7,
+    "trim": "rib",
+    "hem_mm": -25,
+    "taper": 0.04,
+    "collar_mm": 9,
+    "neck_mm": 8,
+    "band_mm": 34,
+    "sleeve_mm": 45,
+    "sleeve_color": "#e9a13b",
+    "cuff_color": "#27366b"
+   },
+   "bottom": {
+    "cut": "jeans",
+    "loose_mm": 3,
+    "large": 0.01,
+    "cloth": "jersey",
+    "bend": 1.6,
+    "mass": 0.4,
+    "color": "#27366b",
+    "thread": "#27366b",
+    "faded": 0,
+    "leg_mm": [
+     65,
+     71,
+     71,
+     75,
+     81
+    ],
+    "end_mm": 4,
+    "soft": 5,
+    "crumple": 0.9,
+    "drape": 0.5,
+    "dots": {
+     "color": "#f3d36a",
+     "every_mm": 42,
+     "wide_mm": 9
+    }
+   },
+   "shoes": {
+    "color": "#e9a13b",
+    "sole": "#a86f22",
+    "laces": null,
+    "socks": "#e9a13b",
+    "chunky_mm": 0,
+    "cloth": "sherpa"
+   }
+  },
+  {
+   "name": "Blue puffer vest",
+   "top": {
+    "cut": "long",
+    "loose_mm": 12,
+    "large": 0.05,
+    "color": "#2f6fd0",
+    "cloth": "jersey",
+    "bend": 0.8,
+    "soft": 7,
+    "trim": "rib",
+    "hem_mm": -15,
+    "taper": 0.04,
+    "collar_mm": 24,
+    "neck_mm": 8,
+    "band_mm": 34,
+    "sleeve_mm": 45,
+    "quilt": {
+     "every_mm": 62,
+     "body": true
+    },
+    "sleeve_color": "#e9e2d2",
+    "cuff_color": "#e9e2d2",
+    "open": {
+     "inner": "#e9e2d2",
+     "wide_mm": [
+      34,
+      34,
+      40,
+      46
+     ],
+     "band": "#255bb0",
+     "band_mm": 16,
+     "zip": true
+    }
+   },
+   "bottom": {
+    "cut": "jeans",
+    "loose_mm": 3,
+    "large": 0.01,
+    "cloth": "denim",
+    "bend": 1.6,
+    "mass": 0.4,
+    "color": "#33486b",
+    "thread": "#c9924f",
+    "faded": 0.7,
+    "leg_mm": [
+     64,
+     64,
+     66,
+     72,
+     80
+    ],
+    "end_mm": 8,
+    "soft": 7,
+    "crumple": 1,
+    "jean": true,
+    "pale": "#b9cde0"
+   },
+   "shoes": {
+    "color": "#f2ede3",
+    "sole": "#f4f0e6",
+    "laces": "#f4f0e6",
+    "socks": "#f4f0e6",
+    "chunky_mm": 7,
+    "accent": "#2f6fd0"
+   }
+  },
+  {
+   "name": "Green mushroom sweatshirt",
+   "top": {
+    "cut": "long",
+    "loose_mm": 12,
+    "large": 0.05,
+    "color": "#6fa04a",
+    "cloth": "fleece",
+    "bend": 0.8,
+    "soft": 7,
+    "trim": "rib",
+    "hem_mm": -35,
+    "taper": 0.04,
+    "collar_mm": 9,
+    "neck_mm": 8,
+    "band_mm": 34,
+    "sleeve_mm": 45,
+    "sleeve_color": "#f2ecdf",
+    "cuff_color": "#6fa04a",
+    "prints": [
+     {
+      "art": "mushroom",
+      "wide_mm": 175,
+      "colors": [
+       "#d2553f",
+       "#f0cfa8",
+       "#f7ecd6",
+       "#3d6b2c"
+      ]
+     }
+    ]
+   },
+   "bottom": {
+    "cut": "jeans",
+    "loose_mm": 3,
+    "large": 0.01,
+    "cloth": "denim",
+    "bend": 1.6,
+    "mass": 0.4,
+    "color": "#c2a878",
+    "thread": "#c2a878",
+    "faded": 0,
+    "leg_mm": [
+     62,
+     62,
+     64,
+     71,
+     78
+    ],
+    "end_mm": 8,
+    "soft": 7,
+    "crumple": 1
+   },
+   "shoes": {
+    "color": "#d2553f",
+    "sole": "#f4f0e6",
+    "laces": "#f4f0e6",
+    "socks": "#f4f0e6",
+    "chunky_mm": 7,
+    "accent": "#f7ecd6"
+   }
+  },
+  {
+   "name": "Swim shirt and shorts",
+   "for": "shower",
+   "top": {
+    "cut": "short",
+    "loose_mm": 12,
+    "large": 0.05,
+    "color": "#2c6fb0",
+    "cloth": "jersey",
+    "bend": 0.3,
+    "soft": 7,
+    "trim": "rib",
+    "hem_mm": -45,
+    "taper": 0.04,
+    "collar_mm": 9,
+    "neck_mm": 10,
+    "band_mm": 16,
+    "sleeve_mm": 45
+   },
+   "bottom": {
+    "cut": "jeans",
+    "short": 0.94,
+    "loose_mm": 3,
+    "large": 0.01,
+    "cloth": "jersey",
+    "bend": 1.6,
+    "mass": 0.4,
+    "color": "#e2a93a",
+    "thread": "#e2a93a",
+    "faded": 0,
+    "leg_mm": [
+     78,
+     81,
+     86
+    ],
+    "soft": 6,
+    "crumple": 0.7,
+    "drape": 0.5
+   },
+   "shoes": {
+    "color": "#f3bd3e",
+    "sole": "#f4f0e6",
+    "laces": "#f4f0e6",
+    "socks": "#f4f0e6",
+    "chunky_mm": 7,
+    "accent": "#1f9c94"
+   },
+   "barefoot": true
+  }
+ ]
+}

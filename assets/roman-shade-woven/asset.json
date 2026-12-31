@@ -1,0 +1,39 @@
+{
+  "id": "roman-shade-woven",
+  "name": "Woven roman shade, left window",
+  "size": [
+    1.61,
+    0.08,
+    0.31
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 10500
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 248.5",
+    "video-downstairs 262",
+    "video-downstairs 263",
+    "video-downstairs 264",
+    "video-downstairs 285"
+  ],
+  "estimated": [
+    "head board"
+  ],
+  "moving": [],
+  "covers": {
+    "say": "shade",
+    "kind": "drop",
+    "parts": [
+      "cloth",
+      "tuck"
+    ],
+    "area": [
+      1.42,
+      1.05
+    ]
+  }
+}

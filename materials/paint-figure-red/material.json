@@ -1,0 +1,19 @@
+{
+  "id": "paint-figure-red",
+  "source": "drawn by materials/paint-figure-red/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.08,
+    0.08
+  ],
+  "roughness": 0.4,
+  "roughness_range": [
+    0.24,
+    0.62
+  ],
+  "note": "Brushed on by hand",
+  "files": {
+    "color": "color.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

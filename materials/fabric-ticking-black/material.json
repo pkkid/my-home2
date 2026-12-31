@@ -1,0 +1,21 @@
+{
+  "id": "fabric-ticking-black",
+  "source": "made for this project (materials/fabric-sateen-gray/make.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "size_m": [
+    0.16,
+    0.16
+  ],
+  "roughness": 0.84,
+  "normal_strength": 0.7,
+  "sheen": 0.12,
+  "sheen_color": "#8a8a92",
+  "sheen_roughness": 0.5,
+  "texels_per_m": 6400,
+  "about": "Coarse black cloth on a bed deck",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

@@ -1,0 +1,98 @@
+{
+ "id": "food-smore",
+ "name": "S'more",
+ "size": [
+  0.066,
+  0.066,
+  0.024
+ ],
+ "loose": true,
+ "budget": {
+  "triangles": 30000
+ },
+ "estimated": [
+  "everything"
+ ],
+ "about": "Origin: middle of the underside. state 1: golden, 2: burnt",
+ "source": "build.py",
+ "license": "made for this project",
+ "origin": "custom",
+ "status": "done",
+ "seen": [],
+ "moving": [],
+ "show": {
+  "golden-0": {
+   "used": [
+    0
+   ],
+   "state": [
+    0,
+    1
+   ]
+  },
+  "golden-1": {
+   "used": [
+    1
+   ],
+   "state": [
+    0,
+    1
+   ]
+  },
+  "golden-2": {
+   "used": [
+    2
+   ],
+   "state": [
+    0,
+    1
+   ]
+  },
+  "golden-3": {
+   "used": [
+    3
+   ],
+   "state": [
+    0,
+    1
+   ]
+  },
+  "burnt-0": {
+   "used": [
+    0
+   ],
+   "state": [
+    2
+   ]
+  },
+  "burnt-1": {
+   "used": [
+    1
+   ],
+   "state": [
+    2
+   ]
+  },
+  "burnt-2": {
+   "used": [
+    2
+   ],
+   "state": [
+    2
+   ]
+  },
+  "burnt-3": {
+   "used": [
+    3
+   ],
+   "state": [
+    2
+   ]
+  }
+ },
+ "grip": [
+  0.033,
+  0,
+  0.012
+ ]
+}

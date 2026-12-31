@@ -1,0 +1,16 @@
+{
+  "id": "paint-deck-gray",
+  "note": "Dark gray powder coat. Made by materials/paint-deck-gray/make.py",
+  "source": "drawn by materials/paint-tractor-green/make.py",
+  "license": "Original work",
+  "size_m": [
+    0.32,
+    0.32
+  ],
+  "texels_per_m": 1600,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

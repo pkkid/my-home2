@@ -1,0 +1,16 @@
+{
+  "id": "ukulele-brown",
+  "name": "Brown ukulele",
+  "size": [0.177, 0.07, 0.565],
+  "size_tolerance": 0.015,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 9000},
+  "origin": "wall",
+  "status": "done",
+  "seen": ["video-upstairs 205.8"],
+  "estimated": ["decoration"],
+  "moving": [],
+  "loose": true,
+  "hold": {"kind": "lying", "say": "ukulele"}
+}

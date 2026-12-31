@@ -1,0 +1,25 @@
+{
+  "id": "art-primary-mountains",
+  "name": "Misty mountains in a light wood box frame",
+  "size": [
+    0.592,
+    0.032,
+    0.88
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, from a straight-on photo and video frames, cropped to the picture. License of the picture: owner's artwork, only for this walkthrough",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "the owner's photo in reference/artwork/",
+    "video-upstairs 79.33",
+    "video-upstairs 75.8 to 79.6"
+  ],
+  "estimated": [
+    "frame depth"
+  ],
+  "moving": []
+}

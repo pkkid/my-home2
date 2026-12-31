@@ -1,0 +1,26 @@
+{
+ "id": "street-road",
+ "name": "The road in front of the house, with bends far away at both ends",
+ "size": [
+  250.0,
+  85.414,
+  0.235
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 14000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "reference/video-outside.mp4 0:05, 2:15 to 2:20"
+ ],
+ "estimated": [
+  "Width 7 m",
+  "crown 7.5 cm",
+  "where cracks and patches lie",
+  "the bends at both ends, which hide them"
+ ],
+ "moving": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "pegboard-black-slots",
+  "about": "Black plastic pegboard with upright slots",
+  "source": "drawn by materials/paint-furniture-graphite/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.04,
+    0.04
+  ],
+  "roughness_range": [
+    0.3,
+    0.95
+  ],
+  "normal_strength": 1.0,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

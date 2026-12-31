@@ -1,0 +1,23 @@
+{
+  "id": "bed-planting-peas",
+  "name": "Peas on a small trellis and young tomatoes for a raised bed",
+  "size": [
+    1.62,
+    0.75,
+    1.2
+  ],
+  "size_tolerance": 0.1,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 40000
+  },
+  "origin": "custom",
+  "seen": "video-outside 1:50 (empty bed)",
+  "estimated": "All plants, canes, and the net",
+  "place": "Same position and rotation as its raised bed",
+  "wind": "Plants carry _SWAY (bend, flutter, phase) per point",
+  "moving": [],
+  "seats": [],
+  "status": "done"
+}

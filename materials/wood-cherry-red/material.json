@@ -1,0 +1,23 @@
+{
+  "id": "wood-cherry-red",
+  "source": "made for this project (materials/rug-floral-gray/make_small.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.42,
+  "roughness_range": [
+    0.32,
+    0.55
+  ],
+  "normal_strength": 0.4,
+  "size_m": [
+    0.36,
+    0.36
+  ],
+  "texels_per_m": 2844,
+  "about": "Oiled reddish block wood in glued strips, grain along u",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

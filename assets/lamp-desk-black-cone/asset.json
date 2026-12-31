@@ -1,0 +1,25 @@
+{
+  "id": "lamp-desk-black-cone",
+  "name": "Black desk lamp with a bell shade on a gooseneck",
+  "size": [
+    0.154,
+    0.268,
+    0.404
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 152.9",
+    "video-upstairs 156.4"
+  ],
+  "estimated": [
+    "inside of the shade",
+    "cord exit"
+  ],
+  "moving": []
+}

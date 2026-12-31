@@ -1,0 +1,35 @@
+{
+  "id": "blind-horizontal-white",
+  "name": "Cream horizontal blind",
+  "size": [
+    1.7,
+    0.055,
+    0.125
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 60",
+    "video-downstairs 66.7"
+  ],
+  "estimated": [
+    "height of the raised stack, in the video it is down"
+  ],
+  "covers": {
+    "say": "blind",
+    "kind": "drop",
+    "parts": [
+      "slats",
+      "cords"
+    ],
+    "area": [
+      1.75,
+      1.45
+    ]
+  },
+  "moving": []
+}

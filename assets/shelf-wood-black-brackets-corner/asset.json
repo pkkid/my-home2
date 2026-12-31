@@ -1,0 +1,15 @@
+{
+  "id": "shelf-wood-black-brackets-corner",
+  "name": "Rustic wood corner shelf on black brackets",
+  "size": [0.47, 0.37, 0.119],
+  "size_tolerance": 0.03,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 4000},
+  "origin": "custom",
+  "status": "done",
+  "seen": ["video-upstairs 259.3", "video-upstairs 265"],
+  "estimated": ["joint of the two boards"],
+  "moving": [],
+  "shelves": [{"name": "side", "z": 0.02, "min": [-0.225, -0.055], "max": [0.225, 0.06], "clear": 0.28}, {"name": "front", "z": 0.02, "min": [0.11, -0.295], "max": [0.225, -0.07], "clear": 0.28}]
+}

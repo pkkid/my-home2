@@ -1,0 +1,56 @@
+{
+  "id": "wall-shelf-black-stemware",
+  "name": "Floating black wall shelf with a wire rack for wine glasses under it",
+  "size": [
+    0.46,
+    0.14,
+    0.063
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 9 to 11",
+    "video-downstairs 28.9 to 29.5"
+  ],
+  "estimated": [
+    "depth",
+    "number and spacing of the rack wires"
+  ],
+  "origin": "custom",
+  "shelves": [
+    {
+      "name": "top",
+      "z": 0.018,
+      "min": [
+        -0.22,
+        -0.062
+      ],
+      "max": [
+        0.22,
+        0.062
+      ],
+      "clear": 0.25
+    }
+  ],
+  "hang": [
+    [
+      -0.12,
+      0,
+      -0.0385
+    ],
+    [
+      0,
+      0,
+      -0.0385
+    ],
+    [
+      0.12,
+      0,
+      -0.0385
+    ]
+  ]
+}

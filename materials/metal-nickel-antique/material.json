@@ -1,0 +1,22 @@
+{
+  "id": "metal-nickel-antique",
+  "source": "made for this project (materials/steel-brushed/make_kitchen.py)",
+  "license": "Original work",
+  "color": "#8c847b",
+  "metallic": 1.0,
+  "roughness": 0.32,
+  "roughness_range": [
+    0.24,
+    0.46
+  ],
+  "size_m": [
+    0.1,
+    0.1
+  ],
+  "texels_per_m": 5120,
+  "about": "Aged nickel of cabinet handles and hinges, darker than new",
+  "files": {
+    "color": "color.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

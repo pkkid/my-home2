@@ -1,0 +1,28 @@
+{
+  "id": "counter-granite-black-bowfront",
+  "name": "Counter, black granite, bow front, oval cut-out, splash at the wall",
+  "size": [
+    0.68,
+    0.53,
+    0.1405
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3500
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 91.9",
+    "video-upstairs 93.9",
+    "video-upstairs 115.7"
+  ],
+  "estimated": [
+    "thickness of the splash"
+  ],
+  "seats": [],
+  "moving": [],
+  "surfaces": {
+    "top": 0.03
+  }
+}

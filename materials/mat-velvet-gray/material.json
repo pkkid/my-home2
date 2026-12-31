@@ -1,0 +1,18 @@
+{
+  "id": "mat-velvet-gray",
+  "source": "made for this project (materials/paint-cabinet-teal/make.py)",
+  "license": "Original work",
+  "roughness": 0.96,
+  "normal_strength": 0.6,
+  "sheen": 0.3,
+  "sheen_color": "#cfc8c6",
+  "sheen_roughness": 0.5,
+  "size_m": [
+    0.93,
+    0.55
+  ],
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "bark-oak",
+  "source": "https://polyhaven.com/a/jolcham_oak_bark_01",
+  "license": "CC0-1.0",
+  "authors": [
+    "Charlotte Baglioni"
+  ],
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg",
+    "displacement": "displacement.jpg",
+    "ao": "ao.jpg"
+  },
+  "size_m": [
+    1.0,
+    2.0
+  ],
+  "resolution": "2k",
+  "texels_per_m": 500
+}

@@ -1,0 +1,38 @@
+{
+ "id": "cabinet-cubby-white",
+ "name": "Open cubby with a tiled back",
+ "size": [
+  0.61,
+  0.316,
+  0.335
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 1500
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-downstairs 48.8",
+  "video-downstairs 49.4"
+ ],
+ "estimated": [],
+ "shelves": [
+  {
+   "name": "bottom",
+   "z": 0.02,
+   "min": [
+    -0.28,
+    -0.14
+   ],
+   "max": [
+    0.28,
+    0.14
+   ],
+   "clear": 0.29
+  }
+ ],
+ "seats": [],
+ "moving": []
+}

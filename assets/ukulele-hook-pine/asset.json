@@ -1,0 +1,13 @@
+{
+  "id": "ukulele-hook-pine",
+  "name": "Wooden wall hook for a ukulele",
+  "size": [0.062, 0.096, 0.081],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 1500},
+  "origin": "wall",
+  "status": "done",
+  "seen": ["video-upstairs 205.8"],
+  "estimated": ["shape"],
+  "moving": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "switch-plate-dimmer-single",
+  "name": "Single wall plate with a slide dimmer",
+  "size": [
+    0.07,
+    0.0166,
+    0.1144
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2300
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-downstairs 34.5",
+    "video-downstairs 240"
+  ],
+  "estimated": [
+    "dimmer travel"
+  ],
+  "moving": [
+    {
+      "object": "rocker",
+      "type": "hinge",
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "travel": 11,
+      "default": 0
+    }
+  ],
+  "size_tolerance": 0.008
+}

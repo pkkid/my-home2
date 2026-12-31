@@ -1,0 +1,19 @@
+{
+  "id": "shoe-boxes-stack",
+  "name": "Three shoe boxes on a pile",
+  "size": [
+    0.335,
+    0.209,
+    0.33
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "floor",
+  "estimated": "everything. The owner said that there are more shelves with boxes",
+  "moving": [],
+  "status": "done",
+  "size_tolerance": 0.01
+}

@@ -1,0 +1,22 @@
+{
+  "id": "enamel-black-pebble",
+  "source": "made for this project (materials/enamel-black-cabinet/make.py)",
+  "license": "made for this project",
+  "about": "Pebbled black paint of an older refrigerator",
+  "color": "#0b0b0c",
+  "roughness": 0.24,
+  "roughness_range": [
+    0.19,
+    0.31
+  ],
+  "normal_strength": 0.8,
+  "size_m": [
+    0.12,
+    0.12
+  ],
+  "texels_per_m": 8533.333333333334,
+  "files": {
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

@@ -1,0 +1,229 @@
+/* The choices about voices at the bottom of the first screen, beside the quality */
+#voicerow {
+  display: flex;
+  align-items: center;
+  gap: calc(20 * var(--u));
+  margin: 0 auto;
+}
+#voicerow[hidden] {
+  display: none;
+}
+#voicerow > span {
+  color: #ece6dab0;
+}
+#voicerow .live::after {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-left: 7px;
+  border-radius: 50%;
+  background: #ff7a5c;
+  vertical-align: 1px;
+}
+#start #voicerow button {
+  color: #ece6dab0;
+  padding: calc(6 * var(--u)) 0 calc(4 * var(--u));
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+}
+#start #voicerow button:hover {
+  color: #fff;
+}
+#start #voicerow button[aria-pressed="true"] {
+  color: #fff;
+  border-bottom-color: var(--bone);
+}
+#start #voicerow [data-id="mute"] {
+  margin-left: calc(12 * var(--u));
+}
+#start #voicerow .one {
+  position: relative;
+  padding: 0;
+  border: 0;
+  width: calc(31 * var(--u));
+  height: calc(38 * var(--u));
+}
+#voicerow .one img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 18%;
+  display: block;
+}
+#voicerow .one[aria-pressed="true"] img {
+  filter: grayscale(1) brightness(0.45);
+}
+#voicerow .one[aria-pressed="true"]::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 8%;
+  width: 2px;
+  height: 84%;
+  background: var(--bone);
+  rotate: 38deg;
+}
+#start:is(.over, .tour, .full) #voicerow {
+  display: none;
+}
+
+/* In the house: the own microphone, and who is talking */
+#voice {
+  position: fixed;
+  left: max(16px, env(safe-area-inset-left));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  pointer-events: none;
+}
+#voice .mic {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 7px;
+  border-radius: 9px;
+  background: var(--glass);
+  color: #f4f1ea8c;
+  box-shadow: inset 0 0 0 1.5px transparent;
+  transition: box-shadow 0.12s;
+}
+#voice .mic.live {
+  color: #fff;
+}
+#voice .mic.loud {
+  box-shadow: inset 0 0 0 1.5px #ffe2b2;
+}
+#voice svg {
+  width: 22px;
+  height: 22px;
+  display: block;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+#voice .live svg path {
+  fill: #ff7a5c55;
+}
+#voice kbd {
+  font: inherit;
+  font-weight: 650;
+  padding: 0 6px;
+  border-radius: 4px;
+  background: rgb(255 255 255 / 18%);
+}
+#voice img {
+  width: 29px;
+  height: 34px;
+  object-fit: cover;
+  object-position: 50% 18%;
+  border-radius: 6px;
+  box-shadow: 0 0 0 2px #ffe2b2;
+}
+#voicehint {
+  order: 2;
+  padding: 6px 13px;
+  border-radius: 8px;
+  background: var(--glass);
+  backdrop-filter: blur(10px);
+  text-align: center;
+}
+#talk {
+  position: fixed;
+  left: 150px;
+  bottom: 34px;
+  width: 54px;
+  font: inherit;
+  padding: 11px 0;
+  border: 0;
+  border-radius: 9px;
+  background: var(--glass);
+  color: inherit;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+#talk.on {
+  background: #ffe2b2;
+  color: #17140f;
+}
+:is(#voice, #voicehint, #talk)[hidden],
+body.shot :is(#voice, #talk) {
+  display: none;
+}
+body:has(#start:not(.gone)) :is(#voice, #talk) {
+  visibility: hidden;
+}
+@media (max-width: 560px) {
+  #talk {
+    bottom: 214px;
+  }
+}
+@media (pointer: coarse) {
+  #voice {
+    left: 150px;
+    bottom: 84px;
+    flex-direction: column-reverse;
+    gap: 4px;
+  }
+  #voice .mic {
+    padding: 3px;
+  }
+  #voice img {
+    width: 24px;
+    height: 26px;
+  }
+}
+@media (pointer: coarse) and (max-width: 560px) {
+  #voice {
+    left: 26px;
+    bottom: 326px;
+    flex-direction: row;
+  }
+}
+
+/* No room for one line: the choices stand above the quality */
+@media (max-width: 1050px) {
+  #foot {
+    flex-wrap: wrap;
+    row-gap: 0;
+  }
+  #voicerow {
+    order: -1;
+    z-index: 1;
+    width: 100%;
+    justify-content: center;
+  }
+}
+@media (pointer: coarse) {
+  #start #voicerow button:not(.one) {
+    padding: 8px 4px 4px;
+  }
+}
+@media (max-width: 700px) and (orientation: portrait) {
+  #voicerow {
+    flex-wrap: wrap;
+    gap: 0 calc(16 * var(--u));
+  }
+}
+@media (max-height: 500px) and (orientation: landscape) {
+  #foot {
+    flex-wrap: nowrap;
+    gap: calc(14 * var(--u));
+  }
+  #voicerow {
+    order: 0;
+    width: auto;
+    gap: calc(12 * var(--u));
+  }
+  #foot > div > span {
+    display: none;
+  }
+  #start #voicerow [data-id="mute"] {
+    margin-left: 0;
+  }
+}

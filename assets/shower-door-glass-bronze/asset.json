@@ -1,0 +1,50 @@
+{
+  "id": "shower-door-glass-bronze",
+  "name": "Sliding shower door, two panels of almost clear glass in dark bronze frames",
+  "size": [
+    1.071,
+    0.1,
+    1.748
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 95.2",
+    "video-upstairs 96.5",
+    "video-upstairs 97.3",
+    "video-upstairs 100.9",
+    "video-upstairs 101.5"
+  ],
+  "estimated": [
+    "track",
+    "which panel stands in front, taken from the video"
+  ],
+  "seats": [],
+  "moving": [
+    {
+      "object": "panel-right",
+      "type": "slide",
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "travel": 0.49,
+      "default": 0
+    }
+  ],
+  "origin": "custom",
+  "size_tolerance": 0.02,
+  "opens": [
+    {
+      "say": "shower door",
+      "parts": [
+        "panel-right"
+      ]
+    }
+  ]
+}

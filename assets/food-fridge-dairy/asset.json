@@ -1,0 +1,21 @@
+{
+  "id": "food-fridge-dairy",
+  "name": "Yogurt, cream cheese, and hummus",
+  "size": [
+    0.311,
+    0.157,
+    0.157
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "size_tolerance": 0.012,
+  "status": "done",
+  "seen": [],
+  "estimated": [
+    "everything: staged, the fridge was closed in the videos"
+  ],
+  "moving": []
+}

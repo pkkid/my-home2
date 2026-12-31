@@ -1,0 +1,39 @@
+{
+  "id": "door-pet-flap",
+  "name": "White six-panel door to the basement with a small pet flap",
+  "size": [
+    0.78,
+    0.172,
+    1.92
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "origin": "custom",
+  "seen": "video-downstairs 0:41 to 0:44, 2:48; video-basement 0:00",
+  "estimated": "size of the flap (1 cm), the side toward the basement",
+  "moving": [
+    {
+      "object": "door",
+      "type": "hinge",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "travel": 98,
+      "default": 0
+    }
+  ],
+  "opens": [
+    {
+      "say": "basement door",
+      "parts": [
+        "door"
+      ]
+    }
+  ],
+  "status": "done"
+}

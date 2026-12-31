@@ -1,0 +1,16 @@
+{
+  "id": "label-board-games",
+  "about": "Covers and sides of four original board games. Each has its own place",
+  "source": "made for this project (assets/closet-kit/sheets.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.42,
+  "size_m": [
+    0.8,
+    0.8
+  ],
+  "texels_per_m": 2560,
+  "files": {
+    "color": "color.jpg"
+  }
+}

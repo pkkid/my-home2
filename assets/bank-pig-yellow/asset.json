@@ -1,0 +1,15 @@
+{
+  "id": "bank-pig-yellow",
+  "name": "Yellow pig money bank",
+  "size": [0.099, 0.193, 0.125],
+  "loose": true,
+  "size_tolerance": 0.015,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 16500},
+  "status": "done",
+  "seen": ["video-upstairs 261.7"],
+  "estimated": ["an own design in the same color"],
+  "moving": [],
+  "hold": {"kind": "thing", "say": "piggy bank"}
+}

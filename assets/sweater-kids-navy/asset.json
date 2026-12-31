@@ -1,0 +1,31 @@
+{
+  "id": "sweater-kids-navy",
+  "name": "Navy children's sweater on a hanger",
+  "size": [
+    0.39,
+    0.085,
+    0.606
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "origin": "custom",
+  "about": "Origin: the inside top of the hook, which rests on the top of the rod. The rod runs along y",
+  "estimated": "everything, the closets are never seen open",
+  "moving": [],
+  "status": "done",
+  "bounds": {
+    "min": [
+      -0.194,
+      -0.043,
+      -0.601
+    ],
+    "max": [
+      0.196,
+      0.043,
+      0.005
+    ]
+  }
+}

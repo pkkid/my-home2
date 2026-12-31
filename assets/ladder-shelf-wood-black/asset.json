@@ -1,0 +1,77 @@
+{
+  "id": "ladder-shelf-wood-black",
+  "name": "Ladder shelf, four wood shelves in a black metal frame",
+  "size": [
+    0.62,
+    0.35,
+    1.8
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 62.5",
+    "video-downstairs 64.8"
+  ],
+  "estimated": [
+    "depth of the shelves",
+    "side view of the frame"
+  ],
+  "shelves": [
+    {
+      "name": "shelf-1",
+      "z": 0.49,
+      "min": [
+        -0.265,
+        -0.116
+      ],
+      "max": [
+        0.265,
+        0.145
+      ],
+      "clear": 0.34
+    },
+    {
+      "name": "shelf-2",
+      "z": 0.87,
+      "min": [
+        -0.265,
+        -0.08
+      ],
+      "max": [
+        0.265,
+        0.145
+      ],
+      "clear": 0.34
+    },
+    {
+      "name": "shelf-3",
+      "z": 1.25,
+      "min": [
+        -0.265,
+        -0.044
+      ],
+      "max": [
+        0.265,
+        0.145
+      ],
+      "clear": 0.34
+    },
+    {
+      "name": "shelf-4",
+      "z": 1.63,
+      "min": [
+        -0.265,
+        -0.008
+      ],
+      "max": [
+        0.265,
+        0.145
+      ],
+      "clear": 0.9
+    }
+  ]
+}

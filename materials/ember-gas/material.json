@@ -1,0 +1,10 @@
+{
+  "id": "ember-gas",
+  "source": "made for this project (materials/label-bar/make.py)",
+  "license": "Original work",
+  "kind": "emissive",
+  "color": "#2a1a14",
+  "roughness": 0.9,
+  "about": "Glowing embers under gas logs",
+  "files": {}
+}

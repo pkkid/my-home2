@@ -1,0 +1,16 @@
+{
+  "id": "digits-lock",
+  "note": "White numbers 0 to 9 on black, once around the wheel of a lock. Made by materials/label-basement/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.42,
+  "size_m": [
+    0.0785,
+    0.008
+  ],
+  "texels_per_m": 8153,
+  "files": {
+    "color": "color.jpg"
+  }
+}

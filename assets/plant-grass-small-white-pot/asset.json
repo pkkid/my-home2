@@ -1,0 +1,28 @@
+{
+  "id": "plant-grass-small-white-pot",
+  "name": "Small artificial plant, light green needles, square white pot",
+  "size": [
+    0.145,
+    0.145,
+    0.165
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 24000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 95.2",
+    "video-upstairs 95.5"
+  ],
+  "estimated": [
+    "number of leaves"
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "custom",
+  "size_tolerance": 0.03,
+  "loose": true,
+  "hold": {"kind": "thing", "say": "plant"}
+}

@@ -1,0 +1,29 @@
+{
+ "id": "cabinet-run-upper-front",
+ "name": "Front wall cabinets with the side panel beside the microwave",
+ "size": [
+  2.502,
+  0.342,
+  0.755
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 14000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-downstairs 48.8",
+  "video-downstairs 49.4",
+  "video-downstairs 116.8",
+  "video-downstairs 21.9"
+ ],
+ "estimated": [
+  "filler to the left wall",
+  "side panel depth"
+ ],
+ "about": "Origin: the layout position, z 0 is the underside at 1.706. The microwave space is x 3.505 to 4.31 in the house",
+ "seats": [],
+ "moving": []
+}

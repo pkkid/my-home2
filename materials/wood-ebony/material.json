@@ -1,0 +1,20 @@
+{
+  "id": "wood-ebony",
+  "source": "https://polyhaven.com/a/white_maple_veneer",
+  "size_m": [
+    0.4,
+    0.4
+  ],
+  "roughness_range": [
+    0.16,
+    0.42
+  ],
+  "normal_strength": 0.35,
+  "dyed": "#15110f",
+  "license": "CC0-1.0",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

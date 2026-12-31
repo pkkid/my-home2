@@ -1,0 +1,23 @@
+{
+  "id": "torchiere-black-bowl",
+  "name": "Black floor lamp with a flared glass bowl on top",
+  "size": [
+    0.45,
+    0.45,
+    1.85
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 8000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 139 to 145, 163"
+  ],
+  "estimated": [
+    "Foot, under the table"
+  ],
+  "moving": []
+}

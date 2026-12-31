@@ -1,0 +1,9 @@
+{
+  "name": "flowers-salvia-daisy", "seed": 3, "size": [2.6, 1.1],
+  "kinds": [
+    { "type": "salvia", "count": 120, "height": 0.46, "gap": 0.045, "green": "#5b7a42", "color": "#5a3fa8", "calyx": "#4a2f63", "drift": 3.2, "shift": 0.4, "clumping": 1.4 },
+    { "type": "daisy", "count": 95, "height": 0.34, "gap": 0.05, "green": "#4f7436", "color": "#f4f2ea", "center": "#e0a514", "drift": 3.2, "shift": 3.5, "clumping": 1.4 },
+    { "type": "clump", "count": 110, "height": 0.17, "width": 0.034, "gap": 0.09, "green": "#4c7034", "clumping": 0.2 }
+  ],
+  "sway": { "stem": 0.1, "leaf": 0.2, "speed": 0.7 }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "office-chair-mesh-task",
+  "name": "Task chair, fine mesh back in a black frame, flip-up arms",
+  "size": [
+    0.62,
+    0.62,
+    0.98
+  ],
+  "size_tolerance": 0.02,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 23000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 129.7",
+    "video-upstairs 148.6",
+    "video-upstairs 152.9",
+    "video-upstairs 154.7",
+    "video-upstairs 156.4"
+  ],
+  "estimated": [
+    "seat cushion, hidden under the desk",
+    "tilt mechanism",
+    "details of the front side"
+  ],
+  "seats": [
+    {
+      "position": [
+        0,
+        -0.05,
+        0.475
+      ],
+      "facing": 0,
+      "eye": 1.18,
+      "stand": [
+        0,
+        0.62
+      ]
+    }
+  ],
+  "moving": []
+}

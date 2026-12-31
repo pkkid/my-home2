@@ -1,0 +1,14 @@
+{
+  "id": "chalkboard-black",
+  "source": "drawn by materials/fabric-linen-charcoal/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.4,
+    0.4
+  ],
+  "roughness": 0.86,
+  "files": {
+    "color": "color.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

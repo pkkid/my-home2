@@ -1,0 +1,20 @@
+{
+  "id": "heater-tower-black",
+  "name": "Black tower heater with a round control on top",
+  "size": [
+    0.2,
+    0.2,
+    0.76
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "origin": "floor",
+  "seen": "video-basement and photos of the basement",
+  "estimated": "sizes, within a few cm",
+  "moving": [],
+  "size_tolerance": 0.02,
+  "status": "done"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "shed-door-right", "name": "Garden shed door, right leaf", "size": [0.84, 0.10, 1.97], "size_tolerance": 0.03,
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 14000 }, "origin": "custom",
+  "seen": "video-outside 1:15, 1:57", "estimated": "Inside face, hardware on the inside",
+  "place": "Same mount and rotation as shed-shell",
+  "moving": [{ "object": "shed-door-right", "type": "hinge", "axis": [0, 0, 1], "travel": 110, "default": 0 }],
+  "opens": [{ "say": "shed door", "parts": ["shed-door-right"] }], "seats": [], "status": "done"
+}

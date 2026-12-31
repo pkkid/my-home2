@@ -1,0 +1,20 @@
+{
+  "id": "vinyl-black",
+  "source": "https://polyhaven.com/a/leather_white",
+  "license": "CC0-1.0",
+  "authors": [
+    "Rob Tuytel"
+  ],
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  },
+  "size_m": [
+    0.3,
+    0.3
+  ],
+  "resolution": "2k",
+  "dyed": "#17171a",
+  "screen_reflections": true
+}

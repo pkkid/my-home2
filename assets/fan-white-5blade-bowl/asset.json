@@ -1,0 +1,14 @@
+{
+  "id": "fan-white-5blade-bowl",
+  "name": "White ceiling fan with five blades and a frosted bowl",
+  "size": [1.05, 1.02, 0.55],
+  "size_tolerance": 0.03,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 18500},
+  "origin": "ceiling",
+  "status": "done",
+  "seen": ["video-upstairs 254.3", "video-upstairs 254.6"],
+  "estimated": ["two bulbs", "top of the blades"],
+  "moving": [{"object": "spin", "type": "spin", "axis": [0, 0, 1], "travel": 360, "default": 0}]
+}

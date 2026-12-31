@@ -1,0 +1,26 @@
+{
+  "id": "wall-shelf-ledge-black",
+  "name": "Wall ledge, black, molded",
+  "size": [
+    0.59,
+    0.09,
+    0.04
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 600
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 95.2",
+    "video-upstairs 113.3"
+  ],
+  "estimated": [],
+  "seats": [],
+  "moving": [],
+  "origin": "custom",
+  "surfaces": {
+    "top": 0.04
+  }
+}

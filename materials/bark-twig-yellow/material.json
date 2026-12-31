@@ -1,0 +1,16 @@
+{
+ "id": "bark-twig-yellow",
+ "source": "drawn by materials/bark-twigs/make.py",
+ "license": "made for this project",
+ "about": "Bright yellow-green stems of yellowtwig dogwood",
+ "color": "#ffffff",
+ "size_m": [
+  0.12,
+  0.12
+ ],
+ "roughness": 0.55,
+ "files": {
+  "color": "color.jpg",
+  "normal": "normal.jpg"
+ }
+}

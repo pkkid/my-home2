@@ -1,0 +1,19 @@
+{
+  "id": "garbage-truck-side-loader", "name": "Garbage truck with an arm on its right side, no particular make", "size": [3.33, 8.70, 3.50], "size_tolerance": 0.08,
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 74000 }, "origin": "custom",
+  "place": "Origin: on the ground, on the center line, at the arm. The front looks to -Y, the arm is on its right side, -X",
+  "seen": "not in the videos", "estimated": "Everything. An invented truck that comes when the bin is at the curb",
+  "moving": [
+    { "object": "truck-slide", "type": "slide", "axis": [-1, 0, 0], "travel": 1.0, "default": 0 },
+    { "object": "truck-arm", "type": "hinge", "axis": [0, 1, 0], "travel": 160, "default": 0 },
+    { "object": "truck-finger-front", "type": "hinge", "axis": [0, 0, 1], "travel": 48, "default": 0 },
+    { "object": "truck-finger-back", "type": "hinge", "axis": [0, 0, 1], "travel": -48, "default": 0 },
+    { "object": "truck-wheel-front-left", "type": "spin", "axis": [1, 0, 0], "travel": 360, "default": 0 },
+    { "object": "truck-wheel-front-right", "type": "spin", "axis": [1, 0, 0], "travel": 360, "default": 0 },
+    { "object": "truck-wheel-middle-left", "type": "spin", "axis": [1, 0, 0], "travel": 360, "default": 0 },
+    { "object": "truck-wheel-middle-right", "type": "spin", "axis": [1, 0, 0], "travel": 360, "default": 0 },
+    { "object": "truck-wheel-rear-left", "type": "spin", "axis": [1, 0, 0], "travel": 360, "default": 0 },
+    { "object": "truck-wheel-rear-right", "type": "spin", "axis": [1, 0, 0], "travel": 360, "default": 0 }
+  ],
+  "status": "done"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "clothes-row-primary-front",
+  "name": "Three shirts and two pairs of trousers on hangers",
+  "size": [
+    0.482,
+    0.585,
+    0.939
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 25000
+  },
+  "origin": "custom",
+  "about": "Origin: the top of the rod, in the middle of the row. The rod runs along y",
+  "estimated": "everything, the closets are never seen open",
+  "moving": [],
+  "status": "done",
+  "bounds": {
+    "min": [
+      -0.24,
+      -0.305,
+      -0.936
+    ],
+    "max": [
+      0.242,
+      0.28,
+      0.003
+    ]
+  }
+}

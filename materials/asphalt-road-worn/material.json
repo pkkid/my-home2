@@ -1,0 +1,18 @@
+{
+  "id": "asphalt-road-worn",
+  "note": "Worn light gray asphalt with a touch of pink, the stones lie bare. Clean, no stains. Made by materials/asphalt-road-worn/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    2.0,
+    2.0
+  ],
+  "texels_per_m": 600,
+  "normal_strength": 0.7,
+  "untile": 1.9,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

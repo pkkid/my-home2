@@ -1,0 +1,21 @@
+{
+  "id": "metal-zinc-gray",
+  "source": "drawn by materials/fabric-lattice-blue/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.2,
+    0.2
+  ],
+  "roughness_range": [
+    0.34,
+    0.6
+  ],
+  "metallic": 0.35,
+  "normal_strength": 0.3,
+  "texels_per_m": 2000,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

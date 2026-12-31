@@ -1,0 +1,23 @@
+{
+  "id": "steel-brushed-dark",
+  "source": "made for this project (materials/enamel-black-cabinet/make.py)",
+  "license": "made for this project",
+  "about": "Dark stainless steel, grain along v on upright faces",
+  "metallic": 1.0,
+  "roughness": 0.27,
+  "roughness_range": [
+    0.21,
+    0.34
+  ],
+  "normal_strength": 0.5,
+  "size_m": [
+    0.4,
+    0.4
+  ],
+  "texels_per_m": 2560.0,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

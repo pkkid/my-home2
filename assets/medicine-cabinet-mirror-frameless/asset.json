@@ -1,0 +1,25 @@
+{
+  "id": "medicine-cabinet-mirror-frameless",
+  "name": "Mirror cabinet, frameless, beveled",
+  "size": [
+    0.435,
+    0.03,
+    0.535
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1500
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 91.1",
+    "video-upstairs 95.2"
+  ],
+  "estimated": [
+    "hinge side"
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "custom"
+}

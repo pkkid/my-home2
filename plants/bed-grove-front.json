@@ -1,0 +1,211 @@
+{
+ "garden": true,
+ "name": "Shade plants under the hemlocks, front half",
+ "seed": 14,
+ "gloss": 0.5,
+ "fill": 0.12,
+ "bed": {
+  "outline": [
+   [
+    9.41,
+    0.2
+   ],
+   [
+    14.0,
+    -0.8
+   ],
+   [
+    17.8,
+    0.4
+   ],
+   [
+    17.9,
+    6.0
+   ],
+   [
+    9.41,
+    6.0
+   ]
+  ],
+  "origin": [
+   13.6,
+   2.7
+  ],
+  "keep_out": [
+   [
+    14.7,
+    8.9,
+    0.4
+   ],
+   [
+    15.1,
+    6.7,
+    0.4
+   ],
+   [
+    15.3,
+    4.8,
+    0.4
+   ],
+   [
+    15.4,
+    2.7,
+    0.4
+   ],
+   [
+    14.6,
+    0.9,
+    0.4
+   ],
+   [
+    14.4,
+    10.8,
+    0.4
+   ],
+   [
+    12.8,
+    4.5,
+    0.5
+   ],
+   [
+    12.6,
+    8.6,
+    0.4
+   ],
+   [
+    9.67,
+    6.73,
+    0.75
+   ]
+  ],
+  "mix": [
+   {
+    "kind": "hosta-blue",
+    "groups": 3,
+    "each": [
+     2,
+     4
+    ],
+    "gap": 0.6,
+    "from_edge": [
+     0.3,
+     1.6
+    ]
+   },
+   {
+    "kind": "hosta-green",
+    "groups": 3,
+    "each": [
+     3,
+     4
+    ],
+    "gap": 0.54,
+    "from_edge": [
+     0.3,
+     1.6
+    ]
+   },
+   {
+    "kind": "pachysandra",
+    "cover": 0.3,
+    "gap": 0.25
+   }
+  ]
+ },
+ "herbs": [
+  {
+   "id": "hosta-blue",
+   "type": "rosette",
+   "count": 24,
+   "height": 0.3,
+   "wide": 0.38,
+   "tilt": [
+    6,
+    80
+   ],
+   "leaf": 0.215,
+   "crown": 0.03,
+   "cells": [
+    "hosta-blue"
+   ],
+   "tint": [
+    0.781,
+    0.798,
+    0.84
+   ],
+   "flat": 0.72,
+   "droop": 0.95,
+   "fold": 0.16,
+   "rows": 4,
+   "stalk": 0.85,
+   "stalk_radius": 0.0034,
+   "stem": "#8ba486",
+   "variants": 2,
+   "loose": 0.12
+  },
+  {
+   "id": "hosta-green",
+   "type": "rosette",
+   "count": 23,
+   "height": 0.27,
+   "wide": 0.38,
+   "tilt": [
+    6,
+    80
+   ],
+   "leaf": 0.185,
+   "crown": 0.03,
+   "cells": [
+    "hosta-green"
+   ],
+   "tint": [
+    0.688,
+    0.703,
+    0.74
+   ],
+   "flat": 0.72,
+   "droop": 0.95,
+   "fold": 0.16,
+   "rows": 4,
+   "stalk": 0.85,
+   "stalk_radius": 0.0034,
+   "stem": "#7f9f55",
+   "variants": 2,
+   "loose": 0.12
+  },
+  {
+   "id": "pachysandra",
+   "type": "whorled",
+   "height": 0.125,
+   "wide": 0.2,
+   "stems": 8,
+   "patch": 0.13,
+   "leaf": 0.066,
+   "cells": [
+    "pachysandra"
+   ],
+   "tint": [
+    0.8,
+    0.817,
+    0.86
+   ],
+   "variants": 5
+  }
+ ],
+ "sway": {
+  "stem": 0.1,
+  "leaf": 0.25,
+  "speed": 0.7
+ },
+ "steps": {
+  "lod": [
+   1.6,
+   6
+  ],
+  "thin": [
+   8,
+   34,
+   0.3
+  ]
+ }
+}

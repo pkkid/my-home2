@@ -1,0 +1,41 @@
+{
+  "id": "chair-folding-black-chrome",
+  "name": "Folding chair, black seat and back, gray steel tube",
+  "size": [
+    0.45,
+    0.47,
+    0.78
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 136.3",
+    "video-upstairs 137.2",
+    "video-upstairs 139.2",
+    "video-upstairs 148.6"
+  ],
+  "estimated": [
+    "pivot, links, and feet"
+  ],
+  "size_tolerance": 0.02,
+  "seats": [
+    {
+      "position": [
+        0,
+        -0.03,
+        0.44
+      ],
+      "facing": 0,
+      "eye": 1.15,
+      "stand": [
+        0.55,
+        0.05
+      ]
+    }
+  ],
+  "moving": []
+}

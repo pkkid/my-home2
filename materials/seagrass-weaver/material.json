@@ -1,0 +1,18 @@
+{
+  "id": "seagrass-weaver",
+  "about": "Bundle of dried sea grass",
+  "source": "made for this project (assets/closet-kit/cloths.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "size_m": [
+    0.1,
+    0.1
+  ],
+  "texels_per_m": 5120,
+  "roughness": 0.75,
+  "normal_strength": 0.6,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

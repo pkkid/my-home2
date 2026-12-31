@@ -1,0 +1,18 @@
+{
+  "id": "glass-stain-blue",
+  "kind": "glass",
+  "note": "Pale blue, clear, with soft wisps. Light that passes takes on the color. milky: how much of it is scattered. Made by materials/glass-stain-amber/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "color": "#97b7dd",
+  "roughness": 0.08,
+  "milky": 0.08,
+  "size_m": [
+    0.2,
+    0.2
+  ],
+  "texels_per_m": 1600,
+  "files": {
+    "color": "color.jpg"
+  }
+}

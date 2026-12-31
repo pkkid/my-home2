@@ -1,0 +1,56 @@
+{
+  "id": "closet-slider-mirror-b",
+  "name": "Mirrored sliding closet doors of the front left bedroom",
+  "size": [
+    1.16,
+    0.095,
+    2.062
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "custom",
+  "seen": "video-upstairs 4:02 to 4:06",
+  "estimated": "thickness and backs of the panels",
+  "moving": [
+    {
+      "object": "panel-left",
+      "type": "slide",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "travel": 0.52,
+      "default": 0
+    },
+    {
+      "object": "panel-right",
+      "type": "slide",
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "travel": 0.52,
+      "default": 0
+    }
+  ],
+  "opens": [
+    {
+      "say": "closet",
+      "parts": [
+        "panel-left"
+      ]
+    },
+    {
+      "say": "closet",
+      "parts": [
+        "panel-right"
+      ]
+    }
+  ],
+  "status": "done"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "foil-burgundy",
+  "source": "drawn by materials/banana-skin/make.py",
+  "license": "made for this project",
+  "color": "#4d1219",
+  "roughness": 0.34,
+  "metallic": 0.45,
+  "files": {}
+}

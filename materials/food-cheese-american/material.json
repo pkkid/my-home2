@@ -1,0 +1,9 @@
+{
+  "id": "food-cheese-american",
+  "source": "made for this project (materials/label-bar/make.py)",
+  "license": "Original work",
+  "color": "#eea32c",
+  "roughness": 0.33,
+  "about": "Sliced American cheese",
+  "files": {}
+}

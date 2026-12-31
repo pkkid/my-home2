@@ -1,0 +1,12 @@
+{
+  "id": "mirror-dresser-weathered",
+  "name": "Mirror in a frame of light acacia planks",
+  "size": [0.82, 0.04, 0.95],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 7000},
+  "status": "done",
+  "seen": ["video-upstairs 190.4", "video-upstairs 203.9", "video-upstairs 223.2"],
+  "estimated": ["back"],
+  "moving": []
+}

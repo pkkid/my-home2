@@ -1,0 +1,17 @@
+{
+ "id": "food-fridge-peppers",
+ "name": "Three peppers in a paper tray",
+ "size": [0.236, 0.092, 0.104],
+ "size_tolerance": 0.02,
+ "loose": true,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {"triangles": 5200},
+ "origin": "floor",
+ "status": "done",
+ "seen": [],
+ "estimated": ["everything: they are there to be cooked"],
+ "seats": [],
+ "moving": [],
+ "about": "For the shelf middle, behind the eggs"
+}

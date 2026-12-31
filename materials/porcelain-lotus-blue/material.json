@@ -1,0 +1,15 @@
+{
+  "id": "porcelain-lotus-blue",
+  "source": "drawn by materials/porcelain-lotus-blue/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Blue and white porcelain with a lotus scroll. The picture repeats four times around a bowl",
+  "size_m": [
+    0.127,
+    0.15
+  ],
+  "roughness": 0.14,
+  "files": {
+    "color": "color.jpg"
+  }
+}

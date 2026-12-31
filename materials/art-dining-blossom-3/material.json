@@ -1,0 +1,16 @@
+{
+  "id": "art-dining-blossom-3",
+  "color": "#ffffff",
+  "roughness": 0.7,
+  "metallic": 0,
+  "size_m": [
+    0.398,
+    0.592
+  ],
+  "texels_per_m": 2048,
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "the owner's wall art, from a straight-on photo, cropped to the picture",
+  "license": "owner's artwork, only for this walkthrough"
+}

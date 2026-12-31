@@ -1,0 +1,25 @@
+{
+  "id": "flowers-faux-pink-branches",
+  "name": "Tall pink blossom branches in a dark blue vase",
+  "size": [
+    0.325,
+    0.168,
+    0.577
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 12000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 29.4",
+    "video-downstairs 29.5"
+  ],
+  "estimated": [
+    "the vase, which is hidden behind the picture frame",
+    "height kept under the glasses that hang above"
+  ],
+  "moving": []
+}

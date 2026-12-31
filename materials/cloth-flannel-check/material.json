@@ -1,0 +1,21 @@
+{
+  "id": "cloth-flannel-check",
+  "about": "Brushed flannel, red and navy check",
+  "source": "made for this project (assets/closet-kit/cloths.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "size_m": [
+    0.13,
+    0.13
+  ],
+  "texels_per_m": 3938,
+  "roughness": 0.9,
+  "normal_strength": 0.6,
+  "sheen": 0.18,
+  "sheen_color": "#c09a94",
+  "sheen_roughness": 0.5,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

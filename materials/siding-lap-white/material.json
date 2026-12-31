@@ -1,0 +1,16 @@
+{
+  "id": "siding-lap-white",
+  "note": "White lap siding for houses in the distance, eight courses of 0.11 m, the lower edge of a course at v = 0. The laps are only in the picture. Made by materials/siding-lap-white/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    3.52,
+    0.88
+  ],
+  "texels_per_m": 582,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

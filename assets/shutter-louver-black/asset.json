@@ -1,0 +1,6 @@
+{
+  "id": "shutter-louver-black", "name": "Black louvered shutter with an arched top field", "size": [0.21, 0.03, 0.68], "size_tolerance": 0.02,
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 5000 }, "origin": "custom",
+  "seen": "video-outside 1:57", "estimated": "Number of slats within two", "place": "Origin: middle of its foot, back on the wall line. Front to -Y",
+  "moving": [], "seats": [], "status": "done"
+}

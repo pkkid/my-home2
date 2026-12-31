@@ -1,0 +1,28 @@
+{
+  "id": "wrench-combination",
+  "name": "Combination wrench on two peg hooks",
+  "size": [
+    0.05,
+    0.05,
+    0.24
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3500
+  },
+  "origin": "custom",
+  "loose": true,
+  "estimated": "everything",
+  "moving": [],
+  "size_tolerance": 0.02,
+  "status": "done",
+  "works": [
+    "wrench"
+  ],
+  "grip": [
+    0,
+    -0.017,
+    -0.12
+  ]
+}

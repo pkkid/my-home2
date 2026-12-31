@@ -1,0 +1,25 @@
+{
+  "id": "elliptical-gray",
+  "name": "Gray and black elliptical trainer",
+  "size": [
+    0.48,
+    1.24,
+    1.55
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 22000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 137, 139, 156 to 160"
+  ],
+  "estimated": [
+    "Length",
+    "The housing and foot plates, seen from the front only",
+    "The display's face"
+  ],
+  "moving": []
+}

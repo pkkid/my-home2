@@ -1,0 +1,20 @@
+{
+  "id": "metal-nickel-polished",
+  "source": "made for this project (materials/metal-gold-distressed/make.py)",
+  "license": "Original work",
+  "color": "#cfc7ba",
+  "roughness": 0.09,
+  "roughness_range": [
+    0.05,
+    0.16
+  ],
+  "metallic": 1.0,
+  "size_m": [
+    0.2,
+    0.2
+  ],
+  "texels_per_m": 1200,
+  "files": {
+    "roughness": "roughness.jpg"
+  }
+}

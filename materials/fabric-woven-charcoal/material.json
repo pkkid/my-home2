@@ -1,0 +1,20 @@
+{
+  "id": "fabric-woven-charcoal",
+  "about": "Heathered charcoal upholstery cloth",
+  "source": "drawn by materials/fabric-woven-charcoal/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.36,
+    0.36
+  ],
+  "texels_per_m": 5689,
+  "roughness": 0.93,
+  "normal_strength": 0.75,
+  "sheen": 0.1,
+  "sheen_color": "#b8b0a8",
+  "sheen_roughness": 0.5,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

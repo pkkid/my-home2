@@ -1,0 +1,18 @@
+{
+  "id": "print-appliance-gray",
+  "source": "made for this project (materials/paint-cabinet-teal/make.py)",
+  "license": "Original work",
+  "roughness": 0.5,
+  "roughness_range": [
+    0.42,
+    0.58
+  ],
+  "size_m": [
+    0.1,
+    0.1
+  ],
+  "files": {
+    "roughness": "roughness.jpg"
+  },
+  "color": "#6c7072"
+}

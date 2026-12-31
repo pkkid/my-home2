@@ -1,0 +1,19 @@
+{
+  "id": "window-bath-small",
+  "name": "Small slider of the half bath",
+  "size": [
+    0.726,
+    0.227,
+    0.662
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "custom",
+  "seen": "video-downstairs 1:41 to 1:43",
+  "estimated": "nothing larger than 1 cm",
+  "moving": [],
+  "status": "done"
+}

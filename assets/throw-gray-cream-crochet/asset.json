@@ -1,0 +1,25 @@
+{
+  "id": "throw-gray-cream-crochet",
+  "name": "Crochet throw in cream, gray, and charcoal stripes, over the back of the charcoal sofa",
+  "size": [
+    0.38,
+    0.38,
+    0.45
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6500
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 131.4",
+    "video-upstairs 136.3",
+    "video-upstairs 137.2",
+    "video-upstairs 164.7"
+  ],
+  "estimated": [
+    "the side toward the seat, hidden under a garment in the video"
+  ],
+  "size_tolerance": 0.06
+}

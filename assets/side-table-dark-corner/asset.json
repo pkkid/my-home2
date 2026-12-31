@@ -1,0 +1,51 @@
+{
+  "id": "side-table-dark-corner",
+  "name": "Corner table, rustic dark plank top on black square legs, with a low shelf",
+  "size": [
+    0.67,
+    0.42,
+    0.65
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 9 to 12",
+    "video-downstairs 18.4"
+  ],
+  "estimated": [
+    "shelf height",
+    "thickness of the top, about 45 mm"
+  ],
+  "shelves": [
+    {
+      "name": "top",
+      "z": 0.65,
+      "min": [
+        -0.32,
+        -0.195
+      ],
+      "max": [
+        0.32,
+        0.195
+      ],
+      "clear": 0.8
+    },
+    {
+      "name": "low",
+      "z": 0.168,
+      "min": [
+        -0.24,
+        -0.13
+      ],
+      "max": [
+        0.24,
+        0.13
+      ],
+      "clear": 0.36
+    }
+  ]
+}

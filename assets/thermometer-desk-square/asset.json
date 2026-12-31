@@ -1,0 +1,26 @@
+{
+  "id": "thermometer-desk-square",
+  "name": "Small square room thermometer with a gray display",
+  "size": [
+    0.05,
+    0.021,
+    0.05
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1400
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 139"
+  ],
+  "estimated": [
+    "back",
+    "the numbers"
+  ],
+  "moving": [],
+  "hold": {"kind": "thing", "say": "thermometer"}
+}

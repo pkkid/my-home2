@@ -1,0 +1,22 @@
+{
+  "id": "glass-wine-stem",
+  "name": "Wine glass, hanging upside down",
+  "size": [
+    0.08,
+    0.08,
+    0.205
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4500
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 18.4",
+    "video-downstairs 28.9 to 29.5"
+  ],
+  "estimated": [
+    "exact shape and size"
+  ]
+}

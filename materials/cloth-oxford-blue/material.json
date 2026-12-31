@@ -1,0 +1,22 @@
+{
+  "id": "cloth-oxford-blue",
+  "about": "Light blue oxford shirting",
+  "source": "made for this project (assets/closet-kit/cloths.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "size_m": [
+    0.09,
+    0.09
+  ],
+  "texels_per_m": 5689,
+  "roughness": 0.9,
+  "normal_strength": 0.6,
+  "sheen": 0.05,
+  "sheen_color": "#ffffff",
+  "sheen_roughness": 0.5,
+  "translucency": 0.05,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

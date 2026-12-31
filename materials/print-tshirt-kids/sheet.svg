@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs><clipPath id="q"><rect width="512" height="512"/></clipPath></defs><rect width="1024" height="1024" fill="#8b8b86"/>
+<!-- rocket: a round night sky -->
+<g clip-path="url(#q)">
+<circle cx="256" cy="256" r="270" fill="#26375c"/><circle cx="256" cy="256" r="232" fill="none" stroke="#e7b64a" stroke-width="7"/>
+<g fill="#f1ead6"><circle cx="120" cy="170" r="5"/><circle cx="160" cy="105" r="4"/><circle cx="392" cy="150" r="5"/><circle cx="420" cy="250" r="4"/><circle cx="96" cy="270" r="4"/><circle cx="345" cy="95" r="4"/><circle cx="130" cy="350" r="5"/><circle cx="400" cy="345" r="5"/><path d="M385 205l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/><path d="M140 225l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/></g>
+<path d="M400 420a92 92 0 0 1-92-60a230 230 0 0 1-190 52a232 232 0 0 0 282 8z" fill="#c9cfd9"/><circle cx="215" cy="438" r="14" fill="#a9b2c1"/><circle cx="292" cy="428" r="20" fill="#a9b2c1"/>
+<g transform="rotate(28 256 250)"><path d="M214 335q-34 12-34 58l46-28zM298 335q34 12 34 58l-46-28z" fill="#c8452f"/><path d="M256 92q58 62 58 158q0 60-20 112h-76q-20-52-20-112q0-96 58-158z" fill="#f1ead6"/><path d="M256 92q32 34 46 84h-92q14-50 46-84z" fill="#c8452f"/><circle cx="256" cy="232" r="27" fill="#26375c"/><circle cx="256" cy="232" r="19" fill="#7fb6cf"/><rect x="216" y="352" width="80" height="16" rx="6" fill="#e7b64a"/><path d="M230 372q26 82 26 96q0-14 26-96z" fill="#eb8a2f"/><path d="M243 372q13 46 13 56q0-10 13-56z" fill="#f6d468"/></g>
+</g>
+<!-- mountains: a wide badge -->
+<g transform="translate(512 0)" clip-path="url(#q)">
+<rect x="0" y="0" width="512" height="512" fill="#f0e2bf"/><circle cx="342" cy="190" r="62" fill="#e58a3c"/><g stroke="#f0e2bf" stroke-width="7"><path d="M270 200h150M270 218h150M270 236h150"/></g>
+<path d="M-10 350L120 180l60 70 96-128 122 158 40-42 100 112v80H-10z" fill="#4c6f86"/><path d="M276 122l48 62-26-6-22 22-20-20-28 6zM120 180l34 40-22-2-14 14-26-12z" fill="#f7f2e4"/>
+<path d="M-10 372l90-60 84 44 96-58 110 66 82-38 70 40v60H-10z" fill="#2c4a55"/>
+<g fill="#1f353b"><path d="M70 402l24-66 24 66zM110 402l20-52 20 52zM382 402l26-72 26 72zM352 402l17-46 17 46z"/></g><path d="M-10 392h540v130H-10z" fill="#1f353b"/><path d="M-10 412q120-22 260 0t270-4" stroke="#7fa7a0" stroke-width="5" fill="none"/><path d="M-10 430q140-18 270 0t260-4" stroke="#7fa7a0" stroke-width="4" fill="none"/>
+</g>
+<!-- whale: a round sea -->
+<g transform="translate(0 512)" clip-path="url(#q)">
+<circle cx="256" cy="256" r="270" fill="#f0e6cf"/><path d="M-20 318q46-26 92 0t92 0 92 0 92 0 92 0 92 0v230H-20z" fill="#3f7f97"/>
+<path d="M96 300q0-108 128-108q104 0 128 74q20 34 58 18q-4-46-40-58q36-6 54 18q16-26 46-20q-24 22-26 62q-10 66-84 74q-40 24-138 24q-126 0-126-84z" fill="#27435e"/><path d="M100 326q30 26 120 22t110-6q-20 42-120 42t-110-58z" fill="#e8eef0"/><g stroke="#27435e" stroke-width="4" fill="none"><path d="M128 352q60 12 160 0M146 368q60 10 122 0"/></g><circle cx="158" cy="284" r="9" fill="#f0e6cf"/><path d="M206 328q14 42 52 46q4-34-18-50z" fill="#1c3247"/>
+<path d="M208 184q-2-44-38-50M212 184q0-60 0-66M216 184q2-44 38-50" stroke="#3f7f97" stroke-width="11" stroke-linecap="round" fill="none"/>
+<path d="M-20 398q46-22 92 0t92 0 92 0 92 0 92 0 92 0v150H-20z" fill="#2f667c"/><path d="M-20 442q46-20 92 0t92 0 92 0 92 0 92 0 92 0v150H-20z" fill="#25546a"/>
+<circle cx="256" cy="256" r="236" fill="none" stroke="#27435e" stroke-width="7"/>
+</g>
+</svg>

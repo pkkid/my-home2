@@ -1,0 +1,22 @@
+{
+ "id": "metal-bronze-urn",
+ "about": "Deep reddish brown bronze finish, rubbed",
+ "source": "made for this project (materials/metal-bronze-urn/make.py)",
+ "license": "Original work",
+ "color": "#ffffff",
+ "metallic": 0.45,
+ "roughness_range": [
+  0.16,
+  0.42
+ ],
+ "normal_strength": 0.6,
+ "size_m": [
+  0.12,
+  0.12
+ ],
+ "files": {
+  "color": "color.jpg",
+  "roughness": "roughness.jpg",
+  "normal": "normal.jpg"
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "note": "Upright maple at the edge of the lawn",
+ "form": "crown",
+ "seed": 14,
+ "bark": "bark-maple-gray",
+ "trunks": [
+  { "path": [ [  0,  0,  0 ], [  -0.05,  0.05,  2.5 ], [  0.15,  0.0,  5 ], [  0.0,  0.3,  9 ], [  0.3,  0.2,  14.6 ] ], "r": 0.26
+  }
+ ],
+ "crown": {
+  "base": 4.0,
+  "top": 16.8,
+  "radius": 3.75,
+  "profile": [ 0.42, 0.78, 0.95, 1, 0.9, 0.68, 0.32
+  ],
+  "points": 5000,
+  "step": 0.24,
+  "reach": 1.7,
+  "kill": 0.42,
+  "seed": 2
+ },
+ "limbs": {
+  "n": [ 7, 4, 4, 4
+  ],
+  "z": [ 4, 12.5
+  ],
+  "up": [ 35, 66
+  ],
+  "reach": 0.78,
+  "curl": 0.02
+ },
+ "leaves": {
+  "kind": "red-maple",
+  "twigs": 3600,
+  "size": 1.2,
+  "cull": 0.12,
+  "inner": 0.5
+ },
+ "under": [
+  1.25,
+  1.2,
+  1.7
+ ],
+ "steps": {"lod": [6, 22], "thin": [9, 56, 0.3]},
+ "sway": {
+  "trunk": 0.012,
+  "limb": 0.034,
+  "side": 0.036,
+  "leaf": 0.7,
+  "speed": 0.38
+ },
+ "gloss": 0.7,
+ "leaders": {
+  "n": 3,
+  "z": [ 4, 6.5
+  ],
+  "spread": 0.5,
+  "turn": 1
+ }
+}

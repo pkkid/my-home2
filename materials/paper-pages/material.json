@@ -1,0 +1,13 @@
+{
+  "id": "paper-pages",
+  "source": "drawn by materials/book-covers/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.06,
+    0.06
+  ],
+  "roughness": 0.85,
+  "files": {
+    "color": "color.jpg"
+  }
+}

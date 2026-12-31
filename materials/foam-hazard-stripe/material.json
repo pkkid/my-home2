@@ -1,0 +1,17 @@
+{
+  "id": "foam-hazard-stripe",
+  "source": "made for this project (materials/enamel-black-cabinet/make.py)",
+  "license": "made for this project",
+  "about": "Yellow and black striped padding, soft foam with a leathery skin. Stripes run at 45 degrees and repeat every 0.10 m",
+  "roughness": 0.62,
+  "normal_strength": 0.8,
+  "size_m": [
+    0.4,
+    0.4
+  ],
+  "texels_per_m": 2560.0,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

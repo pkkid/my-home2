@@ -1,0 +1,23 @@
+{
+  "id": "ceiling-register-white-4way-laundry",
+  "name": "White four-way ceiling register, 23.5 x 27 cm",
+  "size": [
+    0.235,
+    0.27,
+    0.02
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "ceiling",
+  "status": "done",
+  "seen": [
+    "video-downstairs 86"
+  ],
+  "estimated": [
+    "how the blades slope"
+  ],
+  "moving": []
+}

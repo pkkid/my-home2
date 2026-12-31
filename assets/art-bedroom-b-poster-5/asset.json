@@ -1,0 +1,25 @@
+{
+  "id": "art-bedroom-b-poster-5",
+  "name": "Anime poster in a thin glossy frame",
+  "size": [
+    0.45,
+    0.014,
+    0.61
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, from a straight-on photo, cropped to the picture. License of the picture: owner's artwork, only for this walkthrough",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "the owner's photo in reference/artwork/",
+    "video-upstairs 236.0",
+    "video-upstairs 232 to 238"
+  ],
+  "estimated": [
+    "frame depth"
+  ],
+  "moving": []
+}

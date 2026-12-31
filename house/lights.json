@@ -1,0 +1,6 @@
+{
+ "note": "Written by pipeline/merge_lights.py from house/lights/*.json. Edit those",
+ "lights": [],
+ "switches": [],
+ "automatic": []
+}

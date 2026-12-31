@@ -1,0 +1,19 @@
+{
+  "id": "drawer-tower-clear",
+  "name": "Tower of cloudy plastic drawers in a white frame",
+  "size": [
+    0.34,
+    0.36,
+    1.3
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "floor",
+  "seen": "video-basement and photos of the basement",
+  "estimated": "sizes, within a few cm",
+  "moving": [],
+  "status": "done"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "tile-floor-beige",
+  "note": "Beige-gray stone-look tile, 0.33 grid, a joint crossing at uv 0, 0. Half bath floor. Made by materials/tile-floor-beige/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    2.64,
+    2.64
+  ],
+  "texels_per_m": 800,
+  "screen_reflections": true,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

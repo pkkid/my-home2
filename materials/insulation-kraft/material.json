@@ -1,0 +1,16 @@
+{
+  "id": "insulation-kraft",
+  "note": "Brown kraft paper facing of glass wool insulation, crumpled, no print. Made by materials/insulation-kraft/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    0.8,
+    0.8
+  ],
+  "texels_per_m": 1280,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

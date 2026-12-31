@@ -1,0 +1,21 @@
+{
+ "id": "laundry-basket-white",
+ "name": "Small laundry basket, white",
+ "size": [
+  0.366,
+  0.324,
+  0.225
+ ],
+ "loose": false,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 26000
+ },
+ "origin": "floor",
+ "seen": "white basket in video-downstairs 76, own shapes",
+ "estimated": "all",
+ "moving": [],
+ "status": "done",
+ "size_tolerance": 0.12
+}

@@ -1,0 +1,32 @@
+{
+  "id": "sky-night",
+  "source": "https://polyhaven.com/a/qwantani_moonrise_puresky",
+  "license": "CC0-1.0",
+  "authors": [
+    "Greg Zaal",
+    "Jarod Guest"
+  ],
+  "files": {
+    "sky": "sky.hdr"
+  },
+  "resolution": "4k",
+  "sun": {
+    "direction": [
+      0.78503,
+      -0.57164,
+      0.23866
+    ],
+    "elevation_deg": 13.81,
+    "irradiance": [
+      9.05617,
+      7.06443,
+      5.63904
+    ],
+    "disc_deg": 2.75
+  },
+  "sky_irradiance_up": [
+    0.73253,
+    1.24474,
+    1.97895
+  ]
+}

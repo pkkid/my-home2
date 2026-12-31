@@ -1,0 +1,31 @@
+{
+  "id": "clothes-row-bedroom-b",
+  "name": "Children's hoodie, T-shirt, and two sweaters on hangers",
+  "size": [
+    0.4,
+    0.482,
+    0.643
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 20000
+  },
+  "origin": "custom",
+  "about": "Origin: the top of the rod, in the middle of the row. The rod runs along y",
+  "estimated": "everything, the closets are never seen open",
+  "moving": [],
+  "status": "done",
+  "bounds": {
+    "min": [
+      -0.201,
+      -0.248,
+      -0.638
+    ],
+    "max": [
+      0.199,
+      0.235,
+      0.005
+    ]
+  }
+}

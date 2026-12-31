@@ -1,0 +1,18 @@
+{
+  "id": "fabric-shade-tan",
+  "source": "made for this project (materials/linen-oatmeal-slub/make.py)",
+  "license": "Original work",
+  "color": "#faecdb",
+  "roughness": 0.88,
+  "translucency": 0.55,
+  "normal_strength": 0.5,
+  "size_m": [
+    0.1,
+    0.1
+  ],
+  "texels_per_m": 4000,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

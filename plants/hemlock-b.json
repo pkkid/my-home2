@@ -1,0 +1,36 @@
+{
+ "note": "Eastern hemlock with a bare trunk below",
+ "form": "conifer",
+ "habit": "hemlock",
+ "seed": 42,
+ "bark": "bark-hemlock",
+ "height": 12.6,
+ "trunk_radius": 0.15,
+ "branches": {
+  "from": 2.2,
+  "gap": 0.06696,
+  "length": 2.35,
+  "profile": [ 0.72, 0.98, 1, 0.9, 0.74, 0.52, 0.28, 0.05
+  ],
+  "pitch": [ -6, 42
+  ],
+  "side_gap": 0.115,
+  "spray_gap": 0.19
+ },
+ "gloss": 0.4,
+ "steps": {"lod": [6, 22], "thin": [8, 56, 0.2]},
+ "sway": {
+  "trunk": 0.014,
+  "limb": 0.022,
+  "side": 0.022,
+  "leaf": 0.25,
+  "speed": 0.32
+ },
+ "stubs": 16,
+ "under": [
+  1.7,
+  1.65,
+  2.6
+ ],
+ "wood_mid": 0.028
+}

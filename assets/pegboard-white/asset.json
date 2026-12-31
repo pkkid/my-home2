@@ -1,0 +1,23 @@
+{
+  "id": "pegboard-white",
+  "name": "White pegboard, 1.13 m",
+  "size": [
+    1.13,
+    0.03,
+    0.5
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 900
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-downstairs 152 to 159"
+  ],
+  "estimated": [
+    "The lower edge, behind the desk"
+  ],
+  "moving": []
+}

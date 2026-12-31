@@ -1,0 +1,11 @@
+{
+  "id": "liquid-amber",
+  "source": "made for this project (materials/label-bar/make.py)",
+  "license": "Original work",
+  "kind": "glass",
+  "color": "#d98a35",
+  "roughness": 0.05,
+  "milky": 0.45,
+  "about": "Ginger ale with whiskey in a glass. Light takes on the color",
+  "files": {}
+}

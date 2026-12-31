@@ -1,0 +1,29 @@
+{
+ "id": "sink-undermount-stainless",
+ "name": "Stainless steel undermount sink",
+ "size": [
+  0.7,
+  0.378,
+  0.189
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 6000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "the owner: chrome colored, not black",
+  "video-downstairs 40.7",
+  "video-downstairs 41.3",
+  "video-downstairs 53.8"
+ ],
+ "estimated": [
+  "bowl depth",
+  "drain"
+ ],
+ "about": "Origin: the layout position. The bowl floor is at -0.014, the rim at 0.1595, right under the granite",
+ "seats": [],
+ "moving": []
+}

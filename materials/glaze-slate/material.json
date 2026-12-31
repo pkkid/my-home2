@@ -1,0 +1,18 @@
+{
+  "id": "glaze-slate",
+  "source": "drawn by materials/leaf-pothos-green/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.18,
+    0.18
+  ],
+  "roughness_range": [
+    0.16,
+    0.34
+  ],
+  "texels_per_m": 2800,
+  "files": {
+    "color": "color.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

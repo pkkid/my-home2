@@ -1,0 +1,48 @@
+{
+ "garden": true,
+ "name": "Hosta edge",
+ "seed": 2,
+ "gloss": 0.5,
+ "fill": 0.1,
+ "clump": {
+  "radius": 0,
+  "lean": 0
+ },
+ "herbs": [
+  {
+   "id": "hosta-edge",
+   "type": "rosette",
+   "count": 20,
+   "height": 0.23,
+   "wide": 0.38,
+   "tilt": [
+    6,
+    80
+   ],
+   "leaf": 0.155,
+   "crown": 0.03,
+   "cells": [
+    "hosta-edge"
+   ],
+   "tint": [
+    0.763,
+    0.779,
+    0.82
+   ],
+   "flat": 0.72,
+   "droop": 0.95,
+   "fold": 0.16,
+   "rows": 4,
+   "stalk": 0.85,
+   "stalk_radius": 0.0034,
+   "stem": "#7f9f55",
+   "variants": 1,
+   "loose": 0.12
+  }
+ ],
+ "sway": {
+  "stem": 0.1,
+  "leaf": 0.25,
+  "speed": 0.7
+ }
+}

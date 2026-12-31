@@ -1,0 +1,5 @@
+{
+  "height": 0.09, "width": 0.0036,
+  "color": "#557f2b", "fresh": "#7ea33c", "dry": "#988d50", "soil": "#4a3c2c",
+  "sway": { "stem": 0.32, "speed": 0.8 }
+}

@@ -1,0 +1,32 @@
+{
+ "note": "Norway spruce with hanging branchlets",
+ "form": "conifer",
+ "habit": "spruce",
+ "seed": 52,
+ "bark": "bark-spruce",
+ "height": 17.4,
+ "trunk_radius": 0.275,
+ "branches": {
+  "from": 2.3,
+  "gap": 0.5,
+  "ring": 6,
+  "between": 3,
+  "length": 3.25,
+  "profile": [ 0.86, 1, 0.95, 0.84, 0.7, 0.53, 0.33, 0.06
+  ],
+  "pitch": [ -14, 38
+  ],
+  "side_gap": 0.078
+ },
+ "gloss": 0.4,
+ "steps": {"lod": [6, 22], "thin": [8, 56, 0.2]},
+ "sway": {
+  "trunk": 0.014,
+  "limb": 0.022,
+  "side": 0.022,
+  "leaf": 0.25,
+  "speed": 0.32
+ },
+ "stubs": 8,
+ "wood_mid": 0.028
+}

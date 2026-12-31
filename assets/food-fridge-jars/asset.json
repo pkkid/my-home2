@@ -1,0 +1,21 @@
+{
+  "id": "food-fridge-jars",
+  "name": "Jars of pickles, salsa, and olives",
+  "size": [
+    0.245,
+    0.09,
+    0.15
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 14000
+  },
+  "size_tolerance": 0.012,
+  "status": "done",
+  "seen": [],
+  "estimated": [
+    "everything: staged, the fridge was closed in the videos"
+  ],
+  "moving": []
+}

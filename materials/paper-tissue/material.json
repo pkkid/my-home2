@@ -1,0 +1,15 @@
+{
+  "id": "paper-tissue",
+  "source": "made for this project (materials/paint-cabinet-teal/make.py)",
+  "license": "Original work",
+  "roughness": 0.95,
+  "normal_strength": 0.5,
+  "size_m": [
+    0.1,
+    0.1
+  ],
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

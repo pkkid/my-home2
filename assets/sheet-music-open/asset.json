@@ -1,0 +1,26 @@
+{
+  "id": "sheet-music-open",
+  "name": "Open book of piano music, spiral bound, leaning back",
+  "size": [
+    0.465,
+    0.073,
+    0.298
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1500
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 278.37",
+    "video-downstairs 278.6",
+    "video-downstairs 286.7"
+  ],
+  "estimated": [
+    "thickness",
+    "the music is made up"
+  ],
+  "moving": []
+}

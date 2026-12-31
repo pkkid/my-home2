@@ -1,0 +1,19 @@
+{
+  "id": "light-bulb-porcelain",
+  "name": "Bare bulb in a white porcelain lamp holder",
+  "size": [
+    0.115,
+    0.115,
+    0.152
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2500
+  },
+  "origin": "ceiling",
+  "seen": "video-basement and photos of the basement",
+  "estimated": "sizes, within a few cm",
+  "moving": [],
+  "status": "done"
+}

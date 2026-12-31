@@ -1,0 +1,6 @@
+{
+  "id": "vacuum-stand-black", "name": "Charging stand for the stick vacuum", "size": [0.26, 0.272, 0.985], "size_tolerance": 0.02,
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 5000 }, "origin": "custom",
+  "place": "Origin: on the floor, where the vacuum has its own. The vacuum stands 17.7 mm higher",
+  "seen": ["video-upstairs 62.2 to 63.6"], "estimated": ["sizes"], "moving": [], "loose": true, "status": "done"
+}

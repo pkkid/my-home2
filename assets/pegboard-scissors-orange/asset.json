@@ -1,0 +1,23 @@
+{
+  "id": "pegboard-scissors-orange",
+  "name": "Scissors with orange and black handles on a peg hook",
+  "size": [
+    0.091,
+    0.046,
+    0.235
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4000
+  },
+  "origin": "custom",
+  "seen": "video-downstairs 3:26, 3:42",
+  "estimated": "shape",
+  "moving": [],
+  "status": "done",
+  "size_tolerance": 0.06,
+  "about": "Origin as pegboard-scissors: where the hook meets the face of the pegboard, the hook's lower wire at z = 0",
+  "hold": {"kind": "lying", "say": "scissors"}
+}

@@ -1,0 +1,24 @@
+{
+  "id": "art-family-kids-6",
+  "name": "Child's painting, striped landscape",
+  "size": [
+    0.3,
+    0.016,
+    0.23
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, cleaned up from several video frames, cropped to the picture, drawings in the white band left out. License of the picture: owner's artwork, only for this walkthrough",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-downstairs 145.0",
+    "video-downstairs 144 to 146"
+  ],
+  "estimated": [
+    "depth"
+  ],
+  "moving": []
+}

@@ -1,0 +1,21 @@
+{
+  "id": "wicker-wrap-brown",
+  "source": "drawn by materials/wicker-resin-brown/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "One resin strand wound around a post. The strand runs along u",
+  "roughness_range": [
+    0.35,
+    0.599
+  ],
+  "size_m": [
+    0.128,
+    0.128
+  ],
+  "texels_per_m": 8000,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

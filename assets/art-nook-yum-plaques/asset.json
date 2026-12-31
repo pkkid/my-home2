@@ -1,0 +1,25 @@
+{
+  "id": "art-nook-yum-plaques",
+  "name": "Three hanging cutting boards with the letters Y, U, M",
+  "size": [
+    0.5,
+    0.034,
+    0.49
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3600
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-downstairs 73",
+    "video-downstairs 73.4"
+  ],
+  "estimated": [
+    "thickness",
+    "how they are fixed to each other"
+  ],
+  "moving": []
+}

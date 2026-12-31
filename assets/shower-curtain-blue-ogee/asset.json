@@ -1,0 +1,40 @@
+{
+  "id": "shower-curtain-blue-ogee",
+  "name": "Shower curtain, gray-blue with a white ogee lattice, with two liners, open and drawn closed",
+  "size": [
+    0.512,
+    0.372,
+    1.99
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 26000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 25.0",
+    "video-upstairs 30.0",
+    "video-upstairs 43.8",
+    "video-upstairs 50.5"
+  ],
+  "estimated": [
+    "folds at the back",
+    "never seen drawn closed"
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "custom",
+  "size_tolerance": 0.05,
+  "covers": {
+    "say": "shower curtain",
+    "kind": "slide",
+    "parts": [
+      "cloth",
+      "liner",
+      "clear",
+      "rings"
+    ],
+    "window": false
+  }
+}

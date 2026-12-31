@@ -1,0 +1,39 @@
+{
+  "id": "chair-pine-cross-back",
+  "name": "Honey pine chair with an X back",
+  "size": [
+    0.43,
+    0.48,
+    0.95
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 7000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 139 to 142"
+  ],
+  "estimated": [
+    "Size, about 5 cm",
+    "The front of the seat, under the table"
+  ],
+  "moving": [],
+  "seats": [
+    {
+      "position": [
+        0,
+        -0.02,
+        0.445
+      ],
+      "facing": 0,
+      "eye": 1.18,
+      "stand": [
+        0,
+        0.5
+      ]
+    }
+  ]
+}

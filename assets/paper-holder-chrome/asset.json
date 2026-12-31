@@ -1,0 +1,27 @@
+{
+  "id": "paper-holder-chrome",
+  "name": "Paper holder, chrome, with a roll",
+  "size": [
+    0.18,
+    0.11,
+    0.11
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 7000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 42.5",
+    "video-upstairs 50.5",
+    "video-upstairs 52.5"
+  ],
+  "estimated": [
+    "back side"
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "custom",
+  "size_tolerance": 0.02
+}

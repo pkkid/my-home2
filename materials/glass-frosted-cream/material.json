@@ -1,0 +1,16 @@
+{
+  "id": "glass-frosted-cream",
+  "source": "made for this project (materials/metal-gold-distressed/make.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.38,
+  "translucency": 0.5,
+  "size_m": [
+    0.3,
+    0.3
+  ],
+  "texels_per_m": 800,
+  "files": {
+    "color": "color.jpg"
+  }
+}

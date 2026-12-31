@@ -1,0 +1,26 @@
+{
+ "id": "pillow-white-king",
+ "name": "White king pillow, leaning back",
+ "size": [
+  0.858,
+  0.294,
+  0.422
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 5000
+ },
+ "size_tolerance": 0.03,
+ "status": "done",
+ "seen": [
+  "video-upstairs 65 to 69",
+  "video-upstairs 77 to 84"
+ ],
+ "estimated": [
+  "back side",
+  "exact size, measured to about 5 cm"
+ ],
+ "bends": "Moves with the head of the bed, by the rule in assets/bed-base-adjustable-king-black/bend.py",
+ "moving": []
+}

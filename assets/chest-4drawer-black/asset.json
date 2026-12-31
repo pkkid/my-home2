@@ -1,0 +1,40 @@
+{
+  "id": "chest-4drawer-black",
+  "name": "Chest with four flat drawers, black-brown",
+  "size": [
+    0.8,
+    0.48,
+    1.0
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 120.6 to 132.7",
+    "video-downstairs 165.4"
+  ],
+  "estimated": [
+    "back",
+    "gaps between drawers"
+  ],
+  "moving": [],
+  "shelves": [
+    {
+      "name": "top",
+      "z": 1.0,
+      "min": [
+        -0.4,
+        -0.24
+      ],
+      "max": [
+        0.4,
+        0.24
+      ],
+      "clear": 0.4
+    }
+  ]
+}

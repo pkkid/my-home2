@@ -1,0 +1,20 @@
+{
+  "id": "vinyl-blue",
+  "about": "Blue vinyl with a fine grain, the trim of a gaming chair",
+  "source": "drawn by materials/vinyl-blue/make.py",
+  "license": "made for this project",
+  "color": "#1c5f97",
+  "size_m": [
+    0.12,
+    0.12
+  ],
+  "roughness_range": [
+    0.36,
+    0.6
+  ],
+  "normal_strength": 0.5,
+  "files": {
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

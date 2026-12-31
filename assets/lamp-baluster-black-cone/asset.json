@@ -1,0 +1,26 @@
+{
+ "id": "lamp-baluster-black-cone",
+ "name": "Table lamp: glossy black turned post, plain cream cone shade",
+ "size": [
+  0.29,
+  0.29,
+  0.635
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 11000
+ },
+ "status": "done",
+ "seen": [
+  "video-upstairs 77",
+  "video-upstairs 79",
+  "video-upstairs 80"
+ ],
+ "estimated": [
+  "foot, half hidden in the video",
+  "harp",
+  "socket"
+ ],
+ "moving": []
+}

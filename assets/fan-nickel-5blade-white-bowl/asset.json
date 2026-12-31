@@ -1,0 +1,14 @@
+{
+  "id": "fan-nickel-5blade-white-bowl",
+  "name": "Brushed nickel ceiling fan with off-white blades and a frosted bowl",
+  "size": [1.05, 1.02, 0.57],
+  "size_tolerance": 0.03,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 18500},
+  "origin": "ceiling",
+  "status": "done",
+  "seen": ["video-upstairs 189.5"],
+  "estimated": ["housing, mostly out of the picture", "two bulbs"],
+  "moving": [{"object": "spin", "type": "spin", "axis": [0, 0, 1], "travel": 360, "default": 0}]
+}

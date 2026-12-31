@@ -1,0 +1,11 @@
+{
+  "id": "tv-console-barn", "name": "Farmhouse TV console with two sliding barn doors and an open middle", "size": [1.95, 0.43, 0.711],
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 15000 }, "status": "done",
+  "seen": ["reference/photos/living-tv-console-front", "video-downstairs 257", "video-downstairs 259", "video-downstairs 271.5", "video-downstairs 272", "video-downstairs 284.5", "video-downstairs 285"],
+  "estimated": ["plank widths", "divider position to 0.05", "side panels", "insides behind the doors", "brace angle partly hidden by stockings"], "seats": [],
+  "moving": [
+    { "object": "door-left", "type": "slide", "axis": [1, 0, 0], "travel": 0.44, "default": 0 },
+    { "object": "door-right", "type": "slide", "axis": [-1, 0, 0], "travel": 0.44, "default": 0 }
+  ],
+  "surfaces": { "top": 0.711, "middle shelf": 0.385, "bottom": 0.082 }
+}

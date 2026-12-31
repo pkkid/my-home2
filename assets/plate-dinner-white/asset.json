@@ -1,0 +1,111 @@
+{
+ "id": "plate-dinner-white",
+ "name": "White dinner plate, used",
+ "size": [
+  0.236,
+  0.236,
+  0.022
+ ],
+ "size_tolerance": 0.03,
+ "loose": true,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 8000
+ },
+ "origin": "floor",
+ "seen": "dishes beside the sink, video-downstairs 41 to 47. Own shapes",
+ "estimated": "all",
+ "moving": [],
+ "grip": [
+  0.118,
+  0,
+  0.02
+ ],
+ "show": {
+  "leftovers": {
+   "state": [
+    0,
+    5
+   ]
+  },
+  "fork": {
+   "state": [
+    5,
+    50,
+    51
+   ]
+  },
+  "dinner-1": {
+   "state": [
+    50,
+    51
+   ],
+   "used": [
+    0,
+    1
+   ]
+  },
+  "cheese-1": {
+   "state": [
+    51
+   ],
+   "used": [
+    0,
+    1
+   ]
+  },
+  "dinner-2": {
+   "state": [
+    50,
+    51
+   ],
+   "used": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "cheese-2": {
+   "state": [
+    51
+   ],
+   "used": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "dinner-3": {
+   "state": [
+    50,
+    51
+   ],
+   "used": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "cheese-3": {
+   "state": [
+    51
+   ],
+   "used": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "about": "State 0 and 5: used, 1: rinsed, 2: in the dishwasher. 50: with dinner on it, 51: with cheese, eaten in 6 bites",
+ "status": "done"
+}

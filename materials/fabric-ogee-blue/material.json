@@ -1,0 +1,17 @@
+{
+  "id": "fabric-ogee-blue",
+  "source": "made for this project (materials/paint-cabinet-teal/make.py)",
+  "license": "Original work",
+  "roughness": 0.62,
+  "normal_strength": 0.55,
+  "translucency": 0.22,
+  "size_m": [
+    0.13,
+    0.17
+  ],
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

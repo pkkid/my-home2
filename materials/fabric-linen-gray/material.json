@@ -1,0 +1,19 @@
+{
+  "id": "fabric-linen-gray",
+  "license": "made for this project",
+  "source": "drawn by materials/fish-orange/make.py",
+  "about": "Gray curtain cloth with a linen look",
+  "size_m": [
+    0.16,
+    0.16
+  ],
+  "roughness": 0.9,
+  "normal_strength": 0.45,
+  "translucency": 0.12,
+  "sheen": 0.15,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  },
+  "sheet": true
+}

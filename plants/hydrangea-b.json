@@ -1,0 +1,24 @@
+{
+ "garden": true,
+ "same_as": "hydrangea-a",
+ "seed": 11,
+ "form": {
+  "stems": [
+   {
+    "count": 26,
+    "angle": [
+     4,
+     40
+    ],
+    "spread": 0.22,
+    "length": [
+     0.55,
+     0.82
+    ],
+    "up": 0.03,
+    "wiggle": 0.03,
+    "shorter": 0.25
+   }
+  ]
+ }
+}

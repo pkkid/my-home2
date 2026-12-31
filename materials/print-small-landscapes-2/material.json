@@ -1,0 +1,13 @@
+{
+  "id": "print-small-landscapes-2",
+  "source": "make.py: two crops from media/tv-slides (Poly Haven panoramas white_cliff_top and cape_hill) and a fern drawn by code",
+  "license": "CC0-1.0",
+  "size_m": [
+    0.48,
+    0.2
+  ],
+  "roughness": 0.35,
+  "files": {
+    "color": "color.jpg"
+  }
+}

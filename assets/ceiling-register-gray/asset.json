@@ -1,0 +1,24 @@
+{
+  "id": "ceiling-register-gray",
+  "name": "Gray ceiling register with two louvered fields",
+  "size": [
+    0.25,
+    0.25,
+    0.01
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2500
+  },
+  "origin": "ceiling",
+  "status": "done",
+  "seen": [
+    "video-downstairs 139",
+    "video-downstairs 144"
+  ],
+  "estimated": [
+    "blades, too dark to count"
+  ],
+  "moving": []
+}

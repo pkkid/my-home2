@@ -1,0 +1,20 @@
+{
+  "id": "flats-pair",
+  "name": "Pair of beige suede flats with a bow",
+  "size": [
+    0.188,
+    0.262,
+    0.059
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "floor",
+  "estimated": "everything, the closets are never seen open",
+  "moving": [],
+  "status": "done",
+  "hold": {"kind": "armful", "say": "flats"}
+}

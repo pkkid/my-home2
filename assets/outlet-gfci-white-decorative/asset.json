@@ -1,0 +1,23 @@
+{
+  "id": "outlet-gfci-white-decorative",
+  "name": "Safety outlet in a plate with crown molding",
+  "size": [
+    0.0772,
+    0.01,
+    0.1208
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2000
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-upstairs 114"
+  ],
+  "estimated": [
+    "test buttons"
+  ],
+  "moving": []
+}

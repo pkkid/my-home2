@@ -1,0 +1,47 @@
+{
+ "id": "clock-roman-skeleton-black",
+ "name": "Black openwork wall clock with Roman numerals",
+ "size": [
+  0.31,
+  0.02,
+  0.31
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 12000
+ },
+ "origin": "floor",
+ "status": "done",
+ "seen": [
+  "video-upstairs 152"
+ ],
+ "estimated": [
+  "thickness",
+  "no maker's mark"
+ ],
+ "moving": [
+  {
+   "object": "hand-hour",
+   "type": "spin",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "travel": 360,
+   "default": 0
+  },
+  {
+   "object": "hand-minute",
+   "type": "spin",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "travel": 360,
+   "default": 0
+  }
+ ]
+}

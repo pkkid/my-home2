@@ -1,0 +1,6 @@
+{
+  "id": "bar-top-walnut-live-edge", "name": "Bar top, thick dark slab with a live edge toward the stools, notched around the post", "size": [0.56, 1.79, 0.055],
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 9000 }, "status": "done",
+  "seen": ["video-downstairs 21 to 29"], "estimated": ["how far it reaches past the wall on the kitchen side"], "moving": [],
+  "shelves": [{ "name": "top", "z": 0.055, "min": [-0.25, -0.88], "max": [0.27, 0.88], "clear": 0.8 }]
+}

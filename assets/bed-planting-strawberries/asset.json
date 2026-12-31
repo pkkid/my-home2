@@ -1,0 +1,23 @@
+{
+  "id": "bed-planting-strawberries",
+  "name": "Strawberries and herbs for a raised bed",
+  "size": [
+    1.62,
+    0.95,
+    0.3
+  ],
+  "size_tolerance": 0.1,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 40000
+  },
+  "origin": "custom",
+  "seen": "video-outside 1:50 (empty bed)",
+  "estimated": "All plants",
+  "place": "Same position and rotation as its raised bed",
+  "wind": "Plants carry _SWAY (bend, flutter, phase) per point",
+  "moving": [],
+  "seats": [],
+  "status": "done"
+}

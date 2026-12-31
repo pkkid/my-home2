@@ -1,0 +1,41 @@
+{
+  "id": "soap-pump-plum",
+  "name": "Hand soap, plum bottle with a white pump, invented label",
+  "size": [
+    0.07,
+    0.07,
+    0.162
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 93.0"
+  ],
+  "estimated": [
+    "label"
+  ],
+  "seats": [],
+  "moving": [
+    {
+      "object": "pump",
+      "type": "slide",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "travel": 0.008,
+      "default": 0
+    }
+  ],
+  "origin": "custom",
+  "size_tolerance": 0.02,
+  "soap": {
+    "pump": "pump"
+  }
+}

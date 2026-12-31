@@ -1,0 +1,16 @@
+{
+  "id": "concrete-foundation",
+  "note": "Poured foundation wall, air holes, faint joints of the forms, clean. Made by materials/insulation-kraft/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    2.0,
+    2.0
+  ],
+  "texels_per_m": 512,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

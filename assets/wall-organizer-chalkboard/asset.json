@@ -1,0 +1,5 @@
+{
+  "id": "wall-organizer-chalkboard", "name": "Wall organizer with a chalkboard and two wire baskets", "size": [0.42, 0.125, 1.00],
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 9000 }, "origin": "wall", "status": "done",
+  "seen": ["video-downstairs 1", "video-downstairs 172", "video-downstairs 297.3"], "estimated": ["rail behind the upper basket", "how far the baskets stand out", "the ledge with chalk and eraser, which the real one does not have: it shows that visitors can write here"], "moving": []
+}

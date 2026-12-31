@@ -1,0 +1,32 @@
+{
+  "id": "sky-evening",
+  "source": "https://polyhaven.com/a/qwantani_sunset_puresky",
+  "license": "CC0-1.0",
+  "authors": [
+    "Greg Zaal",
+    "Jarod Guest"
+  ],
+  "files": {
+    "sky": "sky.hdr"
+  },
+  "resolution": "4k",
+  "sun": {
+    "direction": [
+      0.80421,
+      -0.58481,
+      0.10603
+    ],
+    "elevation_deg": 6.09,
+    "irradiance": [
+      7.28213,
+      2.51401,
+      0.17444
+    ],
+    "disc_deg": 2.0
+  },
+  "sky_irradiance_up": [
+    1.78401,
+    2.3679,
+    3.39406
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "fabric-twill-brown",
+  "source": "drawn by make.py in this folder",
+  "license": "made for this project",
+  "files": { "color": "color.jpg", "normal": "normal.jpg", "roughness": "roughness.jpg" },
+  "size_m": [0.3, 0.3],
+  "texels_per_m": 3000,
+  "sheen": 0.12, "sheen_color": "#a08c7e", "sheen_roughness": 0.5
+}

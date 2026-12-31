@@ -1,0 +1,67 @@
+{
+ "id": "toaster-oven-stainless",
+ "name": "Toaster oven, brushed steel with a glass door",
+ "size": [
+  0.4,
+  0.384,
+  0.27
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 9000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-downstairs 37.3",
+  "video-downstairs 46.9",
+  "video-downstairs 53.8"
+ ],
+ "estimated": [
+  "sides and back",
+  "printed words"
+ ],
+ "seats": [],
+ "moving": [
+  {
+   "object": "door",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "travel": 90,
+   "default": 0
+  },
+  {
+   "object": "door-glass",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "travel": 90,
+   "default": 0
+  }
+ ],
+ "display_note": "The small LCD in the control strip stays blank",
+ "opens": [
+  {
+   "say": "toaster oven",
+   "parts": [
+    "door",
+    "door-glass"
+   ]
+  }
+ ],
+ "points": {
+  "rack": [
+   -0.021,
+   -0.01,
+   0.1625
+  ]
+ }
+}

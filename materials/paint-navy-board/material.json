@@ -1,0 +1,20 @@
+{
+  "id": "paint-navy-board",
+  "source": "drawn by materials/fabric-lattice-blue/make.py",
+  "license": "made for this project",
+  "color": "#2a4256",
+  "size_m": [
+    0.6,
+    0.6
+  ],
+  "roughness_range": [
+    0.3,
+    0.5
+  ],
+  "normal_strength": 0.5,
+  "texels_per_m": 1200,
+  "files": {
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "shower-pan-white",
+  "name": "Shower pan, white acrylic, with a curb and a bronze drain",
+  "size": [
+    1.07,
+    0.88,
+    0.147
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 8000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 100.9",
+    "video-upstairs 101.5"
+  ],
+  "estimated": [
+    "drain"
+  ],
+  "wash": [
+    [
+      -0.5,
+      -0.33
+    ],
+    [
+      0.5,
+      0.43
+    ]
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "custom"
+}

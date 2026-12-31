@@ -1,0 +1,20 @@
+{
+  "id": "bottles-oil-vinegar",
+  "name": "Bottles of olive oil, red wine vinegar, and sunflower oil",
+  "size": [
+    0.236,
+    0.072,
+    0.285
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "floor",
+  "estimated": "everything, the pantry is never seen open",
+  "moving": [],
+  "status": "done",
+  "hold": {"kind": "thing", "say": "bottles"}
+}

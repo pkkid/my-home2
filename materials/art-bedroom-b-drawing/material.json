@@ -1,0 +1,17 @@
+{
+  "id": "art-bedroom-b-drawing",
+  "color": "#ffffff",
+  "roughness": 0.5,
+  "metallic": 0,
+  "size_m": [
+    0.35,
+    0.338
+  ],
+  "texels_per_m": 2048,
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "the owner's wall art, from a straight-on photo, cropped to the picture",
+  "license": "owner's artwork, only for this walkthrough",
+  "note": "handwriting removed"
+}

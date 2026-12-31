@@ -1,0 +1,22 @@
+{
+ "id": "skin-hand",
+ "about": "Skin of the visitor's right hand. Fits only the texture layout in assets/hand-open/hand-base.npz",
+ "source": "painted by make.py in this folder, on a hand made from the MakeHuman base mesh (CC0)",
+ "license": "made for this project",
+ "files": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "roughness": "roughness.jpg"
+ },
+ "roughness_range": [
+  0.35,
+  0.7
+ ],
+ "size_m": [
+  0.3967,
+  0.3967
+ ],
+ "sheen": 0.22,
+ "sheen_color": "#d98a6c",
+ "sheen_roughness": 0.5
+}

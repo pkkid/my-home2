@@ -1,0 +1,28 @@
+{
+  "id": "picture-frame-tabletop-fern",
+  "name": "Thin walnut frame with a pressed fern",
+  "size": [
+    0.16,
+    0.06,
+    0.21
+  ],
+  "source": "build.py",
+  "license": "made for this project. Picture: materials/print-small-landscapes-2, CC0",
+  "budget": {
+    "triangles": 500
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-downstairs 152.4",
+    "video-downstairs 155"
+  ],
+  "estimated": [
+    "picture: a neutral landscape instead of the photo in the video",
+    "leg"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02,
+  "loose": true,
+  "hold": {"kind": "thing", "say": "picture"}
+}

@@ -1,0 +1,13 @@
+{
+  "id": "car-hatchback-blue", "name": "Small family car, gray blue, no particular make", "size": [1.97, 4.41, 1.45], "size_tolerance": 0.06,
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 32000 }, "origin": "custom",
+  "place": "Origin: on the ground, on the center line, halfway between the axles. The front looks to -Y",
+  "seen": "not in the videos", "estimated": "Everything. An invented car that passes on the street now and then",
+  "moving": [
+    { "object": "car-wheel-front-left", "type": "spin", "axis": [1, 0, 0], "travel": 360, "default": 0 },
+    { "object": "car-wheel-front-right", "type": "spin", "axis": [1, 0, 0], "travel": 360, "default": 0 },
+    { "object": "car-wheel-rear-left", "type": "spin", "axis": [1, 0, 0], "travel": 360, "default": 0 },
+    { "object": "car-wheel-rear-right", "type": "spin", "axis": [1, 0, 0], "travel": 360, "default": 0 }
+  ],
+  "status": "done"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "shower-rod-nickel-curved",
+  "name": "Shower rod, brushed nickel, slightly bowed",
+  "size": [
+    1.485,
+    0.074,
+    0.063
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 25.0",
+    "video-upstairs 46.5"
+  ],
+  "estimated": [
+    "depth of the bow"
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "custom"
+}

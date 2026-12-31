@@ -1,0 +1,16 @@
+{
+  "id": "terracotta-brown",
+  "source": "drawn by materials/leaf-pothos-green/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.2,
+    0.2
+  ],
+  "roughness": 0.78,
+  "normal_strength": 0.5,
+  "texels_per_m": 2560,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

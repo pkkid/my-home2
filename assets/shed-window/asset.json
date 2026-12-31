@@ -1,0 +1,6 @@
+{
+  "id": "shed-window", "name": "White single hung vinyl window for the shed", "size": [0.74, 0.16, 0.81], "size_tolerance": 0.02,
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 7000 }, "origin": "custom",
+  "seen": "video-outside 1:57, 2:04", "estimated": "Inside face and lock", "place": "Origin: middle of the underside of the casing, on the wall line. The outside looks to -Y",
+  "moving": [], "seats": [], "status": "done"
+}

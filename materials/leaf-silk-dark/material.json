@@ -1,0 +1,18 @@
+{
+  "id": "leaf-silk-dark",
+  "source": "drawn by materials/petal-silk-mixed/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Dark cloth leaves, four in one picture",
+  "size_m": [
+    0.08,
+    0.13
+  ],
+  "roughness": 0.66,
+  "normal_strength": 0.7,
+  "translucency": 0.14,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

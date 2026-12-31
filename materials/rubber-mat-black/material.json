@@ -1,0 +1,20 @@
+{
+  "id": "rubber-mat-black",
+  "source": "drawn by materials/wicker-resin-brown/make.py",
+  "license": "made for this project",
+  "color": "#1a1a1b",
+  "about": "Recycled black rubber with a grainy skin",
+  "roughness_range": [
+    0.643,
+    0.819
+  ],
+  "size_m": [
+    0.08,
+    0.08
+  ],
+  "texels_per_m": 6400,
+  "files": {
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

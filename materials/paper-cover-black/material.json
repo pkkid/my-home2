@@ -1,0 +1,9 @@
+{
+  "id": "paper-cover-black",
+  "license": "made for this project",
+  "source": "drawn by materials/fish-orange/make.py",
+  "about": "Black matte paperback cover",
+  "color": "#1a1a1d",
+  "roughness": 0.6,
+  "files": {}
+}

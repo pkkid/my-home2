@@ -1,0 +1,9 @@
+{
+  "id": "ladder-extension-aluminum", "name": "Aluminum extension ladder with two sections", "size": [0.486, 0.17, 2.72], "size_tolerance": 0.02,
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 20000 }, "origin": "custom",
+  "place": "Origin: between the two feet, on the ground. It stands upright, and whoever climbs it stands in front of it at -Y. The feet are flat on the ground when it leans back by 14.5 degrees",
+  "seen": "not in the videos", "estimated": "Everything. The owner asked for a ladder in the shed. Sized like a common 16 foot one, 2.70 m long, up to 4.8 m with both sections pulled out",
+  "moving": [{ "object": "ladder-fly", "type": "slide", "axis": [0, 0, 1], "travel": 2.135, "default": 0 }],
+  "rungs": { "first": 0.29, "apart": 0.305, "count": 8, "radius": 0.016, "base": 0.0, "fly": -0.072, "back": -0.04, "note": "How far up the first rung is, from one to the next, and the depth of the rungs of each section. back: the side of the upper section that lies against an eave" },
+  "status": "done"
+}

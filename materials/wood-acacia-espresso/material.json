@@ -1,0 +1,21 @@
+{
+  "id": "wood-acacia-espresso",
+  "about": "The same acacia boards in a nearly black espresso stain. Sixteen rows of 125 mm, the lowest two are end grain",
+  "source": "https://polyhaven.com/a/walnut_veneer_02 for the figure; staves, cracks, and end grain drawn by materials/wood-acacia-weathered/make.py",
+  "license": "CC0-1.0",
+  "size_m": [
+    2.0,
+    2.0
+  ],
+  "roughness_range": [
+    0.34,
+    0.62
+  ],
+  "normal_strength": 0.8,
+  "dyed": "#372e2a",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

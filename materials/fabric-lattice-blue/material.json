@@ -1,0 +1,21 @@
+{
+  "id": "fabric-lattice-blue",
+  "source": "drawn by materials/fabric-lattice-blue/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.21,
+    0.24
+  ],
+  "roughness": 0.9,
+  "normal_strength": 0.5,
+  "texels_per_m": 4800,
+  "sheen": 0.1,
+  "sheen_color": "#c9d0d8",
+  "sheen_roughness": 0.5,
+  "translucency": 0.1,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  },
+  "sheet": true
+}

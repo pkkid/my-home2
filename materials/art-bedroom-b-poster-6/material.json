@@ -1,0 +1,16 @@
+{
+  "id": "art-bedroom-b-poster-6",
+  "color": "#ffffff",
+  "roughness": 0.45,
+  "metallic": 0,
+  "size_m": [
+    0.45,
+    0.61
+  ],
+  "texels_per_m": 2048,
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "the owner's wall art, from a straight-on photo, cropped to the picture",
+  "license": "owner's artwork, only for this walkthrough"
+}

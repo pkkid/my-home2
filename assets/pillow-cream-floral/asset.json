@@ -1,0 +1,29 @@
+{
+  "id": "pillow-cream-floral",
+  "name": "Throw pillow, cream linen with a jacobean floral print",
+  "size": [
+    0.5,
+    0.18,
+    0.5
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4000
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 248.5",
+    "video-downstairs 263",
+    "video-downstairs 266",
+    "video-downstairs 276",
+    "video-downstairs 278"
+  ],
+  "estimated": [
+    "thickness",
+    "print details: an original design in the same style, colors, and scale"
+  ],
+  "size_tolerance": 0.03,
+  "loose": true,
+  "hold": {"kind": "soft", "say": "pillow"}
+}

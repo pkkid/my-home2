@@ -1,0 +1,14 @@
+{
+  "id": "paper-cover-plain",
+  "source": "drawn by materials/book-spines-shelf/make.py",
+  "license": "made for this project",
+  "note": "Plain colors, 0.3 m each, in the order of PALETTE in materials/wood-black-brown-foil/make.py",
+  "size_m": [
+    2.4,
+    2.4
+  ],
+  "roughness": 0.36,
+  "files": {
+    "color": "color.jpg"
+  }
+}

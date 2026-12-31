@@ -1,0 +1,37 @@
+{
+  "id": "curtain-gray-pleated",
+  "name": "Gray linen-look curtain with pleats, left",
+  "size": [
+    0.27,
+    0.1,
+    2.14
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "floor",
+  "size_tolerance": 0.03,
+  "status": "done",
+  "seen": [
+    "video-upstairs 248"
+  ],
+  "estimated": [
+    "length",
+    "hem"
+  ],
+  "covers": {
+    "say": "curtain",
+    "kind": "slide",
+    "fixed": true,
+    "parts": [
+      "cloth"
+    ],
+    "area": [
+      0.75,
+      1.14
+    ]
+  },
+  "moving": []
+}

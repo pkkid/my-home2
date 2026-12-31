@@ -1,0 +1,26 @@
+{
+  "id": "sign-laundry-script",
+  "name": "Metal sign, the word Laundry in script",
+  "size": [
+    0.333,
+    0.004,
+    0.133
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 82.8",
+    "video-downstairs 84.1"
+  ],
+  "estimated": [
+    "thickness"
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "custom",
+  "size_tolerance": 0.012
+}

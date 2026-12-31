@@ -1,0 +1,6 @@
+{
+  "id": "dining-table-espresso", "name": "Dining table, espresso wood with a knife-edge top and splayed, tapered legs", "size": [1.92, 1.02, 0.754],
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 4000 }, "status": "done",
+  "seen": ["video-downstairs 2", "video-downstairs 4.2 to 6", "video-downstairs 15 to 17", "video-downstairs 21.9 to 23", "video-downstairs 176.2"],
+  "estimated": ["apron height", "leg section"], "moving": []
+}

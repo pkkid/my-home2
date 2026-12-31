@@ -1,0 +1,6 @@
+{
+ "id": "leaves-garden",
+ "source": "drawn by materials/leaves-garden/make.py",
+ "license": "made for this project",
+ "about": "One picture with the leaves, sprays, and flowers of all garden plants. cells.json says where each one is. It is a picture for plants, not a surface material."
+}

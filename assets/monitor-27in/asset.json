@@ -1,0 +1,23 @@
+{
+  "id": "monitor-27in",
+  "name": "Black 27 inch monitor",
+  "size": [
+    0.61,
+    0.18,
+    0.5
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3500
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 155 to 159"
+  ],
+  "estimated": [
+    "Shape of the foot and the back"
+  ],
+  "moving": []
+}

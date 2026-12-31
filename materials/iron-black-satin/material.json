@@ -1,0 +1,22 @@
+{
+  "id": "iron-black-satin",
+  "source": "made for this project (make.py)",
+  "license": "Original work",
+  "color": "#131211",
+  "roughness": 0.34,
+  "roughness_range": [
+    0.24,
+    0.46
+  ],
+  "metallic": 0.0,
+  "normal_strength": 0.22,
+  "size_m": [
+    0.2,
+    0.2
+  ],
+  "texels_per_m": 2000,
+  "files": {
+    "normal": "normal.png",
+    "roughness": "roughness.png"
+  }
+}

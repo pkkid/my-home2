@@ -1,0 +1,56 @@
+{
+  "id": "closet-slider-white",
+  "name": "Two white sliding closet doors of the office",
+  "size": [
+    1.164,
+    0.095,
+    2.028
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "custom",
+  "seen": "video-upstairs 2:06 to 2:46",
+  "estimated": "track behind the header board, thickness",
+  "moving": [
+    {
+      "object": "panel-left",
+      "type": "slide",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "travel": 0.52,
+      "default": 0
+    },
+    {
+      "object": "panel-right",
+      "type": "slide",
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "travel": 0.52,
+      "default": 0
+    }
+  ],
+  "opens": [
+    {
+      "say": "closet",
+      "parts": [
+        "panel-left"
+      ]
+    },
+    {
+      "say": "closet",
+      "parts": [
+        "panel-right"
+      ]
+    }
+  ],
+  "status": "done"
+}

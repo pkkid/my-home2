@@ -1,0 +1,21 @@
+{
+  "id": "jacket-navy-hung",
+  "name": "Light navy jacket hanging by its loop",
+  "size": [
+    0.32,
+    0.19,
+    0.8
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 18000
+  },
+  "origin": "custom",
+  "seen": "video-downstairs 3:31, 3:35 (other coats); layout surfaces",
+  "estimated": "color and cut",
+  "moving": [],
+  "status": "done",
+  "size_tolerance": 0.08,
+  "about": "Hangs from a lower hook of coat-rack-wood. Origin: on the wall, at the height of the lowest point of the hook's inside, z = 0; hook at x = 0"
+}

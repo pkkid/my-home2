@@ -1,0 +1,31 @@
+{
+  "id": "closet-rod-shelf-121",
+  "name": "White closet shelf with a chrome rod, 1.209 m wide",
+  "size": [
+    1.209,
+    0.34,
+    0.146
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4000
+  },
+  "origin": "custom",
+  "about": "Origin: on the back wall, in the middle, at floor height. The top of the rod is at 1.645, 0.285 in front of the wall",
+  "estimated": "everything, the closets are never seen open",
+  "moving": [],
+  "status": "done",
+  "bounds": {
+    "min": [
+      -0.604,
+      -0.34,
+      1.599
+    ],
+    "max": [
+      0.604,
+      0.0,
+      1.745
+    ]
+  }
+}

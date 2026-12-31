@@ -1,0 +1,93 @@
+{
+ "id": "bowl-cereal-blue",
+ "name": "Cereal bowl",
+ "size": [
+  0.185,
+  0.163,
+  0.112
+ ],
+ "size_tolerance": 0.03,
+ "loose": true,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 16000
+ },
+ "origin": "floor",
+ "seen": "dishes beside the sink, video-downstairs 41 to 47. Own shapes",
+ "estimated": "all",
+ "moving": [],
+ "grip": [
+  0.075,
+  0,
+  0.061
+ ],
+ "show": {
+  "leftovers": {
+   "state": [
+    0,
+    5
+   ]
+  },
+  "cereal-loops": {
+   "state": [
+    20,
+    25,
+    30,
+    35
+   ]
+  },
+  "cereal-flakes": {
+   "state": [
+    21,
+    26,
+    31,
+    36
+   ]
+  },
+  "cereal-clusters": {
+   "state": [
+    22,
+    27,
+    32,
+    37
+   ]
+  },
+  "cereal-moons": {
+   "state": [
+    23,
+    28,
+    33,
+    38
+   ]
+  },
+  "milk": {
+   "state": [
+    25,
+    26,
+    27,
+    28,
+    35,
+    36,
+    37,
+    38
+   ]
+  },
+  "spoon": {
+   "state": [
+    5,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38
+   ]
+  }
+ },
+ "about": "State 0: used, or clean if the layout says fresh. 1: rinsed, 2: in the dishwasher, 3: clean, 4: washed and still in the machine, 5: used, with its spoon. From 20: what is in it, see web/src/engine/tableware.ts",
+ "status": "done"
+}

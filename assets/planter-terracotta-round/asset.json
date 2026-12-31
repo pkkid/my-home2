@@ -1,0 +1,25 @@
+{
+ "id": "planter-terracotta-round",
+ "name": "Terracotta pot with a coral geranium",
+ "size": [
+  0.34,
+  0.341,
+  0.496
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 44000
+ },
+ "origin": "floor",
+ "status": "done",
+ "seen": [
+  "video-outside 155",
+  "video-outside 164"
+ ],
+ "estimated": [
+  "the plant, a dried mum in the video"
+ ],
+ "moving": [],
+ "size_tolerance": 0.03
+}

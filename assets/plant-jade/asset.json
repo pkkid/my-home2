@@ -1,0 +1,25 @@
+{
+  "id": "plant-jade",
+  "name": "Jade plant in a pale green footed bowl",
+  "size": [
+    0.168,
+    0.133,
+    0.18
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "size_tolerance": 0.03,
+  "status": "done",
+  "seen": [
+    "video-downstairs 62.5"
+  ],
+  "estimated": [
+    "number of stems"
+  ],
+  "origin": "custom",
+  "loose": true,
+  "hold": {"kind": "thing", "say": "plant"}
+}

@@ -1,0 +1,50 @@
+{
+ "garden": true,
+ "name": "Columbine",
+ "seed": 2,
+ "gloss": 0.5,
+ "fill": 0.1,
+ "clump": {
+  "radius": 0,
+  "lean": 0
+ },
+ "herbs": [
+  {
+   "id": "columbine",
+   "type": "columbine",
+   "count": 11,
+   "height": 0.24,
+   "wide": 0.28,
+   "tall": 0.52,
+   "stalks": 4,
+   "tilt": [
+    8,
+    66
+   ],
+   "leaf": 0.165,
+   "crown": 0.02,
+   "cells": [
+    "columbine-1"
+   ],
+   "tint": [
+    0.781,
+    0.798,
+    0.84
+   ],
+   "flat": 0.75,
+   "droop": 0.35,
+   "fold": 0.06,
+   "rows": 2,
+   "stalk": 0.8,
+   "stalk_radius": 0.0012,
+   "stem": "#8a7f68",
+   "flower_radius": 0.027,
+   "variants": 1
+  }
+ ],
+ "sway": {
+  "stem": 0.1,
+  "leaf": 0.25,
+  "speed": 0.7
+ }
+}

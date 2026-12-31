@@ -1,0 +1,12 @@
+{
+  "id": "side-table-2tier-light",
+  "name": "Low two-tier stand, light wood",
+  "size": [0.48, 0.29, 0.36],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 1500},
+  "status": "done",
+  "seen": ["video-upstairs 268"],
+  "estimated": ["legs"],
+  "moving": []
+}

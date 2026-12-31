@@ -1,0 +1,22 @@
+{
+ "id": "cutlery-tray-maple",
+ "name": "Cutlery tray with forks, knives, and spoons",
+ "size": [
+  0.375,
+  0.285,
+  0.031
+ ],
+ "size_tolerance": 0.03,
+ "loose": true,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 17000
+ },
+ "origin": "floor",
+ "seen": "The owner said that it is there. Own shapes",
+ "estimated": "all",
+ "moving": [],
+ "about": "",
+ "status": "done"
+}

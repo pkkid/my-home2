@@ -1,0 +1,67 @@
+{
+ "id": "microwave-over-range-stainless",
+ "name": "Microwave over the range, steel and black glass",
+ "size": [
+  0.758,
+  0.448,
+  0.4
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 14000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-downstairs 48.8",
+  "video-downstairs 49.4",
+  "video-downstairs 116.8"
+ ],
+ "estimated": [
+  "underside",
+  "printed words"
+ ],
+ "seats": [],
+ "moving": [
+  {
+   "object": "door",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": -100,
+   "default": 0
+  }
+ ],
+ "about": "Origin: the layout position, z 0 is the underside",
+ "display": {
+  "object": "display",
+  "size": [
+   0.06,
+   0.025
+  ],
+  "digits": "cyan-blue, 7-segment",
+  "note": "uv 0 to 1 over the face"
+ },
+ "opens": [
+  {
+   "say": "microwave",
+   "parts": [
+    "door"
+   ]
+  }
+ ],
+ "works": [
+  "turntable"
+ ],
+ "points": {
+  "plate": [
+   -0.105,
+   0.012,
+   0.066
+  ]
+ }
+}

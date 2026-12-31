@@ -1,0 +1,16 @@
+{
+  "id": "petal-daisy-white",
+  "source": "drawn by materials/petal-pansy/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "White daisy petals, four in one picture",
+  "size_m": [
+    0.036,
+    0.024
+  ],
+  "roughness": 0.6,
+  "translucency": 0.3,
+  "files": {
+    "color": "color.jpg"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "art-family-collage",
+  "color": "#ffffff",
+  "roughness": 0.5,
+  "metallic": 0,
+  "size_m": [
+    0.46,
+    0.42
+  ],
+  "texels_per_m": 1024,
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "part of media/tv-slides/landscape-01, 03, 06, 08, 10, 13, 11, 05, see slides.json there. Neutral landscape in place of a private photo",
+  "license": "CC0-1.0",
+  "note": "landscapes in place of family photos"
+}

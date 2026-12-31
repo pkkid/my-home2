@@ -1,0 +1,20 @@
+{
+  "id": "hat-straw",
+  "name": "Straw sun hat with a navy band",
+  "size": [
+    0.338,
+    0.338,
+    0.113
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "origin": "floor",
+  "estimated": "everything, the closets are never seen open",
+  "moving": [],
+  "status": "done",
+  "hold": {"kind": "armful", "say": "hat"}
+}

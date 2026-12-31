@@ -1,0 +1,16 @@
+{
+  "id": "plastic-blue-royal",
+  "note": "Blow-molded royal blue plastic, fine pebble. Made by materials/plastic-blue-royal/make.py",
+  "source": "drawn by materials/lumber-end-grain/make.py",
+  "license": "Original work",
+  "size_m": [
+    0.256,
+    0.256
+  ],
+  "texels_per_m": 2000,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "wood-cherry-umber",
+  "source": "made for this project (materials/wood-cherry-umber/make.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.36,
+  "roughness_range": [
+    0.24,
+    0.5
+  ],
+  "normal_strength": 0.35,
+  "size_m": [
+    0.8,
+    0.8
+  ],
+  "about": "Dark cherry drawer fronts, grain along u",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

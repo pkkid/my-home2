@@ -1,0 +1,27 @@
+{
+  "id": "figurine-sleeping-monk",
+  "name": "Small ceramic monk, resting his head on his hand",
+  "size": [
+    0.07,
+    0.06,
+    0.09
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4500
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 152.4",
+    "video-downstairs 155"
+  ],
+  "estimated": [
+    "back"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02,
+  "hold": {"kind": "thing", "say": "figurine"}
+}

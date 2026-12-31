@@ -1,0 +1,5 @@
+{
+  "id": "door-mat-black", "name": "Black door mat with a herringbone rib", "size": [1.60, 0.60, 0.010],
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 1500 }, "status": "done",
+  "seen": ["video-downstairs 172", "video-downstairs 175"], "estimated": ["right end, hidden by shoes"], "moving": []
+}

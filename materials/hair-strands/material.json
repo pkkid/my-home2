@@ -1,0 +1,11 @@
+{
+ "id": "hair-strands",
+ "about": "Locks of hair for all people. Red: light and dark strands, green: where there is hair, blue: spare",
+ "source": "made for this project (assets/people/), painted by code",
+ "license": "Original work",
+ "color": "#ffffff",
+ "roughness": 0.45,
+ "files": {
+  "strands": "strands.png"
+ }
+}

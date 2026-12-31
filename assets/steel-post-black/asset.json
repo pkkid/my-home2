@@ -1,0 +1,19 @@
+{
+  "id": "steel-post-black",
+  "name": "Round black steel post with striped padding",
+  "size": [
+    0.15,
+    0.15,
+    2.3
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 8000
+  },
+  "origin": "floor",
+  "seen": "video-downstairs 3:21, 3:49",
+  "estimated": "height of the padding, plates",
+  "moving": [],
+  "status": "done"
+}

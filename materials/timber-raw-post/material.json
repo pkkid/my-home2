@@ -1,0 +1,16 @@
+{
+  "id": "timber-raw-post",
+  "note": "Bare fir, aged brown, rough sawn, grain along u. Made by materials/timber-raw-post/make.py",
+  "source": "https://polyhaven.com/a/oak_veneer_05, with our own knots and cracks",
+  "license": "CC0-1.0",
+  "size_m": [
+    2.048,
+    1.024
+  ],
+  "texels_per_m": 1000,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

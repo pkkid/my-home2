@@ -1,0 +1,23 @@
+{
+ "id": "floodlight-square-black",
+ "name": "Small square floodlight, black",
+ "size": [
+  0.156,
+  0.125,
+  0.198
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 5000
+ },
+ "origin": "wall",
+ "status": "done",
+ "seen": [
+  "video-outside 45"
+ ],
+ "estimated": [
+  "back"
+ ],
+ "moving": []
+}

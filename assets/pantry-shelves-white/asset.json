@@ -1,0 +1,98 @@
+{
+  "id": "pantry-shelves-white",
+  "name": "Five white shelves of the pantry, wall to wall",
+  "size": [
+    0.918,
+    0.42,
+    1.446
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "origin": "custom",
+  "estimated": "everything, the pantry is never seen open",
+  "moving": [],
+  "status": "done",
+  "about": "Origin: on the back wall, in the middle, at floor height",
+  "shelves": [
+    {
+      "name": "s1",
+      "z": 0.36,
+      "min": [
+        -0.459,
+        -0.42
+      ],
+      "max": [
+        0.459,
+        0
+      ],
+      "clear": 0.3
+    },
+    {
+      "name": "s2",
+      "z": 0.72,
+      "min": [
+        -0.459,
+        -0.42
+      ],
+      "max": [
+        0.459,
+        0
+      ],
+      "clear": 0.29
+    },
+    {
+      "name": "s3",
+      "z": 1.07,
+      "min": [
+        -0.459,
+        -0.42
+      ],
+      "max": [
+        0.459,
+        0
+      ],
+      "clear": 0.28
+    },
+    {
+      "name": "s4",
+      "z": 1.41,
+      "min": [
+        -0.459,
+        -0.42
+      ],
+      "max": [
+        0.459,
+        0
+      ],
+      "clear": 0.28
+    },
+    {
+      "name": "s5",
+      "z": 1.75,
+      "min": [
+        -0.459,
+        -0.42
+      ],
+      "max": [
+        0.459,
+        0
+      ],
+      "clear": 0.6
+    }
+  ],
+  "bounds": {
+    "min": [
+      -0.459,
+      -0.42,
+      0.304
+    ],
+    "max": [
+      0.459,
+      0.0,
+      1.75
+    ]
+  }
+}

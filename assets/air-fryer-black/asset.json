@@ -1,0 +1,53 @@
+{
+ "id": "air-fryer-black",
+ "name": "Basket air fryer, black",
+ "size": [
+  0.28,
+  0.274,
+  0.28
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 12000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-downstairs 36.8"
+ ],
+ "estimated": [
+  "depth",
+  "back",
+  "printed words"
+ ],
+ "seats": [],
+ "moving": [
+  {
+   "object": "drawer",
+   "type": "slide",
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "travel": 0.175,
+   "default": 0
+  }
+ ],
+ "opens": [
+  {
+   "say": "air fryer",
+   "parts": [
+    "drawer"
+   ]
+  }
+ ],
+ "points": {
+  "basket": [
+   0,
+   0.017,
+   0.033
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "roof-vent-box",
+ "name": "Low dark roof vent",
+ "size": [
+  0.45,
+  0.45,
+  0.1
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 3000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-outside 67"
+ ],
+ "estimated": [
+  "all details"
+ ],
+ "moving": []
+}

@@ -1,0 +1,19 @@
+{
+  "id": "window-dining-bay",
+  "name": "Wide dining room window: picture window between two double-hung ones",
+  "size": [
+    3.33,
+    0.234,
+    1.328
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "custom",
+  "seen": "video-downstairs 0:06 to 0:31, video-outside 0:18",
+  "estimated": "width of the side windows and posts (about 2 cm)",
+  "moving": [],
+  "status": "done"
+}

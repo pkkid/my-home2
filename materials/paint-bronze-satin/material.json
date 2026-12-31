@@ -1,0 +1,21 @@
+{
+  "id": "paint-bronze-satin",
+  "source": "made for this project (materials/paint-cabinet-teal/make.py)",
+  "license": "Original work",
+  "roughness": 0.36,
+  "roughness_range": [
+    0.26,
+    0.48
+  ],
+  "metallic": 0.3,
+  "normal_strength": 0.25,
+  "size_m": [
+    0.4,
+    0.4
+  ],
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

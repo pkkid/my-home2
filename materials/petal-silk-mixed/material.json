@@ -1,0 +1,16 @@
+{
+  "id": "petal-silk-mixed",
+  "source": "drawn by materials/petal-silk-mixed/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Cloth peony petals: yellow, golden, navy, blush",
+  "size_m": [
+    0.08,
+    0.1
+  ],
+  "roughness": 0.72,
+  "translucency": 0.22,
+  "files": {
+    "color": "color.jpg"
+  }
+}

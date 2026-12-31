@@ -1,0 +1,428 @@
+/* The log book from the shed (logbook.ts). --k is one unit of its paper: a page is 460 x 650 of them, with ten lines of 42 from 118 down (paper/book.py). */
+#logbook {
+  --k: 1px;
+  --ink: #2b3350;
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: radial-gradient(#0c0a0766, #0c0a07b8);
+  color: var(--ink);
+  font:
+    400 calc(23 * var(--k)) / 1.25 "Suburbia Hand",
+    "Comic Sans MS",
+    cursive;
+  touch-action: none;
+  user-select: none;
+  outline: none;
+}
+#logbook[hidden],
+body.shot #logbook {
+  display: none;
+}
+body:has(#start:not(.gone)) #logbook {
+  visibility: hidden;
+}
+#logbook .book {
+  position: relative;
+  width: calc(460 * var(--k));
+  height: calc(650 * var(--k));
+  perspective: calc(2400 * var(--k));
+  filter: drop-shadow(0 calc(12 * var(--k)) calc(22 * var(--k)) #000a);
+}
+#logbook.two .book {
+  width: calc(934 * var(--k));
+}
+/* The card behind the pages, and the edges of the other sheets on it */
+#logbook .book::before {
+  content: "";
+  position: absolute;
+  inset: calc(-7 * var(--k)) calc(-9 * var(--k));
+  border-radius: calc(12 * var(--k));
+  background: linear-gradient(100deg, #56684f, #475a48 45%, #52644c);
+  box-shadow:
+    inset 0 0 calc(14 * var(--k)) #1c241a99,
+    inset 0 0 0 calc(1.4 * var(--k)) #a08d6a66;
+}
+#logbook:not(.two) .book::before {
+  left: calc(4 * var(--k));
+}
+#logbook .page {
+  position: absolute;
+  top: 0;
+  width: calc(460 * var(--k));
+  height: calc(650 * var(--k));
+  background: var(--right) 0 0 / 100% 100%;
+}
+#logbook .left {
+  left: 0;
+  background-image: var(--left);
+}
+#logbook .right {
+  right: 0;
+}
+#logbook .page:not(.leaf *) {
+  filter: drop-shadow(0 calc(1.5 * var(--k)) 0 #b9a47c) drop-shadow(0 calc(3 * var(--k)) 0 #8d7a58);
+}
+#logbook .clip {
+  position: absolute;
+  inset: calc(8 * var(--k)) calc(34 * var(--k));
+  overflow: hidden;
+  pointer-events: none;
+}
+#logbook .stain {
+  position: absolute;
+  aspect-ratio: 1.15;
+  border-radius: 47% 53% 58% 42% / 52% 44% 56% 48%;
+  background: radial-gradient(closest-side, #a9793512 70%, #96662a2e 93%, #8a5a2238 97%, #0000);
+  mix-blend-mode: multiply;
+}
+#logbook :is(.head, .nr, .who, .page > .when, .foot, .hello) {
+  position: absolute;
+  white-space: nowrap;
+  font-weight: 400;
+}
+#logbook .head {
+  left: calc(40 * var(--k));
+  top: calc(72 * var(--k));
+  font-size: calc(21 * var(--k));
+  color: #8c3b35d9;
+  rotate: -0.6deg;
+}
+#logbook .head.when {
+  left: calc(326 * var(--k));
+  rotate: 0.5deg;
+}
+#logbook .nr {
+  top: calc(20 * var(--k));
+  right: calc(44 * var(--k));
+  font-size: calc(19 * var(--k));
+  color: #2b335099;
+}
+#logbook .left .nr {
+  right: auto;
+  left: calc(28 * var(--k));
+}
+#logbook .who {
+  left: calc(42 * var(--k));
+  width: calc(268 * var(--k));
+  height: calc(42 * var(--k));
+  line-height: calc(48 * var(--k));
+  transform-origin: 0 80%;
+}
+#logbook .page > .when:not(.head) {
+  left: calc(324 * var(--k));
+  width: calc(126 * var(--k));
+  height: calc(42 * var(--k));
+  line-height: calc(49 * var(--k));
+  font-size: calc(21.5 * var(--k));
+  transform-origin: 0 80%;
+}
+#logbook .page > .foot {
+  left: calc(42 * var(--k));
+  right: calc(42 * var(--k));
+  top: calc(556 * var(--k));
+  margin: 0;
+  white-space: normal;
+  text-wrap: balance;
+  color: #2b3350c4;
+  rotate: -0.7deg;
+}
+#logbook .page > .hello {
+  left: calc(60 * var(--k));
+  right: calc(50 * var(--k));
+  top: calc(168 * var(--k));
+  white-space: normal;
+  font-size: calc(28 * var(--k));
+  rotate: -1.4deg;
+}
+#logbook .hello h2 {
+  font: inherit;
+  font-size: calc(50 * var(--k));
+  margin: 0 0 calc(26 * var(--k));
+  text-decoration: underline;
+  text-decoration-thickness: calc(1.6 * var(--k));
+  text-underline-offset: calc(8 * var(--k));
+}
+#logbook .hello p {
+  margin: 0 0 calc(12 * var(--k));
+}
+#logbook .first {
+  background-image: var(--plain, var(--left));
+}
+#logbook .fresh {
+  animation: written 1s 0.1s cubic-bezier(0.4, 0.2, 0.6, 1) both;
+}
+#logbook .when.fresh {
+  animation-duration: 0.7s;
+  animation-delay: 1s;
+}
+@keyframes written {
+  from {
+    clip-path: inset(-20% 100% -20% 0);
+  }
+  to {
+    clip-path: inset(-20% -5% -20% 0);
+  }
+}
+
+#logbook .rings {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  height: 100%;
+  translate: -50% 0;
+  width: calc(60 * var(--k));
+  pointer-events: none;
+  fill: none;
+  stroke-linecap: round;
+  overflow: visible;
+}
+#logbook:not(.two) .rings {
+  left: calc(-22 * var(--k));
+  translate: none;
+  width: calc(44 * var(--k));
+}
+#logbook .rings .dark {
+  stroke: #2a1c0a5c;
+  stroke-width: 3.2;
+}
+#logbook .rings .wire {
+  stroke: #6e6b64;
+  stroke-width: 2.5;
+}
+#logbook .rings .shine {
+  stroke: #e9e4d6cc;
+  stroke-width: 0.9;
+}
+#logbook .leaf {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: calc(460 * var(--k));
+  height: 100%;
+  transform-origin: calc(-7 * var(--k)) 50%;
+  transform-style: preserve-3d;
+}
+#logbook .leaf .page {
+  inset: 0;
+  backface-visibility: hidden;
+}
+#logbook .leaf .left {
+  transform: rotateY(180deg);
+}
+#logbook:not(.two) .leaf {
+  transform-origin: 0 50%;
+}
+#logbook .shade {
+  position: absolute;
+  inset: calc(6 * var(--k)) 0;
+  background: linear-gradient(90deg, #2a1c0acc, #2a1c0a22 70%, #0000);
+  pointer-events: none;
+}
+
+#logbook .sign {
+  display: contents;
+}
+#logbook input {
+  position: absolute;
+  left: calc(36 * var(--k));
+  width: calc(270 * var(--k));
+  height: calc(42 * var(--k));
+  padding: calc(6 * var(--k)) calc(6 * var(--k)) 0;
+  border: 0;
+  border-radius: 0;
+  background: #fff6d84d;
+  box-shadow: inset 0 calc(-2 * var(--k)) 0 #2b3350b0;
+  color: var(--ink);
+  caret-color: #26356b;
+  font:
+    400 max(16px, calc(29 * var(--k))) / 1 "Suburbia Hand",
+    "Comic Sans MS",
+    cursive;
+  user-select: text;
+  touch-action: auto;
+}
+#logbook input:focus {
+  outline: none;
+  background: #fff6d8a6;
+}
+#logbook .sign p {
+  position: absolute;
+  left: calc(42 * var(--k));
+  right: calc(186 * var(--k));
+  top: calc(546 * var(--k));
+  margin: 0;
+  line-height: 1.1;
+  font-size: calc(21 * var(--k));
+  rotate: -0.7deg;
+}
+#logbook .sign small {
+  position: absolute;
+  left: calc(42 * var(--k));
+  right: calc(186 * var(--k));
+  top: calc(597 * var(--k));
+  font:
+    500 max(9.5px, calc(12.5 * var(--k))) / 1.15 "Suburbia Text",
+    "Arial Narrow",
+    system-ui,
+    sans-serif;
+  color: #3d3425;
+}
+#logbook .sign div {
+  position: absolute;
+  right: calc(28 * var(--k));
+  top: calc(552 * var(--k));
+  display: flex;
+  gap: calc(8 * var(--k));
+}
+#logbook .left .sign div {
+  right: calc(40 * var(--k));
+}
+#logbook .sign button {
+  font: inherit;
+  font-size: max(14px, calc(22 * var(--k)));
+  height: max(36px, calc(44 * var(--k)));
+  padding: 0 calc(12 * var(--k));
+  border: 1.5px solid var(--ink);
+  border-radius: 5px 7px 4px 8px;
+  background: var(--ink);
+  color: #f3e8cb;
+  cursor: pointer;
+  white-space: nowrap;
+}
+#logbook .sign .skip {
+  background: none;
+  color: var(--ink);
+  border-color: #2b335080;
+  padding: 0 calc(8 * var(--k));
+}
+#logbook button:focus-visible {
+  outline: 2px solid #26356b;
+  outline-offset: 2px;
+}
+#logbook .sign button:disabled {
+  opacity: 0.5;
+}
+
+#logbook .turns {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ece6da;
+  font:
+    500 17px / 1 "Suburbia Text",
+    "Arial Narrow",
+    system-ui,
+    sans-serif;
+  margin-top: 6px;
+}
+#logbook .turns span {
+  min-width: 64px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+#logbook .turns button {
+  font: inherit;
+  min-width: 46px;
+  height: 44px;
+  border: 0;
+  background: #171511c4;
+  color: inherit;
+  cursor: pointer;
+}
+#logbook .turns button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 0 10px;
+}
+#logbook .turns :is(.back, .on) {
+  font-size: 26px;
+}
+#logbook .turns kbd {
+  font:
+    600 13px "Suburbia Text",
+    system-ui,
+    sans-serif;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 4px;
+  border: 1px solid #ece6da80;
+  display: inline-grid;
+  place-items: center;
+}
+#logbook .turns .shut {
+  padding: 0 16px;
+  margin-left: 10px;
+}
+#logbook .turns button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+#logbook .turns button:focus-visible {
+  outline-color: #fff;
+}
+/* A phone on its side has no room below the book: the buttons go to its edges */
+@media (max-height: 500px) {
+  #logbook .sign :is(p, small) {
+    right: calc(222 * var(--k));
+  }
+  #logbook.two .turns {
+    position: static;
+  }
+  #logbook.two .turns > * {
+    position: absolute;
+    margin: 0;
+  }
+  #logbook.two .back {
+    left: max(10px, env(safe-area-inset-left));
+    top: 50%;
+  }
+  #logbook.two .on {
+    right: max(10px, env(safe-area-inset-right));
+    top: 50%;
+  }
+  #logbook.two .shut {
+    right: max(10px, env(safe-area-inset-right));
+    top: 10px;
+    padding: 0 10px;
+  }
+  #logbook.two .turns span {
+    left: 2px;
+    bottom: 14px;
+  }
+}
+body.logging
+  :is(
+    #dot,
+    #grab,
+    #tabhint,
+    #jump,
+    #duck,
+    #pose,
+    #wave,
+    #rest,
+    #daytime,
+    #putdown,
+    #getoff,
+    #more,
+    #stick,
+    #mown,
+    #cleaned
+  ) {
+  visibility: hidden;
+}
+body.logging #words {
+  visibility: hidden;
+}
+@media (prefers-reduced-motion: reduce) {
+  #logbook .fresh {
+    animation: none;
+  }
+}

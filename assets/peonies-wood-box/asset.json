@@ -1,0 +1,8 @@
+{
+  "id": "peonies-wood-box", "name": "Fresh peonies in cream, coral, and magenta in a whitewashed wooden box", "size": [0.42, 0.30, 0.345], "size_tolerance": 0.02,
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 63000 }, "status": "done",
+  "seen": ["owner photo living-tv-console-front", "owner photo living-tv-console-left"],
+  "estimated": ["back side", "size, within 3 cm", "real flowers instead of the silk ones, by the owner's wish"], "seats": [], "moving": [],
+  "loose": true,
+  "hold": {"kind": "armful", "say": "peonies"}
+}

@@ -1,0 +1,255 @@
+/* Beside the board of the tile game: paper like the note on the fridge. --p is a pixel of the drawing, see panel.css of the bar. */
+#tiles,
+#tileshelp {
+  position: fixed;
+  z-index: 1;
+  right: max(calc(16 * var(--p)), env(safe-area-inset-right));
+  top: var(--under);
+  width: calc(246 * var(--p));
+  max-height: calc(100dvh - var(--under) - 90px);
+  overflow: auto;
+  scrollbar-width: none;
+  box-sizing: border-box;
+  padding: calc(14 * var(--p)) calc(16 * var(--p));
+  background: #f3ecd9;
+  color: #33302b;
+  border-radius: 2px;
+  box-shadow:
+    0 2px 5px #0006,
+    0 14px 30px -12px #0008;
+  font:
+    500 calc(14 * var(--p)) / 1.35 "Suburbia Text",
+    "Arial Narrow",
+    system-ui,
+    sans-serif;
+}
+#tileshelp {
+  z-index: 2;
+  right: auto;
+  left: 50%;
+  top: 50%;
+  translate: -50% -52%;
+  width: min(calc(520 * var(--p)), 94vw);
+  max-height: 78dvh;
+  padding: calc(20 * var(--p)) calc(26 * var(--p));
+}
+:is(#tiles, #tileshelp, #tilesbar)[hidden],
+.tilespoints[hidden] {
+  display: none;
+}
+:is(#tiles, #tileshelp) h2 {
+  margin: 0 0 0.35em;
+  font:
+    400 calc(23 * var(--p)) / 1.1 "Suburbia Hand",
+    cursive;
+}
+#tileshelp h3 {
+  margin: 0.9em 0 0.2em;
+  font:
+    600 calc(15 * var(--p)) / 1.2 "Suburbia Text",
+    system-ui,
+    sans-serif;
+}
+:is(#tiles, #tileshelp) p {
+  margin: 0.5em 0;
+}
+#tileshelp ol {
+  margin: 0;
+  padding-left: 1.3em;
+}
+#tileshelp li {
+  margin: 0.25em 0;
+}
+#tiles ul {
+  list-style: none;
+  margin: 0 0 0.5em;
+  padding: 0;
+}
+#tiles li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: calc(8 * var(--p));
+  padding: calc(6 * var(--p)) calc(5 * var(--p));
+  border-bottom: 1px solid #33302b26;
+}
+#tiles li.now {
+  background: color-mix(in srgb, var(--c) 17%, transparent);
+}
+#tiles li span {
+  flex: 1;
+}
+#tiles li small {
+  display: block;
+  opacity: 0.72;
+  font-size: 0.84em;
+}
+#tiles li b {
+  font-size: 1.5em;
+  font-variant-numeric: tabular-nums;
+}
+.man {
+  width: calc(20 * var(--p));
+  height: calc(20 * var(--p));
+  fill: var(--c);
+  stroke: #2b2a33;
+  stroke-width: 0.07;
+  stroke-linejoin: round;
+  vertical-align: middle;
+}
+:is(#tiles, #tileshelp) table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+:is(#tiles, #tileshelp) :is(td, th) {
+  padding: 0.24em 0.2em;
+  text-align: right;
+  border-bottom: 1px solid #33302b26;
+  font-weight: 500;
+}
+:is(#tiles, #tileshelp) :is(td, th):first-child {
+  text-align: left;
+}
+#tiles .sum td {
+  font-weight: 700;
+  font-size: 1.15em;
+  border: 0;
+}
+:is(#tiles, #tileshelp) button {
+  display: block;
+  width: 100%;
+  margin-top: calc(7 * var(--p));
+  padding: calc(8 * var(--p));
+  font: inherit;
+  color: inherit;
+  background: #33302b14;
+  border: 1px solid #33302b55;
+  border-radius: 3px;
+  cursor: pointer;
+}
+:is(#tiles, #tileshelp) button.main {
+  background: #2f4a4a;
+  color: #fdf6e3;
+  border-color: #2f4a4a;
+}
+#tiles button[disabled] {
+  opacity: 0.45;
+}
+:is(#tiles, #tileshelp) button:focus-visible {
+  outline: 2px solid #2f6fa8;
+  outline-offset: 1px;
+}
+#tiles li i {
+  display: flex;
+  order: 9;
+  width: 100%;
+  font-style: normal;
+}
+#tiles li i button {
+  flex: 1;
+  margin: 0;
+  padding: calc(4 * var(--p));
+  border-radius: 0;
+}
+#tiles li i button.on {
+  background: #33302b;
+  color: #f3ecd9;
+}
+#tiles li button.x {
+  width: auto;
+  margin: 0;
+  padding: 0 calc(8 * var(--p));
+  border: 0;
+  background: none;
+  font-size: 1.4em;
+  line-height: 1;
+}
+.tilespoints {
+  position: fixed;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  padding: 3px 11px 4px;
+  border-radius: 3px;
+  background: #f3ecd9;
+  color: #33302b;
+  box-shadow: 0 2px 6px #0007;
+  font:
+    500 14px / 1.3 "Suburbia Text",
+    system-ui,
+    sans-serif;
+  text-align: center;
+  white-space: nowrap;
+}
+.tilespoints b {
+  display: block;
+  font-size: 21px;
+  line-height: 1.1;
+}
+.tilespoints .man {
+  width: 17px;
+  height: 17px;
+  margin-right: 3px;
+}
+#tiles.over {
+  animation: tilesend 0.9s cubic-bezier(0.2, 1.5, 0.4, 1);
+}
+@keyframes tilesend {
+  from {
+    transform: rotate(-4deg) scale(0.8);
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #tiles.over {
+    animation: none;
+  }
+}
+#tilesbar {
+  position: fixed;
+  z-index: 1;
+  left: 50%;
+  translate: -50%;
+  bottom: max(14px, env(safe-area-inset-bottom));
+  display: flex;
+  gap: 8px;
+}
+#tilesbar button {
+  font: inherit;
+  white-space: nowrap;
+  border: 0;
+  padding: 12px 17px;
+  border-radius: 9px;
+  background: var(--glass);
+  color: inherit;
+  touch-action: none;
+}
+#tilesbar button.main {
+  background: #f3ecd9;
+  color: #33302b;
+  font-weight: 600;
+}
+body.shot :is(#tiles, #tileshelp, #tilesbar),
+body:has(#start:not(.gone)) :is(#tiles, #tileshelp, #tilesbar, .tilespoints) {
+  visibility: hidden;
+}
+@media (max-width: 640px) {
+  #tiles {
+    left: 10px;
+    right: 10px;
+    top: 54px;
+    width: auto;
+    max-height: 38dvh;
+    padding: 9px 12px;
+  }
+  #tiles ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 8px;
+  }
+  body.board.tiles #words {
+    bottom: calc(max(14px, env(safe-area-inset-bottom)) + 60px);
+  }
+}

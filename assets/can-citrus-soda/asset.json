@@ -1,0 +1,56 @@
+{
+ "id": "can-citrus-soda",
+ "name": "Can of green citrus soda",
+ "size": [
+  0.066,
+  0.066,
+  0.122
+ ],
+ "loose": true,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 3000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [],
+ "estimated": [
+  "everything: the owner's rules ask for tidy contents, the video shows none"
+ ],
+ "seats": [],
+ "moving": [
+  {
+   "object": "tab",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "travel": 48,
+   "default": 0
+  },
+  {
+   "object": "mouth",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "travel": 78,
+   "default": 0
+  }
+ ],
+ "about": "The owner's usual, by their decision with its real brand, in its retro look. No nutrition text and no barcode. To open: tab up and back, then the mouth folds in. drink is the soda, seen through the opening",
+ "opens": [
+  {
+   "say": "can",
+   "parts": [
+    "tab",
+    "mouth"
+   ]
+  }
+ ]
+}

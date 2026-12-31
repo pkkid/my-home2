@@ -1,0 +1,15 @@
+{
+  "id": "book-covers",
+  "source": "drawn by make.py, original designs with invented titles",
+  "license": "made for this project",
+  "size_m": [
+    1.0,
+    0.625
+  ],
+  "roughness": 0.62,
+  "normal_strength": 0.5,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

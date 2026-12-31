@@ -1,0 +1,28 @@
+{
+  "id": "picture-frame-tabletop-bright",
+  "name": "Small frame in red, blue, and yellow",
+  "size": [
+    0.18,
+    0.045,
+    0.13
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 600
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-downstairs 152.4",
+    "video-downstairs 155"
+  ],
+  "estimated": [
+    "picture: a neutral landscape instead of the photo in the video",
+    "leg"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02,
+  "hold": {"kind": "thing", "say": "picture"}
+}

@@ -1,0 +1,16 @@
+{
+  "id": "vinyl-trim-white",
+  "note": "White vinyl and painted trim outdoors. Made by materials/vinyl-trim-white/make.py",
+  "source": "drawn by materials/wood-chips-tan/make.py",
+  "license": "Original work",
+  "size_m": [
+    0.512,
+    0.512
+  ],
+  "texels_per_m": 1000,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

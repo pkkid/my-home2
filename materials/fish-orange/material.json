@@ -1,0 +1,15 @@
+{
+  "id": "fish-orange",
+  "license": "made for this project",
+  "source": "drawn by materials/fish-orange/make.py",
+  "about": "Small orange fish, two of them above each other",
+  "size_m": [
+    0.045,
+    0.036
+  ],
+  "metallic": 0.35,
+  "files": {
+    "color": "color.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "dresser-7drawer-cherry",
+ "name": "Long dresser in dark cherry, seven drawers, bun feet",
+ "size": [
+  1.67,
+  0.57,
+  0.955
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 16000
+ },
+ "status": "done",
+ "seen": [
+  "video-upstairs 81 to 85"
+ ],
+ "estimated": [
+  "sides and back",
+  "profile of the top"
+ ],
+ "moving": [],
+ "shelves": [
+  {
+   "name": "top",
+   "z": 0.955,
+   "min": [
+    -0.81,
+    -0.26
+   ],
+   "max": [
+    0.81,
+    0.27
+   ],
+   "clear": 1.0
+  }
+ ]
+}

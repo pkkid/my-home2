@@ -1,0 +1,21 @@
+{
+  "id": "fleece-blue",
+  "about": "Sweatshirt cloth, royal blue heather",
+  "source": "made for this project (assets/closet-kit/cloths.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "size_m": [
+    0.1,
+    0.1
+  ],
+  "texels_per_m": 5120,
+  "roughness": 0.95,
+  "normal_strength": 0.6,
+  "sheen": 0.2,
+  "sheen_color": "#9db6da",
+  "sheen_roughness": 0.5,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

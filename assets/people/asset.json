@@ -1,0 +1,20 @@
+{
+ "id": "people",
+ "name": "Four people: a man, a woman, a teenager, and a child. Never a copy of a real face",
+ "source": "build.py",
+ "license": "Made for this project. The body underneath, its shapes, and the patterns of the clothes come from MakeHuman and its community (CC0 1.0)",
+ "sources": [
+  { "what": "Base body, body and face shapes, bone weights", "from": "MPFB2, src/mpfb/data, https://github.com/makehumancommunity/mpfb2", "license": "CC0 1.0 (LICENSE.ASSETS.md there). Its program code is GPL and is not used" },
+  { "what": "Patterns of sweater, T-shirt, and trousers, form of the shoe", "from": "makehuman_system_assets, https://static.makehumancommunity.org/assets/assetpacks.html", "license": "CC0 1.0. Shapes only, none of its pictures" },
+  { "what": "Shapes for smiling and blinking", "from": "faceunits01, same place", "license": "CC0 1.0" },
+  { "what": "Skin, eyes, hair, cloth, seams, laces, hood, glasses, skeleton, and all movements", "from": "code in this folder", "license": "Original work" }
+ ],
+ "budget": { "triangles": 25000 },
+ "origin": "custom",
+ "place": "Origin: on the floor between the feet. The person looks to -Y",
+ "people": ["person-a", "person-b", "person-c", "person-d"],
+ "files": { "<id>.glb": "one person on the shared skeleton of 60 bones, no pictures", "people-clips.glb": "all clips, once" },
+ "seen": "not in the videos",
+ "estimated": "Everything. A person with a \"toon\" part has the cartoon style (toon.py, locks.py): only broad things such as hair shape, build, and glasses are like a real person, never the face. The others still have the older, realistic style",
+ "status": "done"
+}

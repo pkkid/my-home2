@@ -1,0 +1,7 @@
+{
+  "id": "bulb-warm",
+  "source": "made for this project",
+  "kind": "emissive",
+  "color": "#f4efe6",
+  "roughness": 0.25
+}

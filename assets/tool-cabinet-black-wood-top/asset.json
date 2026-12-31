@@ -1,0 +1,19 @@
+{
+  "id": "tool-cabinet-black-wood-top",
+  "name": "Black rolling drawer cabinet with a bamboo top",
+  "size": [
+    0.7,
+    0.46,
+    0.8
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "origin": "floor",
+  "seen": "video-downstairs 3:23 to 3:43",
+  "estimated": "depth, casters",
+  "moving": [],
+  "status": "done"
+}

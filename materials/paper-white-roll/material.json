@@ -1,0 +1,20 @@
+{
+  "id": "paper-white-roll",
+  "about": "White wrapping paper",
+  "source": "drawn by materials/paint-furniture-graphite/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.2,
+    0.2
+  ],
+  "color": "#e4dfd2",
+  "roughness_range": [
+    0.72,
+    0.86
+  ],
+  "normal_strength": 0.6,
+  "files": {
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

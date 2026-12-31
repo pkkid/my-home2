@@ -1,0 +1,19 @@
+{
+  "id": "metal-chrome-brushed",
+  "source": "made for this project (materials/paint-cabinet-teal/make.py)",
+  "license": "Original work",
+  "roughness": 0.2,
+  "roughness_range": [
+    0.13,
+    0.28
+  ],
+  "metallic": 1.0,
+  "size_m": [
+    0.2,
+    0.2
+  ],
+  "files": {
+    "roughness": "roughness.jpg"
+  },
+  "color": "#c9cbcd"
+}

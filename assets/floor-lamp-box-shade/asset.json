@@ -1,0 +1,29 @@
+{
+  "id": "floor-lamp-box-shade",
+  "name": "Floor lamp, black square post with an orange glass disc and a box shade",
+  "size": [
+    0.42,
+    0.25,
+    1.6
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "owner photo living-floor-lamp",
+    "video-downstairs 252.6",
+    "video-downstairs 254",
+    "video-downstairs 270",
+    "video-downstairs 273.8",
+    "video-downstairs 274.2"
+  ],
+  "estimated": [
+    "back side",
+    "bulb and inside parts"
+  ],
+  "moving": []
+}

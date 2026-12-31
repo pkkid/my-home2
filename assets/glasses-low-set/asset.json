@@ -1,0 +1,22 @@
+{
+ "id": "glasses-low-set",
+ "name": "Six low glasses",
+ "size": [
+  0.247,
+  0.162,
+  0.09
+ ],
+ "size_tolerance": 0.03,
+ "loose": true,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 5000
+ },
+ "origin": "floor",
+ "seen": "The owner said that glasses are there. Own shapes",
+ "estimated": "all",
+ "moving": [],
+ "about": "Only to look at",
+ "status": "done"
+}

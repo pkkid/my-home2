@@ -1,0 +1,90 @@
+{
+  "id": "cube-shelf-2x4-black-4door",
+  "name": "Cube shelf, 2 wide by 4 high, four doors above two open rows",
+  "size": [
+    0.77,
+    0.406,
+    1.47
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 139 to 157"
+  ],
+  "estimated": [
+    "knob shape"
+  ],
+  "moving": [],
+  "shelves": [
+    {
+      "name": "top",
+      "z": 1.47,
+      "min": [
+        -0.385,
+        -0.195
+      ],
+      "max": [
+        0.385,
+        0.195
+      ],
+      "clear": 0.5
+    },
+    {
+      "name": "cube-31",
+      "z": 0.397,
+      "min": [
+        -0.338,
+        -0.195
+      ],
+      "max": [
+        -0.008,
+        0.195
+      ],
+      "clear": 0.33
+    },
+    {
+      "name": "cube-32",
+      "z": 0.397,
+      "min": [
+        0.008,
+        -0.195
+      ],
+      "max": [
+        0.338,
+        0.195
+      ],
+      "clear": 0.33
+    },
+    {
+      "name": "cube-41",
+      "z": 0.051,
+      "min": [
+        -0.338,
+        -0.195
+      ],
+      "max": [
+        -0.008,
+        0.195
+      ],
+      "clear": 0.33
+    },
+    {
+      "name": "cube-42",
+      "z": 0.051,
+      "min": [
+        0.008,
+        -0.195
+      ],
+      "max": [
+        0.338,
+        0.195
+      ],
+      "clear": 0.33
+    }
+  ]
+}

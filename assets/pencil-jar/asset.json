@@ -1,0 +1,26 @@
+{
+  "id": "pencil-jar",
+  "name": "White jar with colored pencils",
+  "size": [
+    0.113,
+    0.113,
+    0.178
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2600
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 139.8"
+  ],
+  "estimated": [
+    "everything: tidied up"
+  ],
+  "moving": [],
+  "size_tolerance": 0.03,
+  "hold": {"kind": "thing", "say": "pencils"}
+}

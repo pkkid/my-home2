@@ -1,0 +1,25 @@
+{
+  "id": "fabric-outdoor-beige",
+  "source": "drawn by materials/fabric-outdoor-beige/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Outdoor cushion fabric, muted beige",
+  "size_m": [
+    0.271,
+    0.271
+  ],
+  "roughness_range": [
+    0.85,
+    1.0
+  ],
+  "normal_strength": 0.8,
+  "texels_per_m": 3780,
+  "sheen": 0.06,
+  "sheen_color": "#d8cfc0",
+  "sheen_roughness": 0.6,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

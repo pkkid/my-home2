@@ -1,0 +1,21 @@
+{
+  "id": "cloth-canvas-sky",
+  "source": "drawn by materials/wicker-resin-brown/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "normal_strength": 0.8,
+  "about": "Sky blue outdoor cushion cloth",
+  "roughness": 0.8,
+  "sheen": 0.08,
+  "sheen_color": "#cfe2f4",
+  "sheen_roughness": 0.5,
+  "size_m": [
+    0.064,
+    0.064
+  ],
+  "texels_per_m": 16000,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

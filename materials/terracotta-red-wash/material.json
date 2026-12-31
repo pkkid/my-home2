@@ -1,0 +1,16 @@
+{
+  "id": "terracotta-red-wash",
+  "note": "Red washed terracotta. Made by materials/terracotta-red-wash/make.py",
+  "source": "drawn by materials/terracotta-carved/make.py",
+  "license": "Original work",
+  "size_m": [
+    0.3,
+    0.3
+  ],
+  "texels_per_m": 2560,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

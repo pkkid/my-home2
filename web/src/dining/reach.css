@@ -1,0 +1,74 @@
+/* What the others did, over the board: a strip of paper with the color of the player. --p is a pixel of the drawing, see panel.css of the bar. */
+.tablestory {
+  position: fixed;
+  z-index: 1;
+  left: 50%;
+  top: 21dvh;
+  translate: -50% 0;
+  display: flex;
+  align-items: center;
+  gap: calc(14 * var(--p));
+  box-sizing: border-box;
+  width: max-content;
+  max-width: min(calc(520 * var(--p)), 92vw);
+  padding: calc(12 * var(--p)) calc(20 * var(--p));
+  border-left: calc(7 * var(--p)) solid var(--c);
+  border-radius: 3px;
+  background: #f3ecd9;
+  color: #33302b;
+  box-shadow:
+    0 3px 8px #0007,
+    0 18px 40px -14px #000a;
+  font:
+    600 calc(21 * var(--p)) / 1.3 "Suburbia Text",
+    "Arial Narrow",
+    system-ui,
+    sans-serif;
+  pointer-events: none;
+}
+.tablestory[hidden] {
+  display: none;
+}
+.tablestory p {
+  margin: 0;
+  text-wrap: balance;
+}
+.tablestory img {
+  flex: none;
+  width: calc(66 * var(--p));
+  border-radius: 4px;
+  box-shadow: 0 1px 4px #0006;
+}
+body.shot :is(.tablestory, .tabletip),
+body:has(#start:not(.gone)) :is(.tablestory, .tabletip) {
+  visibility: hidden;
+}
+/* On phones the list is at the top */
+@media (max-width: 640px) {
+  .tablestory {
+    top: 41dvh;
+    padding: 9px 13px;
+    font-size: 17px;
+  }
+  .tablestory img {
+    width: 44px;
+  }
+}
+/* The pointer of the game, because the page keeps the mouse */
+.tabletip {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 4;
+  width: 26px;
+  height: 31px;
+  pointer-events: none;
+  filter: drop-shadow(0 1px 2px #000a);
+}
+.tabletip svg {
+  display: block;
+  margin: -1px 0 0 -2px;
+}
+.tabletip[hidden] {
+  display: none;
+}

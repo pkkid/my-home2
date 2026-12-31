@@ -1,0 +1,14 @@
+{
+  "id": "lamp-ring-clip",
+  "name": "Clip-on ring light on a gooseneck",
+  "size": [0.24, 0.17, 0.36],
+  "size_tolerance": 0.08,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 8000},
+  "origin": "custom",
+  "status": "done",
+  "seen": ["video-upstairs 213.5", "video-upstairs 216"],
+  "estimated": ["clamp"],
+  "moving": []
+}

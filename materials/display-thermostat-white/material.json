@@ -1,0 +1,15 @@
+{
+  "id": "display-thermostat-white",
+  "source": "made for this project (materials/display-thermostat-blue/make.py)",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "roughness": 0.07,
+  "size_m": [
+    0.05,
+    0.05
+  ],
+  "about": "Thermostat display, uv 0 to 1",
+  "files": {
+    "color": "color.jpg"
+  }
+}

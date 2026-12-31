@@ -1,0 +1,27 @@
+{
+  "id": "telescope-black-tripod",
+  "name": "Small refractor telescope on an aluminum tripod",
+  "size": [
+    0.466,
+    0.34,
+    1.202
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 15000
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 260.07",
+    "video-downstairs 261.4",
+    "video-downstairs 261.97"
+  ],
+  "estimated": [
+    "which way it looks: the video shows it folded up, here it looks out of a window",
+    "everything below the mount head",
+    "finder and eyepiece shapes"
+  ],
+  "size_tolerance": 0.02,
+  "moving": []
+}

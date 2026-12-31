@@ -1,0 +1,45 @@
+{
+  "id": "switch-plate-toggle-double",
+  "name": "Double wall plate with two toggles",
+  "size": [
+    0.116,
+    0.018,
+    0.1144
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4000
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-downstairs 45"
+  ],
+  "estimated": [],
+  "moving": [
+    {
+      "object": "rocker",
+      "type": "hinge",
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "travel": 44,
+      "default": 0
+    },
+    {
+      "object": "rocker-2",
+      "type": "hinge",
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "travel": 44,
+      "default": 0
+    }
+  ],
+  "size_tolerance": 0.008
+}

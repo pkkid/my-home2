@@ -1,0 +1,16 @@
+{
+  "id": "petal-lavender",
+  "source": "drawn by materials/petal-silk-mixed/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Lavender blossom, four shades in one picture",
+  "size_m": [
+    0.009,
+    0.012
+  ],
+  "roughness": 0.8,
+  "translucency": 0.2,
+  "files": {
+    "color": "color.jpg"
+  }
+}

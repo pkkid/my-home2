@@ -1,0 +1,26 @@
+{
+  "id": "light-flush-drum-bronze",
+  "name": "Flush ceiling light, bronze with a clear glass drum",
+  "size": [
+    0.36,
+    0.36,
+    0.217
+  ],
+  "size_tolerance": 0.012,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "ceiling",
+  "status": "done",
+  "seen": [
+    "video-downstairs 0",
+    "video-downstairs 178",
+    "video-downstairs 184"
+  ],
+  "estimated": [
+    "the inside of the pan"
+  ],
+  "moving": []
+}

@@ -1,0 +1,14 @@
+{
+  "id": "tv-28-swing-arm",
+  "name": "28 inch TV on a swing arm",
+  "size": [0.64, 0.25, 0.39],
+  "size_tolerance": 0.05,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 5000},
+  "origin": "custom",
+  "status": "done",
+  "seen": ["video-upstairs 193.4", "video-upstairs 205.8"],
+  "estimated": ["arm"],
+  "moving": []
+}

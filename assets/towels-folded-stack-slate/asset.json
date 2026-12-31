@@ -1,0 +1,20 @@
+{
+  "id": "towels-folded-stack-slate",
+  "name": "Folded slate blue hand towels and washcloths",
+  "size": [
+    0.206,
+    0.259,
+    0.16
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "floor",
+  "estimated": "everything, the closets are never seen open",
+  "moving": [],
+  "status": "done",
+  "hold": {"kind": "armful", "say": "towels"}
+}

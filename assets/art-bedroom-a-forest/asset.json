@@ -1,0 +1,26 @@
+{
+  "id": "art-bedroom-a-forest",
+  "name": "Forest of bare trunks with a dark mat",
+  "size": [
+    0.4,
+    0.018,
+    0.31
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, from a straight-on photo, cropped to the picture. License of the picture: owner's artwork, only for this walkthrough",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "the owner's photo in reference/artwork/",
+    "video-upstairs 199.0",
+    "video-upstairs 197.5 to 199.5",
+    "video-upstairs 210 to 211"
+  ],
+  "estimated": [
+    "frame depth"
+  ],
+  "moving": []
+}

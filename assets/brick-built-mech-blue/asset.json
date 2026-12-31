@@ -1,0 +1,23 @@
+{
+  "id": "brick-built-mech-blue",
+  "name": "Blue walking machine built of toy bricks",
+  "size": [
+    0.113,
+    0.059,
+    0.17
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": "Original design. The video shows toy brick models in these places; none is copied",
+  "estimated": [
+    "Everything: the design is ours"
+  ],
+  "moving": [],
+  "hold": {"kind": "thing", "say": "brick robot"}
+}

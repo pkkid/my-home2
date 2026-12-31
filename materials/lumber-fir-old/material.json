@@ -1,0 +1,16 @@
+{
+  "id": "lumber-fir-old",
+  "note": "Framing lumber that has darkened to orange brown over the years, seven board faces along v, grain along u. Made by materials/insulation-kraft/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    2.048,
+    1.024
+  ],
+  "texels_per_m": 1000,
+  "roughness": 0.78,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

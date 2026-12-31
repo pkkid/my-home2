@@ -1,0 +1,16 @@
+{
+  "id": "petal-orchid-white",
+  "source": "drawn by materials/petal-silk-mixed/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Petals of a hanging white orchid, four in one picture",
+  "size_m": [
+    0.056,
+    0.058
+  ],
+  "roughness": 0.62,
+  "translucency": 0.3,
+  "files": {
+    "color": "color.jpg"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "glass-vase-green",
+  "source": "made for this project (materials/rug-floral-gray/make_small.py)",
+  "license": "Original work",
+  "color": "#5b8c62",
+  "roughness": 0.07,
+  "translucency": 0.4,
+  "about": "Green pressed glass that lets some light through",
+  "files": {}
+}

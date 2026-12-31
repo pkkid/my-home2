@@ -1,0 +1,19 @@
+{
+  "id": "fabric-cellular-white",
+  "source": "drawn by materials/leaf-snake-gold/make.py",
+  "license": "made for this project",
+  "color": "#fdf3e0",
+  "about": "Cream cloth of a cellular shade. About a seventh of the light comes through",
+  "size_m": [
+    0.1,
+    0.1
+  ],
+  "roughness": 0.85,
+  "normal_strength": 0.4,
+  "translucency": 0.15,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  },
+  "sheet": true
+}

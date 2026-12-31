@@ -1,0 +1,102 @@
+{
+  "id": "plant-shelf-black-slat-stepped",
+  "name": "Black slatted plant shelf in two steps",
+  "size": [
+    0.58,
+    0.34,
+    0.91
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 11000
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 71 to 74"
+  ],
+  "estimated": [
+    "heights of the inner shelves",
+    "depth"
+  ],
+  "shelves": [
+    {
+      "name": "low-1",
+      "z": 0.19,
+      "min": [
+        -0.26,
+        -0.14
+      ],
+      "max": [
+        0.0,
+        0.14
+      ],
+      "clear": 0.23
+    },
+    {
+      "name": "low-2",
+      "z": 0.47,
+      "min": [
+        -0.26,
+        -0.14
+      ],
+      "max": [
+        0.0,
+        0.14
+      ],
+      "clear": 0.23
+    },
+    {
+      "name": "low-top",
+      "z": 0.75,
+      "min": [
+        -0.28,
+        -0.14
+      ],
+      "max": [
+        0.0,
+        0.14
+      ],
+      "clear": 0.8
+    },
+    {
+      "name": "high-1",
+      "z": 0.35,
+      "min": [
+        0.05,
+        -0.14
+      ],
+      "max": [
+        0.26,
+        0.14
+      ],
+      "clear": 0.23
+    },
+    {
+      "name": "high-2",
+      "z": 0.63,
+      "min": [
+        0.05,
+        -0.14
+      ],
+      "max": [
+        0.26,
+        0.14
+      ],
+      "clear": 0.23
+    },
+    {
+      "name": "high-top",
+      "z": 0.91,
+      "min": [
+        0.02,
+        -0.14
+      ],
+      "max": [
+        0.28,
+        0.14
+      ],
+      "clear": 0.8
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "brick-built-beach-hut",
+  "name": "Beach hut of toy bricks with a palm tree, a surfboard, and a boat",
+  "size": [0.179, 0.124, 0.112],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 14000},
+  "origin": "floor",
+  "status": "done",
+  "seen": "Owner's photo family-room-mantel, D 2:05 and 2:15",
+  "estimated": ["Its back"],
+  "moving": [],
+  "loose": true,
+  "hold": {"kind": "thing", "say": "beach hut"}
+}

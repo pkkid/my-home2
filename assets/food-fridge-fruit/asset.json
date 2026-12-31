@@ -1,0 +1,24 @@
+{
+ "id": "food-fridge-fruit",
+ "name": "Apples, oranges, lemons, and green grapes",
+ "size": [
+  0.301,
+  0.316,
+  0.08
+ ],
+ "loose": true,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 18000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [],
+ "estimated": [
+  "everything: the owner's rules ask for tidy contents, the video shows none"
+ ],
+ "seats": [],
+ "moving": [],
+ "about": "For the shelf crisper-right"
+}

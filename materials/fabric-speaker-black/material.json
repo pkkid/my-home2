@@ -1,0 +1,1 @@
+{ "id": "fabric-speaker-black", "source": "made for this project (draw.py)", "license": "made for this project", "files": { "color": "color.jpg", "normal": "normal.jpg" }, "size_m": [0.04, 0.04], "roughness": 0.85, "texels_per_m": 6000 }

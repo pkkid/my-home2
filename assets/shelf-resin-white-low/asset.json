@@ -1,0 +1,47 @@
+{
+  "id": "shelf-resin-white-low",
+  "name": "Low white plastic shelf, two levels",
+  "size": [
+    0.76,
+    0.38,
+    0.92
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "floor",
+  "seen": "video-basement and photos of the basement",
+  "estimated": "sizes, within a few cm",
+  "moving": [],
+  "shelves": [
+    {
+      "name": "level-1",
+      "z": 0.5,
+      "min": [
+        -0.34,
+        -0.15
+      ],
+      "max": [
+        0.34,
+        0.15
+      ],
+      "clear": 0.36
+    },
+    {
+      "name": "level-2",
+      "z": 0.92,
+      "min": [
+        -0.34,
+        -0.15
+      ],
+      "max": [
+        0.34,
+        0.15
+      ],
+      "clear": 0.36
+    }
+  ],
+  "status": "done"
+}

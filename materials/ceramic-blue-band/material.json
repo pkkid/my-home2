@@ -1,0 +1,15 @@
+{
+  "id": "ceramic-blue-band",
+  "source": "drawn by materials/porcelain-lotus-blue/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Sand colored earthenware under a blue glazed rim. One picture is as high as the pot",
+  "size_m": [
+    0.085,
+    0.085
+  ],
+  "roughness": 0.45,
+  "files": {
+    "color": "color.jpg"
+  }
+}

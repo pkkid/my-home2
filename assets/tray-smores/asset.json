@@ -1,0 +1,23 @@
+{
+  "id": "tray-smores",
+  "name": "Tray with marshmallows, graham crackers, and chocolate",
+  "size": [
+    0.4,
+    0.29,
+    0.082
+  ],
+  "loose": true,
+  "budget": {
+    "triangles": 30000
+  },
+  "estimated": [
+    "everything"
+  ],
+  "about": "",
+  "source": "build.py",
+  "license": "made for this project",
+  "origin": "floor",
+  "status": "done",
+  "seen": [],
+  "moving": []
+}

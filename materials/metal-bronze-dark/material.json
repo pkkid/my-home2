@@ -1,0 +1,23 @@
+{
+  "id": "metal-bronze-dark",
+  "source": "made for this project (materials/metal-gold-distressed/make.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.42,
+  "roughness_range": [
+    0.28,
+    0.58
+  ],
+  "metallic": 0.3,
+  "normal_strength": 0.14,
+  "size_m": [
+    0.16,
+    0.16
+  ],
+  "texels_per_m": 2500,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

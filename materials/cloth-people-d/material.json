@@ -1,0 +1,17 @@
+{
+ "id": "cloth-people-d",
+ "about": "Clothes and shoes of person-d: color, folds, and seams. The cloth itself comes from cloth-people-weave",
+ "source": "made for this project (assets/people/), painted by code",
+ "license": "Original work",
+ "color": "#ffffff",
+ "roughness": 0.6,
+ "size_m": [
+  1,
+  1
+ ],
+ "files": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "roughness": "roughness.jpg"
+ }
+}

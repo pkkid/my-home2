@@ -1,0 +1,23 @@
+{
+  "id": "plant-dracaena-cream-pot",
+  "name": "Dragon tree in a small cream pot",
+  "size": [
+    0.381,
+    0.376,
+    0.592
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 12000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 63.6"
+  ],
+  "estimated": [
+    "its top, which is cut off in the video"
+  ],
+  "moving": []
+}

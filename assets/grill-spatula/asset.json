@@ -1,0 +1,23 @@
+{
+ "id": "grill-spatula",
+ "name": "Slim steel turner",
+ "size": [
+  0.075,
+  0.485,
+  0.038
+ ],
+ "loose": true,
+ "budget": {
+  "triangles": 2500
+ },
+ "estimated": [
+  "everything"
+ ],
+ "about": "Origin: where the hand holds it. The blade is ahead, along +Y",
+ "source": "build.py",
+ "license": "made for this project",
+ "origin": "custom",
+ "status": "done",
+ "seen": [],
+ "moving": []
+}

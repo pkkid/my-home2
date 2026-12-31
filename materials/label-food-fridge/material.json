@@ -1,0 +1,21 @@
+{
+  "id": "label-food-fridge",
+  "source": "made for this project (materials/label-food-fridge/make.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.38,
+  "roughness_range": [
+    0.3,
+    0.5
+  ],
+  "size_m": [
+    0.4,
+    0.4
+  ],
+  "texels_per_m": 5120,
+  "about": "Sheet of printed labels with plain product names. Each label has its own place",
+  "files": {
+    "color": "color.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

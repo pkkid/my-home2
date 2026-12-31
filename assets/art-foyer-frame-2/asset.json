@@ -1,0 +1,24 @@
+{
+  "id": "art-foyer-frame-2",
+  "name": "Small brown-black frame with the characters of the game, 2",
+  "size": [
+    0.23,
+    0.02,
+    0.15
+  ],
+  "source": "build.py",
+  "license": "Original work. The picture shows the characters of the game, rendered by assets/art-kit/family.py",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-downstairs 184"
+  ],
+  "estimated": [
+    "picture: our characters in place of a private photo",
+    "frame depth"
+  ],
+  "moving": []
+}

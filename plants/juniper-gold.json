@@ -1,0 +1,96 @@
+{
+ "garden": true,
+ "name": "Golden spreading juniper",
+ "seed": 4,
+ "bark": "bark-juniper",
+ "gloss": 0.35,
+ "form": {
+  "step": 0.08,
+  "stem_radius": 0.03,
+  "tip": 0.0018,
+  "pipe": 2.5,
+  "bark_m": 0.4,
+  "heart": 0.3,
+  "dense": 0.5,
+  "stems": [
+   {
+    "count": 9,
+    "angle": [
+     48,
+     72
+    ],
+    "spread": 0.14,
+    "length": [
+     0.6,
+     1.1
+    ],
+    "up": 0.03,
+    "wiggle": 0.05
+   }
+  ],
+  "clouds": [
+   {
+    "kind": "turned",
+    "points": 2900,
+    "base": 0.14,
+    "top": 1.18,
+    "radius": 1.45,
+    "profile": [
+     0.86,
+     1.0,
+     0.86,
+     0.62,
+     0.4,
+     0.18
+    ],
+    "shell": 0.42,
+    "lumps": 0.3,
+    "turn": 1.0
+   }
+  ],
+  "fill": {
+   "reach": 0.7,
+   "kill": 0.125,
+   "momentum": 0.45,
+   "rise": 0.1,
+   "out": 0.35,
+   "wiggle": 0.1
+  }
+ },
+ "sprigs": [
+  {
+   "type": "plume",
+   "cells": [
+    "juniper-gold-1",
+    "juniper-gold-2",
+    "juniper-2"
+   ],
+   "twig": 0.17,
+   "count": 6,
+   "angle": 30,
+   "tint": [
+    0.8,
+    0.92,
+    0.95
+   ],
+   "spacing": 0.082,
+   "max_radius": 0.007,
+   "twig_angle": 36,
+   "reach_up": 0.35,
+   "reach_out": 0.75,
+   "variants": 4,
+   "sizes": [
+    0.75,
+    1.2
+   ],
+   "curl": 0.3
+  }
+ ],
+ "sway": {
+  "trunk": 0.004,
+  "limb": 0.02,
+  "side": 0.02,
+  "leaf": 0.05,
+  "speed": 0.5
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "toaster-long-slot-bluegray",
+ "name": "Long-slot toaster, blue gray",
+ "size": [
+  0.399,
+  0.17,
+  0.202
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 6000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-downstairs 36.8",
+  "video-downstairs 24.7"
+ ],
+ "estimated": [
+  "depth",
+  "lever and dial"
+ ],
+ "seats": [],
+ "moving": [],
+ "works": [
+  "lever"
+ ],
+ "points": {
+  "slot": [
+   0,
+   0,
+   0.2
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "id": "food-buns-bag",
+ "name": "Burger buns in a bag",
+ "size": [
+  0.323,
+  0.226,
+  0.057
+ ],
+ "loose": true,
+ "budget": {
+  "triangles": 26000
+ },
+ "estimated": [
+  "everything"
+ ],
+ "about": "Origin: middle of the underside. The neck of the bag is on the right",
+ "source": "build.py",
+ "license": "made for this project",
+ "origin": "custom",
+ "status": "done",
+ "seen": [],
+ "moving": [],
+ "grip": [
+  0.163,
+  0,
+  0.0125
+ ]
+}

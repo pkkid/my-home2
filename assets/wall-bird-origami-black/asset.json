@@ -1,0 +1,22 @@
+{
+  "id": "wall-bird-origami-black",
+  "name": "Origami bird in flat black metal, wings down",
+  "size": [
+    0.25,
+    0.006,
+    0.285
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-upstairs 152.9",
+    "video-upstairs 151.5"
+  ],
+  "estimated": [],
+  "moving": []
+}

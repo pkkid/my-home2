@@ -1,0 +1,24 @@
+{
+  "id": "plant-floor-white-textured-pot",
+  "name": "Large pothos in a white carved floor pot",
+  "size": [
+    0.604,
+    0.507,
+    0.627
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 36000
+  },
+  "size_tolerance": 0.03,
+  "status": "done",
+  "seen": [
+    "video-downstairs 62.5",
+    "video-downstairs 65.3"
+  ],
+  "estimated": [
+    "height, 0.68 instead of the 0.90 guessed in the layout"
+  ],
+  "origin": "custom"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "shelf-resin-tan-black",
+  "name": "Black plastic shelf on tan posts, four levels",
+  "size": [
+    0.91,
+    0.45,
+    1.45
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 8000
+  },
+  "origin": "floor",
+  "seen": "video-basement and photos of the basement",
+  "estimated": "sizes, within a few cm",
+  "moving": [],
+  "shelves": [
+    {
+      "name": "level-1",
+      "z": 0.075,
+      "min": [
+        -0.41500000000000004,
+        -0.185
+      ],
+      "max": [
+        0.41500000000000004,
+        0.185
+      ],
+      "clear": 0.36
+    },
+    {
+      "name": "level-2",
+      "z": 0.51,
+      "min": [
+        -0.41500000000000004,
+        -0.185
+      ],
+      "max": [
+        0.41500000000000004,
+        0.185
+      ],
+      "clear": 0.36
+    },
+    {
+      "name": "level-3",
+      "z": 0.98,
+      "min": [
+        -0.41500000000000004,
+        -0.185
+      ],
+      "max": [
+        0.41500000000000004,
+        0.185
+      ],
+      "clear": 0.36
+    },
+    {
+      "name": "level-4",
+      "z": 1.45,
+      "min": [
+        -0.41500000000000004,
+        -0.185
+      ],
+      "max": [
+        0.41500000000000004,
+        0.185
+      ],
+      "clear": 0.36
+    }
+  ],
+  "status": "done"
+}

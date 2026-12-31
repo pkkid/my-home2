@@ -1,0 +1,7 @@
+{
+  "id": "coffee-table-rustic", "name": "Rustic coffee table, plank top on black steel legs, with a low plank shelf", "size": [1.285, 0.8, 0.42],
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 8000 }, "status": "done",
+  "seen": ["video-downstairs 247", "video-downstairs 248.5", "video-downstairs 266", "video-downstairs 269", "video-downstairs 270", "video-downstairs 285"],
+  "estimated": ["number and width of the planks", "shelf height", "steel bars under the shelf"], "seats": [], "moving": [],
+  "surfaces": { "top": 0.42, "shelf": 0.115 }
+}

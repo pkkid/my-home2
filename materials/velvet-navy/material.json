@@ -1,0 +1,28 @@
+{
+  "id": "velvet-navy",
+  "source": "https://polyhaven.com/a/velour_velvet",
+  "license": "CC0-1.0",
+  "authors": [
+    "Rico Cilliers",
+    "colormass"
+  ],
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  },
+  "size_m": [
+    0.284,
+    0.273
+  ],
+  "resolution": "2k",
+  "dyed": "#16203c",
+  "sheen": 0.16,
+  "sheen_color": "#3c4f86",
+  "sheen_roughness": 0.35,
+  "roughness_range": [
+    0.7,
+    1.0
+  ],
+  "normal_strength": 0.45
+}

@@ -1,0 +1,16 @@
+{
+  "id": "art-loft-tree-clouds",
+  "color": "#ffffff",
+  "roughness": 0.35,
+  "metallic": 0,
+  "size_m": [
+    0.48,
+    0.33
+  ],
+  "texels_per_m": 2048,
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "the owner's wall art, from a straight-on photo and video frames, cropped to the picture",
+  "license": "owner's artwork, only for this walkthrough"
+}

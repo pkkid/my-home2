@@ -1,0 +1,27 @@
+{
+  "id": "pillow-floral-cream",
+  "name": "Throw pillow, cream cotton with a black and gray floral print",
+  "size": [
+    0.5,
+    0.15,
+    0.5
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 126.8",
+    "video-upstairs 131.4",
+    "video-upstairs 132.6"
+  ],
+  "estimated": [
+    "thickness",
+    "print: an original design in the same style, colors, and scale"
+  ],
+  "size_tolerance": 0.035,
+  "loose": true,
+  "hold": {"kind": "soft", "say": "pillow"}
+}

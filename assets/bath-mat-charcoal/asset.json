@@ -1,0 +1,22 @@
+{
+  "id": "bath-mat-charcoal",
+  "name": "Bath mat, plush, dark charcoal navy, stitched border",
+  "size": [
+    0.93,
+    0.61,
+    0.017
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 7000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 28.5",
+    "video-upstairs 30.0"
+  ],
+  "estimated": [],
+  "seats": [],
+  "moving": []
+}

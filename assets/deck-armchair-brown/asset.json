@@ -1,0 +1,41 @@
+{
+ "id": "deck-armchair-brown",
+ "name": "Slatted deck armchair, dark brown plastic lumber",
+ "size": [
+  0.75,
+  0.75,
+  0.85
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 12000
+ },
+ "origin": "floor",
+ "status": "done",
+ "seen": [
+  "video-outside 100",
+  "video-outside 103",
+  "video-outside 104"
+ ],
+ "estimated": [
+  "width",
+  "thickness of the boards"
+ ],
+ "moving": [],
+ "seats": [
+  {
+   "position": [
+    0,
+    -0.05,
+    0.36
+   ],
+   "facing": 0,
+   "eye": 1.08,
+   "stand": [
+    0,
+    -0.85
+   ]
+  }
+ ]
+}

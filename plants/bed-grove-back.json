@@ -1,0 +1,280 @@
+{
+ "garden": true,
+ "name": "Shade plants under the hemlocks, back half",
+ "seed": 15,
+ "gloss": 0.5,
+ "fill": 0.12,
+ "bed": {
+  "outline": [
+   [
+    9.41,
+    6.0
+   ],
+   [
+    17.9,
+    6.0
+   ],
+   [
+    18.0,
+    12.0
+   ],
+   [
+    13.0,
+    16.0
+   ],
+   [
+    8.95,
+    15.95
+   ],
+   [
+    8.3,
+    15.6
+   ],
+   [
+    8.05,
+    15.0
+   ],
+   [
+    8.0,
+    12.2
+   ],
+   [
+    8.75,
+    10.65
+   ],
+   [
+    10.465,
+    10.65
+   ],
+   [
+    10.465,
+    7.25
+   ],
+   [
+    9.41,
+    7.25
+   ]
+  ],
+  "origin": [
+   12.8,
+   10.8
+  ],
+  "keep_out": [
+   [
+    14.7,
+    8.9,
+    0.4
+   ],
+   [
+    15.1,
+    6.7,
+    0.4
+   ],
+   [
+    15.3,
+    4.8,
+    0.4
+   ],
+   [
+    15.4,
+    2.7,
+    0.4
+   ],
+   [
+    14.6,
+    0.9,
+    0.4
+   ],
+   [
+    14.4,
+    10.8,
+    0.4
+   ],
+   [
+    12.8,
+    4.5,
+    0.5
+   ],
+   [
+    12.6,
+    8.6,
+    0.4
+   ],
+   [
+    9.67,
+    6.73,
+    0.75
+   ],
+   [
+    9.5,
+    11.0,
+    0.3
+   ]
+  ],
+  "mix": [
+   {
+    "kind": "hosta-edge",
+    "groups": 3,
+    "each": [
+     2,
+     4
+    ],
+    "gap": 0.48,
+    "from_edge": [
+     0.3,
+     1.4
+    ]
+   },
+   {
+    "kind": "hosta-blue",
+    "groups": 2,
+    "each": [
+     2,
+     3
+    ],
+    "gap": 0.6,
+    "from_edge": [
+     0.4,
+     1.6
+    ]
+   },
+   {
+    "kind": "pachysandra",
+    "cover": 0.22,
+    "gap": 0.25
+   },
+   {
+    "kind": "barren",
+    "cover": 0.1,
+    "gap": 0.15
+   }
+  ]
+ },
+ "herbs": [
+  {
+   "id": "hosta-edge",
+   "type": "rosette",
+   "count": 20,
+   "height": 0.23,
+   "wide": 0.38,
+   "tilt": [
+    6,
+    80
+   ],
+   "leaf": 0.155,
+   "crown": 0.03,
+   "cells": [
+    "hosta-edge"
+   ],
+   "tint": [
+    0.763,
+    0.779,
+    0.82
+   ],
+   "flat": 0.72,
+   "droop": 0.95,
+   "fold": 0.16,
+   "rows": 4,
+   "stalk": 0.85,
+   "stalk_radius": 0.0034,
+   "stem": "#7f9f55",
+   "variants": 2,
+   "loose": 0.12
+  },
+  {
+   "id": "hosta-blue",
+   "type": "rosette",
+   "count": 24,
+   "height": 0.3,
+   "wide": 0.38,
+   "tilt": [
+    6,
+    80
+   ],
+   "leaf": 0.215,
+   "crown": 0.03,
+   "cells": [
+    "hosta-blue"
+   ],
+   "tint": [
+    0.781,
+    0.798,
+    0.84
+   ],
+   "flat": 0.72,
+   "droop": 0.95,
+   "fold": 0.16,
+   "rows": 4,
+   "stalk": 0.85,
+   "stalk_radius": 0.0034,
+   "stem": "#8ba486",
+   "variants": 2,
+   "loose": 0.12
+  },
+  {
+   "id": "pachysandra",
+   "type": "whorled",
+   "height": 0.125,
+   "wide": 0.2,
+   "stems": 8,
+   "patch": 0.13,
+   "leaf": 0.066,
+   "cells": [
+    "pachysandra"
+   ],
+   "tint": [
+    0.8,
+    0.817,
+    0.86
+   ],
+   "variants": 5
+  },
+  {
+   "id": "barren",
+   "type": "rosette",
+   "count": 6,
+   "height": 0.1,
+   "wide": 0.12,
+   "tilt": [
+    8,
+    62
+   ],
+   "leaf": 0.08,
+   "crown": 0.02,
+   "cells": [
+    "barren-1",
+    "barren-2"
+   ],
+   "tint": [
+    0.8,
+    0.817,
+    0.86
+   ],
+   "flat": 0.85,
+   "droop": 0.35,
+   "fold": 0.12,
+   "rows": 2,
+   "stalk": 0.75,
+   "stalk_radius": 0.0009,
+   "stem": "#84994f",
+   "variants": 5,
+   "loose": 0.2
+  }
+ ],
+ "sway": {
+  "stem": 0.1,
+  "leaf": 0.25,
+  "speed": 0.7
+ },
+ "steps": {
+  "lod": [
+   1.6,
+   6
+  ],
+  "thin": [
+   8,
+   34,
+   0.3
+  ]
+ }
+}

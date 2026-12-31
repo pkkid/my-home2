@@ -1,0 +1,23 @@
+{
+  "id": "planter-terracotta-carved",
+  "name": "Carved terracotta pot with saucer, tulips, pansies, and daisies",
+  "size": [
+    0.42,
+    0.42,
+    0.66
+  ],
+  "size_tolerance": 0.12,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 40000
+  },
+  "origin": "floor",
+  "seen": "video-outside 2:04, 2:05",
+  "estimated": "Back of the pot, all flowers",
+  "place": "Origin: middle of the saucer. The pot itself is 0.40 x 0.40 x 0.33",
+  "wind": "Plants carry _SWAY (bend, flutter, phase) per point",
+  "moving": [],
+  "seats": [],
+  "status": "done"
+}

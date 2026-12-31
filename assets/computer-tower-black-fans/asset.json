@@ -1,0 +1,12 @@
+{
+  "id": "computer-tower-black-fans",
+  "name": "Black computer tower with three pale fans",
+  "size": [0.21, 0.45, 0.46],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 14000},
+  "status": "done",
+  "seen": ["video-upstairs 213.5", "video-upstairs 216"],
+  "estimated": ["sides and back"],
+  "moving": []
+}

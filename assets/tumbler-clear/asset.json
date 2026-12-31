@@ -1,0 +1,55 @@
+{
+ "id": "tumbler-clear",
+ "name": "Drinking glass",
+ "size": [
+  0.068,
+  0.068,
+  0.12
+ ],
+ "size_tolerance": 0.03,
+ "loose": true,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 5000
+ },
+ "origin": "floor",
+ "seen": "dishes beside the sink, video-downstairs 41 to 47. Own shapes",
+ "estimated": "all",
+ "moving": [],
+ "grip": [
+  0,
+  0,
+  -0.002
+ ],
+ "show": {
+  "leftovers": {
+   "state": [
+    0,
+    5
+   ]
+  },
+  "leftovers-milk": {
+   "state": [
+    6
+   ]
+  },
+  "drink-water": {
+   "state": [
+    11
+   ]
+  },
+  "drink-milk": {
+   "state": [
+    12
+   ]
+  },
+  "drink-juice": {
+   "state": [
+    13
+   ]
+  }
+ },
+ "about": "State 0: used, or clean if the layout says fresh. 1: rinsed, 2: in the dishwasher, 3: clean, 4: washed and still in the machine, 5 to 7: used for juice, milk, water. 11 to 13: water, milk, or juice in it",
+ "status": "done"
+}

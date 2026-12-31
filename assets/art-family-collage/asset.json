@@ -1,0 +1,24 @@
+{
+  "id": "art-family-collage",
+  "name": "Black collage frame with nine windows",
+  "size": [
+    0.46,
+    0.022,
+    0.42
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: part of media/tv-slides/landscape-01, 03, 06, 08, 10, 13, 11, 05, see slides.json there. Neutral landscape in place of a private photo. License of the picture: CC0-1.0",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-downstairs 154"
+  ],
+  "estimated": [
+    "landscapes in place of family photos",
+    "sizes of the windows, about 5 mm"
+  ],
+  "moving": []
+}

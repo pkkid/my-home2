@@ -1,0 +1,17 @@
+{
+  "id": "leaf-pilea",
+  "source": "drawn by materials/leaf-pothos/make.py",
+  "license": "made for this project",
+  "color": "#c9d79c",
+  "size_m": [
+    0.11,
+    0.11
+  ],
+  "translucency": 0.15,
+  "normal_strength": 0.7,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

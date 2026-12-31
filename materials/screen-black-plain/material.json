@@ -1,0 +1,10 @@
+{
+  "id": "screen-black-plain",
+  "license": "made for this project",
+  "source": "drawn by materials/fish-orange/make.py",
+  "about": "A screen that is off",
+  "color": "#060607",
+  "roughness": 0.1,
+  "screen_reflections": true,
+  "files": {}
+}

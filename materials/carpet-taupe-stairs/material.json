@@ -1,0 +1,19 @@
+{
+  "id": "carpet-taupe-stairs",
+  "note": "Dense cut pile carpet of the basement stairs, warm gray. Made by materials/insulation-kraft/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    0.6,
+    0.6
+  ],
+  "texels_per_m": 1707,
+  "roughness": 0.97,
+  "sheen": 0.25,
+  "sheen_color": "#b9ada2",
+  "sheen_roughness": 0.6,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

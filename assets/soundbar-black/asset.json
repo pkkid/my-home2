@@ -1,0 +1,25 @@
+{
+  "id": "soundbar-black",
+  "name": "Soundbar, black cloth",
+  "size": [
+    1.1,
+    0.09,
+    0.06
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2000
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 248.5",
+    "video-downstairs 260.5",
+    "video-downstairs 272.1"
+  ],
+  "estimated": [
+    "depth",
+    "end caps and buttons"
+  ],
+  "moving": []
+}

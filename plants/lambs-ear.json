@@ -1,0 +1,48 @@
+{
+ "garden": true,
+ "name": "Lambs ear",
+ "seed": 2,
+ "gloss": 0.5,
+ "fill": 0.1,
+ "clump": {
+  "radius": 0,
+  "lean": 0
+ },
+ "herbs": [
+  {
+   "id": "lambs-ear",
+   "type": "rosette",
+   "count": 17,
+   "height": 0.1,
+   "wide": 0.2,
+   "tilt": [
+    4,
+    82
+   ],
+   "leaf": 0.12,
+   "crown": 0.03,
+   "cells": [
+    "lambsear"
+   ],
+   "tint": [
+    0.856,
+    0.874,
+    0.92
+   ],
+   "flat": 0.75,
+   "droop": 0.55,
+   "fold": 0.28,
+   "rows": 3,
+   "stalk": 0.55,
+   "stalk_radius": 0.0022,
+   "stem": "#a9b49c",
+   "variants": 1,
+   "loose": 0.2
+  }
+ ],
+ "sway": {
+  "stem": 0.1,
+  "leaf": 0.25,
+  "speed": 0.7
+ }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "cloth-wool-charcoal",
+  "about": "Fulled wool coating, dark gray",
+  "source": "made for this project (assets/closet-kit/cloths.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "size_m": [
+    0.16,
+    0.16
+  ],
+  "texels_per_m": 3200,
+  "roughness": 0.96,
+  "normal_strength": 0.6,
+  "sheen": 0.22,
+  "sheen_color": "#8d8f96",
+  "sheen_roughness": 0.5,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

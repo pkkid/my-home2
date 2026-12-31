@@ -1,0 +1,25 @@
+{
+  "id": "pillow-navy-velvet-small",
+  "name": "Throw pillow, navy velvet, small",
+  "size": [
+    0.45,
+    0.18,
+    0.45
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4000
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 248.5"
+  ],
+  "estimated": [
+    "thickness",
+    "size"
+  ],
+  "size_tolerance": 0.03,
+  "loose": true,
+  "hold": {"kind": "soft", "say": "pillow"}
+}

@@ -1,0 +1,51 @@
+{
+  "id": "chest-oak-small",
+  "name": "Small amber varnished chest, two drawers over an open bay",
+  "size": [
+    0.38,
+    0.32,
+    0.65
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 152.9",
+    "video-upstairs 156.4"
+  ],
+  "estimated": [
+    "the open bay, half hidden by a bag",
+    "rear side"
+  ],
+  "shelves": [
+    {
+      "name": "top",
+      "z": 0.65,
+      "min": [
+        -0.175,
+        -0.145
+      ],
+      "max": [
+        0.175,
+        0.145
+      ],
+      "clear": 0.8
+    },
+    {
+      "name": "bay",
+      "z": 0.041,
+      "min": [
+        -0.155,
+        -0.13
+      ],
+      "max": [
+        0.155,
+        0.135
+      ],
+      "clear": 0.25
+    }
+  ]
+}

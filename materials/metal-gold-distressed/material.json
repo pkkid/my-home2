@@ -1,0 +1,23 @@
+{
+  "id": "metal-gold-distressed",
+  "source": "made for this project (make.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.5,
+  "roughness_range": [
+    0.35,
+    0.75
+  ],
+  "metallic": 0.35,
+  "normal_strength": 0.6,
+  "size_m": [
+    0.12,
+    0.12
+  ],
+  "texels_per_m": 4000,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

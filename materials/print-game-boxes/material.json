@@ -1,0 +1,14 @@
+{
+  "id": "print-game-boxes",
+  "source": "drawn by materials/print-game-boxes/make.py, original designs with invented titles",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "size_m": [
+    0.828,
+    0.56
+  ],
+  "roughness": 0.42,
+  "files": {
+    "color": "color.jpg"
+  }
+}

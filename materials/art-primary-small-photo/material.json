@@ -1,0 +1,16 @@
+{
+  "id": "art-primary-small-photo",
+  "color": "#ffffff",
+  "roughness": 0.5,
+  "metallic": 0,
+  "size_m": [
+    0.234,
+    0.274
+  ],
+  "texels_per_m": 1024,
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "part of media/tv-slides/landscape-09, see slides.json there. Neutral landscape in place of a private photo",
+  "license": "CC0-1.0"
+}

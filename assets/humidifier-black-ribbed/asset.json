@@ -1,0 +1,12 @@
+{
+  "id": "humidifier-black-ribbed",
+  "name": "Black air humidifier",
+  "size": [0.38, 0.24, 0.6],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 14000},
+  "status": "done",
+  "seen": ["owner photo", "video-upstairs 209.2", "video-upstairs 213.5"],
+  "estimated": ["back", "size, from the video"],
+  "moving": []
+}

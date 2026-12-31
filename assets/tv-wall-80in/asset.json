@@ -1,0 +1,33 @@
+{
+  "id": "tv-wall-80in",
+  "name": "Wall-mounted TV, 80 inch class, screen off",
+  "size": [
+    1.765,
+    0.07,
+    0.994
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2500
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 248.5",
+    "video-downstairs 257",
+    "video-downstairs 260.5",
+    "video-downstairs 272.1"
+  ],
+  "estimated": [
+    "back and bracket, never seen",
+    "depth"
+  ],
+  "picture": {
+    "object": "screen",
+    "size": [
+      1.7387,
+      0.978
+    ]
+  },
+  "moving": []
+}

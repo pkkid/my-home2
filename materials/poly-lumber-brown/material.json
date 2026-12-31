@@ -1,0 +1,21 @@
+{
+  "id": "poly-lumber-brown",
+  "source": "drawn by materials/wicker-resin-brown/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Dark brown plastic lumber with a faint pressed grain along u",
+  "roughness_range": [
+    0.38,
+    0.68
+  ],
+  "size_m": [
+    0.8,
+    0.8
+  ],
+  "texels_per_m": 2560,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

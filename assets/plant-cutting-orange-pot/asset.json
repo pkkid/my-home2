@@ -1,0 +1,21 @@
+{
+  "id": "plant-cutting-orange-pot",
+  "name": "Jade cutting in an orange pot",
+  "size": [
+    0.115,
+    0.11,
+    0.215
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6600
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 63.6"
+  ],
+  "estimated": [],
+  "moving": []
+}

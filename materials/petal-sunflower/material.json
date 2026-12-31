@@ -1,0 +1,16 @@
+{
+  "id": "petal-sunflower",
+  "source": "drawn by materials/petal-silk-mixed/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Petals of cloth sunflowers: two yellow, two orange",
+  "size_m": [
+    0.028,
+    0.09
+  ],
+  "roughness": 0.7,
+  "translucency": 0.28,
+  "files": {
+    "color": "color.jpg"
+  }
+}

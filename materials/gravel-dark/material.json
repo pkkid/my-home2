@@ -1,0 +1,16 @@
+{
+  "id": "gravel-dark",
+  "license": "made for this project",
+  "source": "drawn by materials/fish-orange/make.py",
+  "about": "Near black aquarium gravel",
+  "size_m": [
+    0.2,
+    0.2
+  ],
+  "normal_strength": 1.0,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

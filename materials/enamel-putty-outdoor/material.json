@@ -1,0 +1,20 @@
+{
+  "id": "enamel-putty-outdoor",
+  "source": "drawn by materials/wicker-resin-brown/make.py",
+  "license": "made for this project",
+  "color": "#a39d92",
+  "about": "Gray beige powder paint",
+  "roughness_range": [
+    0.338,
+    0.554
+  ],
+  "size_m": [
+    0.25,
+    0.25
+  ],
+  "texels_per_m": 4096,
+  "files": {
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

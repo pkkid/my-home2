@@ -1,0 +1,14 @@
+{
+  "id": "bedding-red-web",
+  "name": "Mattress, red comforter with a pale spider on a slate web, a veined, a webbed, and a navy grid pillow",
+  "size": [1.73, 2.21, 0.84],
+  "size_tolerance": 0.05,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 23000},
+  "origin": "custom",
+  "status": "done",
+  "seen": ["video-upstairs 241.9", "video-upstairs 248.2", "video-upstairs 231.4", "owner photo bedroom-b-bed"],
+  "estimated": ["thickness of the mattress", "foot side"],
+  "moving": []
+}

@@ -1,0 +1,18 @@
+{
+ "id": "cloth-bound-sage",
+ "about": "Woven cloth of a hardcover book, sage",
+ "source": "made for this project (materials/cloth-bound-sage/make.py)",
+ "license": "Original work",
+ "color": "#ffffff",
+ "roughness": 0.86,
+ "normal_strength": 0.45,
+ "size_m": [
+  0.04,
+  0.04
+ ],
+ "texels_per_m": 12800,
+ "files": {
+  "color": "color.jpg",
+  "normal": "normal.jpg"
+ }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "cloth-denim-blue",
+  "about": "Washed blue denim",
+  "source": "made for this project (assets/closet-kit/cloths.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "size_m": [
+    0.1,
+    0.1
+  ],
+  "texels_per_m": 5120,
+  "roughness": 0.9,
+  "normal_strength": 0.6,
+  "sheen": 0.08,
+  "sheen_color": "#a5b2c4",
+  "sheen_roughness": 0.5,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

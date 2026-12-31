@@ -1,0 +1,18 @@
+{
+  "id": "storage-box-lid-gray",
+  "name": "Gray cloth box with a lid and a label holder",
+  "size": [
+    0.38,
+    0.28,
+    0.2
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1200
+  },
+  "origin": "floor",
+  "estimated": "everything, the closets are never seen open",
+  "moving": [],
+  "status": "done"
+}

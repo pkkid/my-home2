@@ -1,0 +1,24 @@
+{
+ "id": "wicker-side-table",
+ "name": "Brown wicker side table with a glass top",
+ "size": [
+  0.45,
+  0.45,
+  0.42
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 8000
+ },
+ "origin": "floor",
+ "status": "done",
+ "seen": [
+  "video-outside 164",
+  "video-outside 170"
+ ],
+ "estimated": [
+  "short legs"
+ ],
+ "moving": []
+}

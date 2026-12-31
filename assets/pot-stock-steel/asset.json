@@ -1,0 +1,22 @@
+{
+ "id": "pot-stock-steel",
+ "name": "Stock pot with its lid",
+ "size": [
+  0.291,
+  0.231,
+  0.192
+ ],
+ "size_tolerance": 0.03,
+ "loose": true,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 3000
+ },
+ "origin": "floor",
+ "seen": "The owner said that it is there. Own shapes",
+ "estimated": "all",
+ "moving": [],
+ "about": "",
+ "status": "done"
+}

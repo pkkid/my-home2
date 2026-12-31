@@ -1,0 +1,10 @@
+{
+  "id": "silicone-white",
+  "license": "made for this project",
+  "source": "drawn by materials/fish-orange/make.py",
+  "about": "Soft white silicone that lets some light through",
+  "color": "#f0eeea",
+  "roughness": 0.5,
+  "translucency": 0.25,
+  "files": {}
+}

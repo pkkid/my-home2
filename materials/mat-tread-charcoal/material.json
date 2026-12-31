@@ -1,0 +1,20 @@
+{
+  "id": "mat-tread-charcoal",
+  "about": "Pile of the stair mats: short loops in one solid color, cut into diamonds. The cuts are only in the bumps",
+  "source": "drawn by make.py in this folder",
+  "license": "made for this project",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  },
+  "size_m": [
+    0.45,
+    0.39
+  ],
+  "texels_per_m": 4551,
+  "roughness": 0.95,
+  "normal_strength": 1.7,
+  "sheen": 0.08,
+  "sheen_color": "#9a9086",
+  "sheen_roughness": 0.6
+}

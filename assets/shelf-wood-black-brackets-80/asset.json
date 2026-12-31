@@ -1,0 +1,14 @@
+{
+  "id": "shelf-wood-black-brackets-80",
+  "name": "Rustic wood shelf on black steel brackets, 80 cm",
+  "size": [0.8, 0.127, 0.119],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 4000},
+  "origin": "custom",
+  "status": "done",
+  "seen": ["video-upstairs 190.4", "video-upstairs 193.4"],
+  "estimated": ["shape of the brackets"],
+  "moving": [],
+  "shelves": [{"name": "top", "z": 0.02, "min": [-0.39, -0.055], "max": [0.39, 0.06], "clear": 0.22}]
+}

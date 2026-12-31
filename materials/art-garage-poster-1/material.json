@@ -1,0 +1,16 @@
+{
+  "id": "art-garage-poster-1",
+  "color": "#ffffff",
+  "roughness": 0.42,
+  "metallic": 0,
+  "size_m": [
+    0.203,
+    0.305
+  ],
+  "texels_per_m": 2048,
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "the owner's wall art, from a straight-on photo, cropped to the picture",
+  "license": "owner's artwork, only for this walkthrough"
+}

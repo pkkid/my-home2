@@ -1,0 +1,19 @@
+{
+  "id": "tote-clear-lid",
+  "name": "Cloudy storage box with a white lid, no label",
+  "size": [
+    0.42,
+    0.3,
+    0.22
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "origin": "floor",
+  "seen": "video-basement and photos of the basement",
+  "estimated": "sizes, within a few cm",
+  "moving": [],
+  "status": "done"
+}

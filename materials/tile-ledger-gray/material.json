@@ -1,0 +1,16 @@
+{
+  "id": "tile-ledger-gray",
+  "note": "Gray split-face ledger stone, long thin strips of uneven depth, dry stacked, strips along u. Laundry. Made by materials/tile-ledger-gray/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    1.6,
+    0.8
+  ],
+  "texels_per_m": 1200,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

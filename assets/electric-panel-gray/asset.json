@@ -1,0 +1,62 @@
+{
+  "id": "electric-panel-gray",
+  "name": "Light gray electric panel with a door that opens and a breaker for every room, on a wide pine board, with a metal outlet box",
+  "size": [
+    0.525,
+    0.1246,
+    1.3
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "custom",
+  "seen": "photos of the basement",
+  "estimated": "everything behind the door, sizes within a few cm",
+  "moving": [
+    {
+      "object": "door",
+      "type": "hinge",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "travel": -118,
+      "default": 0
+    }
+  ],
+  "opens": [
+    {
+      "say": "electric panel",
+      "parts": [
+        "door"
+      ],
+      "unlit": true,
+      "free": true
+    }
+  ],
+  "works": [
+    "breaker-main",
+    "breaker-1",
+    "breaker-2",
+    "breaker-3",
+    "breaker-4",
+    "breaker-5",
+    "breaker-6",
+    "breaker-7",
+    "breaker-8",
+    "breaker-9",
+    "breaker-10",
+    "breaker-11",
+    "breaker-12",
+    "breaker-13",
+    "breaker-14",
+    "breaker-15",
+    "breaker-16",
+    "breaker-17"
+  ],
+  "size_tolerance": 0.015,
+  "status": "done"
+}

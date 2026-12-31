@@ -1,0 +1,16 @@
+{
+ "id": "hand-rung",
+ "name": "Visitor's right hand, around a rung of the ladder",
+ "size": [0.131, 0.562, 0.515],
+ "source": "made for this project from the MakeHuman base mesh hm08 and its hand shapes, posed and sculpted by handkit.py",
+ "license": "made for this project. MakeHuman base mesh, rig weights, and shapes: CC0 1.0",
+ "budget": {
+  "triangles": 11000
+ },
+ "origin": "custom",
+ "about": "Over the top of a round rung that runs along X, thumb below. Origin: the middle of the rung under the palm. The climber looks along +Y with +Z up; the arm leaves the picture at the bottom.",
+ "seen": "near",
+ "estimated": [],
+ "moving": [],
+ "status": "done"
+}

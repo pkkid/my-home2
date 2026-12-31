@@ -1,0 +1,23 @@
+{
+  "id": "chandelier-linear-5-glass",
+  "name": "Linear chandelier, five clear glass cylinders on a dark wood and black metal bar",
+  "size": [
+    0.905,
+    0.23,
+    0.734
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 20000
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 12.3 to 15.3"
+  ],
+  "estimated": [
+    "canopy size, hidden in the video",
+    "front to back sizes, about 0.02"
+  ],
+  "origin": "ceiling"
+}

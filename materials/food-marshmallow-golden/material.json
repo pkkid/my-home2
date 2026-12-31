@@ -1,0 +1,23 @@
+{
+  "id": "food-marshmallow-golden",
+  "source": "made for this project (materials/label-bar/make.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.7,
+  "roughness_range": [
+    0.5,
+    0.85
+  ],
+  "normal_strength": 0.4,
+  "size_m": [
+    0.12,
+    0.12
+  ],
+  "texels_per_m": 4266,
+  "about": "Golden brown marshmallow",
+  "files": {
+    "color": "color.jpg",
+    "roughness": "roughness.jpg",
+    "normal": "normal.jpg"
+  }
+}

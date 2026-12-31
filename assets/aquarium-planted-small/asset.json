@@ -1,0 +1,12 @@
+{
+  "id": "aquarium-planted-small",
+  "name": "Small planted aquarium with orange fish and a light bar",
+  "size": [0.51, 0.26, 0.31],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 27000},
+  "status": "done",
+  "seen": ["video-upstairs 193.4", "video-upstairs 205.8", "video-upstairs 223.2"],
+  "estimated": ["back side", "number of fish"],
+  "moving": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "picture-frame-tabletop-small",
+  "name": "Small dark blue frame",
+  "size": [
+    0.12,
+    0.045,
+    0.17
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project; the picture is CC0 (Poly Haven)",
+  "budget": {
+    "triangles": 500
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-downstairs 152.4",
+    "video-downstairs 155"
+  ],
+  "estimated": [
+    "picture: a neutral landscape instead of the photo in the video",
+    "leg"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02,
+  "hold": {"kind": "thing", "say": "picture"}
+}

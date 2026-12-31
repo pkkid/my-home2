@@ -1,0 +1,19 @@
+{
+ "id": "fabric-cell-granite",
+ "about": "Granite gray spun cloth of the bedroom shades. Hardly any light gets through",
+ "source": "made for this project (materials/fabric-cell-granite/make.py)",
+ "license": "Original work",
+ "color": "#ffffff",
+ "size_m": [
+  0.09,
+  0.09
+ ],
+ "roughness": 0.92,
+ "normal_strength": 0.4,
+ "translucency": 0.002,
+ "sheet": true,
+ "files": {
+  "color": "color.jpg",
+  "normal": "normal.jpg"
+ }
+}

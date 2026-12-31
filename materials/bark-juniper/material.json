@@ -1,0 +1,16 @@
+{
+ "id": "bark-juniper",
+ "source": "drawn by materials/bark-twigs/make.py",
+ "license": "made for this project",
+ "about": "Stringy red-brown juniper bark in long strips",
+ "color": "#ffffff",
+ "size_m": [
+  0.2,
+  0.2
+ ],
+ "roughness": 0.92,
+ "files": {
+  "color": "color.jpg",
+  "normal": "normal.jpg"
+ }
+}

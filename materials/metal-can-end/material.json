@@ -1,0 +1,10 @@
+{
+  "id": "metal-can-end",
+  "source": "made for this project (materials/label-food-fridge/make.py)",
+  "license": "Original work",
+  "color": "#c4c6c8",
+  "roughness": 0.24,
+  "about": "Bare aluminum of drink cans",
+  "metallic": 1.0,
+  "files": {}
+}

@@ -1,0 +1,9 @@
+{
+  "id": "print-game-steeple",
+  "source": "drawn by materials/print-game-steeple/make.mjs, all of it our own drawing",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "size_m": [0.43, 0.43],
+  "roughness": 0.42,
+  "files": { "color": "color.jpg" }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "game-box-rails",
+  "name": "Box of the train game",
+  "size": [0.29, 0.055, 0.29],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": { "triangles": 800 },
+  "origin": "floor",
+  "estimated": "everything, our own design",
+  "moving": [],
+  "status": "done",
+  "hold": { "kind": "lying", "say": "Cross Ties" }
+}

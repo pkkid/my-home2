@@ -1,0 +1,226 @@
+/* A finished chore: a strip of the paper from the fridge in the middle of the picture, crossed out by a pen (praise.ts). --g is one square of the paper. Here they are larger than on the note, because it is held up close. Nothing of it can be clicked */
+#praise {
+  --g: calc(18 * var(--p));
+  position: fixed;
+  left: 50%;
+  top: 41%;
+  z-index: 1;
+  width: calc(20 * var(--g));
+  padding: calc(0.75 * var(--g)) var(--g) var(--g);
+  translate: -50% -50%;
+  rotate: -1.4deg;
+  color: #2b3350;
+  text-align: center;
+  font:
+    400 calc(21 * var(--p)) / calc(1.75 * var(--g)) "Suburbia Hand",
+    "Comic Sans MS",
+    cursive;
+  filter: drop-shadow(0 1px 1px #0005) drop-shadow(0 calc(9 * var(--p)) calc(14 * var(--p)) #0007);
+  pointer-events: none;
+  animation: come 0.34s cubic-bezier(0.2, 1.3, 0.4, 1);
+}
+@keyframes come {
+  from {
+    opacity: 0;
+    transform: translateY(calc(-2 * var(--g))) rotate(3deg) scale(1.12);
+  }
+}
+#praise.goes {
+  opacity: 0;
+  transform: translateY(calc(1.6 * var(--g))) rotate(2deg);
+  transition:
+    opacity 0.28s ease-in,
+    transform 0.28s ease-in;
+}
+#praise::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--sheet) 0 calc(-19 * var(--g)) / calc(20 * var(--g)) auto;
+  clip-path: polygon(
+    0 4%,
+    1.1% 0,
+    24% .8%,
+    57% 0,
+    98.7% .9%,
+    99.3% 9%,
+    98.5% 17%,
+    99.6% 28%,
+    98.8% 39%,
+    99.5% 52%,
+    98.4% 63%,
+    99.7% 74%,
+    98.9% 86%,
+    99.4% 97%,
+    71% 99.2%,
+    38% 100%,
+    .9% 99.1%,
+    .3% 90%,
+    1.3% 81%,
+    .2% 69%,
+    1.1% 57%,
+    .4% 44%,
+    1.4% 33%,
+    .5% 21%,
+    1.2% 12%
+  );
+}
+#praise b {
+  position: relative;
+  display: inline-block;
+  font-weight: 400;
+  font-size: calc(27 * var(--p));
+  line-height: calc(2 * var(--g));
+  max-width: 100%;
+}
+#praise b svg {
+  position: absolute;
+  left: -3%;
+  top: 34%;
+  width: 106%;
+  height: 40%;
+  overflow: visible;
+  fill: none;
+  stroke: #2f4a9a;
+  stroke-width: calc(2.6 * var(--p));
+  stroke-linecap: round;
+  opacity: 0.88;
+  clip-path: inset(-20% -2% -20% -2%);
+  animation: pen 0.42s 0.5s cubic-bezier(0.5, 0.1, 0.5, 1) backwards;
+}
+#praise svg path {
+  vector-effect: non-scaling-stroke;
+}
+@keyframes pen {
+  from {
+    clip-path: inset(-20% 102% -20% -2%);
+  }
+}
+#praise small {
+  display: block;
+  font-size: calc(20 * var(--p));
+  line-height: calc(1.4 * var(--g));
+  color: #2b3350c4;
+  text-wrap: balance;
+  animation: say 0.3s 0.85s backwards;
+}
+@keyframes say {
+  from {
+    opacity: 0;
+  }
+}
+/* What somebody else in the house finished: smaller, at the edge */
+#praise.theirs {
+  --g: calc(12 * var(--p));
+  left: max(calc(14 * var(--p)), env(safe-area-inset-left));
+  top: 32%;
+  translate: 0 -50%;
+  padding: calc(0.5 * var(--g)) var(--g);
+  font-size: calc(15 * var(--p));
+}
+#praise.theirs b {
+  font-size: calc(18 * var(--p));
+}
+.scrap {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 1;
+  width: calc(9 * var(--p));
+  height: calc(7 * var(--p));
+  background: var(--sheet) center / calc(260 * var(--p)) auto;
+  box-shadow: 0 1px 2px #0004;
+  pointer-events: none;
+}
+#praise[hidden] {
+  display: none;
+}
+body.shot :is(#praise, .scrap),
+body:has(#start:not(.gone)) :is(#praise, .scrap),
+body:is(.pc, .board, .scope, .vr) :is(#praise, .scrap) {
+  visibility: hidden;
+}
+
+/* All of them are done: the note itself comes to the middle, and a stamp lands on it */
+#note.finale {
+  transform: translate(var(--x), var(--y)) scale(var(--big)) rotate(-2deg);
+  transition: transform 0.75s cubic-bezier(0.3, 0.9, 0.3, 1);
+  pointer-events: none;
+}
+#note.stamped {
+  animation: hit 0.22s ease-out;
+}
+@keyframes hit {
+  30% {
+    translate: 0 calc(3 * var(--p));
+    rotate: 0.7deg;
+  }
+}
+#note .done {
+  color: #2b335080;
+}
+#note .done > .w {
+  text-decoration: line-through;
+}
+#note .done::before {
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M2.5 7.5c1 .8 2 2 2.800 3.500C6.500 7.500 8.500 4.500 11.800 2' fill='none' stroke='%233f6b4a' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E")
+    center / 120% no-repeat;
+}
+#note .says {
+  padding: var(--g) 0 0;
+  line-height: calc(1.5 * var(--g));
+  text-align: center;
+  text-wrap: balance;
+}
+#note .again {
+  color: #2b3350b8;
+}
+.stamp {
+  position: absolute;
+  left: 50%;
+  top: 45%;
+  width: max-content;
+  padding: calc(4 * var(--p)) calc(15 * var(--p)) calc(2 * var(--p));
+  translate: -50% -50%;
+  rotate: -13deg;
+  border: calc(3.6 * var(--p)) solid;
+  outline: calc(1.4 * var(--p)) solid;
+  outline-offset: calc(2.4 * var(--p));
+  border-radius: calc(5 * var(--p));
+  color: #b3130f;
+  font:
+    600 calc(47 * var(--p)) / 1.08 "Suburbia Text",
+    "Arial Narrow",
+    sans-serif;
+  letter-spacing: 0.06em;
+  mix-blend-mode: multiply;
+  opacity: 0;
+  -webkit-mask: var(--worn) center / calc(230 * var(--p));
+  mask: var(--worn) center / calc(230 * var(--p));
+}
+#note.stamped .stamp {
+  opacity: 1;
+  animation: slam 0.17s cubic-bezier(0.6, 0, 1, 0.7);
+}
+@keyframes slam {
+  from {
+    opacity: 0;
+    scale: 3;
+  }
+  40% {
+    opacity: 0.6;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #praise,
+  #praise *,
+  #note.stamped,
+  #note.stamped .stamp {
+    animation: none;
+  }
+  #praise.goes {
+    transform: none;
+  }
+}

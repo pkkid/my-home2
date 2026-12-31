@@ -1,0 +1,98 @@
+{
+  "id": "toilet-white-elongated-lever",
+  "name": "Toilet, white, two pieces, chrome lever",
+  "size": [
+    0.45,
+    0.8,
+    0.745
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 22000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 30.0",
+    "video-upstairs 50.5",
+    "video-upstairs 51.3",
+    "video-downstairs 98.0",
+    "video-downstairs 99.5"
+  ],
+  "estimated": [
+    "inside of the bowl",
+    "trapway relief",
+    "water supply"
+  ],
+  "seats": [
+    {
+      "position": [
+        0,
+        -0.16,
+        0.445
+      ],
+      "facing": 0,
+      "eye": 1.15,
+      "stand": [
+        0,
+        -0.62
+      ]
+    }
+  ],
+  "moving": [
+    {
+      "object": "lid",
+      "type": "hinge",
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "travel": 96,
+      "default": 0
+    },
+    {
+      "object": "seat",
+      "type": "hinge",
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "travel": 94,
+      "default": 0
+    },
+    {
+      "object": "lever",
+      "type": "hinge",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "travel": 28,
+      "default": 0
+    }
+  ],
+  "opens": [
+    {
+      "say": "lid",
+      "unlit": true,
+      "parts": [
+        "lid"
+      ]
+    }
+  ],
+  "water": [
+    {
+      "say": "toilet",
+      "kind": "flush",
+      "lever": "lever",
+      "lid": "lid",
+      "surface": "water"
+    }
+  ],
+  "surfaces": {
+    "top": 0.745
+  }
+}

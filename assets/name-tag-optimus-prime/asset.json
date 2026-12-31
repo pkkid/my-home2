@@ -1,0 +1,15 @@
+{
+  "id": "name-tag-optimus-prime",
+  "name": "Little black name tag",
+  "size": [0.062, 0.018, 0.034],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 1500},
+  "origin": "floor",
+  "status": "done",
+  "seen": "Owner's photo family-room-mantel, D 2:05 and 2:15",
+  "estimated": ["Its back"],
+  "moving": [],
+  "loose": true,
+  "hold": {"kind": "thing", "say": "name tag"}
+}

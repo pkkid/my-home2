@@ -1,0 +1,28 @@
+{
+  "id": "table-lamp-bead-fringe",
+  "name": "Buffet lamp, fluted bronze foot on square steps and a cream bell shade with amber bead fringe",
+  "size": [
+    0.28,
+    0.28,
+    0.75
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 22000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "owner photo living-side-table-right",
+    "video-downstairs 251.5",
+    "video-downstairs 263",
+    "video-downstairs 264",
+    "video-downstairs 284.7"
+  ],
+  "estimated": [
+    "back side",
+    "bulb and inside parts"
+  ],
+  "moving": []
+}

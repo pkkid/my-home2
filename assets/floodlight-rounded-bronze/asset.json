@@ -1,0 +1,25 @@
+{
+ "id": "floodlight-rounded-bronze",
+ "name": "Old rounded floodlight that hangs under the eave, bronze",
+ "size": [
+  0.198,
+  0.155,
+  0.218
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 7000
+ },
+ "origin": "ceiling",
+ "status": "done",
+ "seen": [
+  "video-outside 101",
+  "video-outside 102"
+ ],
+ "estimated": [
+  "arm",
+  "back"
+ ],
+ "moving": []
+}

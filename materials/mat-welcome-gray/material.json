@@ -1,0 +1,16 @@
+{
+  "id": "mat-welcome-gray",
+  "source": "drawn by materials/mat-welcome-gray/make.py, lettering in Libertinus Serif (OFL)",
+  "license": "made for this project",
+  "size_m": [
+    0.76,
+    0.42
+  ],
+  "roughness": 0.92,
+  "normal_strength": 0.6,
+  "texels_per_m": 2690,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

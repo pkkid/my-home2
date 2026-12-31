@@ -1,0 +1,24 @@
+{
+  "id": "games-stack-three",
+  "name": "Three board games in a stack",
+  "size": [
+    0.3,
+    0.3,
+    0.166
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 23"
+  ],
+  "estimated": [
+    "own designs, the shelves of the bar are not seen from the front"
+  ],
+  "moving": []
+}

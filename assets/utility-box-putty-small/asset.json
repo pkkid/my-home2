@@ -1,0 +1,23 @@
+{
+ "id": "utility-box-putty-small",
+ "name": "Small gray beige box beside the meter",
+ "size": [
+  0.12,
+  0.06,
+  0.14
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 1500
+ },
+ "origin": "wall",
+ "status": "done",
+ "seen": [
+  "video-outside 133"
+ ],
+ "estimated": [
+  "what it is"
+ ],
+ "moving": []
+}

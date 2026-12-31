@@ -1,0 +1,22 @@
+{
+ "id": "tray-brass-oval-small",
+ "name": "Small oval tray of satin brass",
+ "size": [
+  0.23,
+  0.14,
+  0.02
+ ],
+ "loose": true,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 5000
+ },
+ "status": "done",
+ "seen": [],
+ "estimated": [
+  "not in the video: a small staging touch"
+ ],
+ "moving": [],
+  "hold": {"kind": "book", "say": "tray"}
+}

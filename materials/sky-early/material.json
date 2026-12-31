@@ -1,0 +1,47 @@
+{
+  "id": "sky-early",
+  "source": "https://polyhaven.com/a/qwantani_sunset_puresky",
+  "license": "CC0-1.0",
+  "authors": [
+    "Greg Zaal",
+    "Jarod Guest"
+  ],
+  "files": {
+    "sky": "sky.hdr"
+  },
+  "resolution": "4k",
+  "graded": {
+    "note": "The photo shows a sunset. This makes it a golden morning, about an hour and a half after sunrise.",
+    "tint": [
+      1.16,
+      1.0,
+      0.8
+    ],
+    "fade": 0.4,
+    "elevation_deg": 17,
+    "irradiance": [
+      10.5,
+      5.3,
+      1.8
+    ]
+  },
+  "sun": {
+    "direction": [
+      0.77343,
+      -0.56243,
+      0.29237
+    ],
+    "elevation_deg": 17.0,
+    "irradiance": [
+      10.5,
+      5.3,
+      1.8
+    ],
+    "disc_deg": 2.0
+  },
+  "sky_irradiance_up": [
+    2.31716,
+    2.34789,
+    2.37086
+  ]
+}

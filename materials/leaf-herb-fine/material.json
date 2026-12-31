@@ -1,0 +1,18 @@
+{
+  "id": "leaf-herb-fine",
+  "source": "drawn by materials/leaf-lettuce-green/make.py",
+  "license": "Original work",
+  "about": "Parsley, thyme, and young tomato leaves",
+  "color": "#ffffff",
+  "size_m": [
+    0.04,
+    0.05
+  ],
+  "roughness": 0.6,
+  "translucency": 0.25,
+  "normal_strength": 0.8,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

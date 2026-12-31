@@ -1,0 +1,16 @@
+{
+  "id": "paint-bracket-blue",
+  "note": "Bright blue powder coat on steel. Made by materials/paint-bracket-blue/make.py",
+  "source": "drawn by materials/lumber-end-grain/make.py",
+  "license": "Original work",
+  "size_m": [
+    0.256,
+    0.256
+  ],
+  "texels_per_m": 2000,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

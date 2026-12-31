@@ -1,0 +1,34 @@
+{
+  "id": "bar-bottle-orange-soda",
+  "name": "Orange soda, made-up label",
+  "size": [
+    0.066,
+    0.066,
+    0.252
+  ],
+  "loose": true,
+  "budget": {
+    "triangles": 4500
+  },
+  "estimated": [
+    "everything: the bar shelves are filled by the owner's wish"
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "origin": "floor",
+  "status": "done",
+  "seen": [],
+  "moving": [],
+  "grip": [
+    0,
+    0,
+    0.06
+  ],
+  "show": {
+    "cap": {
+      "state": [
+        0
+      ]
+    }
+  }
+}

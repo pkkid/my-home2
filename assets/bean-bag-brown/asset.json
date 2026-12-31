@@ -1,0 +1,42 @@
+{
+  "id": "bean-bag-brown",
+  "name": "Bean bag, dark brown cotton twill",
+  "size": [
+    0.76,
+    0.76,
+    0.45
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 8000
+  },
+  "status": "done",
+  "size_tolerance": 0.03,
+  "seen": [
+    "video-downstairs 246",
+    "video-downstairs 278",
+    "video-downstairs 278.5",
+    "video-downstairs 281"
+  ],
+  "estimated": [
+    "number of panels",
+    "shape of the gathered top, which a pillow covers in the video"
+  ],
+  "seats": [
+    {
+      "position": [
+        0,
+        -0.04,
+        0.3
+      ],
+      "facing": 0,
+      "eye": 0.95,
+      "stand": [
+        0,
+        -0.75
+      ]
+    }
+  ],
+  "moving": []
+}

@@ -1,0 +1,9 @@
+{
+  "id": "glass-bottle-green",
+  "source": "drawn by materials/banana-skin/make.py",
+  "license": "made for this project",
+  "color": "#0c1710",
+  "roughness": 0.05,
+  "metallic": 0,
+  "files": {}
+}

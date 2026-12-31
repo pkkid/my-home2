@@ -1,0 +1,23 @@
+{
+  "id": "wood-plank-rustic",
+  "source": "https://polyhaven.com/a/raw_wooden_floor_01 and https://polyhaven.com/a/wood_planks, boards sorted into rows, cleaned, and dyed by make.py; end grain drawn by code",
+  "authors": [
+    "Charlotte Baglioni",
+    "Amal Kumar"
+  ],
+  "size_m": [
+    2.0,
+    2.0
+  ],
+  "roughness_range": [
+    0.34,
+    0.74
+  ],
+  "dyed": "#775339",
+  "license": "CC0-1.0",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

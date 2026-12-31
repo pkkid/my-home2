@@ -1,0 +1,20 @@
+{
+  "id": "note-yellow-sticky",
+  "name": "Yellow sticky note, slightly curled",
+  "size": [
+    0.076,
+    0.076,
+    0.008
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 300
+  },
+  "origin": "custom",
+  "loose": true,
+  "estimated": "everything",
+  "moving": [],
+  "size_tolerance": 0.02,
+  "status": "done"
+}

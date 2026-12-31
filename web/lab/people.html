@@ -1,0 +1,5 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>People test</title><meta name="viewport" content="width=device-width">
+<style>body{margin:0;background:#777;font:13px system-ui;overflow:hidden}canvas{display:block;width:100vw;height:100vh}form{position:fixed;left:12px;top:12px;display:flex;gap:8px;flex-wrap:wrap;background:#fffd;padding:8px 10px;border-radius:8px}form.off{display:none}</style>
+<canvas id="view"></canvas>
+<form id="ui"><label>Who <select name="who"></select></label><label>Does <select name="act"></select></label><label>Holds <select name="held"><option value="">nothing<option value="drink">a can<option value="remote">a remote</select></label><label>Light <select name="light"></select></label><label>Speed <input name="pace" type="range" min="0" max="1.5" step="0.05" value="1"></label><label>Looks <input name="look" type="range" min="-80" max="80" value="0"></label><label><input name="mirror" type="checkbox"> Mirror</label></form>
+<script type="module" src="./people.ts"></script></html>

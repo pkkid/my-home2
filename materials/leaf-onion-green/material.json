@@ -1,0 +1,18 @@
+{
+  "id": "leaf-onion-green",
+  "source": "drawn by materials/leaf-lettuce-green/make.py",
+  "license": "Original work",
+  "about": "Tubes of spring onions and chives, white at the foot",
+  "color": "#ffffff",
+  "size_m": [
+    0.02,
+    0.4
+  ],
+  "roughness": 0.45,
+  "translucency": 0.15,
+  "normal_strength": 0.8,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

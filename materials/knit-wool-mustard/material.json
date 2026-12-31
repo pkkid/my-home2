@@ -1,0 +1,21 @@
+{
+  "id": "knit-wool-mustard",
+  "about": "Fine wool knit, mustard",
+  "source": "made for this project (assets/closet-kit/cloths.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "size_m": [
+    0.12,
+    0.12
+  ],
+  "texels_per_m": 4267,
+  "roughness": 0.95,
+  "normal_strength": 0.6,
+  "sheen": 0.25,
+  "sheen_color": "#ecd08c",
+  "sheen_roughness": 0.5,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

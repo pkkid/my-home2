@@ -1,0 +1,25 @@
+{
+  "id": "brick-built-tower-white",
+  "name": "Tall white tower house built of toy bricks",
+  "size": [
+    0.072,
+    0.072,
+    0.131
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 152.9"
+  ],
+  "estimated": [
+    "our own design"
+  ],
+  "moving": [],
+  "hold": {"kind": "thing", "say": "brick tower"}
+}

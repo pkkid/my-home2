@@ -1,0 +1,15 @@
+{
+  "id": "figurine-panda-sitting",
+  "name": "Small sitting panda figure",
+  "size": [0.052, 0.046, 0.078],
+  "loose": true,
+  "size_tolerance": 0.01,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 6000},
+  "status": "done",
+  "seen": ["video-upstairs 213.5"],
+  "estimated": ["all but its size"],
+  "moving": [],
+  "hold": {"kind": "thing", "say": "panda"}
+}

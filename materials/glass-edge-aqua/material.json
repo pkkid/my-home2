@@ -1,0 +1,8 @@
+{
+  "id": "glass-edge-aqua",
+  "source": "drawn by materials/gravel-river-tan/make.py",
+  "license": "made for this project",
+  "color": "#a8cfc4",
+  "roughness": 0.18,
+  "translucency": 0.5
+}

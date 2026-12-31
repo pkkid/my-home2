@@ -1,0 +1,11 @@
+{
+  "id": "nightstand-espresso-2drawer", "name": "Nightstand, dark cherry stain, two drawers with slim silver pulls", "size": [0.43, 0.56, 0.53],
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 6000 }, "status": "done",
+  "seen": ["video-downstairs 260.5", "video-downstairs 261.3", "video-downstairs 261.6", "video-downstairs 262"],
+  "estimated": ["leg shape", "sides", "insides of the drawers"], "seats": [],
+  "moving": [
+    { "object": "drawer-top", "type": "slide", "axis": [0, -1, 0], "travel": 0.36, "default": 0 },
+    { "object": "drawer-bottom", "type": "slide", "axis": [0, -1, 0], "travel": 0.36, "default": 0 }
+  ],
+  "surfaces": { "top": 0.53 }
+}

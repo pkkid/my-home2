@@ -1,0 +1,18 @@
+{
+  "id": "leaf-aquatic",
+  "source": "drawn by materials/gravel-river-tan/make.py",
+  "license": "made for this project",
+  "color": "#d3e08e",
+  "size_m": [
+    0.15,
+    0.1
+  ],
+  "texels_per_m": 9000,
+  "translucency": 0.34,
+  "normal_strength": 0.8,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

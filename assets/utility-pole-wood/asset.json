@@ -1,0 +1,25 @@
+{
+ "id": "utility-pole-wood",
+ "name": "Wooden utility pole with a crossarm",
+ "size": [
+  0.422,
+  1.85,
+  11.654
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 3200
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "reference/video-outside.mp4 2:15 to 2:20"
+ ],
+ "estimated": [
+  "Height 10.75 m above ground",
+  "place along the road, about 3 m either way",
+  "no transformer was seen"
+ ],
+ "moving": []
+}

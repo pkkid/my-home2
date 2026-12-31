@@ -1,0 +1,20 @@
+{
+  "id": "hose-bronze-ribbed",
+  "source": "made for this project (materials/paint-cabinet-teal/make.py)",
+  "license": "Original work",
+  "roughness": 0.34,
+  "roughness_range": [
+    0.22,
+    0.5
+  ],
+  "metallic": 0.7,
+  "size_m": [
+    0.0512,
+    0.0512
+  ],
+  "files": {
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  },
+  "color": "#2a211d"
+}

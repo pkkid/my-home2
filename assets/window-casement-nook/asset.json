@@ -1,0 +1,19 @@
+{
+  "id": "window-casement-nook",
+  "name": "Three casement windows side by side, under the arched one",
+  "size": [
+    1.966,
+    0.227,
+    1.637
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "custom",
+  "seen": "video-downstairs 0:58 to 1:12",
+  "estimated": "glass division behind the blind (the blind is always down in the videos), crank position within 3 cm",
+  "moving": [],
+  "status": "done"
+}

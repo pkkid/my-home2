@@ -1,0 +1,25 @@
+{
+  "id": "soap-bar-cream",
+  "name": "Bar of soap, cream, a little used",
+  "size": [
+    0.086,
+    0.055,
+    0.025
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1200
+  },
+  "status": "done",
+  "seen": [],
+  "estimated": [
+    "all of it, the owner asked for soap here"
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "custom",
+  "loose": true,
+  "soap": {},
+  "size_tolerance": 0.003
+}

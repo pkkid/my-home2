@@ -1,0 +1,20 @@
+{
+  "id": "tile-subway-white",
+  "source": "made for this project (materials/steel-brushed/make.py)",
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.1,
+  "normal_strength": 1.0,
+  "size_m": [
+    1.236,
+    0.6256
+  ],
+  "texels_per_m": 1650,
+  "screen_reflections": false,
+  "about": "White 3 x 6 in tile, running bond, 8 x 8 tiles. A course starts at v = 0",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

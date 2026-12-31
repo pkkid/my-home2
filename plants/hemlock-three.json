@@ -1,0 +1,45 @@
+{
+ "note": "Hemlock with three trunks between the garage and the shed",
+ "form": "conifer",
+ "habit": "hemlock",
+ "seed": 44,
+ "bark": "bark-hemlock",
+ "height": 15,
+ "trunk_radius": 0.17,
+ "branches": {
+  "from": 2.6,
+  "gap": 0.12420000000000002,
+  "length": 2.3,
+  "profile": [ 0.72, 0.98, 1, 0.9, 0.74, 0.52, 0.28, 0.05
+  ],
+  "pitch": [ -6, 42
+  ],
+  "side_gap": 0.115,
+  "spray_gap": 0.19
+ },
+ "gloss": 0.4,
+ "steps": {"lod": [6, 22], "thin": [8, 56, 0.2]},
+ "sway": {
+  "trunk": 0.014,
+  "limb": 0.022,
+  "side": 0.022,
+  "leaf": 0.25,
+  "speed": 0.32
+ },
+ "trunks": [
+  { "at": [ -0.42, 0 ], "top": [ -0.95, 0.1 ], "r": 0.17, "height": 14.6
+  },
+  { "at": [ 0.0, 0.22 ], "top": [ 0.15, 0.75 ], "r": 0.14, "height": 13.4
+  },
+  { "at": [ 0.42, -0.05 ], "top": [ 0.95, -0.25 ], "r": 0.18, "height": 15
+  }
+ ],
+ "stubs": 10,
+ "cull": 0.12,
+ "under": [
+  1.7,
+  1.65,
+  2.6
+ ],
+ "wood_mid": 0.028
+}

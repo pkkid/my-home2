@@ -1,0 +1,17 @@
+{
+  "id": "tile-floor-slate",
+  "note": "Dark slate-look tile, 0.312 pitch, light grout, a joint crossing at uv 0, 0. Primary bath floor. Made by materials/tile-floor-slate/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    2.496,
+    2.496
+  ],
+  "texels_per_m": 820,
+  "screen_reflections": true,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

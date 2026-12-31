@@ -1,0 +1,25 @@
+{
+  "id": "drawer-unit-gray-5",
+  "name": "Dark gray drawer unit, five drawers",
+  "size": [
+    0.36,
+    0.58,
+    0.697
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 132.6",
+    "video-upstairs 137.2",
+    "video-upstairs 139.2",
+    "video-upstairs 152.9",
+    "video-upstairs 156.4"
+  ],
+  "estimated": [
+    "rear side"
+  ]
+}

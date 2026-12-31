@@ -1,0 +1,16 @@
+{
+  "id": "fabric-cotton-marble",
+  "about": "White cotton with a print of thin gray stone veins",
+  "source": "made for this project (materials/print-web-red/make.py)",
+  "license": "made for this project",
+  "roughness": 0.86,
+  "size_m": [
+    0.6,
+    0.6
+  ],
+  "sheen": 0.1,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

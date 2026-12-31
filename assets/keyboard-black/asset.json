@@ -1,0 +1,25 @@
+{
+  "id": "keyboard-black",
+  "name": "Black full-size keyboard",
+  "size": [
+    0.44,
+    0.14,
+    0.03
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 152, 155"
+  ],
+  "estimated": [
+    "Key layout"
+  ],
+  "moving": [],
+  "hold": {"kind": "armful", "say": "keyboard"}
+}

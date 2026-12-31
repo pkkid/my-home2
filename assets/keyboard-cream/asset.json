@@ -1,0 +1,15 @@
+{
+  "id": "keyboard-cream",
+  "name": "Compact keyboard, cream and brown",
+  "size": [0.33, 0.12, 0.034],
+  "loose": true,
+  "size_tolerance": 0.008,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {"triangles": 8000},
+  "status": "done",
+  "seen": ["video-upstairs 259.3", "video-upstairs 260.3"],
+  "estimated": ["key layout"],
+  "moving": [],
+  "hold": {"kind": "armful", "say": "keyboard"}
+}

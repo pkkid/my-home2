@@ -1,0 +1,24 @@
+{
+  "id": "light-fan-rect-white",
+  "name": "Exhaust fan with light, white, rectangular, louvered",
+  "size": [
+    0.3,
+    0.25,
+    0.0202
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3500
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 22.9"
+  ],
+  "estimated": [
+    "height of the cover"
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "ceiling"
+}

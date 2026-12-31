@@ -1,0 +1,22 @@
+{
+  "id": "wood-brown-umber",
+  "source": "https://polyhaven.com/a/walnut_veneer_02, stained by materials/wood-gray-taupe/make.py",
+  "license": "CC0-1.0",
+  "color": "#ffffff",
+  "metallic": 0,
+  "size_m": [
+    0.6,
+    0.6
+  ],
+  "roughness_range": [
+    0.5,
+    0.74
+  ],
+  "normal_strength": 0.6,
+  "texels_per_m": 2000,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "brick-built-shop-brown",
+  "name": "Brown timber shop with a porch, built of toy bricks",
+  "size": [
+    0.113,
+    0.08,
+    0.084
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 152.9"
+  ],
+  "estimated": [
+    "our own design"
+  ],
+  "moving": [],
+  "hold": {"kind": "thing", "say": "brick shop"}
+}

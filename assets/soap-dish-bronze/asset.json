@@ -1,0 +1,23 @@
+{
+  "id": "soap-dish-bronze",
+  "name": "Soap dish on a wall arm, oil-rubbed bronze",
+  "size": [
+    0.122,
+    0.119,
+    0.052
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "status": "done",
+  "seen": [],
+  "estimated": [
+    "all of it, the owner asked for soap here"
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "custom",
+  "size_tolerance": 0.004
+}

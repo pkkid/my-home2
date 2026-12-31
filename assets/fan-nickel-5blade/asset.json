@@ -1,0 +1,7 @@
+{
+  "id": "fan-nickel-5blade", "name": "Ceiling fan, polished nickel with five dark blades and a frosted bowl", "size": [1.459, 1.403, 0.978],
+  "source": "build.py", "license": "made for this project", "budget": { "triangles": 15000 }, "origin": "ceiling", "status": "done",
+  "seen": ["video-downstairs 248.5", "video-downstairs 248.8", "video-downstairs 249.2", "video-downstairs 249.4", "video-upstairs 176"],
+  "estimated": ["span", "two bulbs", "blade thickness", "screws"],
+  "moving": [{ "object": "spin", "type": "spin", "axis": [0, 0, 1], "travel": 360, "default": 0 }]
+}

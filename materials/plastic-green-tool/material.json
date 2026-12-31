@@ -1,0 +1,22 @@
+{
+  "id": "plastic-green-tool",
+  "source": "made for this project (materials/enamel-black-cabinet/make.py)",
+  "license": "made for this project",
+  "about": "Green tool grip with a fine molded texture",
+  "color": "#4f8f2a",
+  "roughness": 0.39,
+  "roughness_range": [
+    0.32,
+    0.46
+  ],
+  "normal_strength": 0.7,
+  "size_m": [
+    0.08,
+    0.08
+  ],
+  "texels_per_m": 6400.0,
+  "files": {
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

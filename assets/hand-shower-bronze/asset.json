@@ -1,0 +1,45 @@
+{
+  "id": "hand-shower-bronze",
+  "name": "Hand shower, oil-rubbed bronze, with a dark ribbed hose",
+  "size": [
+    0.12,
+    0.2,
+    1.104
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 14000
+  },
+  "status": "done",
+  "seen": [
+    "video-upstairs 103.9",
+    "video-upstairs 104.3",
+    "video-upstairs 104.6"
+  ],
+  "estimated": [
+    "joint between arm and holder"
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "custom",
+  "size_tolerance": 0.03,
+  "water": [
+    {
+      "say": "shower",
+      "lever": "shower-valve-round-bronze:lever",
+      "from": [
+        0,
+        -0.054,
+        1.084
+      ],
+      "way": [
+        0,
+        -0.8,
+        -0.6
+      ],
+      "radius": 0.044,
+      "kind": "spray"
+    }
+  ]
+}

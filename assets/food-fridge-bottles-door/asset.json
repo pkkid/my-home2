@@ -1,0 +1,23 @@
+{
+ "id": "food-fridge-bottles-door",
+ "name": "Sauces and jam for the fridge door",
+ "size": [
+  0.367,
+  0.067,
+  0.192
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 10000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [],
+ "estimated": [
+  "everything: the owner's rules ask for tidy contents, the video shows none"
+ ],
+ "seats": [],
+ "moving": [],
+ "about": "For the shelf door-middle"
+}

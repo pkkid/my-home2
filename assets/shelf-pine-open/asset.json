@@ -1,0 +1,60 @@
+{
+  "id": "shelf-pine-open",
+  "name": "Open shelf of pale pine",
+  "size": [
+    0.58,
+    0.3,
+    1.65
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 10000
+  },
+  "origin": "floor",
+  "seen": "video-downstairs 3:31, 3:35",
+  "estimated": "lower part, cross brace",
+  "moving": [],
+  "status": "done",
+  "shelves": [
+    {
+      "name": "low",
+      "z": 0.99,
+      "min": [
+        -0.25,
+        -0.14
+      ],
+      "max": [
+        0.25,
+        0.14
+      ],
+      "clear": 0.1
+    },
+    {
+      "name": "middle",
+      "z": 1.16,
+      "min": [
+        -0.25,
+        -0.14
+      ],
+      "max": [
+        0.25,
+        0.14
+      ],
+      "clear": 0.26
+    },
+    {
+      "name": "top",
+      "z": 1.49,
+      "min": [
+        -0.25,
+        -0.14
+      ],
+      "max": [
+        0.25,
+        0.14
+      ],
+      "clear": 0.6
+    }
+  ]
+}

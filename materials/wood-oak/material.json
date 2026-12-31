@@ -1,0 +1,20 @@
+{
+  "id": "wood-oak",
+  "source": "https://polyhaven.com/a/oak_veneer_01",
+  "license": "CC0-1.0",
+  "authors": [
+    "Jenelle van Heerden"
+  ],
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg",
+    "displacement": "displacement.jpg",
+    "ao": "ao.jpg"
+  },
+  "size_m": [
+    1.83,
+    1.83
+  ],
+  "resolution": "2k"
+}

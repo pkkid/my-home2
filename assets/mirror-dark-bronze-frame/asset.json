@@ -1,0 +1,25 @@
+{
+  "id": "mirror-dark-bronze-frame",
+  "name": "Wall mirror, wide dark bronze frame",
+  "size": [
+    0.55,
+    0.03,
+    0.62
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1500
+  },
+  "status": "done",
+  "seen": [
+    "video-downstairs 95.8",
+    "video-downstairs 106.3"
+  ],
+  "estimated": [
+    "back"
+  ],
+  "seats": [],
+  "moving": [],
+  "origin": "custom"
+}

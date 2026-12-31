@@ -1,0 +1,14 @@
+{
+  "id": "print-keys-cream",
+  "license": "made for this project",
+  "source": "drawn by materials/print-cat-runner/make.py",
+  "about": "Keycaps in cream and brown with their letters. One picture; shape.json has the place of every key in meters",
+  "size_m": [
+    0.31811,
+    0.11444
+  ],
+  "roughness": 0.55,
+  "files": {
+    "color": "color.jpg"
+  }
+}

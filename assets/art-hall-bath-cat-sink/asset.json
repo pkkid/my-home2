@@ -1,0 +1,24 @@
+{
+  "id": "art-hall-bath-cat-sink",
+  "name": "Framed cat poster, cat in a sink",
+  "size": [
+    0.235,
+    0.02,
+    0.325
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, cleaned up from several video frames, cropped to the picture, lettering under the lamp glare set again. License of the picture: owner's artwork, only for this walkthrough",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-upstairs 40.5",
+    "video-upstairs 39.4 to 41.3"
+  ],
+  "estimated": [
+    "frame depth"
+  ],
+  "moving": []
+}

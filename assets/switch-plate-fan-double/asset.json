@@ -1,0 +1,36 @@
+{
+  "id": "switch-plate-fan-double",
+  "name": "Double wall plate, rocker and fan control",
+  "size": [
+    0.116,
+    0.0105,
+    0.114
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-downstairs 254",
+    "video-downstairs 256"
+  ],
+  "estimated": [
+    "button travel"
+  ],
+  "moving": [
+    {
+      "object": "rocker",
+      "type": "hinge",
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "travel": 6,
+      "default": 0
+    }
+  ]
+}

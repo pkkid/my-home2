@@ -1,0 +1,38 @@
+{
+ "id": "cereal-flakes",
+ "name": "Box of cereal, Berry Flakes, made-up design",
+ "size": [
+  0.19,
+  0.079,
+  0.304
+ ],
+ "size_tolerance": 0.1,
+ "loose": true,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 600
+ },
+ "origin": "custom",
+ "estimated": "everything, the pantry is never seen open",
+ "moving": [],
+ "grip": [
+  0,
+  0,
+  0.12
+ ],
+ "show": {
+  "shut": {
+   "state": [
+    0
+   ]
+  },
+  "open": {
+   "state": [
+    1
+   ]
+  }
+ },
+ "about": "State 1: open, while it is poured",
+ "status": "done"
+}

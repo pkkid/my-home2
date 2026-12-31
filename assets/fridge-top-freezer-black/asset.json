@@ -1,0 +1,173 @@
+{
+ "id": "fridge-top-freezer-black",
+ "name": "Black refrigerator with a freezer on top",
+ "size": [
+  0.74,
+  0.75,
+  1.7
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 26000
+ },
+ "origin": "floor",
+ "seen": "video-downstairs 3:23, 3:44 to 3:48",
+ "estimated": "depth, kick plate",
+ "moving": [
+  {
+   "object": "door",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": -105,
+   "default": 0
+  },
+  {
+   "object": "freezer-door",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": -105,
+   "default": 0
+  }
+ ],
+ "status": "done",
+ "size_tolerance": 0.02,
+ "opens": [
+  {
+   "say": "garage fridge",
+   "parts": [
+    "door"
+   ]
+  },
+  {
+   "say": "garage fridge freezer",
+   "parts": [
+    "freezer-door"
+   ]
+  }
+ ],
+ "shelves": [
+  {
+   "name": "top",
+   "z": 0.89,
+   "min": [
+    -0.3,
+    -0.14
+   ],
+   "max": [
+    0.3,
+    0.255
+   ],
+   "clear": 0.17,
+   "behind": "garage fridge"
+  },
+  {
+   "name": "middle",
+   "z": 0.67,
+   "min": [
+    -0.3,
+    -0.14
+   ],
+   "max": [
+    0.3,
+    0.255
+   ],
+   "clear": 0.2,
+   "behind": "garage fridge"
+  },
+  {
+   "name": "low",
+   "z": 0.45,
+   "min": [
+    -0.3,
+    -0.14
+   ],
+   "max": [
+    0.3,
+    0.255
+   ],
+   "clear": 0.2,
+   "behind": "garage fridge"
+  },
+  {
+   "name": "drawer",
+   "z": 0.144,
+   "min": [
+    -0.28,
+    -0.13
+   ],
+   "max": [
+    0.28,
+    0.235
+   ],
+   "clear": 0.18
+  },
+  {
+   "name": "freezer-floor",
+   "z": 1.195,
+   "min": [
+    -0.3,
+    -0.155
+   ],
+   "max": [
+    0.3,
+    0.255
+   ],
+   "clear": 0.42,
+   "behind": "garage fridge freezer"
+  },
+  {
+   "name": "door-low",
+   "z": 0.304,
+   "min": [
+    -0.305,
+    -0.254
+   ],
+   "max": [
+    0.305,
+    -0.165
+   ],
+   "clear": 0.2,
+   "on": "door",
+   "behind": "garage fridge"
+  },
+  {
+   "name": "door-middle",
+   "z": 0.564,
+   "min": [
+    -0.305,
+    -0.254
+   ],
+   "max": [
+    0.305,
+    -0.165
+   ],
+   "clear": 0.2,
+   "on": "door",
+   "behind": "garage fridge"
+  },
+  {
+   "name": "door-top",
+   "z": 0.824,
+   "min": [
+    -0.305,
+    -0.254
+   ],
+   "max": [
+    0.305,
+    -0.165
+   ],
+   "clear": 0.2,
+   "on": "door",
+   "behind": "garage fridge"
+  }
+ ]
+}

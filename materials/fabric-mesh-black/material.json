@@ -1,0 +1,15 @@
+{
+  "id": "fabric-mesh-black",
+  "source": "drawn by materials/wood-black-brown-foil/make.py",
+  "license": "made for this project",
+  "size_m": [
+    0.024,
+    0.024
+  ],
+  "roughness": 0.82,
+  "normal_strength": 0.8,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

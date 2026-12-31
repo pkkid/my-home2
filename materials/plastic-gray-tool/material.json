@@ -1,0 +1,22 @@
+{
+  "id": "plastic-gray-tool",
+  "source": "made for this project (materials/enamel-black-cabinet/make.py)",
+  "license": "made for this project",
+  "about": "Mid gray tool housing with a fine molded texture",
+  "color": "#83878a",
+  "roughness": 0.44,
+  "roughness_range": [
+    0.36,
+    0.52
+  ],
+  "normal_strength": 0.7,
+  "size_m": [
+    0.08,
+    0.08
+  ],
+  "texels_per_m": 6400.0,
+  "files": {
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

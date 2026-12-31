@@ -1,0 +1,17 @@
+{
+  "id": "heart-sunflower",
+  "source": "drawn by materials/petal-silk-mixed/make.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "about": "Heart of a sunflower",
+  "size_m": [
+    0.046,
+    0.046
+  ],
+  "roughness": 0.8,
+  "normal_strength": 1.0,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

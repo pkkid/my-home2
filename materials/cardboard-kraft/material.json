@@ -1,0 +1,14 @@
+{
+  "id": "cardboard-kraft",
+  "source": "made for this project (materials/cardboard-kraft/make.py)",
+  "license": "Original work",
+  "about": "Brown corrugated board",
+  "size_m": [
+    0.3,
+    0.3
+  ],
+  "files": {
+    "color": "color.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

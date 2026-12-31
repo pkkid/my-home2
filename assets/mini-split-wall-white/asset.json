@@ -1,0 +1,24 @@
+{
+  "id": "mini-split-wall-white",
+  "name": "Wall-hung air conditioner, white",
+  "size": [
+    1.07,
+    0.23,
+    0.34
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-downstairs 256.6",
+    "video-downstairs 257"
+  ],
+  "estimated": [
+    "grille on top"
+  ],
+  "moving": []
+}

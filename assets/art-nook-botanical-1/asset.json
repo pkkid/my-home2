@@ -1,0 +1,24 @@
+{
+  "id": "art-nook-botanical-1",
+  "name": "Botanical print, olive, in a weathered wood frame",
+  "size": [
+    0.302,
+    0.02,
+    0.388
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: olive, colored plate, from a German atlas of medicinal plants of 1887, scan: https://commons.wikimedia.org/wiki/File:Olea_europaea_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-229.jpg. License of the picture: Public domain",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-downstairs 62.0",
+    "video-downstairs 61.2 to 64.2"
+  ],
+  "estimated": [
+    "frame depth"
+  ],
+  "moving": []
+}

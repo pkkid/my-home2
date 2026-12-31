@@ -1,0 +1,39 @@
+{
+  "id": "slider-family",
+  "name": "Glass sliding door of the family room",
+  "size": [
+    2.014,
+    0.218,
+    2.134
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "origin": "custom",
+  "seen": "video-downstairs 2:36 to 2:44",
+  "estimated": "track and outside handle",
+  "moving": [
+    {
+      "object": "panel",
+      "type": "slide",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "travel": 0.82,
+      "default": 0
+    }
+  ],
+  "opens": [
+    {
+      "say": "sliding door",
+      "parts": [
+        "panel"
+      ]
+    }
+  ],
+  "status": "done"
+}

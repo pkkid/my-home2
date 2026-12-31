@@ -1,0 +1,24 @@
+{
+  "id": "wall-thermostat-black",
+  "name": "Smart thermostat, glossy black with white digits",
+  "size": [
+    0.11,
+    0.025,
+    0.11
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-downstairs 80"
+  ],
+  "estimated": [
+    "depth",
+    "what it shows"
+  ],
+  "moving": []
+}

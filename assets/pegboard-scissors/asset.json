@@ -1,0 +1,25 @@
+{
+  "id": "pegboard-scissors",
+  "name": "Scissors with blue handles on a peg hook",
+  "size": [
+    0.086,
+    0.04,
+    0.214
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3500
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-downstairs 152 to 159"
+  ],
+  "estimated": [
+    "Shape and color"
+  ],
+  "moving": [],
+  "hold": {"kind": "lying", "say": "scissors"}
+}

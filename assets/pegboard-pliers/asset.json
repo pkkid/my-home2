@@ -1,0 +1,25 @@
+{
+  "id": "pegboard-pliers",
+  "name": "Pliers with black and red grips on peg hooks",
+  "size": [
+    0.07,
+    0.05,
+    0.18
+  ],
+  "loose": true,
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3500
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-downstairs 152 to 159"
+  ],
+  "estimated": [
+    "Color"
+  ],
+  "moving": [],
+  "hold": {"kind": "lying", "say": "pliers"}
+}

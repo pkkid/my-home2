@@ -1,0 +1,24 @@
+{
+  "id": "plant-pothos-trailing",
+  "name": "Trailing pothos in a white pot, vines hang down on the left",
+  "size": [
+    0.416,
+    0.367,
+    1.095
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 30000
+  },
+  "size_tolerance": 0.03,
+  "status": "done",
+  "seen": [
+    "video-downstairs 62.5",
+    "video-downstairs 64.8"
+  ],
+  "estimated": [
+    "length and course of the vines"
+  ],
+  "origin": "custom"
+}
