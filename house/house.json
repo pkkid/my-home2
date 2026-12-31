@@ -971,14 +971,14 @@
    ],
    "under": {
     "a": [
-     5.157,
-     6.588
+     4.352,
+     7.058
     ],
     "b": [
      0.533,
-     3.891
+     4.512
     ],
-    "note": "The roof comes down over the front of the closet"
+    "note": "The roof comes down over the front of the closet, to 1.93 m at its end (upstairs video 2:18)"
    }
   },
   "bedroom-3": {
@@ -3467,17 +3467,17 @@
   {
    "id": "side-front",
    "ridge": {
-    "y": 5.157,
-    "z": 6.828
+    "y": 4.352,
+    "z": 7.298
    },
    "eave": {
-    "y": -2.454,
-    "z": 2.388
+    "y": -2.8,
+    "z": 2.53
    },
    "axis": "y",
-   "pitch": "7 in 12",
+   "pitch": "8 in 12",
    "x": -5.97,
-   "covers": "u 41.2 to 47.67: a long slope from a lower ridge down to the garage. Seen in the aerial photo"
+   "covers": "u 41.2 to 47.67: a long slope from a lower ridge down to the garage. Seen in the aerial photo, height from the video (outside 0:12)"
   },
   {
    "id": "main-back",

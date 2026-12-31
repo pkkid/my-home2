@@ -56,7 +56,7 @@ def build(C):
         a, b = (x, v0, slope(name, v0, SKY)), (x, v1, slope(name, v1, SKY)); nn = (out, 0, 0); strip(white, a, b, 0.004, 0.165, 0, 0.018, nn); strip(white, a, b, 0.0, 0.055, 0.018, 0.032, nn); strip(tin, a, b, -0.002, 0.012, 0.032, 0.038, nn, c=0.001)
     E0, E1, G0 = m["eave"]["y"] - OVER_EAVE, 8.169, g["eave"]["y"] - OVER_EAVE
     rake("main-front", X1, 1, E0, m["ridge"]["y"]); rake("main-back", X1, 1, E1, m["ridge"]["y"]); rake("main-front", XM, -1, E0, m["ridge"]["y"]); rake("main-back", X0, -1, E1, sd["ridge"]["y"]); rake("side-front", X0, -1, reaches_y(gl, X0), sd["ridge"]["y"])
-    rake("great-front", XS, 1, G0, g["ridge"]["y"]); rake("great-back", XS, 1, E1, g["ridge"]["y"]); rake("side-front", -5.32, 1, sd["eave"]["y"] + 0.249, -0.09); rake("main-back", XM, -1, sd["ridge"]["y"] - 0.0, m["ridge"]["y"])
+    rake("great-front", XS, 1, G0, g["ridge"]["y"]); rake("great-back", XS, 1, E1, g["ridge"]["y"]); rake("side-front", -5.32, 1, sd["eave"]["y"] + 0.036, -0.892); rake("main-back", XM, -1, sd["ridge"]["y"] - 0.0, m["ridge"]["y"])
     rake("great-front", -1.822, -1, G0, -0.875)
 
     # ------------------------------------------------ eaves: a fascia, and a level vented soffit back to the wall
@@ -76,9 +76,10 @@ def build(C):
 
     # ------------------------------------------------ the strip of shingles across the foot of a gable
     def foot(x0, x1, wall_, reach, z):
-        rise = 7 / 12; y = wall_ - reach; L = math.hypot(reach, reach * rise); u = Vector((0, 1, rise)).normalized(); F = Frame((0, y, z), (1, 0, 0), u); shingles(dark, Region(np.zeros((0, 3, 3)), F, more=[[(x0 - 0.02, -LIP), (x1 + 0.02, -LIP), (x1 + 0.02, L), (x0 - 0.02, L)]]), STEP, THICK, rnd, start=-LIP)
-        eave("y", y, wall_, x0, x1, z, h=0.135); white.face([(x0, y, z - 0.001), (x1, y, z - 0.001), (x1, wall_, z - 0.001 + reach * rise), (x0, wall_, z - 0.001 + reach * rise)], [(0, 0), (1, 0), (1, 1), (0, 1)])
-        tin.block((x0 + 0.12, wall_ - 0.024, z + reach * rise - 0.02), (x1 - 0.12, wall_, z + reach * rise + 0.045), chamfer=0.002, size=(1, 1))
+        rise = 7 / 12; cut = 0.30; y = wall_ - reach;      # cut: at the back it ends under the gable roof
+        L = math.hypot(reach, reach * rise); u = Vector((0, 1, rise)).normalized(); F = Frame((0, y, z), (1, 0, 0), u); shingles(dark, Region(np.zeros((0, 3, 3)), F, more=[[(x0 - 0.02, -LIP), (x1 + 0.02, -LIP), (x1 - cut, L), (x0 + cut, L)]]), STEP, THICK, rnd, start=-LIP)
+        eave("y", y, wall_, x0, x1, z, h=0.135); white.face([(x0, y, z - 0.001), (x1, y, z - 0.001), (x1 - cut, wall_, z - 0.001 + reach * rise), (x0 + cut, wall_, z - 0.001 + reach * rise)], [(0, 0), (1, 0), (1, 1), (0, 1)])
+        tin.block((x0 + 0.42, wall_ - 0.024, z + reach * rise - 0.02), (x1 - 0.42, wall_, z + reach * rise + 0.045), chamfer=0.002, size=(1, 1))      # ends under the gable roof, not above it
     foot(-12.409, -5.064, -3.158, 0.33, 2.405); foot(-5.807, -1.406, -0.872, 0.32, 5.06)
 
     # ------------------------------------------------ flashing beside the walls

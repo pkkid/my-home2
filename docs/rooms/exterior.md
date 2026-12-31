@@ -5,7 +5,7 @@ Code: `rooms/outside/outwalls.py`, `outroof.py`, `outdeck.py`. Small parts: `hou
 - **Walls.** Tan vinyl lap siding, 10 cm a course, tan corner posts, white casings, friezes, and rakes. Field stone in browns at both garage piers, the entry, and the coat closet. The painted cream block below starts 0.30 m under the main floor. The chimney hangs over it. Under the garage door the edge of the concrete floor shows, about 8 cm above the driveway.
 - **Front.** White dining bay with dark brown panels above and below the windows, brown shutters at the study, keystones over the upper windows and the garage door, an arched white vent in the garage gable, a white panel around the dormer window.
 - **Porch.** Red brick with a rounded edge, four square white columns with brown ends, white beam, vented ceiling.
-- **Roof.** Charcoal shingles, 7 in 12 and steeper at the gables, with ridge caps. Valleys are cut, without metal. The small bay at the back has the same dark shingles. White gutters, tan downspouts, one white at the porch.
+- **Roof.** Charcoal shingles, 7 in 12 and steeper at the gables, with ridge caps. The long slope between the garage and bedroom 3 is 8 in 12 and stands well above the garage roof, with a strip of siding under its edge (outside 0:12). Valleys are cut, without metal. The small bay at the back has the same dark shingles. White gutters, tan downspouts, one white at the porch.
 - **On the walls.** Meter, pool switches, outlet of the fireplace, two white furnace pipes, two tan vents, a black star beside the basement door.
 - **Left out.** House number, cameras, floodlights with cameras, wreath, trellis, stains on siding and gutters.
 

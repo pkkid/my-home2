@@ -7,7 +7,7 @@
    "position": [
     -7.819,
     1.62,
-    2.718
+    2.968
    ],
    "rotation": 90,
    "size": [
@@ -24,7 +24,7 @@
    "mount": [
     -7.819,
     1.62,
-    2.718
+    2.968
    ],
    "solid": false
   },
@@ -34,7 +34,7 @@
    "position": [
     -5.954,
     1.62,
-    2.718
+    2.968
    ],
    "rotation": 270,
    "size": [
@@ -51,7 +51,7 @@
    "mount": [
     -5.954,
     1.62,
-    2.718
+    2.968
    ],
    "solid": false
   },
@@ -60,8 +60,8 @@
    "asset": "clothes-row-primary-front",
    "position": [
     -7.534,
-    1.36,
-    3.424
+    1.5,
+    3.674
    ],
    "rotation": 0,
    "size": [
@@ -78,8 +78,8 @@
    "solid": false,
    "mount": [
     -7.534,
-    1.36,
-    4.363
+    1.5,
+    4.613
    ]
   },
   {
@@ -87,8 +87,8 @@
    "asset": "clothes-row-primary-back",
    "position": [
     -7.534,
-    1.9,
-    3.162
+    2.02,
+    3.412
    ],
    "rotation": 0,
    "size": [
@@ -105,8 +105,8 @@
    "solid": false,
    "mount": [
     -7.534,
-    1.9,
-    4.363
+    2.02,
+    4.613
    ]
   },
   {
@@ -114,8 +114,8 @@
    "asset": "clothes-row-primary-back",
    "position": [
     -6.239,
-    1.3,
-    3.162
+    1.42,
+    3.412
    ],
    "rotation": 180,
    "size": [
@@ -132,8 +132,8 @@
    "solid": false,
    "mount": [
     -6.239,
-    1.3,
-    4.363
+    1.42,
+    4.613
    ]
   },
   {
@@ -141,8 +141,8 @@
    "asset": "clothes-row-primary-front",
    "position": [
     -6.239,
-    1.85,
-    3.424
+    1.95,
+    3.674
    ],
    "rotation": 180,
    "size": [
@@ -159,8 +159,8 @@
    "solid": false,
    "mount": [
     -6.239,
-    1.85,
-    4.363
+    1.95,
+    4.613
    ]
   },
   {
@@ -169,7 +169,7 @@
    "position": [
     -7.649,
     1.5,
-    4.463
+    4.713
    ],
    "rotation": 90,
    "size": [
@@ -191,7 +191,7 @@
    "position": [
     -6.124,
     1.7,
-    4.463
+    4.713
    ],
    "rotation": 270,
    "size": [
@@ -268,6 +268,82 @@
    "look": "One pair",
    "seen": [
     "video-upstairs 137",
+    "video-upstairs 140"
+   ],
+   "basis": "the closet is seen from the door only",
+   "solid": false
+  },
+  {
+   "id": "closet-primary-rod-end",
+   "asset": "closet-rod-shelf-185",
+   "position": [
+    -6.8865,
+    0.741,
+    2.718
+   ],
+   "rotation": 180,
+   "size": [
+    1.85,
+    0.34,
+    0.146
+   ],
+   "look": "White shelf with a rod across the far end",
+   "seen": [
+    "video-upstairs 138",
+    "video-upstairs 140"
+   ],
+   "basis": "the closet is seen from the door only",
+   "solid": false,
+   "mount": [
+    -6.8865,
+    0.741,
+    2.718
+   ]
+  },
+  {
+   "id": "closet-primary-clothes-5",
+   "asset": "clothes-row-primary-front",
+   "position": [
+    -6.93,
+    1.026,
+    3.424
+   ],
+   "rotation": 90,
+   "size": [
+    0.482,
+    0.585,
+    0.939
+   ],
+   "look": "A few tidy clothes",
+   "seen": [
+    "video-upstairs 138",
+    "video-upstairs 140"
+   ],
+   "basis": "the closet is seen from the door only",
+   "solid": false,
+   "mount": [
+    -6.93,
+    1.026,
+    4.363
+   ]
+  },
+  {
+   "id": "closet-primary-sweaters-3",
+   "asset": "sweaters-folded-stack",
+   "position": [
+    -7.12,
+    0.92,
+    4.463
+   ],
+   "rotation": 180,
+   "size": [
+    0.29,
+    0.257,
+    0.124
+   ],
+   "look": "Folded sweaters",
+   "seen": [
+    "video-upstairs 138",
     "video-upstairs 140"
    ],
    "basis": "the closet is seen from the door only",

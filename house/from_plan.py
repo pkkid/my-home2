@@ -16,6 +16,8 @@ IN, OUT, HALF = 0.35, 0.11, 0.1875                                     # stud li
 CEIL = 2.467                                                          # 8'-1 1/8"
 EXT, INT = 0.14, 0.114
 
+SIDE = dict(ridge=(4.352, 7.298), pitch=8 / 12)                         # the long roof beside bedroom 3: y and height of its ridge. Measured from the video (outside 0:12): 0.6 m higher and steeper than the plan
+side = lambda y: round(SIDE['ridge'][1] - (SIDE['ridge'][0] - y) * SIDE['pitch'], 3)
 Z = dict(basement=-2.638, garage=-0.42, main=0, upper=2.718)
 rooms = {}
 def room(id, level, name, floor, ceiling=CEIL, **kw): rooms[id] = dict(level=level, name=name, ceiling=ceiling, floor=floor, **kw)
@@ -50,7 +52,7 @@ room("hall-bath", "upper", "Hall bath", P((26.52, 24.05), (28.27, 22.02), (34.81
 room("primary-bath", "upper", "Primary bath", P((26.52, 28.28), (31.82, 28.28), (31.82, 30.68), (34.81, 30.68), (34.81, 35.65), (26.52, 35.65)))
 room("closet-bath", "upper", "Linen", box(32.2, 28.28, 34.81, 30.3))
 room("primary-bedroom", "upper", "Primary bedroom", box(35.19, 18.52, 47.32, 35.65), "vault", vault=dict(ridge=dict(y=Y(27.17), z=round(Z["upper"] + CEIL + 8.83 / 3 * F, 3)), eaves=[dict(y=Y(36), z=Z["upper"] + CEIL), dict(y=Y(18.34), z=Z["upper"] + CEIL)]))
-room("closet-primary", "upper", "Walk-in closet", box(41.2, 12.68, 47.32, 18.14), under=dict(a=[Y(27.17), round((17.25 + 8.83 * 7 / 12) * F - .24, 3)], b=[Y(12.0), round((17.25 + (8.83 - 15.17) * 7 / 12) * F - .24, 3)], note="The roof comes down over the front of the closet"))
+room("closet-primary", "upper", "Walk-in closet", box(41.2, 12.68, 47.32, 18.14), under=dict(a=[SIDE['ridge'][0], round(SIDE['ridge'][1] - .24, 3)], b=[Y(12.0), round(side(Y(12.0)) - .24, 3)], note="The roof comes down over the front of the closet, to 1.93 m at its end (upstairs video 2:18)"))
 room("bedroom-3", "upper", "Bedroom", P((27.86, 7.85), (39.32, 7.85), (39.32, 12.72), (38.3, 12.72), (38.3, 18.14), (27.86, 18.14)))
 room("closet-bedroom-3", "upper", "Closet", box(38.68, 13.1, 40.82, 18.14))
 
@@ -176,7 +178,7 @@ outline_upper = P((15.667 - o, 10 - o), (19 - o, 10 - o), (19 - o, 8 - o), (24.3
 outline_low = P((0, 7.33), (15.5, 7.33), (15.5, 10), (39.33, 10), (39.33, 22.17), (47.67, 22.17), (47.67, 36), (0, 36))
 z = lambda feet: round(feet * F, 3)
 M, S7 = 17.25, 7 / 12
-roofs = [dict(id="main-front", ridge=dict(y=Y(23), z=z(M + 13 * S7)), eave=dict(y=Y(10), z=z(M)), axis="y", pitch="7 in 12", covers="two story part, u 15.67 to 41.2"), dict(id="side-front", ridge=dict(y=Y(27.17), z=z(M + 8.83 * S7)), eave=dict(y=Y(2.2), z=z(M + (8.83 - 24.97) * S7)), axis="y", pitch="7 in 12", x=-5.97, covers="u 41.2 to 47.67: a long slope from a lower ridge down to the garage. Seen in the aerial photo"), dict(id="main-back", ridge=dict(y=Y(23), z=z(M + 13 * S7)), eave=dict(y=Y(36), z=z(M)), axis="y", pitch="7 in 12"),
+roofs = [dict(id="main-front", ridge=dict(y=Y(23), z=z(M + 13 * S7)), eave=dict(y=Y(10), z=z(M)), axis="y", pitch="7 in 12", covers="two story part, u 15.67 to 41.2"), dict(id="side-front", ridge=dict(y=SIDE["ridge"][0], z=SIDE["ridge"][1]), eave=dict(y=-2.8, z=side(-2.8)), axis="y", pitch="8 in 12", x=-5.97, covers="u 41.2 to 47.67: a long slope from a lower ridge down to the garage. Seen in the aerial photo, height from the video (outside 0:12)"), dict(id="main-back", ridge=dict(y=Y(23), z=z(M + 13 * S7)), eave=dict(y=Y(36), z=z(M)), axis="y", pitch="7 in 12"),
          dict(id="great-front", ridge=dict(y=Y(23.04), z=z(8.45 + 17.04 * S7)), eave=dict(y=Y(6), z=z(8.45)), axis="y", pitch="7 in 12", covers="study, great room, and porch"), dict(id="great-back", ridge=dict(y=Y(23.04), z=z(8.45 + 17.04 * S7)), eave=dict(y=Y(36), z=z(8.45 + (17.04 - 12.96) * S7)), axis="y", pitch="7 in 12"),
          *[dict(id=f"{n}-{s}", ridge=dict(x=X(c), z=z(e + w * p)), eave=dict(x=X(c + (w if s == "left" else -w)), z=z(e)), axis="x", pitch=f"{round(p * 12)} in 12", gable=True) for n, c, w, e, p in (("garage", 50.33, 11, 8.45, 8 / 12), ("study", 6, 6, 8.45, 10 / 12), ("bedroom", 33.5, 6.17, M, 9 / 12), ("dormer", 21.667, 2.67, M, 10 / 12)) for s in ("left", "right")]]
 grade = [("driveway at the garage", 50, -1, -.47), ("garage front left", 62, 0, -.5), ("porch step", 21.667, 2, -.52), ("dining bay", 33.5, 6.5, -.5), ("study front", 6, 5, -.62), ("study front right", -1, 5, -.75), ("south side", -2, 14, -1.15), ("south side by the filter", -3, 22, -1.75), ("great room back corner", -1.5, 35, -2.66), ("garage left", 62.3, 12, -.95), ("garage back left", 62.3, 23, -1.45), ("service door", 50, 23, -1.55), ("north wall", 48.7, 29, -1.95), ("north back corner", 48.7, 36, -2.45), ("patio", 24, 40, -2.68), ("patio far", 24, 50, -2.74), ("patio left", 40, 40, -2.62)]

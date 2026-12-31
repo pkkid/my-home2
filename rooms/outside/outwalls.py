@@ -164,7 +164,7 @@ def build(C):
     back = np.array([t for t in W if not bad(t.mean(0))], np.float32); mesh_of("back-outside", back, SIDING, role="dynamic")      # the measured house just behind everything, so no light gets in
     def lap(axis, value, sgn, u0=LOW, **kw): r = Region(coplanar(W, tuple(sgn * N[axis]), sgn * value), wall(axis, value, sgn), **kw); siding(side, r, u0, 9, LAP["pitch"], LAP["bottom"], LAP["deep"], rnd)
     for axis, v, s_, u0 in (("x", -7.959, -1, LOW), ("x", -12.123, -1, LOW), ("x", -5.97, -1, 4), ("x", -5.521, -1, 3), ("x", -0.845, -1, 3), ("x", 2.864, -1, LOW), ("y", 0.0, -1, 3), ("y", -0.719, -1, 5.0), ("y", -0.872, -1, 2.6), ("y", -1.329, -1, LOW), ("y", 0.6, -1, 4), ("y", -3.158, -1, 2.3), ("y", 3.635, 1, LOW),
-                             ("y", 7.882, 1, LOW), ("x", -5.364, 1, LOW), ("x", -1.748, 1, 2.6), ("x", 0.846, 1, 3), ("x", 1.862, 1, 2.6), ("x", 1.529, 1, LOW), ("x", -1.001, -1, LOW)): lap(axis, v, s_, u0)
+                             ("y", 7.882, 1, LOW), ("x", -5.364, 1, LOW), ("x", -5.35, 1, 2.4), ("x", -1.748, 1, 2.6), ("x", 0.846, 1, 3), ("x", 1.862, 1, 2.6), ("x", 1.529, 1, LOW), ("x", -1.001, -1, LOW)): lap(axis, v, s_, u0)
     lap("x", 6.638, 1, more=[[(4.30, LOW), (5.91, LOW), (5.91, slope("great-back", 5.91, DEEP)), (4.30, slope("great-back", 4.30, DEEP))]])      # behind the chimney
     H = HOUSE["chase"]; xs, ys = zip(*H["plan"]); cx, c0, c1, top = max(xs), min(ys), max(ys), H["top"]; none = np.zeros((0, 3, 3))
     for F, a, b, hi in ((wall("x", cx, 1), c0, c1, top + 0.05), (wall("y", c0, -1), 6.638, cx, top + 0.3), (wall("y", c1, 1), -cx, -6.638, top + 0.3)): siding(side, Region(none, F, more=[box(a, b, LOW, hi)]), LOW, 9, LAP["pitch"], LAP["bottom"], LAP["deep"], rnd, seams=False)
