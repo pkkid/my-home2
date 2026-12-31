@@ -149,6 +149,34 @@
    "look": "Second bulb of the same kind",
    "basis": "guess",
    "layer": "storage-bulbs"
+  },
+  {
+   "id": "closet-basement-light",
+   "asset": "light-bulb-porcelain",
+   "mount": [
+    -3.0,
+    0.64,
+    -0.348
+   ],
+   "rotation": 0,
+   "room": "closet-basement",
+   "kind": "ceiling",
+   "position": [
+    -3.0,
+    0.64,
+    -0.458
+   ],
+   "bulbs": 1,
+   "lumens": 800,
+   "color": "#ffd0a0",
+   "at_lamp": false,
+   "on_at": [
+    "early",
+    "day",
+    "night"
+   ],
+   "look": "Bare warm bulb in a porcelain base",
+   "basis": "ours, never filmed. On at first, because the closet has no window (owner: too dark)"
   }
  ],
  "switches": [
@@ -230,6 +258,28 @@
    "lights": [
     "storage-bulb",
     "storage-bulb-2"
+   ]
+  },
+  {
+   "id": "closet-basement-switch",
+   "asset": "switch-plate-toggle-single",
+   "room": "closet-basement",
+   "wall": "back",
+   "position": [
+    -1.95,
+    1.082,
+    -1.458
+   ],
+   "levers": [
+    {
+     "runs": [
+      "closet-basement-light"
+     ]
+    }
+   ],
+   "style": "white",
+   "lights": [
+    "closet-basement-light"
    ]
   }
  ]
