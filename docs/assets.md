@@ -178,6 +178,7 @@ Making it look real:
 - Avoid visible tiling on large floors, walls, siding, and lawn. The lawn map covers `LAWN` in `rooms/outside/room.py`: enlarge it and the outdoor
   probes together with the limits of the yard. On open ground, `untile` in `material.json` (the size of a patch in meters)
   mixes shifted copies of the texture.
+- Before changing an asset, look for every room that uses it: `grep -rl <asset-id> house/layout`. If only one of them should change, make a new asset (the half bath once got the long vanity of the hall bath).
 - Reuse shared materials. The same oak floor must look the same in every room.
 - Provide a lightmap UV set with no overlaps, and LODs for heavy assets.
 

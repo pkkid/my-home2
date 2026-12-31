@@ -408,7 +408,7 @@
    "id": "half-bath-vanity-light",
    "asset": "entry-vanity-light-nickel",
    "mount": [
-    -7.438,
+    -7.3345,
     3.691,
     2.06
    ],
@@ -416,7 +416,7 @@
    "room": "half-bath",
    "kind": "sconce",
    "position": [
-    -7.438,
+    -7.3345,
     3.816,
     1.97
    ],

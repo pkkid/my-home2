@@ -1,0 +1,25 @@
+{
+  "id": "half-bath-vanity",
+  "name": "Built-in maple vanity with two doors and a pale stone top",
+  "size": [
+    0.962,
+    0.585,
+    0.97
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 12000
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "main 3:48 to 3:55"
+  ],
+  "estimated": [
+    "depth, height of the doors"
+  ],
+  "moving": [],
+  "about": "Origin: floor, on the wall behind it, in the middle of its length. The splash on its right end (+x) stands against the window wall",
+  "size_tolerance": 0.02
+}

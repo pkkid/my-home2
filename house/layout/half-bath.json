@@ -3,28 +3,33 @@
  "items": [
   {
    "id": "half-bath-vanity",
-   "asset": "hall-bath-vanity",
+   "asset": "half-bath-vanity",
    "position": [
-    -7.438,
-    3.967,
+    -7.3345,
+    3.9855,
     0
    ],
    "rotation": 180,
    "size": [
-    0.76,
-    0.578,
+    0.962,
+    0.589,
     0.97
    ],
-   "look": "Maple vanity with a pale stone top and an undermount basin",
+   "look": "Built-in maple vanity with two doors under a plain front, pale stone top from wall to wall, undermount basin",
    "seen": "main 3:48 to 3:55",
-   "basis": "measured +/- 0.15"
+   "basis": "measured +/- 0.15",
+   "mount": [
+    -7.3345,
+    3.691,
+    0
+   ]
   },
   {
    "id": "half-bath-faucet",
    "asset": "primary-faucet-nickel",
    "position": [
-    -7.438,
-    3.776,
+    -7.3345,
+    3.781,
     0.87
    ],
    "rotation": 180,
@@ -43,7 +48,7 @@
    "id": "half-bath-mirror",
    "asset": "entry-mirror-arched-wood",
    "position": [
-    -7.438,
+    -7.3345,
     3.704,
     0.985
    ],
@@ -57,7 +62,7 @@
    "seen": "main 3:48 to 3:55",
    "basis": "measured +/- 0.15",
    "mount": [
-    -7.438,
+    -7.3345,
     3.691,
     0.985
    ],
@@ -67,7 +72,7 @@
    "id": "half-bath-plant",
    "asset": "plant-boxwood-small-white-pot",
    "position": [
-    -7.68,
+    -7.66,
     3.8,
     0.87
    ],
@@ -107,7 +112,7 @@
    "id": "half-bath-soap",
    "asset": "soap-pump-amber",
    "position": [
-    -7.235,
+    -7.52,
     3.775,
     0.87
    ],

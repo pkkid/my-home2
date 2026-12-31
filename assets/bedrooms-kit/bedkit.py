@@ -467,6 +467,36 @@ def rod_shelf(w):
     import sys; sys.path.insert(0, str(ROOT / "assets/closet-kit")); from things import rod_shelf as f; f(w)
 
 
+def panel_door(p, bd, F, x0, x1, z0, z1, s, r=.055):
+    """The parts of a cabinet door with a flat panel in a frame, on a cabinet whose front is at y=F. bd: makes a board of its wood."""
+    y = F - .020; p.extend([bd("d", (x0, y, z0), (x0 + r, y + .019, z1), "z", s), bd("d", (x1 - r, y, z0), (x1, y + .019, z1), "z", s + 1), bd("d", (x0 + r, y, z0), (x1 - r, y + .019, z0 + r), "x", s + 2), bd("d", (x0 + r, y, z1 - r), (x1 - r, y + .019, z1), "x", s + 3), bd("panel", (x0 + r - .002, y + .009, z0 + r - .002), (x1 - r + .002, y + .016, z1 - r + .002), "z", s + 4, 0)])
+
+
+def stone_top(outer, SX, cy, Z, H):
+    """A counter of pale stone with this outline and a hole for basin()."""
+    import bathkit as bk; hole = bk.rrect(.43, .29, .035, 5, SX, cy)
+    way = lambda p: math.atan2(p[1] - cy, p[0] - SX); near = lambda u, v: abs((u - v + math.pi) % (2 * math.pi) - math.pi); rim = []      # the outline gets as many points as the hole, each one straight outside of its partner, and the corners at the nearest one
+    for x, y in hole:
+        dx, dy = x - SX, y - cy; far = min(((ax - SX) * (by - ay) - (ay - cy) * (bx - ax)) / k for (ax, ay), (bx, by) in zip(outer, outer[1:] + outer[:1]) if abs(k := dx * (by - ay) - dy * (bx - ax)) > 1e-9 and ((ax - SX) * (by - ay) - (ay - cy) * (bx - ax)) / k > 0); rim.append((SX + dx * far, cy + dy * far))
+    for c_ in outer: free = min(range(len(hole)), key=lambda i: near(way(hole[i]), way(c_)) if rim[i] not in outer else 9); rim[free] = c_
+    turn = way(hole[0]) - .12; rim.sort(key=lambda p: (way(p) - turn) % (2 * math.pi))
+    top = bk.slab("top", rim, [hole], Z, H, "quartz-white-veined", ease=.0022, bottom=True); world_uv(top); return top
+
+
+def open_back(o, way):
+    """Takes away the side of a piece that nobody sees, against the wall. way: where that wall is."""
+    bm = bmesh.new(); bm.from_mesh(o.data); bm.normal_update(); n = Vector((*way, 0)).normalized(); bmesh.ops.delete(bm, geom=[f for f in bm.faces if f.normal.dot(n) > .99], context="FACES"); bm.to_mesh(o.data); bm.free(); world_uv(o)
+
+
+def basin(SX, cy, Z):
+    """The undermount basin with its drain."""
+    import bathkit as bk
+    R = [(bk.rrect(.45, .31, .045, 6, SX, cy), Z - .001), (bk.rrect(.436, .296, .040, 6, SX, cy), Z - .001), (bk.rrect(.432, .292, .040, 6, SX, cy), Z - .004), (bk.rrect(.424, .284, .042, 6, SX, cy), Z - .060), (bk.rrect(.400, .262, .050, 6, SX, cy), Z - .115), (bk.rrect(.340, .210, .060, 6, SX, cy), Z - .134), (bk.rrect(.20, .13, .05, 6, SX, cy), Z - .140), (bk.rrect(.046, .046, .022, 6, SX, cy), Z - .143)]
+    b = bk.loft("basin", [bk.lay(a, z) for a, z in R], "porcelain-white", angle=70)
+    if sum(f.normal.z * f.area for f in b.data.polygons if f.center.z < Z - .12) < 0: b.data.flip_normals()
+    d = turned("drain", [(0, Z - .137), (.012, Z - .137), (.017, Z - .139), (.0225, Z - .1405), (.0235, Z - .143), (.0225, Z - .146), (0, Z - .146)], "metal-nickel-brushed", 28); d.data.transform(Matrix.Translation((SX, cy, 0)))
+
+
 def oak_vanity():
     """Built-in maple vanity: drawers, two doors under the basin, more drawers, and a door, between two walls. Its pale stone top has an undermount basin and runs into a slanted corner at the right end.
     The wall is at y=0. The faucet stands at (SX, -.078) on z=.87."""
@@ -477,29 +507,32 @@ def oak_vanity():
     p += [bd("rail", (x0, F + .0004, z), (x1, F + .018, z + .030), "x", 11 + k) for k, z in enumerate((.10, Z - .030))] + [bd("kick", (x0, F + .060, 0), (x1 - .070, F + .075, .10), "x", 14), box("inside", (x0, F + .019, .10), (x1 - .02, F + .024, Z - .001), "wood-brown-black", 0), bd("bottom", (x0, F + .004, .10), (x1 - .070, F + .075, .108), "x", 15)]
     def pull(x, z, up):
         h, y = .045, F - .019; k = [(-h, 0), (-h * .9, .027), (0, .031), (h * .9, .027), (h, 0)]; q.append(rod("pull", bend([(x, y - d, z + u) if up else (x + u, y - d, z) for u, d in k], 4), .005, "metal-nickel-brushed", 10))
-    def door(x0, x1, z0, z1, s, r=.055):
-        y = F - .020; p.extend([bd("d", (x0, y, z0), (x0 + r, y + .019, z1), "z", s), bd("d", (x1 - r, y, z0), (x1, y + .019, z1), "z", s + 1), bd("d", (x0 + r, y, z0), (x1 - r, y + .019, z0 + r), "x", s + 2), bd("d", (x0 + r, y, z1 - r), (x1 - r, y + .019, z1), "x", s + 3), bd("panel", (x0 + r - .002, y + .009, z0 + r - .002), (x1 - r + .002, y + .016, z1 - r + .002), "z", s + 4, 0)])
+    door = lambda x0, x1, z0, z1, s: panel_door(p, bd, F, x0, x1, z0, z1, s)
     def drawer(x0, x1, z0, z1, s): p.append(bd("drawer", (x0, F - .020, z0), (x1, F - .001, z1), "x", s, .003)); pull((x0 + x1) / 2, (z0 + z1) / 2, False)
     m = (a + b) / 2; top = Z - .008; door(a + .008, m - .0015, .115, top, 20); door(m + .0015, b - .008, .115, top, 30); pull(m - .035, .66, True); pull(m + .035, .66, True)
     for k, (u, w) in enumerate(((x0 + .012, a - .008), (b + .008, c - .008))):
         for n, (z0, z1) in enumerate(((.690, top), (.408, .680), (.115, .398))): drawer(u, w, z0, z1, 40 + k * 10 + n * 3)
     door(c + .008, x1 - .012, .115, top, 70); pull(c + .043, .66, True); fuse("cabinet", p); fuse("pulls", q)
     S = "quartz-white-veined"; cy = -.300; g = .0035; e = L - g;      # clear of the walls: whatever reaches into them catches light from the next room
-    outer = [(-e, -D), (e, -D), (e, -.534 - g), (CUT, -g), (-e, -g)]; hole = bk.rrect(.43, .29, .035, 5, SX, cy)
-    way = lambda p: math.atan2(p[1] - cy, p[0] - SX); near = lambda u, v: abs((u - v + math.pi) % (2 * math.pi) - math.pi); rim = []      # the outline gets as many points as the hole, each one straight outside of its partner, and the corners at the nearest one
-    for x, y in hole:
-        dx, dy = x - SX, y - cy; far = min(((ax - SX) * (by - ay) - (ay - cy) * (bx - ax)) / k for (ax, ay), (bx, by) in zip(outer, outer[1:] + outer[:1]) if abs(k := dx * (by - ay) - dy * (bx - ax)) > 1e-9 and ((ax - SX) * (by - ay) - (ay - cy) * (bx - ax)) / k > 0); rim.append((SX + dx * far, cy + dy * far))
-    for c_ in outer: free = min(range(len(hole)), key=lambda i: near(way(hole[i]), way(c_)) if rim[i] not in outer else 9); rim[free] = c_
-    turn = way(hole[0]) - .12; rim.sort(key=lambda p: (way(p) - turn) % (2 * math.pi))
-    top = bk.slab("top", rim, [hole], Z, H, S, ease=.0022, bottom=True); world_uv(top)
+    outer = [(-e, -D), (e, -D), (e, -.534 - g), (CUT, -g), (-e, -g)]
+    top = stone_top(outer, SX, cy, Z, H)
     s = [box("splash", (-e, -.020, H - .0005), (CUT - .008, -g, H + .10), S, .002), box("splash", (-e, -D + .004, H - .0005), (-e + .020, -.0205, H + .10), S, .002)]; n = math.hypot(L - CUT, .534); r = box("splash", (.002, -.020, H - .0005), (n - .004, -g, H + .10), S, .002); r.data.transform(Matrix.Translation((CUT, 0, 0)) @ Matrix.Rotation(math.atan2(-.534, L - CUT), 4, "Z")); s.append(r)
-    for o, back in zip(s, ((0, 1), (-1, 0), (0, 1))):              # without their backs, which nobody sees
-        bm = bmesh.new(); bm.from_mesh(o.data); bm.normal_update(); n = Vector((*back, 0)) if o is not r else Vector((.534, L - CUT, 0)).normalized(); bmesh.ops.delete(bm, geom=[f for f in bm.faces if f.normal.dot(n) > .99], context="FACES"); bm.to_mesh(o.data); bm.free(); world_uv(o)
+    for o, back in zip(s, ((0, 1), (-1, 0), (.534, L - CUT))): open_back(o, back)
     fuse("counter", [top] + s)
-    R = [(bk.rrect(.45, .31, .045, 6, SX, cy), Z - .001), (bk.rrect(.436, .296, .040, 6, SX, cy), Z - .001), (bk.rrect(.432, .292, .040, 6, SX, cy), Z - .004), (bk.rrect(.424, .284, .042, 6, SX, cy), Z - .060), (bk.rrect(.400, .262, .050, 6, SX, cy), Z - .115), (bk.rrect(.340, .210, .060, 6, SX, cy), Z - .134), (bk.rrect(.20, .13, .05, 6, SX, cy), Z - .140), (bk.rrect(.046, .046, .022, 6, SX, cy), Z - .143)]
-    b = bk.loft("basin", [bk.lay(a, z) for a, z in R], "porcelain-white", angle=70)
-    if sum(f.normal.z * f.area for f in b.data.polygons if f.center.z < Z - .12) < 0: b.data.flip_normals()
-    d = turned("drain", [(0, Z - .137), (.012, Z - .137), (.017, Z - .139), (.0225, Z - .1405), (.0235, Z - .143), (.0225, Z - .146), (0, Z - .146)], "metal-nickel-brushed", 28); d.data.transform(Matrix.Translation((SX, cy, 0)))
+    basin(SX, cy, Z)
+
+
+def oak_vanity_small():
+    """Built-in maple vanity for a narrow room: two doors with round knobs under a plain front, and a pale stone top from wall to wall. The wall is at y=0. The faucet stands at (0, -.078) on z=.87."""
+    O = "wood-maple-cinnamon"; L, D, H, t = .4845, .560, .87, .030; F = -D + .026; Z = H - t; p = []; bd = lambda n, lo, hi, al, s, b=.0015: board(n, lo, hi, O, al, b, s); x = L - .004
+    p += [bd("stile", (-x, F, .10), (-x + .036, F + .018, Z), "z", 5), bd("stile", (x - .036, F, .10), (x, F + .018, Z), "z", 6), bd("stile", (-.020, F, .10), (.020, F + .018, .66), "z", 7)]
+    p += [bd("rail", (-x, F + .0004, a), (x, F + .018, a + .030), "x", 11 + k) for k, a in enumerate((.10, .650, Z - .030))] + [bd("kick", (-x, F + .060, 0), (x, F + .075, .10), "x", 14), box("inside", (-x, F + .019, .10), (x, F + .024, Z - .001), "wood-brown-black", 0), bd("bottom", (-x, F + .004, .10), (x, F + .075, .108), "x", 15), bd("front", (-x + .010, F - .020, .672), (x - .010, F - .001, Z - .008), "x", 40, .003)]
+    panel_door(p, bd, F, -x + .010, -.0015, .115, .660, 20); panel_door(p, bd, F, .0015, x - .010, .115, .660, 30); fuse("cabinet", p)
+    fuse("knobs", [place(turned("knob", [(0, 0), (.0065, 0), (.0060, .010), (.0085, .015), (.0145, .019), (.0155, .024), (.0125, .029), (0, .031)], "metal-nickel-brushed", 24), (k * .030, F - .020, .575), (0, -1, 0)) for k in (-1, 1)])
+    S = "quartz-white-veined"; cy = -.300; g = .0035; e = L - g; top = stone_top([(-e, -D), (e, -D), (e, -g), (-e, -g)], 0, cy, Z, H)
+    s = [box("splash", (-e, -.020, H - .0005), (e, -g, H + .10), S, .002), box("splash", (e - .020, -D + .004, H - .0005), (e, -.0205, H + .10), S, .002)]
+    for o, way in zip(s, ((0, 1), (1, 0))): open_back(o, way)
+    fuse("counter", [top] + s); basin(0, cy, Z)
 
 
 def wall_cloth(mat, W, H):
