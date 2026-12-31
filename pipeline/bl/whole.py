@@ -128,6 +128,12 @@ def gaps(zone_of):
         for name, low, door in ((o["id"], o["bottom"], solid), *([(f"{o['id']}-panes", 1.2, False)] if lifts else [])):      # of a closed garage door, only the top row has windows
             c = [[round(cx + along[0] * s * w, 3), round(cy + along[1] * s * w, 3), round(z + h, 3)] for s, h in ((-1, low), (1, low), (1, o["top"]), (-1, o["top"]))]
             out.append(dict(id=name, a=a, b=b, corners=c, way=[*way, 0], deep=o["depth"], **(dict(door=o["id"]) if door else {})))
+    low = [[q[i] for q in HOUSE["stairs"][1]["treads"][0]] for i in (0, 1)]; (x0, x1), y0 = (min(low[0]), max(low[0])), min(low[1])      # the foot of the basement stairs is open to the basement hall, without a doorway
+    for r in ("stairs", "basement-hall"):
+        if r not in zone_of: break
+    else:
+        z = Z["basement"]; h = z + ROOMS["basement-hall"]["ceiling"]
+        out.append(dict(id="basement-stairs", a=zone_of["stairs"], b=zone_of["basement-hall"], corners=[[x0, y0, z], [x1, y0, z], [x1, y0, round(h, 3)], [x0, y0, round(h, 3)]], way=[0, -1, 0], deep=0.012))
     for s in HOUSE["skylights"]:
         r = next(r for r in HOUSE["roofs"] if r["id"] == s["roof"]); (x0, x1), (y0, y1) = s["x"], s["y"]; on = lambda y: r["ridge"]["z"] + (r["eave"]["z"] - r["ridge"]["z"]) * (y - r["ridge"]["y"]) / (r["eave"]["y"] - r["ridge"]["y"]) + 0.06      # up in the roof, not at the ceiling, because visitors can walk around it
         zs = (max(r["skylight"]["z"]), min(r["skylight"]["z"])) if r.get("skylight") else (on(y0), on(y1)); far = math.hypot(y1 - y0, zs[1] - zs[0]); out.append(dict(id=s["id"], a=zone_of[s["room"]], b="outside", corners=[[x0, y0, round(zs[0], 3)], [x1, y0, round(zs[0], 3)], [x1, y1, round(zs[1], 3)], [x0, y1, round(zs[1], 3)]], way=[0, round((zs[0] - zs[1]) / far, 4), round((y1 - y0) / far, 4)], deep=0.3))
@@ -175,8 +181,9 @@ def main():
         a, b = [*(zone_of.get(r) for r in o["rooms"]), "outside"][:2]; doors = [e["id"] for e in cfg["opens"] if e.get("door", e["id"]) == o["id"]]
         if not a or not b or a == b or o["kind"] == "window" or b == "outside": continue
         ways.setdefault(a, {}).setdefault(b, []).append(doors); ways.setdefault(b, {}).setdefault(a, []).append(doors)
-        for e in cfg["opens"]:
-            if e["id"] in doors and b in cfg["zones"] and cfg["zones"][b].get("closet"): e["into"] = b
+        for e in cfg["opens"]:                                 # the closet behind a door, whichever side of the doorway it is on
+            for r in (a, b):
+                if e["id"] in doors and cfg["zones"].get(r, {}).get("closet"): e["into"] = r
     cfg["via"] = {}
     for a in ways:                                             # the shortest way from every room to every other, and the doors on it
         far, todo = {a: []}, [a]

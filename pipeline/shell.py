@@ -135,8 +135,8 @@ def stairs():
     first = [Polygon(t).bounds for t in T[:k - 1]]; y0, y1 = first[0][1], first[-1][3]; skirt = 0.05
     side = [(y0, -0.05), (y0, r + 0.03), (y1, top + 0.03), (y1, -0.05)]; tri = mf.Manifold.extrude(mf.CrossSection([np.array(side[::-1])]), skirt).rotate((90, 0, 90))
     walls = [tri.translate((sx1 - skirt, 0, 0)), tri.translate((land[0] - 0.012, 0, 0)), block(sx1 - skirt, sx1, y1 - 0.01, sy1, -0.05, top + 0.03)]
-    # Below the main floor, plain floor and wall between the stairs and the rooms next to them
-    inner = [block(land[0] - 0.012, land[0] + skirt - 0.012, y0, y1 + 0.01, zb, 0.0)]
+    # The basement stairs are a little wider than the flight above them. This closes the slot beside that flight in the main floor, no lower than the ceiling, or a loose piece of wall stands on the steps
+    inner = [block(low[0] - 0.01, land[0] + skirt - 0.012, y0, y1 + 0.01, zb + ROOMS["basement-hall"]["ceiling"], 0.0)]
     return [named(add(out), "stairs", "stairs"), named(add(down), "stairs", "basement-stairs"), named(add(walls), "wall", "stairs"), named(add(inner), "wall", "stairs")]
 
 
