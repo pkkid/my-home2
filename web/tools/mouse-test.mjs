@@ -41,6 +41,21 @@ await Promise.all(
       await page.goto(`${base}${path}?webgl`);
       await page.waitForFunction(() => window.lab || window.labError, null, { timeout: 240000 });
       check('no hint on the start screen', (await hint()) === '', await hint());
+      const gone = await page.evaluate(() => {
+        if (!lab.world) return []; // the plain house
+        const { openings, objects } = lab.world;
+        const hidden = o => {
+          let k = false;
+          o?.traverse(m => {
+            k ||= m.isMesh && !m.visible;
+          });
+          return k;
+        };
+        return openings
+          .filter(o => o.cfg.door && o.cfg.parts.some(p => hidden(objects.get(p.object))))
+          .map(o => o.cfg.id);
+      });
+      check('all shut doors are there', !gone.length, gone.join());
       await page.click('#enter');
       await wait(400);
       check('entering takes the mouse', (await locked()) && (await hint()) === '');

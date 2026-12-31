@@ -329,10 +329,12 @@ export class Arrival {
     mesh.receiveShadow = role !== 'glass' && role !== 'mirror';
     if ((mesh.material as any).userData.reflector) this.mirror(mesh, u);
     if (role !== 'light' && !u.soft && !moves) this.fixed.push(mesh);
-    const { insides } = world.view;
-    const inside = (key: string) => insides.set(key, [...(insides.get(key) ?? []), mesh]);
-    if (u.within) inside(`in ${u.within}`);
-    if (this.cfg.zones[u.zone]?.closet && !((mesh.userData.spot as Spot | undefined)?.size! > 1.1)) inside(u.zone);
+    if (u.within) this.inside(u.within, mesh);
+  }
+
+  private inside(piece: string, mesh: THREE.Mesh) {
+    const { insides } = this.world.view;
+    insides.set(piece, [...(insides.get(piece) ?? []), mesh]);
   }
 
   /** Never seen, only stops sunlight inside walls. */
@@ -953,9 +955,7 @@ export class Arrival {
       (m, q) => this.world.view.locate(m, this.c, { zone: q.zone }, [], 0),
     )) {
       this.c.group.add(mesh);
-      for (const k of [q.within ? `in ${q.within}` : '', this.cfg.zones[q.zone]?.closet ? q.zone : ''])
-        if (k && !mesh.name.endsWith('held'))
-          this.world.view.insides.set(k, [...(this.world.view.insides.get(k) ?? []), mesh]);
+      if (q.within && !mesh.name.endsWith('held')) this.inside(q.within, mesh);
     }
   }
 

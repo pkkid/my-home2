@@ -13,18 +13,17 @@ const SPOTS = [0.5, 0.06, 0.94, 0.28, 0.72];
 
 export class Seen {
   constructor(readonly world: World) {}
+  /** What stands in a piece of furniture with doors, by the name of the piece. */
   insides = new Map<string, THREE.Mesh[]>();
   /** Where the visitor is, and the rooms that can be seen from there. */
   zone = '';
   seen = new Set<Chunk>();
 
-  /** What stands behind a closed closet or fridge door is not drawn, unless the door is glass or the visitor is in there. The walls of a closet stay, because they show in the crack between its doors. */
+  /** What stands in a closed cabinet or fridge is not drawn, unless the door is glass. Closets are rooms: `paint` skips them behind shut doors. Never hide their meshes here, because the floor, the ceiling, and the door belong to the closet, too. */
   hide() {
-    for (const [zone, meshes] of this.insides) {
-      const doors = this.world.openings.filter(o =>
-        zone.startsWith('in ') ? o.cfg.id.startsWith(`${zone.slice(3)}/`) : o.cfg.into === zone,
-      );
-      const shown = !doors.length || zone === this.zone || doors.some(o => o.t > 0 || o.clear);
+    for (const [piece, meshes] of this.insides) {
+      const doors = this.world.openings.filter(o => o.cfg.id.startsWith(`${piece}/`));
+      const shown = !doors.length || doors.some(o => o.t > 0 || o.clear);
       for (const m of meshes) m.visible = shown;
     }
     this.world.carry?.shut(id => {
@@ -51,8 +50,10 @@ export class Seen {
     this.face(p);
     const zone = this.world.plan.zoneAt(p) || this.world.plan.outside.name;
     if (zone === this.zone && !force) return;
+    for (const z of [zone, this.zone])
+      if (this.world.cfg.zones[z]?.closet)
+        for (const c of this.world.chunks.values()) if (c.zones.includes(z)) c.late = true; // the light in closets is worked out for whoever is in there
     this.zone = zone;
-    this.hide();
     const seen = new Set(
       [...this.world.chunks.values()].filter(c => c.state === 'here' && this.world.loading.rank(c) === 0),
     );

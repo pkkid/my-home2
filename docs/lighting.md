@@ -116,8 +116,10 @@ Learned in phase 0, so the house avoids it:
 
 - Bake rooms with everything in its starting position. Moving parts use light probes,
   not lightmaps, so they look right at any angle.
-- Bake closet, pantry, fridge, and oven interiors separately, lit as if open. The doors of closets are taken away for it (`into`, `arrange()` in `bake.py`). They are
-  hidden while closed.
+- Bake closet, pantry, fridge, and oven interiors separately, lit as if open. The doors of closets are taken away for it (`into`, `arrange()` in `bake.py`). So
+  the walls, floor, and ceiling of a closet belong into the light map of the insides (`<chunk>-in`), never into that of the room, or they are black.
+- What stands in a closed cabinet or fridge is hidden. Closets are not: their doors and floors would go, too (they did, 2026-12-31). The engine skips
+  them anyway behind a shut door. In a shut closet, `through()` in `lighting.ts` takes the daylight away and keeps its own lamp on.
 - The fridge and oven have an interior light that comes on with the door.
 - Opening an exterior door lets daylight in. Bake that as an extra daylight layer for the
   foyer, for each time of day, and fade it in as the front door swings. Do the same for

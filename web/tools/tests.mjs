@@ -52,7 +52,7 @@ export const TESTS = {
   ),
   fade: off(ROOMS, rare('fade', 'no flash and no black picture while the time of day changes', 25)),
   menu: page('menu', 'the first screen in all its states', 32),
-  mouse: page('mouse', 'the game takes the mouse and gives it back', 12),
+  mouse: page('mouse', 'the game takes the mouse and gives it back, and no door is missing', 12),
   phone: off(ROOMS, page('phone', 'walking, doors, and buttons with fingers only', 53, '--upright')),
   mower: off(FEATURE, page('mower', 'riding, mowing, bumping into things, pulling it free', 22)),
   yard: off(FEATURE, rare('yard', 'umbrella, fans, percent mown', 17)),

@@ -135,9 +135,11 @@ export class Lighting {
     return w;
   }
 
-  /** The same for one room: an open outside door adds its daylight, and light from another room fades as the door between them closes. */
-  private through(w: Weights, zone: string, has: (layer: string) => boolean, c: Chunk) {
+  /** The same for one room: an open outside door adds its daylight, and light from another room fades as the door between them closes. Closets get
+   * their daylight through their doors as well. inside: this is the light map of the insides, where the lamp of a closet shines whether its door is open or not. */
+  private through(w: Weights, zone: string, has: (layer: string) => boolean, c: Chunk, inside = false) {
     const out: Weights = new Map();
+    const dim = this.world.cfg.zones[zone].closet ? this.daylightIn(zone) : 1;
     const via = this.world.cfg.via?.[zone];
     const open = !this.world.cfg.zones[zone].indoor;
     for (const [layer, v] of w) {
@@ -150,15 +152,15 @@ export class Lighting {
         if (!other) continue;
         name = `day-${other}`;
       } // this time of day is still on its way
-      if (!day && via) {
-        const from = this.world.cfg.zone_of?.[this.world.cfg.lamps[layer.slice(5)].room ?? ''] ?? '';
+      if (day) k *= dim;
+      const from = day ? '' : (this.world.cfg.zone_of?.[this.world.cfg.lamps[layer.slice(5)].room ?? ''] ?? '');
+      if (!day && via && !(inside && this.world.cfg.zones[from]?.closet && c.zones.includes(from))) {
         for (const d of new Set(
           (via[from] ?? []).map(id => this.world.openings.find(o => o.cfg.id === id)?.name ?? id),
         ))
           k *= this.world.plan.gap(d);
       }
       if (!day && zone === this.world.plan.outside.name) {
-        const from = this.world.cfg.zone_of?.[this.world.cfg.lamps[layer.slice(5)].room ?? ''];
         for (const s of this.shaded) if (s.zone === from && this.world.cfg.covers?.[s.name]?.all) k *= 1 - s.shut * 0.9;
       } // a lamp shines out through the windows
       let rest = k;
@@ -211,16 +213,25 @@ export class Lighting {
     for (const [d, share] of Object.entries(doors)) k -= share * (1 - this.world.plan.gap(d));
     return k;
   }
+  /** How much daylight gets into a closet: hardly any once all its doors are shut. */
+  private daylightIn(closet: string) {
+    const ways = (this.world.cfg.gaps ?? []).filter(g => g.a === closet || g.b === closet);
+    const open = Math.max(0, ...ways.map(g => (g.door ? this.world.plan.gap(g.door) : 1)));
+    return ways.length ? 0.02 + 0.98 * open : 1;
+  }
   private current: Weights = new Map();
 
   compose(c: Chunk) {
     c.late = false;
     for (const a of c.atlases) {
       const atlas = this.atlases.get(a)!;
-      const zone = this.world.cfg.zones[a] ? a : c.zones[0];
+      const inside = !this.world.cfg.zones[a];
+      const { zone: own } = this.world.view;
+      const shut = inside && this.world.cfg.zones[own]?.closet && c.zones.includes(own); // who stands in a closet sees nothing else of this light map once the door is shut
+      const zone = inside ? (shut ? own : c.zones[0]) : a;
       atlas.compose(
         this.world.renderer,
-        this.through(this.current, zone, atlas.has, c),
+        this.through(this.current, zone, atlas.has, c, inside),
         a === zone
           ? {
               key: this.ajar.key(zone),

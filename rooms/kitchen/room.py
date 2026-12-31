@@ -5,15 +5,15 @@ TOP = 1.40; HIGH = 2.283; BAND = (1.060, 1.128)
 
 
 def shell(C):
-    for room in ("kitchen", "pantry"): f = finish(room); [mesh_of(f"{room}-{k}", faces(k, room), f[k], atlas="kitchen") for k in ("floor", "ceiling")]
+    f = finish("kitchen"); [mesh_of(f"kitchen-{k}", faces(k, "kitchen"), f[k], atlas="kitchen") for k in ("floor", "ceiling")]
     def look(c, n):
         x, y, z = c
         if n[1] < -0.9 and y > 7.6 and x < -1.162 and 0.9 < z < HIGH: return SLATE
         if n[0] > 0.9 and x < -4.1 and y > 5.44 and 0.9 < z < TOP: return SLATE
         if n[1] > 0.9 and y < 3.8 and 0.9 < z < TOP and (-3.262 < x < -1.79 or -0.70 < x < 0.31): return SLATE
-    painted("kitchen", "kitchen", [(0, -1.162), (1, 5.44), (0, -3.262), (0, -1.79), (0, -0.70), (2, 0.9), (2, TOP), (2, HIGH)], look, shift={SLATE: (0, 1.014)}); painted("pantry", "kitchen", [], lambda c, n: None)
+    painted("kitchen", "kitchen", [(0, -1.162), (1, 5.44), (0, -3.262), (0, -1.79), (0, -0.70), (2, 0.9), (2, TOP), (2, HIGH)], look, shift={SLATE: (0, 1.014)})
     gap = {"gaps": []}
-    baseboards("kitchen", "kitchen", 0.13); baseboards("pantry", "kitchen", 0.13); return ["kitchen", "pantry"]
+    baseboards("kitchen", "kitchen", 0.13); return ["kitchen"]      # the pantry gets its walls like every closet, lit with its door open
 
 
 def extras(C):
