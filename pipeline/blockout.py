@@ -335,6 +335,7 @@ def mover(id, label, room, at, turn, parts, start=0, axis=None, angle=0, slide=N
 NAME = {"front-door": "front door", "deck-door": "deck door", "rec-slider": "sliding door", "pantry-door": "pantry", "entry-garage-door": "garage door"}
 closed = lambda o: "outside" in o["rooms"] or any(r.startswith("closet") or r in ("pantry", "shower") for r in o["rooms"]) or o["id"] == "entry-garage-door"
 for o in OPENINGS:
+    if o.get("opens") == "no" and "door" in o["kind"]: side = o["wall"] in ("left", "right"); boxes.append(("door", *o["center"], Z[o["level"]] + o["bottom"], *((0.05, o["width"]) if side else (o["width"], 0.05)), o["top"] - o["bottom"], 0, True))      # it never opens, but nobody gets through either
     if o.get("opens") != "yes": continue
     z, h, w = Z[o["level"]] + o["bottom"], o["top"] - o["bottom"], o["width"]; what = NAME.get(o["id"], "closet" if "closet" in o["id"] else "door"); start = 0 if closed(o) else 1
     if o.get("swing"):
@@ -414,7 +415,7 @@ def go(m, a, b, into):
     into += [[*r3(q), m] for q in p]
 def over(way, into): into += [[*r3(q), "stairs"] for q in way[1:]]; return way[-1]
 door_in, door_out = (X_ := next(o for o in OPENINGS if o["id"] == "deck-door")["center"])[0], X_[1]; sill = [(door_in, door_out - 0.5), (door_in, door_out + 0.55)]
-slide = next(o for o in OPENINGS if o["id"] == "rec-slider")["center"]; out_low = [(slide[0] - 0.45, slide[1] - 0.5), (slide[0] - 0.45, slide[1] + 0.7)]
+slide = next(o for o in OPENINGS if o["id"] == "rec-slider")["center"]; out_low = [(slide[0] - 0.45, slide[1] - 0.5), (slide[0] - 0.45, slide[1] + 0.7), (slide[0] - 0.45, 12.6)]      # straight on below the deck, which the map leaves out
 now, m = START, "low"
 for r in order[1:]:
     leg = []; want = "deck" if r == "deck" else {"upper": "up", "basement": "down"}.get(level_of(r), "low") if r in ROOMS else "low"; outdoors = r not in ROOMS

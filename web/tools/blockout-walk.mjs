@@ -442,15 +442,20 @@ try {
       p.fast = false;
       p.move.set(0, 0);
     });
+    /** The highest ceiling within 3 cm, because right on the edge between two ceilings rounding decides which one a ray meets. */
     const ceiling = () => {
-      const ray = new lab.THREE.Ray(p.feet.clone().setY(p.feet.y + 1.2), new lab.THREE.Vector3(0, 1, 0));
-      let y = 99;
-      for (const s of h.solids)
-        if (!s.object) {
-          const q = s.bvh.raycastFirst(ray, lab.THREE.DoubleSide);
-          if (q) y = Math.min(y, q.point.y);
-        }
-      return y;
+      const over = (x, z) => {
+        const from = p.feet.clone().add(new lab.THREE.Vector3(x, 1.2, z));
+        const ray = new lab.THREE.Ray(from, new lab.THREE.Vector3(0, 1, 0));
+        let y = 99;
+        for (const s of h.solids)
+          if (!s.object) {
+            const q = s.bvh.raycastFirst(ray, lab.THREE.DoubleSide);
+            if (q) y = Math.min(y, q.point.y);
+          }
+        return y;
+      };
+      return Math.max(over(0, 0.03), over(0, -0.03), over(0.03, 0), over(-0.03, 0));
     };
     let n = 0;
     res.out = [];
