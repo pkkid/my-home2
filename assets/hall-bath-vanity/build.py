@@ -1,4 +1,4 @@
-"""Maple vanity with a pale stone top and an undermount basin."""
+"""Built-in maple vanity from wall to wall with a pale stone top and an undermount basin. The top runs into the slanted corner of the room."""
 import sys
 from bl.common import *
 sys.path.insert(0, str(ROOT / "assets/bedrooms-kit"))

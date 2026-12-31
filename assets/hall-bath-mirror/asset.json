@@ -2,9 +2,9 @@
   "id": "hall-bath-mirror",
   "name": "Mirror in a pewter colored frame",
   "size": [
-    0.66,
+    1.0,
     0.022,
-    0.86
+    0.92
   ],
   "source": "build.py",
   "license": "made for this project",

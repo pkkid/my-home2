@@ -7,9 +7,10 @@ Numbers: `house/layout/hall-bath.json`. The tile and the pipe wall at the front 
 | Where | What is there |
 |---|---|
 | Left | White alcove tub, white subway tile to the ceiling, chrome fittings, curved rod, blue gray curtain pulled open |
-| Back wall | Toilet with two flower prints above, maple vanity with a pale stone top, framed mirror, light with three bowls |
-| Right wall | Towel bar |
+| Back wall | Toilet with two flower prints above, paper holder |
+| Right wall | Built-in maple vanity from the back wall to the front wall, its pale stone top runs into the slanted corner (owner, and the line on the plan). Framed mirror and a light with three bowls above the basin |
+| Slanted wall | Towel ring over the counter |
 
 Teal walls, white floor tile. **On the vanity:** soap, one small plant.
 
-**Guesses:** everything but the room itself and the three fixtures. Photos from the owner would settle it.
+**Guesses:** everything but the room itself, the three fixtures, and which way the vanity faces. Photos from the owner would settle it.

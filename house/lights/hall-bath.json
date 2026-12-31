@@ -4,16 +4,16 @@
    "id": "hall-bath-vanity-light",
    "asset": "sconce-bath-3-bowl-chrome",
    "mount": [
-    -1.872,
-    5.38,
+    -1.479,
+    4.8235,
     4.838
    ],
-   "rotation": 0,
+   "rotation": 270,
    "room": "hall-bath",
    "kind": "sconce",
    "position": [
-    -1.872,
-    5.241,
+    -1.618,
+    4.8235,
     4.838
    ],
    "bulbs": 3,

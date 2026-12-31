@@ -468,21 +468,38 @@ def rod_shelf(w):
 
 
 def oak_vanity():
-    """Maple vanity with two paneled doors and a drawer, a pale stone top with a backsplash, and an undermount basin. The faucet stands at (0, 0.19) on z=0.87."""
+    """Built-in maple vanity: drawers, two doors under the basin, more drawers, and a door, between two walls. Its pale stone top has an undermount basin and runs into a slanted corner at the right end.
+    The wall is at y=0. The faucet stands at (SX, -.078) on z=.87."""
     import bathkit as bk
-    O = "wood-maple-cinnamon"; W, D, H, t = .76, .55, .87, .030; X = W / 2 - .012; F, B = -D / 2 + .022, D / 2; Z = H - t; p = []; q = []; bd = lambda n, lo, hi, al, s, b=.0015: board(n, lo, hi, O, al, b, s)
-    for s in (-1, 1): p.append(bd("side", (s * X, F, 0), (s * (X - .018), B, Z), "z", 3 + s))
-    p += [bd("stile", (s * X, F - .001, .10), (s * (X - .036), F + .018, Z), "z", 7 + s) for s in (-1, 1)] + [bd("rail", (-X + .036, F, Z - .030), (X - .036, F + .018, Z), "x", 11), bd("rail", (-X + .036, F, .10), (X - .036, F + .018, .130), "x", 12), bd("rail", (-X + .036, F, .640), (X - .036, F + .018, .665), "x", 13), bd("kick", (-X + .018, F + .06, 0), (X - .018, F + .075, .10), "x", 14), box("inside", (-X + .02, F + .019, .11), (X - .02, F + .03, .69), "wood-brown-black", 0)]
+    O = "wood-maple-cinnamon"; L, D, H, t = .8965, .560, .87, .030; SX = -.340; CUT = .2775; F = -D + .026; Z = H - t; p = []; q = []; bd = lambda n, lo, hi, al, s, b=.0015: board(n, lo, hi, O, al, b, s)
+    x0, a, b, c, x1 = -L + .002, -.655, -.025, .345, L - .002      # where one front ends and the next begins
+    p += [bd("stile", (x - .020 if 0 < k < 4 else x if k == 0 else x - .036, F, .10), (x + .020 if 0 < k < 4 else x + .036 if k == 0 else x, F + .018, Z), "z", 5 + k) for k, x in enumerate((x0, a, b, c, x1))]
+    p += [bd("rail", (x0, F + .0004, z), (x1, F + .018, z + .030), "x", 11 + k) for k, z in enumerate((.10, Z - .030))] + [bd("kick", (x0, F + .060, 0), (x1 - .070, F + .075, .10), "x", 14), box("inside", (x0, F + .019, .10), (x1 - .02, F + .024, Z - .001), "wood-brown-black", 0), bd("bottom", (x0, F + .004, .10), (x1 - .070, F + .075, .108), "x", 15)]
+    def pull(x, z, up):
+        h, y = .045, F - .019; k = [(-h, 0), (-h * .9, .027), (0, .031), (h * .9, .027), (h, 0)]; q.append(rod("pull", bend([(x, y - d, z + u) if up else (x + u, y - d, z) for u, d in k], 4), .005, "metal-nickel-brushed", 10))
     def door(x0, x1, z0, z1, s, r=.055):
         y = F - .020; p.extend([bd("d", (x0, y, z0), (x0 + r, y + .019, z1), "z", s), bd("d", (x1 - r, y, z0), (x1, y + .019, z1), "z", s + 1), bd("d", (x0 + r, y, z0), (x1 - r, y + .019, z0 + r), "x", s + 2), bd("d", (x0 + r, y, z1 - r), (x1 - r, y + .019, z1), "x", s + 3), bd("panel", (x0 + r - .002, y + .009, z0 + r - .002), (x1 - r + .002, y + .016, z1 - r + .002), "z", s + 4, 0)])
-    door(-X + .020, -.002, .115, .652, 20); door(.002, X - .020, .115, .652, 30); p.append(bd("drawer", (-X + .020, F - .020, .660), (X - .020, F - .001, Z - .008), "x", 40, .003))
-    for x, z in ((-.045, .56), (.045, .56)): q += [rod("pull", bend([(x, F - .019, z - .045), (x, F - .046, z - .040), (x, F - .050, z), (x, F - .046, z + .040), (x, F - .019, z + .045)], 4), .005, "metal-nickel-brushed", 10)]
-    q += [rod("pull", bend([(-.05, F - .019, .748), (-.045, F - .046, .748), (0, F - .050, .748), (.045, F - .046, .748), (.05, F - .019, .748)], 4), .005, "metal-nickel-brushed", 10)]; fuse("cabinet", p); fuse("pulls", q)
-    S = "quartz-white-veined"; cy = -.035; top = bk.slab("top", bk.rrect(W, D, .004, 5), [bk.rrect(.43, .29, .035, 5, 0, cy)], Z, H, S, ease=.0022, bottom=True); world_uv(top); splash = box("splash", (-W / 2, D / 2 - .020, H - .0005), (W / 2, D / 2, H + .10), S, .002); world_uv(splash); fuse("counter", [top, splash])
-    R = [(bk.rrect(.45, .31, .045, 6, 0, cy), Z - .001), (bk.rrect(.436, .296, .040, 6, 0, cy), Z - .001), (bk.rrect(.432, .292, .040, 6, 0, cy), Z - .004), (bk.rrect(.424, .284, .042, 6, 0, cy), Z - .060), (bk.rrect(.400, .262, .050, 6, 0, cy), Z - .115), (bk.rrect(.340, .210, .060, 6, 0, cy), Z - .134), (bk.rrect(.20, .13, .05, 6, 0, cy), Z - .140), (bk.rrect(.046, .046, .022, 6, 0, cy), Z - .143)]
+    def drawer(x0, x1, z0, z1, s): p.append(bd("drawer", (x0, F - .020, z0), (x1, F - .001, z1), "x", s, .003)); pull((x0 + x1) / 2, (z0 + z1) / 2, False)
+    m = (a + b) / 2; top = Z - .008; door(a + .008, m - .0015, .115, top, 20); door(m + .0015, b - .008, .115, top, 30); pull(m - .035, .66, True); pull(m + .035, .66, True)
+    for k, (u, w) in enumerate(((x0 + .012, a - .008), (b + .008, c - .008))):
+        for n, (z0, z1) in enumerate(((.690, top), (.408, .680), (.115, .398))): drawer(u, w, z0, z1, 40 + k * 10 + n * 3)
+    door(c + .008, x1 - .012, .115, top, 70); pull(c + .043, .66, True); fuse("cabinet", p); fuse("pulls", q)
+    S = "quartz-white-veined"; cy = -.300; g = .0035; e = L - g;      # clear of the walls: whatever reaches into them catches light from the next room
+    outer = [(-e, -D), (e, -D), (e, -.534 - g), (CUT, -g), (-e, -g)]; hole = bk.rrect(.43, .29, .035, 5, SX, cy)
+    way = lambda p: math.atan2(p[1] - cy, p[0] - SX); near = lambda u, v: abs((u - v + math.pi) % (2 * math.pi) - math.pi); rim = []      # the outline gets as many points as the hole, each one straight outside of its partner, and the corners at the nearest one
+    for x, y in hole:
+        dx, dy = x - SX, y - cy; far = min(((ax - SX) * (by - ay) - (ay - cy) * (bx - ax)) / k for (ax, ay), (bx, by) in zip(outer, outer[1:] + outer[:1]) if abs(k := dx * (by - ay) - dy * (bx - ax)) > 1e-9 and ((ax - SX) * (by - ay) - (ay - cy) * (bx - ax)) / k > 0); rim.append((SX + dx * far, cy + dy * far))
+    for c_ in outer: free = min(range(len(hole)), key=lambda i: near(way(hole[i]), way(c_)) if rim[i] not in outer else 9); rim[free] = c_
+    turn = way(hole[0]) - .12; rim.sort(key=lambda p: (way(p) - turn) % (2 * math.pi))
+    top = bk.slab("top", rim, [hole], Z, H, S, ease=.0022, bottom=True); world_uv(top)
+    s = [box("splash", (-e, -.020, H - .0005), (CUT - .008, -g, H + .10), S, .002), box("splash", (-e, -D + .004, H - .0005), (-e + .020, -.0205, H + .10), S, .002)]; n = math.hypot(L - CUT, .534); r = box("splash", (.002, -.020, H - .0005), (n - .004, -g, H + .10), S, .002); r.data.transform(Matrix.Translation((CUT, 0, 0)) @ Matrix.Rotation(math.atan2(-.534, L - CUT), 4, "Z")); s.append(r)
+    for o, back in zip(s, ((0, 1), (-1, 0), (0, 1))):              # without their backs, which nobody sees
+        bm = bmesh.new(); bm.from_mesh(o.data); bm.normal_update(); n = Vector((*back, 0)) if o is not r else Vector((.534, L - CUT, 0)).normalized(); bmesh.ops.delete(bm, geom=[f for f in bm.faces if f.normal.dot(n) > .99], context="FACES"); bm.to_mesh(o.data); bm.free(); world_uv(o)
+    fuse("counter", [top] + s)
+    R = [(bk.rrect(.45, .31, .045, 6, SX, cy), Z - .001), (bk.rrect(.436, .296, .040, 6, SX, cy), Z - .001), (bk.rrect(.432, .292, .040, 6, SX, cy), Z - .004), (bk.rrect(.424, .284, .042, 6, SX, cy), Z - .060), (bk.rrect(.400, .262, .050, 6, SX, cy), Z - .115), (bk.rrect(.340, .210, .060, 6, SX, cy), Z - .134), (bk.rrect(.20, .13, .05, 6, SX, cy), Z - .140), (bk.rrect(.046, .046, .022, 6, SX, cy), Z - .143)]
     b = bk.loft("basin", [bk.lay(a, z) for a, z in R], "porcelain-white", angle=70)
     if sum(f.normal.z * f.area for f in b.data.polygons if f.center.z < Z - .12) < 0: b.data.flip_normals()
-    d = turned("drain", [(0, Z - .137), (.012, Z - .137), (.017, Z - .139), (.0225, Z - .1405), (.0235, Z - .143), (.0225, Z - .146), (0, Z - .146)], "metal-nickel-brushed", 28); d.data.transform(Matrix.Translation((0, cy, 0)))
+    d = turned("drain", [(0, Z - .137), (.012, Z - .137), (.017, Z - .139), (.0225, Z - .1405), (.0235, Z - .143), (.0225, Z - .146), (0, Z - .146)], "metal-nickel-brushed", 28); d.data.transform(Matrix.Translation((SX, cy, 0)))
 
 
 def wall_cloth(mat, W, H):
