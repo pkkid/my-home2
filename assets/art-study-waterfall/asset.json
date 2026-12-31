@@ -1,0 +1,23 @@
+{
+  "id": "art-study-waterfall",
+  "name": "City at a waterfall, brown frame",
+  "size": [
+    0.9,
+    0.022,
+    0.53
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, cropped from one video frame. Only for this walkthrough",
+  "budget": {
+    "triangles": 3000
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-main 83"
+  ],
+  "estimated": [
+    "size, within 3 cm"
+  ],
+  "moving": []
+}

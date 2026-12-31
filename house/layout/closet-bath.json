@@ -1,0 +1,272 @@
+{
+ "room": "closet-bath",
+ "items": [
+  {
+   "id": "closet-bath-shelf-1",
+   "asset": "primary-closet-wire-shelf",
+   "position": [
+    -3.608,
+    5.698,
+    3.138
+   ],
+   "rotation": 180,
+   "size": [
+    0.786,
+    0.4,
+    0.032
+   ],
+   "look": "White wire shelf",
+   "seen": [
+    "video-upstairs 201"
+   ],
+   "basis": "measured +/- 0.05",
+   "solid": false
+  },
+  {
+   "id": "closet-bath-shelf-2",
+   "asset": "primary-closet-wire-shelf",
+   "position": [
+    -3.608,
+    5.698,
+    3.518
+   ],
+   "rotation": 180,
+   "size": [
+    0.786,
+    0.4,
+    0.032
+   ],
+   "look": "White wire shelf",
+   "seen": [
+    "video-upstairs 201"
+   ],
+   "basis": "measured +/- 0.05",
+   "solid": false
+  },
+  {
+   "id": "closet-bath-shelf-3",
+   "asset": "primary-closet-wire-shelf",
+   "position": [
+    -3.608,
+    5.698,
+    3.898
+   ],
+   "rotation": 180,
+   "size": [
+    0.786,
+    0.4,
+    0.032
+   ],
+   "look": "White wire shelf",
+   "seen": [
+    "video-upstairs 201"
+   ],
+   "basis": "measured +/- 0.05",
+   "solid": false
+  },
+  {
+   "id": "closet-bath-shelf-4",
+   "asset": "primary-closet-wire-shelf",
+   "position": [
+    -3.608,
+    5.698,
+    4.278
+   ],
+   "rotation": 180,
+   "size": [
+    0.786,
+    0.4,
+    0.032
+   ],
+   "look": "White wire shelf",
+   "seen": [
+    "video-upstairs 201"
+   ],
+   "basis": "measured +/- 0.05",
+   "solid": false
+  },
+  {
+   "id": "closet-bath-shelf-5",
+   "asset": "primary-closet-wire-shelf",
+   "position": [
+    -3.608,
+    5.698,
+    4.638
+   ],
+   "rotation": 180,
+   "size": [
+    0.786,
+    0.4,
+    0.032
+   ],
+   "look": "White wire shelf",
+   "seen": [
+    "video-upstairs 201"
+   ],
+   "basis": "measured +/- 0.05",
+   "solid": false
+  },
+  {
+   "id": "closet-bath-towels-1",
+   "asset": "towels-folded-stack-white",
+   "position": [
+    -3.798,
+    5.7,
+    3.168
+   ],
+   "rotation": 180,
+   "size": [
+    0.344,
+    0.284,
+    0.174
+   ],
+   "look": "Folded towels",
+   "seen": [
+    "video-upstairs 201"
+   ],
+   "basis": "tidied",
+   "solid": false
+  },
+  {
+   "id": "closet-bath-towels-2",
+   "asset": "towels-folded-stack-beige",
+   "position": [
+    -3.418,
+    5.7,
+    3.168
+   ],
+   "rotation": 180,
+   "size": [
+    0.342,
+    0.287,
+    0.131
+   ],
+   "look": "Folded towels",
+   "seen": [
+    "video-upstairs 201"
+   ],
+   "basis": "tidied",
+   "solid": false
+  },
+  {
+   "id": "closet-bath-towels-3",
+   "asset": "towels-folded-stack-beige",
+   "position": [
+    -3.798,
+    5.7,
+    3.548
+   ],
+   "rotation": 180,
+   "size": [
+    0.342,
+    0.287,
+    0.131
+   ],
+   "look": "Folded towels",
+   "seen": [
+    "video-upstairs 201"
+   ],
+   "basis": "tidied",
+   "solid": false
+  },
+  {
+   "id": "closet-bath-towels-4",
+   "asset": "towels-folded-stack-slate",
+   "position": [
+    -3.448,
+    5.7,
+    3.548
+   ],
+   "rotation": 180,
+   "size": [
+    0.206,
+    0.259,
+    0.16
+   ],
+   "look": "Folded towels",
+   "seen": [
+    "video-upstairs 201"
+   ],
+   "basis": "tidied",
+   "solid": false
+  },
+  {
+   "id": "closet-bath-towels-5",
+   "asset": "towels-folded-stack-white",
+   "position": [
+    -3.418,
+    5.7,
+    3.928
+   ],
+   "rotation": 180,
+   "size": [
+    0.344,
+    0.284,
+    0.174
+   ],
+   "look": "Folded towels",
+   "seen": [
+    "video-upstairs 201"
+   ],
+   "basis": "tidied",
+   "solid": false
+  },
+  {
+   "id": "closet-bath-towels-6",
+   "asset": "towels-folded-stack-slate",
+   "position": [
+    -3.778,
+    5.7,
+    3.928
+   ],
+   "rotation": 180,
+   "size": [
+    0.206,
+    0.259,
+    0.16
+   ],
+   "look": "Folded towels",
+   "seen": [
+    "video-upstairs 201"
+   ],
+   "basis": "tidied",
+   "solid": false
+  },
+  {
+   "id": "closet-bath-towels-7",
+   "asset": "towels-folded-stack-white",
+   "position": [
+    -3.778,
+    5.7,
+    4.308
+   ],
+   "rotation": 180,
+   "size": [
+    0.344,
+    0.284,
+    0.174
+   ],
+   "look": "Folded towels",
+   "seen": [
+    "video-upstairs 201"
+   ],
+   "basis": "tidied",
+   "solid": false
+  }
+ ],
+ "art": [],
+ "inside": [],
+ "finishes": {
+  "walls": {
+   "front": "#d9d6d1",
+   "back": "#d9d6d1",
+   "left": "#d9d6d1",
+   "right": "#d9d6d1"
+  },
+  "ceiling": "#f1efeb",
+  "floor_material": "tile-floor-white"
+ },
+ "trim": {
+  "baseboard": 0.13
+ }
+}

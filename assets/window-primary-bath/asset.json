@@ -1,0 +1,19 @@
+{
+  "id": "window-primary-bath",
+  "name": "Small window of the primary bath, no grids",
+  "size": [
+    0.7540000081062317,
+    0.17100000381469727,
+    1.059000015258789
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "origin": "custom",
+  "seen": "video-upstairs 180 to 204",
+  "estimated": "depth in the wall, locks",
+  "moving": [],
+  "status": "done"
+}

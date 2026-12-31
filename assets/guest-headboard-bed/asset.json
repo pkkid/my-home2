@@ -1,0 +1,53 @@
+{
+  "id": "guest-headboard-bed",
+  "name": "Queen bed on a black base, in front of a deep black headboard box with a hinged lid",
+  "size": [
+    1.62,
+    2.4,
+    1.1
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-basement 138 to 148, 160"
+  ],
+  "estimated": [
+    "inside of the box, base, exact sizes"
+  ],
+  "moving": [],
+  "seats": [
+    {
+      "position": [
+        -0.38,
+        0.1,
+        0.62
+      ],
+      "facing": 0,
+      "kind": "lie",
+      "eye": 1.02,
+      "stand": [
+        -1.2,
+        -0.3
+      ]
+    },
+    {
+      "position": [
+        0.38,
+        0.1,
+        0.62
+      ],
+      "facing": 0,
+      "kind": "lie",
+      "eye": 1.02,
+      "stand": [
+        1.2,
+        -0.3
+      ]
+    }
+  ]
+}

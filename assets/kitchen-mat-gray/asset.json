@@ -1,0 +1,23 @@
+{
+ "id": "kitchen-mat-gray",
+ "name": "Dark mat in front of the sink",
+ "size": [
+  1.2,
+  0.48,
+  0.016
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 1500
+ },
+ "origin": "floor",
+ "status": "done",
+ "seen": [
+  "video-main 176 to 179"
+ ],
+ "estimated": [
+  "size"
+ ],
+ "moving": []
+}

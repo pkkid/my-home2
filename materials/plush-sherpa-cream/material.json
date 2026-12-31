@@ -1,0 +1,19 @@
+{
+  "id": "plush-sherpa-cream",
+  "about": "Curly cream sherpa",
+  "source": "drawn by assets/bedrooms-kit/fabrics.py",
+  "license": "made for this project",
+  "size_m": [
+    0.12,
+    0.12
+  ],
+  "roughness": 0.95,
+  "sheen": 0.45,
+  "sheen_color": "#f5f0e6",
+  "sheen_roughness": 0.45,
+  "normal_strength": 0.7,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

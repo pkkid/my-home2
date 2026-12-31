@@ -1,0 +1,23 @@
+{
+  "id": "garage-basket-chains",
+  "name": "Practice basket for disc golf: a ring of chains over a wire basket on a pole",
+  "size": [
+    0.62,
+    0.62,
+    1.396
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 30000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-outside 142, 156"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": []
+}

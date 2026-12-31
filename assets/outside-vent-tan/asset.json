@@ -1,0 +1,25 @@
+{
+ "id": "outside-vent-tan",
+ "name": "Tan wall vent with four slats",
+ "size": [
+  0.2,
+  0.055,
+  0.2
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 1500
+ },
+ "origin": "wall",
+ "status": "done",
+ "seen": [
+  "video-outside 111"
+ ],
+ "estimated": [
+  "Size"
+ ],
+ "moving": [],
+ "opens": [],
+ "seats": []
+}

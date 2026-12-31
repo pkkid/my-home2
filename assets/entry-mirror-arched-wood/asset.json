@@ -1,0 +1,24 @@
+{
+  "id": "entry-mirror-arched-wood",
+  "name": "Arched mirror in a thin wooden frame",
+  "size": [
+    0.58,
+    0.026,
+    0.86
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-main 188 to 242"
+  ],
+  "estimated": [
+    "exact sizes, hidden sides"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02
+}

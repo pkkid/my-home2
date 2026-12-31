@@ -1,0 +1,56 @@
+{
+ "id": "primary-bed-king-tufted-tan",
+ "name": "King bed, tan upholstery, headboard with two rows of buttons",
+ "size": [
+  1.98,
+  2.17,
+  1.13
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 26000
+ },
+ "status": "done",
+ "seen": [
+  "video-upstairs 126 to 134",
+  "video-upstairs 162",
+  "video-upstairs 215.5"
+ ],
+ "estimated": [
+  "lower part of the headboard",
+  "slats"
+ ],
+ "moving": [],
+ "size_tolerance": 0.02,
+ "seats": [
+  {
+   "position": [
+    -0.47,
+    0.4,
+    0.62
+   ],
+   "facing": 0,
+   "kind": "lie",
+   "eye": 1.04,
+   "stand": [
+    -1.35,
+    -0.1
+   ]
+  },
+  {
+   "position": [
+    0.47,
+    0.4,
+    0.62
+   ],
+   "facing": 0,
+   "kind": "lie",
+   "eye": 1.04,
+   "stand": [
+    1.35,
+    -0.1
+   ]
+  }
+ ]
+}

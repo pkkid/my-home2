@@ -14,6 +14,7 @@ import { dimmed, pressing, spread, through } from './edges';
 import { Echo } from './mirrors';
 import type { Ghost } from './ghost';
 import type { Gloss } from './gloss';
+import { poolWater } from './pool';
 import type { Sky } from './sky';
 import type { Wind } from './wind';
 import { type Atlas, ProbeVolume } from './layers';
@@ -90,6 +91,8 @@ export interface Spec {
   screen_reflections?: boolean;
   sun?: { direction: number[]; irradiance: number[] };
   sky_irradiance_up?: number[];
+  /** Water: how much of each color a meter of it swallows. */
+  absorb_per_m?: number[];
 }
 /** A part of the scene with its own light probes and reflections. lo and hi are its walls, in house axes. */
 export interface Room {
@@ -125,6 +128,8 @@ export interface Place {
   /** The plane of the doorway between room and other, where the box around the room is not enough to tell them apart. way points to the other. */
   doorway?: { id: string; at: THREE.Vector3; way: THREE.Vector3 };
   lamp?: string;
+  /** The water of a pool, see pool.ts. */
+  pool?: boolean;
   own?: string;
   /** A material of its own that still shares its shader, for things whose color changes. */
   tag?: string;
@@ -209,6 +214,8 @@ export class Materials {
   sky?: Sky;
   /** What stirs the curtains. Set it before anything is built. */
   drapes?: Drapes;
+  /** What moves the water of the pool. Set it before anything is built. */
+  wind?: Wind;
   /** Where the lawn has been mown. Set it before the ground is built. */
   cut?: Cut;
   /** Dust and pollen. Set it before anything is built. */
@@ -453,6 +460,7 @@ export class Materials {
       at.beside ? `beside-${at.beside.room.name}` : '',
       at.tag ?? '',
       at.dull ? 'dull' : '',
+      at.pool ? 'pool' : '',
     ].join('|');
     if (!this.cache.has(key))
       this.cache.set(
@@ -480,6 +488,12 @@ export class Materials {
     const s = await this.spec(id, at.dull);
     const has = s.packed ?? [];
     const { room, other, picture, lamp } = at;
+    if (at.pool && this.sky && this.wind) {
+      const m = poolWater(s, room, this.sky, this.wind);
+      m.userData.over.userData.id = `${id}-surface`;
+      still(m.userData.over);
+      return m;
+    }
     const metal = (s.metallic ?? 0) >= 0.5;
     const lawn = id === 'ground-lawn' && !!this.cut;
     const shower = id.startsWith('glass-shower');

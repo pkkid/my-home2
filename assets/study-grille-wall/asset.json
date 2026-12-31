@@ -1,0 +1,23 @@
+{
+  "id": "study-grille-wall",
+  "name": "White return grille, two halves",
+  "size": [
+    0.4,
+    0.013,
+    0.25
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-main 71.5"
+  ],
+  "estimated": [
+    "slats"
+  ],
+  "moving": []
+}

@@ -180,7 +180,7 @@ for (let m = 2; m < 15; m++) {
 assert.equal(carries(15, open, 'outside').loud, 0);
 assert.ok(carries(3, { loud: 0.06, clear: 0.15 }, 'office').loud < 0.06);
 assert.ok(carries(2, { ...open, far: 16 }, 'office').loud === 0);
-assert.ok(carries(5, open, 'basement').echo > 5 * carries(5, open, 'outside').echo);
+assert.ok(carries(5, open, 'garage').echo > 5 * carries(5, open, 'outside').echo);
 // Without keys there are no voices
 assert.equal(relay({}).ready, false);
 assert.equal(relay({ ...keys, USAGE_TOKEN: '' }).ready, false);

@@ -1,0 +1,65 @@
+{
+  "id": "dining-sofa-leather-cream",
+  "name": "Cream leather sofa, three cushions, rolled arms",
+  "size": [
+    2.24,
+    0.92,
+    0.9
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 26000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 12 to 30"
+  ],
+  "estimated": [
+    "depth and hidden sides"
+  ],
+  "moving": [],
+  "size_tolerance": 0.03,
+  "seats": [
+    {
+      "position": [
+        -0.6,
+        -0.14,
+        0.45
+      ],
+      "facing": 0,
+      "eye": 1.16,
+      "stand": [
+        -0.6,
+        -0.8
+      ]
+    },
+    {
+      "position": [
+        0,
+        -0.14,
+        0.45
+      ],
+      "facing": 0,
+      "eye": 1.16,
+      "stand": [
+        0,
+        -0.8
+      ]
+    },
+    {
+      "position": [
+        0.6,
+        -0.14,
+        0.45
+      ],
+      "facing": 0,
+      "eye": 1.16,
+      "stand": [
+        0.6,
+        -0.8
+      ]
+    }
+  ]
+}

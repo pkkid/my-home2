@@ -54,7 +54,7 @@ export class Chess {
   private drawn = '';
 
   constructor(private at: ChessTable) {
-    this.set = new ChessSet(at.world, at.at);
+    this.set = new ChessSet(at.world, at.at, at.chunk);
     this.bar.id = 'board';
     this.bar.hidden = true;
     this.tip.id = 'chesstip';

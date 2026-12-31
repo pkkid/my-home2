@@ -1,0 +1,47 @@
+{
+  "id": "entry-dryer-white",
+  "name": "White dryer with a plain white door, opens",
+  "size": [
+    0.69,
+    0.78,
+    1.1
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 22000
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-main 188 to 242"
+  ],
+  "estimated": [
+    "exact sizes, hidden sides"
+  ],
+  "moving": [
+    {
+      "object": "door",
+      "type": "hinge",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "travel": 115
+    }
+  ],
+  "opens": [
+    {
+      "say": "dryer",
+      "parts": [
+        "door"
+      ],
+      "free": true
+    }
+  ],
+  "surfaces": {
+    "top": 1.0
+  },
+  "size_tolerance": 0.02
+}

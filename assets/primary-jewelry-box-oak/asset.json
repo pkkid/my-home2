@@ -1,0 +1,24 @@
+{
+ "id": "primary-jewelry-box-oak",
+ "name": "Small oak jewelry chest with fluted corners and four drawers",
+ "size": [
+  0.24,
+  0.16,
+  0.31
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 6000
+ },
+ "status": "done",
+ "seen": [
+  "video-upstairs 134",
+  "video-upstairs 136"
+ ],
+ "estimated": [
+  "size, from known sizes in the same frame"
+ ],
+ "moving": [],
+ "size_tolerance": 0.03
+}

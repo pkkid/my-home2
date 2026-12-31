@@ -1,0 +1,25 @@
+{
+  "id": "dining-chess-black-white",
+  "name": "Black and white chess set",
+  "size": [
+    0.42,
+    0.42,
+    0.104
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 30000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 12 to 30"
+  ],
+  "estimated": [
+    "depth and hidden sides"
+  ],
+  "moving": [],
+  "size_tolerance": 0.012,
+  "loose": true
+}

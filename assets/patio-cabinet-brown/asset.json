@@ -1,0 +1,58 @@
+{
+ "id": "patio-cabinet-brown",
+ "name": "Brown resin storage cabinet with two doors",
+ "size": [
+  1.43,
+  0.82,
+  1.72
+ ],
+ "size_tolerance": 0.05,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 8000
+ },
+ "origin": "floor",
+ "status": "draft",
+ "seen": [
+  "video-outside 1:52",
+  "video-outside 1:54"
+ ],
+ "estimated": [
+  "Inside, depth"
+ ],
+ "moving": [
+  {
+   "object": "door-left",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": -105,
+   "default": 0
+  },
+  {
+   "object": "door-right",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": 105,
+   "default": 0
+  }
+ ],
+ "opens": [
+  {
+   "say": "cabinet",
+   "parts": [
+    "door-left",
+    "door-right"
+   ]
+  }
+ ],
+ "seats": []
+}

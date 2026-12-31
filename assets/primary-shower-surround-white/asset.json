@@ -1,0 +1,33 @@
+{
+ "id": "primary-shower-surround-white",
+ "name": "Large shower in one piece, white acrylic: floor, three walls, raised corners with shelves and seats, a rail",
+ "size": [
+  1.606,
+  0.725,
+  1.93
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 14000
+ },
+ "status": "done",
+ "origin": "floor",
+ "seen": [
+  "video-upstairs 193.5 to 198"
+ ],
+ "estimated": [
+  "size of the raised corners"
+ ],
+ "moving": [],
+ "wash": [
+  [
+   -0.7,
+   -0.25
+  ],
+  [
+   0.7,
+   0.24
+  ]
+ ]
+}

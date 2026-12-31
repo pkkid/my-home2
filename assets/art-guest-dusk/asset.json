@@ -1,0 +1,23 @@
+{
+  "id": "art-guest-dusk",
+  "name": "Purple hills at dusk, canvas, in the place of a family photo",
+  "size": [
+    0.305,
+    0.02,
+    0.244
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: drawn for this project",
+  "budget": {
+    "triangles": 2500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-basement 158"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": []
+}

@@ -27,12 +27,14 @@ import { Life } from './life';
 import { Picker } from './picker';
 import { ReflectionProbe } from './reflections';
 import { FRET } from './duet';
+import { switched } from './switched';
 import { normal, type BathConfig, type ChunkConfig, type DoesConfig, type SceneConfig, type TvConfig } from './scene';
 import { eyesOf } from './stature';
 import { breathe, moved } from './still';
 import { Flat } from './flat';
 import { Tv } from './tv';
 import { tsl } from './tsl';
+import { on, START } from '../house';
 import { Foley } from './foley';
 import { Hearing } from './hearing';
 import { Outdoors } from './outdoors';
@@ -332,13 +334,19 @@ export class World {
     this.shaders = new Warm(renderer, this.scene);
   }
 
+  /** The camera where a visit begins. */
+  get start() {
+    const { start, cameras } = this.cfg;
+    return [start, START].find(n => n && cameras[n]) ?? Object.keys(cameras)[0];
+  }
+
   // ------------------------------------------------ loading
 
   /** Loads the whole house as it looks at the first time of day, so that nobody ever sees a room without its walls. Sharper pictures, the other times
    *  of day, and the lamps that are off come later, in the background. */
   async load(id: string, draw: () => void, progress: (share: number) => void) {
     this.loading.dir = `${this.base}/${id}`;
-    const cfg = (this.cfg = normal(await (await load(`${this.loading.dir}/scene.json`)).json()));
+    const cfg = (this.cfg = switched(normal(await (await load(`${this.loading.dir}/scene.json`)).json())));
     const passes = !!cfg.clock && !!cfg.times[daytime()] && !halted();
     const start = passes ? daytime() : Object.keys(cfg.times)[0];
     this.sky = new Sky(this.renderer, this.scene, this.quality);
@@ -361,7 +369,7 @@ export class World {
       this.day.greets = darkens();
     }
 
-    const eye = toThree(cfg.cameras[cfg.start ?? Object.keys(cfg.cameras)[0]].eye);
+    const eye = toThree(cfg.cameras[this.start].eye);
     const house = [...this.chunks.values()];
     this.view.zone = this.plan.zoneAt(eye) || this.plan.outside.name;
     this.camera.position.copy(eye);
@@ -479,6 +487,7 @@ export class World {
       this.ghost,
     );
     this.materials.sky = this.sky;
+    this.materials.wind = this.wind;
     this.materials.drapes = this.drapes;
     this.life = new Life(this, this.plan.outside, {
       free: (a, b) => {
@@ -497,8 +506,8 @@ export class World {
     );
     if (cfg.lawn)
       this.materials.cut = new Cut(cfg.lawn.area, (x, y) => !!this.grass?.open(x, y), undefined, cfg.stops?.own);
-    if (cfg.lawn) this.grime = this.materials.grime = new Grime(this.renderer);
-    if (cfg.lawn) this.plots = this.materials.beds = new Beds();
+    if (cfg.lawn && on.chores) this.grime = this.materials.grime = new Grime(this.renderer);
+    if (cfg.lawn && on.chores) this.plots = this.materials.beds = new Beds();
     if (cfg.stops) this.solids.push(barrier(cfg.stops));
   }
 
@@ -679,7 +688,8 @@ export class World {
           this.grass = new Grass(cfg.lawn!, b, this.sky, outside, this.wind, this.quality.grass, this.materials.cut);
           this.scene.add(this.grass.group);
           this.materials.cut?.ready(this.renderer);
-          if (cfg.stops?.own) {
+          if (!on.chores) this.materials.cut?.tidy(this.renderer); // nobody has to mow, so it always is
+          if (cfg.stops?.own && on.chores) {
             this.weeds = new Weeds(
               cfg.stops.own,
               this.grass,
@@ -1125,9 +1135,16 @@ export class World {
       sounds.hold(id, name, at, this.power.has(zone) && far < (sounds.holds(id) ? 3.4 : 3) && v.loud > 0.5);
     }; // machines that only show up close, and not through a floor
     for (const s of this.shoals) near(`${s.item} filter`, 'filter', s.at, this.plan.zoneAt(s.at));
-    const f = this.cfg.placed?.['kitchen-fridge'];
-    if (f) near('fridge', 'fridge', at.set(f[0], f[2] + 0.4, -f[1]), 'kitchen');
+    for (const [n, f] of this.fridges) near(n, 'fridge', at.set(f[0], f[2] + 0.4, -f[1]), this.plan.zoneAt(at));
   }
+
+  /** Everything that hums like a fridge, by its name. */
+  private get fridges() {
+    return (this.humming ??= Object.entries(this.cfg.placed ?? {}).filter(([n]) =>
+      /(^|-)(fridge|freezer)(-\d+)?$/.test(n),
+    ));
+  }
+  private humming?: [string, number[]][];
 
   /** The people in windows and black screens, right before the picture. */
   mirrored(camera: THREE.PerspectiveCamera) {

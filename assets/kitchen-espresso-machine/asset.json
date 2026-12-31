@@ -1,0 +1,24 @@
+{
+ "id": "kitchen-espresso-machine",
+ "name": "Espresso machine, brushed steel",
+ "size": [
+  0.28,
+  0.386,
+  0.41
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 9000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-main 172, 176"
+ ],
+ "estimated": [
+  "details"
+ ],
+ "moving": [],
+ "size_tolerance": 0.03
+}

@@ -1,0 +1,90 @@
+{
+ "room": "closet-entry",
+ "items": [
+  {
+   "id": "closet-entry-shelf",
+   "asset": "entry-closet-rod",
+   "position": [
+    -4.9785,
+    5.911,
+    1.599
+   ],
+   "rotation": 0,
+   "size": [
+    1.28,
+    0.34,
+    0.146
+   ],
+   "look": "White closet shelf with a chrome rod, 1.28 m",
+   "seen": "never seen open",
+   "basis": "staging",
+   "mount": [
+    -4.9785,
+    6.081,
+    0
+   ]
+  },
+  {
+   "id": "closet-entry-coats",
+   "asset": "clothes-row-foyer-left",
+   "position": [
+    -5.0,
+    5.796,
+    0.55
+   ],
+   "rotation": 90,
+   "size": [
+    0.523,
+    0.547,
+    1.114
+   ],
+   "look": "Three coats side by side on hangers",
+   "seen": "never seen open",
+   "basis": "staging",
+   "mount": [
+    -5.0,
+    5.796,
+    1.645
+   ],
+   "touches": [
+    "closet-entry-shelf"
+   ]
+  },
+  {
+   "id": "closet-entry-box",
+   "asset": "storage-box-lid-gray",
+   "position": [
+    -5.2,
+    5.93,
+    1.745
+   ],
+   "rotation": 0,
+   "size": [
+    0.38,
+    0.28,
+    0.2
+   ],
+   "look": "Gray cloth box with a lid and a label holder",
+   "seen": "never seen open",
+   "basis": "staging",
+   "on": "closet-entry-shelf",
+   "solid": false
+  }
+ ],
+ "art": [],
+ "inside": [],
+ "surfaces": {},
+ "finishes": {
+  "walls": {
+   "front": "#e6e0d4",
+   "back": "#e6e0d4",
+   "left": "#e6e0d4",
+   "right": "#e6e0d4"
+  },
+  "ceiling": "#efede8",
+  "floor_material": "tile-floor-slate-plank"
+ },
+ "trim": {
+  "baseboard": 0.13
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "id": "outside-roof-vent-gray",
+ "name": "Metal vent pipe with a flashing cone, for a roof of 7 in 12",
+ "size": [
+  0.33,
+  0.39,
+  0.55
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 4000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-outside 108"
+ ],
+ "estimated": [
+  "flashing",
+  "shown clean"
+ ],
+ "moving": []
+}

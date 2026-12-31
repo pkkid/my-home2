@@ -1,0 +1,39 @@
+{
+ "id": "kitchen-dinette-chair",
+ "name": "Dining chair, cream, open oval back, dark wood seat",
+ "size": [
+  0.476,
+  0.59,
+  0.98
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 9000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-main 133 to 137"
+ ],
+ "estimated": [
+  "size, +/- 0.02"
+ ],
+ "moving": [],
+ "size_tolerance": 0.03,
+ "seats": [
+  {
+   "position": [
+    0,
+    -0.02,
+    0.45
+   ],
+   "facing": 0,
+   "eye": 1.18,
+   "stand": [
+    0,
+    -0.6
+   ]
+  }
+ ]
+}

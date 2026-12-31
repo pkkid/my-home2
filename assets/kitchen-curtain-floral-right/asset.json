@@ -1,0 +1,24 @@
+{
+ "id": "kitchen-curtain-floral-right",
+ "name": "Cream curtain with brown flowers, tied back, right side",
+ "size": [
+  0.7,
+  0.13,
+  2.2
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 22000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-main 133 to 137, 184"
+ ],
+ "estimated": [
+  "width, tieback on the right one"
+ ],
+ "moving": [],
+ "size_tolerance": 0.06
+}

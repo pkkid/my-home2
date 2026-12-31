@@ -1,0 +1,24 @@
+{
+  "id": "dining-ottoman-ivory",
+  "name": "Ivory linen ottoman",
+  "size": [
+    0.62,
+    0.5,
+    0.43
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4500
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 12 to 30"
+  ],
+  "estimated": [
+    "depth and hidden sides"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02
+}

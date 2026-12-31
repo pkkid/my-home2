@@ -1,0 +1,16 @@
+{
+  "id": "ceiling-tile-fissured",
+  "color": "#ffffff",
+  "roughness": 0.95,
+  "metallic": 0,
+  "size_m": [
+    0.6096,
+    0.6096
+  ],
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  },
+  "source": "drawn by materials/osb-board/make.py",
+  "license": "made for this project"
+}

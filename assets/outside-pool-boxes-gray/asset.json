@@ -1,0 +1,26 @@
+{
+ "id": "outside-pool-boxes-gray",
+ "name": "Three gray switch boxes with their pipes",
+ "size": [
+  1.134,
+  0.126,
+  1.02
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 9000
+ },
+ "origin": "wall",
+ "status": "done",
+ "seen": [
+  "video-outside 56",
+  "video-outside 57"
+ ],
+ "estimated": [
+  "Runs of the pipes"
+ ],
+ "moving": [],
+ "opens": [],
+ "seats": []
+}

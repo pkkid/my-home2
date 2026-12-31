@@ -1,0 +1,24 @@
+{
+  "id": "dining-chandelier-nickel-bell",
+  "name": "Nickel chandelier with five white glass bells",
+  "size": [
+    0.72,
+    0.7,
+    0.745
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 34000
+  },
+  "origin": "ceiling",
+  "status": "done",
+  "seen": [
+    "video-main 12 to 30"
+  ],
+  "estimated": [
+    "depth and hidden sides"
+  ],
+  "moving": [],
+  "size_tolerance": 0.04
+}

@@ -1,0 +1,26 @@
+{
+  "id": "bedroom-2-microphone-arm",
+  "name": "Microphone on a spring arm, clamped to a desk",
+  "size": [
+    0.42,
+    0.35,
+    0.47
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 14000
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-upstairs 58",
+    "video-upstairs 60"
+  ],
+  "estimated": [
+    "microphone"
+  ],
+  "moving": [],
+  "size_tolerance": 0.12,
+  "about": "Origin: on the desk top at the clamp"
+}

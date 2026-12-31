@@ -1,16 +1,9 @@
 // The time of day, and which lamps, fans, and screens are on.
 import * as THREE from 'three/webgpu';
+import { ROOMS } from '../house';
 import { DEAD } from './breakers';
 import { type World, type Lever, type Screen } from './world';
 
-/** What is on for those who come in the dark: the foyer, the stairs with the upper hall, the kitchen, and both lamps beside the big bed. */
-const WELCOME = [
-  'foyer-flush-light',
-  'stairs-chandelier',
-  'kitchen-lights',
-  'primary-lamp-bath-side',
-  'primary-lamp-window-side',
-];
 export interface Fan {
   room: string;
   object: THREE.Object3D;
@@ -97,8 +90,13 @@ export class Day {
     for (const [n, l] of this.lamps) {
       const at = this.world.cfg.lamps[n].on_at;
       if (at && !l.chosen && !this.world.cfg.lamps[n].inside && !this.world.cfg.lamps[n].with)
-        this.setLamp(n, at.includes(time) || (this.greets && WELCOME.includes(n)), instant);
+        this.setLamp(n, at.includes(time) || (this.greets && this.welcomes(n)), instant);
     }
+  }
+  /** Whether this lamp is on for those who come in the dark. */
+  private welcomes(name: string) {
+    const { room = '', tv, fire } = this.world.cfg.lamps[name];
+    return !tv && !fire && ROOMS.welcome.includes(room);
   }
   /** Somebody came at night, or just before. Then a few lights are on in the house until the morning. */
   greets = false;
@@ -113,14 +111,14 @@ export class Day {
   /** Whether a lamp has power. Flames and the light of the sky need none. */
   fed(name: string) {
     const l = this.world.cfg.lamps[name];
-    return !!l.fire || name === 'basement-moon' || this.world.power.has(l.room);
+    return !!l.fire || /-moon$/.test(name) || this.world.power.has(l.room);
   }
 
   /** A room lost its power: what somebody has to switch on again goes off. */
   cut() {
     for (const s of this.screens) if (s.tv.on && !this.fed(s.cfg.lamp)) this.setLamp(s.cfg.lamp, false);
     this.world.desks.cut();
-    if (!this.world.power.has('living')) this.world.headset.cut();
+    if (!this.world.power.has(this.world.where)) this.world.headset.cut();
   }
 
   get lit() {

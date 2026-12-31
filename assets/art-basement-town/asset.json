@@ -1,0 +1,23 @@
+{
+  "id": "art-basement-town",
+  "name": "Bright naive painting of a small town, wide bronze frame, tan mat",
+  "size": [
+    0.75,
+    0.03,
+    0.62
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, cropped from the video",
+  "budget": {
+    "triangles": 2500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-basement 4, 8"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": []
+}

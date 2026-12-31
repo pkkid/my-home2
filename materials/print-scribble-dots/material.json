@@ -1,0 +1,15 @@
+{
+  "id": "print-scribble-dots",
+  "color": "#ffffff",
+  "roughness": 0.92,
+  "metallic": 0,
+  "size_m": [
+    2.36,
+    2.2
+  ],
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "drawn by materials/osb-board/make.py",
+  "license": "made for this project"
+}

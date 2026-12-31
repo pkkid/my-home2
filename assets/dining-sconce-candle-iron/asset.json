@@ -1,0 +1,23 @@
+{
+  "id": "dining-sconce-candle-iron",
+  "name": "Black iron wall sconce with a pillar candle",
+  "size": [
+    0.1,
+    0.12,
+    0.41
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-main 12 to 30"
+  ],
+  "estimated": [
+    "depth and hidden sides"
+  ],
+  "moving": []
+}

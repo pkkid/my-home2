@@ -1,0 +1,25 @@
+{
+  "id": "art-bedroom-2-fox",
+  "name": "Cartoon fox over comic panels, oak frame",
+  "size": [
+    0.58,
+    0.02,
+    0.72
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-upstairs 28",
+    "video-upstairs 54",
+    "video-upstairs 68"
+  ],
+  "estimated": [
+    "our own design in place of the real picture"
+  ],
+  "moving": []
+}

@@ -1,0 +1,47 @@
+{
+  "id": "dining-clock-carved",
+  "name": "Carved walnut mantel clock",
+  "size": [
+    0.33,
+    0.12,
+    0.498
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 12 to 30"
+  ],
+  "estimated": [
+    "depth and hidden sides"
+  ],
+  "moving": [
+    {
+      "object": "hand-hour",
+      "type": "spin",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "travel": 360,
+      "default": 0
+    },
+    {
+      "object": "hand-minute",
+      "type": "spin",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "travel": 360,
+      "default": 0
+    }
+  ],
+  "size_tolerance": 0.02
+}

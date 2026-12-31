@@ -1,0 +1,1005 @@
+{
+ "room": "great-room",
+ "items": [
+  {
+   "id": "great-room-rug",
+   "asset": "great-room-rug",
+   "position": [
+    4.42,
+    4.78,
+    0
+   ],
+   "rotation": 0,
+   "size": [
+    2.44,
+    3.05,
+    0.008
+   ],
+   "look": "Ivory and blue gray floral rug, 8 by 10 ft",
+   "seen": "M 1:32-2:13",
+   "basis": "measured +/- 0.08",
+   "solid": false
+  },
+  {
+   "id": "great-room-sofa-leather",
+   "asset": "great-room-sofa-leather",
+   "position": [
+    4.5,
+    2.925,
+    0
+   ],
+   "rotation": 180,
+   "size": [
+    2.27,
+    0.95,
+    0.9
+   ],
+   "look": "Cream leather sofa under the mirror",
+   "seen": "M 1:32-2:13",
+   "basis": "measured +/- 0.08"
+  },
+  {
+   "id": "great-room-pillow-ivory",
+   "asset": "great-room-pillow-ivory",
+   "position": [
+    4.46,
+    3.05,
+    0.475
+   ],
+   "rotation": 180,
+   "size": [
+    0.54,
+    0.22,
+    0.3
+   ],
+   "look": "Ivory lumbar pillow",
+   "seen": "M 1:32-2:13",
+   "basis": "measured +/- 0.08",
+   "on": "great-room-sofa-leather",
+   "solid": false
+  },
+  {
+   "id": "great-room-pillow-sprigs",
+   "asset": "great-room-pillow-sprigs",
+   "position": [
+    3.93,
+    3.06,
+    0.475
+   ],
+   "rotation": 176,
+   "size": [
+    0.54,
+    0.22,
+    0.3
+   ],
+   "look": "Ivory lumbar pillow with printed sprigs",
+   "seen": "M 1:32-2:13",
+   "basis": "measured +/- 0.08",
+   "on": "great-room-sofa-leather",
+   "solid": false
+  },
+  {
+   "id": "great-room-sofa-cream",
+   "asset": "great-room-sofa-cream",
+   "position": [
+    3.0,
+    4.9,
+    0
+   ],
+   "rotation": 90,
+   "size": [
+    2.12,
+    1.02,
+    0.9
+   ],
+   "look": "Deep cream sofa, its back to the kitchen",
+   "seen": "M 1:32-2:13",
+   "basis": "measured +/- 0.08"
+  },
+  {
+   "id": "great-room-pillow-sage",
+   "asset": "great-room-pillow-sage",
+   "position": [
+    3.1,
+    4.5,
+    0.5
+   ],
+   "rotation": 94,
+   "size": [
+    0.44,
+    0.12,
+    0.44
+   ],
+   "look": "Square pillow in ribbed sage",
+   "seen": "M 1:32-2:13",
+   "basis": "measured +/- 0.08",
+   "on": "great-room-sofa-cream",
+   "solid": false
+  },
+  {
+   "id": "great-room-throw",
+   "asset": "great-room-throw-green",
+   "position": [
+    2.8,
+    5.406,
+    0.464
+   ],
+   "rotation": 90,
+   "size": [
+    0.85,
+    0.7,
+    0.6
+   ],
+   "look": "Moss green plush throw over the back of the cream sofa",
+   "seen": "M 1:32-2:13",
+   "basis": "measured +/- 0.08",
+   "on": "great-room-sofa-cream",
+   "touches": [
+    "great-room-sofa-cream"
+   ],
+   "solid": false
+  },
+  {
+   "id": "great-room-armchair-cream",
+   "asset": "great-room-armchair-cream",
+   "position": [
+    2.9,
+    6.88,
+    0
+   ],
+   "rotation": 48,
+   "size": [
+    1.0,
+    0.95,
+    0.88
+   ],
+   "look": "Cream chair by the back window",
+   "seen": "M 1:32-2:13",
+   "basis": "measured +/- 0.08"
+  },
+  {
+   "id": "great-room-ottoman",
+   "asset": "great-room-ottoman-cream",
+   "position": [
+    3.53,
+    6.31,
+    0
+   ],
+   "rotation": 48,
+   "size": [
+    0.76,
+    0.56,
+    0.45
+   ],
+   "look": "Ottoman of the cream chair",
+   "seen": "M 1:32-2:13",
+   "basis": "measured +/- 0.08"
+  },
+  {
+   "id": "great-room-armchair-wood",
+   "asset": "great-room-armchair-wood",
+   "position": [
+    5.78,
+    3.86,
+    0
+   ],
+   "rotation": 284,
+   "size": [
+    0.746,
+    0.8,
+    0.93
+   ],
+   "look": "Open armchair, dark wood with cream diamond cloth",
+   "seen": "M 1:32-2:13",
+   "basis": "measured +/- 0.08"
+  },
+  {
+   "id": "great-room-pillow-garden",
+   "asset": "great-room-pillow-garden",
+   "position": [
+    5.838,
+    3.875,
+    0.455
+   ],
+   "rotation": 284,
+   "size": [
+    0.44,
+    0.12,
+    0.44
+   ],
+   "look": "Square pillow with a garden print",
+   "seen": "M 1:44, 1:53",
+   "basis": "measured +/- 0.08",
+   "on": "great-room-armchair-wood",
+   "solid": false
+  },
+  {
+   "id": "great-room-fireplace",
+   "asset": "great-room-fireplace",
+   "position": [
+    6.244,
+    5.09,
+    0
+   ],
+   "rotation": 270,
+   "size": [
+    1.77,
+    0.505,
+    1.368
+   ],
+   "look": "Stone fireplace, white mantel, black gas insert. Not lit",
+   "seen": "M 1:32-2:13",
+   "basis": "measured +/- 0.08",
+   "mount": [
+    6.497,
+    5.09,
+    0
+   ]
+  },
+  {
+   "id": "great-room-tv",
+   "asset": "tv-great-room-70in",
+   "position": [
+    6.461,
+    4.99,
+    1.435
+   ],
+   "rotation": 270,
+   "size": [
+    1.56,
+    0.07,
+    0.8785
+   ],
+   "look": "70 inch TV above the mantel, off",
+   "seen": "M 1:32-2:13",
+   "basis": "measured +/- 0.08",
+   "solid": false
+  },
+  {
+   "id": "great-room-soundbar",
+   "asset": "soundbar-black",
+   "position": [
+    6.45,
+    4.99,
+    2.335
+   ],
+   "rotation": 270,
+   "size": [
+    1.1,
+    0.09,
+    0.06
+   ],
+   "look": "Soundbar above the TV",
+   "seen": "M 1:32-2:13",
+   "basis": "measured +/- 0.08",
+   "solid": false
+  },
+  {
+   "id": "great-room-table-oval",
+   "asset": "great-room-table-oval",
+   "position": [
+    4.6,
+    4.75,
+    0.008
+   ],
+   "rotation": 90,
+   "size": [
+    1.1,
+    0.75,
+    0.42
+   ],
+   "look": "Oval walnut table on the rug",
+   "seen": "M 1:32-2:13",
+   "basis": "measured +/- 0.08"
+  },
+  {
+   "id": "great-room-tray-1",
+   "asset": "great-room-tray",
+   "position": [
+    4.72,
+    4.56,
+    0.428
+   ],
+   "rotation": 96,
+   "size": [
+    0.309,
+    0.23,
+    0.066
+   ],
+   "look": "Cream tray",
+   "seen": "M 1:32-2:13",
+   "basis": "measured +/- 0.08",
+   "on": "great-room-table-oval",
+   "solid": false
+  },
+  {
+   "id": "great-room-tray-remote",
+   "asset": "tv-remote-black",
+   "position": [
+    4.72,
+    4.56,
+    0.435
+   ],
+   "rotation": 40,
+   "size": [
+    0.045,
+    0.17,
+    0.02
+   ],
+   "look": "TV remote on the tray",
+   "seen": "M 1:32-2:13",
+   "basis": "measured +/- 0.08",
+   "on": "great-room-tray-1",
+   "solid": false
+  },
+  {
+   "id": "great-room-tray-2",
+   "asset": "great-room-tray",
+   "position": [
+    4.7,
+    4.9,
+    0.428
+   ],
+   "rotation": 84,
+   "size": [
+    0.309,
+    0.23,
+    0.066
+   ],
+   "look": "Second cream tray",
+   "seen": "M 1:32-2:13",
+   "basis": "measured +/- 0.08",
+   "on": "great-room-table-oval",
+   "solid": false
+  },
+  {
+   "id": "great-room-tray-plant",
+   "asset": "plant-boxwood-small-white-pot",
+   "position": [
+    4.7,
+    4.9,
+    0.435
+   ],
+   "rotation": 0,
+   "size": [
+    0.14,
+    0.14,
+    0.165
+   ],
+   "look": "Small green plant instead of jars",
+   "seen": "M 1:32-2:13",
+   "basis": "staged",
+   "on": "great-room-tray-2",
+   "solid": false
+  },
+  {
+   "id": "great-room-table-c",
+   "asset": "great-room-table-c",
+   "position": [
+    3.86,
+    5.02,
+    0.008
+   ],
+   "rotation": 90,
+   "size": [
+    0.49,
+    0.49,
+    0.6
+   ],
+   "look": "Round side table whose foot reaches toward the sofa",
+   "seen": "M 1:32-2:13",
+   "basis": "measured +/- 0.08",
+   "touches": [
+    "great-room-sofa-cream"
+   ]
+  },
+  {
+   "id": "great-room-table-c-book",
+   "asset": "book-cloth-sage",
+   "position": [
+    3.86,
+    5.05,
+    0.608
+   ],
+   "rotation": 20,
+   "size": [
+    0.215,
+    0.145,
+    0.026
+   ],
+   "look": "One book instead of the tablet",
+   "seen": "M 1:32-2:13",
+   "basis": "staged",
+   "on": "great-room-table-c",
+   "solid": false
+  },
+  {
+   "id": "great-room-table-round-front",
+   "asset": "great-room-table-round",
+   "position": [
+    5.93,
+    3.1,
+    0
+   ],
+   "rotation": 0,
+   "size": [
+    0.51,
+    0.51,
+    0.6
+   ],
+   "look": "Round table between chair and sofa",
+   "seen": "M 1:32-2:13",
+   "basis": "measured +/- 0.08"
+  },
+  {
+   "id": "great-room-table-round-back",
+   "asset": "great-room-table-round",
+   "position": [
+    3.41,
+    7.455,
+    0
+   ],
+   "rotation": 20,
+   "size": [
+    0.51,
+    0.51,
+    0.6
+   ],
+   "look": "Round table behind the cream chair",
+   "seen": "M 1:46",
+   "basis": "measured +/- 0.08"
+  },
+  {
+   "id": "great-room-table-round-back-plant",
+   "asset": "plant-pothos",
+   "position": [
+    3.41,
+    7.46,
+    0.6
+   ],
+   "rotation": 30,
+   "size": [
+    0.334,
+    0.33,
+    0.339
+   ],
+   "look": "Leafy plant",
+   "seen": "M 1:32-2:13",
+   "basis": "staged",
+   "on": "great-room-table-round-back",
+   "solid": false
+  },
+  {
+   "id": "great-room-yucca",
+   "asset": "great-room-yucca",
+   "position": [
+    6.1,
+    2.8,
+    0
+   ],
+   "rotation": 0,
+   "size": [
+    0.74,
+    0.68,
+    1.76
+   ],
+   "look": "Tall yucca in the corner, two bare canes",
+   "seen": "M 1:32-2:13",
+   "basis": "measured +/- 0.1"
+  },
+  {
+   "id": "great-room-table-demilune",
+   "asset": "great-room-table-demilune",
+   "position": [
+    6.335,
+    6.33,
+    0
+   ],
+   "rotation": 270,
+   "size": [
+    0.72,
+    0.32,
+    0.712
+   ],
+   "look": "Half-round cherry table below the lamp",
+   "seen": "M 1:37, 1:47",
+   "basis": "measured +/- 0.08"
+  },
+  {
+   "id": "great-room-chickens",
+   "asset": "great-room-chickens",
+   "position": [
+    6.36,
+    6.17,
+    0.712
+   ],
+   "rotation": 268,
+   "size": [
+    0.33,
+    0.08,
+    0.165
+   ],
+   "look": "White ceramic rooster and hen",
+   "seen": "M 1:47",
+   "basis": "measured +/- 0.08",
+   "on": "great-room-table-demilune",
+   "solid": false
+  },
+  {
+   "id": "great-room-table-tray",
+   "asset": "great-room-table-tray",
+   "position": [
+    3.13,
+    2.75,
+    0
+   ],
+   "rotation": 0,
+   "size": [
+    0.51,
+    0.38,
+    0.55
+   ],
+   "look": "Rustic side table at the end of the leather sofa",
+   "seen": "M 1:32-2:13",
+   "basis": "measured +/- 0.08"
+  },
+  {
+   "id": "great-room-table-tray-books",
+   "asset": "books-two-flat",
+   "position": [
+    3.13,
+    2.75,
+    0.55
+   ],
+   "rotation": 12,
+   "size": [
+    0.225,
+    0.153,
+    0.05
+   ],
+   "look": "Two books",
+   "seen": "M 1:32-2:13",
+   "basis": "staged",
+   "on": "great-room-table-tray",
+   "solid": false
+  },
+  {
+   "id": "great-room-console",
+   "asset": "great-room-console",
+   "position": [
+    4.45,
+    7.492,
+    0
+   ],
+   "rotation": 0,
+   "size": [
+    1.544,
+    0.483,
+    0.9
+   ],
+   "look": "Dark console with reeded drawers",
+   "seen": "M 1:37, 1:47",
+   "basis": "measured +/- 0.08",
+   "mount": [
+    4.45,
+    7.512,
+    0
+   ]
+  },
+  {
+   "id": "great-room-console-plant",
+   "asset": "plant-bowl-blue-white",
+   "position": [
+    4.95,
+    7.5,
+    0.9
+   ],
+   "rotation": 0,
+   "size": [
+    0.299,
+    0.265,
+    0.192
+   ],
+   "look": "One plant instead of the seasonal figures",
+   "seen": "M 1:32-2:13",
+   "basis": "staged",
+   "on": "great-room-console",
+   "solid": false
+  },
+  {
+   "id": "great-room-console-books",
+   "asset": "books-stack-large",
+   "position": [
+    4.45,
+    7.5,
+    0.492
+   ],
+   "rotation": 3,
+   "size": [
+    0.33,
+    0.275,
+    0.089
+   ],
+   "look": "Three large picture books",
+   "seen": "M 1:32-2:13",
+   "basis": "staged",
+   "on": "great-room-console",
+   "solid": false
+  },
+  {
+   "id": "great-room-console-books-left",
+   "asset": "books-two-flat",
+   "position": [
+    3.92,
+    7.5,
+    0.492
+   ],
+   "rotation": -4,
+   "size": [
+    0.225,
+    0.153,
+    0.05
+   ],
+   "look": "Two books, as in the video",
+   "seen": "M 1:32-2:13",
+   "basis": "measured +/- 0.08",
+   "on": "great-room-console",
+   "solid": false
+  },
+  {
+   "id": "great-room-shade-back-1",
+   "asset": "great-room-shade",
+   "position": [
+    2.59,
+    7.765,
+    2.495
+   ],
+   "rotation": 0,
+   "size": [
+    0.8,
+    0.04,
+    0.15
+   ],
+   "look": "White cellular shade, raised",
+   "seen": "M 1:37",
+   "basis": "measured +/- 0.08",
+   "solid": false
+  },
+  {
+   "id": "great-room-shade-back-2",
+   "asset": "great-room-shade",
+   "position": [
+    5.69,
+    7.765,
+    2.495
+   ],
+   "rotation": 0,
+   "size": [
+    0.8,
+    0.04,
+    0.15
+   ],
+   "look": "White cellular shade, raised",
+   "seen": "M 1:37",
+   "basis": "measured +/- 0.08",
+   "solid": false
+  },
+  {
+   "id": "great-room-shade-side-1",
+   "asset": "great-room-shade",
+   "position": [
+    6.52,
+    3.277,
+    2.495
+   ],
+   "rotation": 270,
+   "size": [
+    0.8,
+    0.04,
+    0.15
+   ],
+   "look": "White cellular shade, raised",
+   "seen": "M 1:49, 1:53",
+   "basis": "measured +/- 0.08",
+   "solid": false
+  },
+  {
+   "id": "great-room-shade-side-2",
+   "asset": "great-room-shade",
+   "position": [
+    6.52,
+    6.782,
+    2.495
+   ],
+   "rotation": 270,
+   "size": [
+    0.8,
+    0.04,
+    0.15
+   ],
+   "look": "White cellular shade, raised",
+   "seen": "M 1:49, 1:53",
+   "basis": "measured +/- 0.08",
+   "solid": false
+  },
+  {
+   "id": "great-room-mirror",
+   "asset": "great-room-mirror",
+   "position": [
+    4.87,
+    2.445,
+    1.14
+   ],
+   "rotation": 180,
+   "size": [
+    1.24,
+    0.05,
+    1.0
+   ],
+   "look": "Ornate mirror in black and worn silver over the leather sofa",
+   "seen": "M 1:32-2:13",
+   "basis": "measured +/- 0.08",
+   "solid": false
+  },
+  {
+   "id": "great-room-vent",
+   "asset": "great-room-vent-return",
+   "position": [
+    4.58,
+    2.425,
+    2.21
+   ],
+   "rotation": 180,
+   "size": [
+    0.8,
+    0.0095,
+    0.2
+   ],
+   "look": "Return air grille",
+   "seen": "M 1:40, 1:52",
+   "basis": "measured +/- 0.08",
+   "solid": false
+  },
+  {
+   "id": "great-room-birches",
+   "asset": "great-room-wall-birches",
+   "position": [
+    3.181,
+    2.164,
+    1.232
+   ],
+   "rotation": 222.3,
+   "size": [
+    0.44,
+    0.045,
+    0.6
+   ],
+   "look": "Birch trunks in a black metal frame, on the angled wall",
+   "seen": "M 1:42",
+   "basis": "measured +/- 0.08",
+   "solid": false
+  },
+  {
+   "id": "great-room-thermostat",
+   "asset": "wall-thermostat-white",
+   "position": [
+    3.189,
+    2.155,
+    1.105
+   ],
+   "rotation": 222.3,
+   "size": [
+    0.12,
+    0.02,
+    0.11
+   ],
+   "look": "Thermostat below it",
+   "seen": "M 1:42",
+   "basis": "measured +/- 0.08",
+   "solid": false
+  },
+  {
+   "id": "great-room-photo-board",
+   "asset": "great-room-photo-board",
+   "position": [
+    1.906,
+    3.93,
+    1.22
+   ],
+   "rotation": 90,
+   "size": [
+    0.6,
+    0.041,
+    0.6
+   ],
+   "look": "Plank board with clips. The real one holds family photos, here small landscapes",
+   "seen": "M 2:11",
+   "basis": "measured +/- 0.08",
+   "solid": false
+  },
+  {
+   "id": "great-room-shelf-vases",
+   "asset": "great-room-vases",
+   "position": [
+    5.99,
+    2.16,
+    2.62
+   ],
+   "rotation": 0,
+   "size": [
+    0.47,
+    0.26,
+    1.053
+   ],
+   "look": "Two tall dark slatted vases, one with dry twigs",
+   "seen": "M 1:40, 1:50, 1:52",
+   "basis": "measured +/- 0.08",
+   "solid": false
+  },
+  {
+   "id": "great-room-shelf-birds",
+   "asset": "great-room-birds",
+   "position": [
+    5.24,
+    2.22,
+    2.62
+   ],
+   "rotation": 0,
+   "size": [
+    0.42,
+    0.09,
+    0.41
+   ],
+   "look": "Three slim white birds on wire legs",
+   "seen": "M 1:40, 1:50, 1:52",
+   "basis": "measured +/- 0.08",
+   "solid": false
+  },
+  {
+   "id": "great-room-shelf-birdcage",
+   "asset": "great-room-birdcage",
+   "position": [
+    4.57,
+    2.17,
+    2.62
+   ],
+   "rotation": 8,
+   "size": [
+    0.385,
+    0.385,
+    0.645
+   ],
+   "look": "Cream wire bird cage with an onion top",
+   "seen": "M 1:40, 1:50, 1:52",
+   "basis": "measured +/- 0.08",
+   "solid": false
+  },
+  {
+   "id": "great-room-shelf-candle-1",
+   "asset": "great-room-hurricane",
+   "position": [
+    4.17,
+    2.24,
+    2.62
+   ],
+   "rotation": 0,
+   "size": [
+    0.177,
+    0.177,
+    0.42
+   ],
+   "look": "Hurricane candle holder with an ivory candle",
+   "seen": "M 1:40, 1:52",
+   "basis": "measured +/- 0.08",
+   "solid": false
+  },
+  {
+   "id": "great-room-shelf-candle-2",
+   "asset": "great-room-hurricane",
+   "position": [
+    3.92,
+    2.24,
+    2.62
+   ],
+   "rotation": 0,
+   "size": [
+    0.177,
+    0.177,
+    0.42
+   ],
+   "look": "Hurricane candle holder with an ivory candle",
+   "seen": "M 1:40, 1:52",
+   "basis": "measured +/- 0.08",
+   "solid": false
+  },
+  {
+   "id": "great-room-outlet-back",
+   "asset": "outlet-white",
+   "position": [
+    2.25,
+    7.739,
+    0.34
+   ],
+   "rotation": 0,
+   "size": [
+    0.07,
+    0.0069,
+    0.1144
+   ],
+   "look": "Wall outlet, two sockets, white",
+   "seen": "M 1:37",
+   "basis": "measured +/- 0.08",
+   "solid": false
+  },
+  {
+   "id": "great-room-outlet-right",
+   "asset": "outlet-white",
+   "position": [
+    6.494,
+    6.23,
+    0.28
+   ],
+   "rotation": 270,
+   "size": [
+    0.07,
+    0.0069,
+    0.1144
+   ],
+   "look": "Wall outlet, two sockets, white",
+   "seen": "M 1:47",
+   "basis": "measured +/- 0.08",
+   "solid": false
+  },
+  {
+   "id": "great-room-outlet-angle",
+   "asset": "outlet-white",
+   "position": [
+    3.138,
+    2.099,
+    0.41
+   ],
+   "rotation": 222.3,
+   "size": [
+    0.07,
+    0.0069,
+    0.1144
+   ],
+   "look": "Wall outlet, two sockets, white",
+   "seen": "M 1:42",
+   "basis": "measured +/- 0.08",
+   "solid": false
+  }
+ ],
+ "art": [
+  {
+   "id": "great-room-sunset",
+   "wall": "back",
+   "center": [
+    4.16,
+    7.742,
+    1.61
+   ],
+   "size": [
+    1.19,
+    1.15
+   ],
+   "look": "Large framed abstract, brown, red, and dark teal, black frame, white mat",
+   "source": "drawn stand-in (M 1:35, 1:47)"
+  }
+ ],
+ "inside": [],
+ "surfaces": {},
+ "finishes": {
+  "walls": {
+   "front": "#537a85",
+   "right": "#537a85",
+   "back": "#a99c91",
+   "left": "#a99c91"
+  },
+  "ceiling": "#efede8",
+  "floor_material": "floor-oak-umber-wide"
+ },
+ "trim": {
+  "baseboard": 0.13
+ }
+}

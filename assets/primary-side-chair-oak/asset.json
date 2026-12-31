@@ -1,0 +1,39 @@
+{
+ "id": "primary-side-chair-oak",
+ "name": "Oak side chair, slatted back with a grip in the top rail, taupe seat",
+ "size": [
+  0.44,
+  0.519,
+  0.893
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 9000
+ },
+ "status": "done",
+ "seen": [
+  "video-upstairs 151",
+  "video-upstairs 159.5"
+ ],
+ "estimated": [
+  "legs and stretchers"
+ ],
+ "moving": [],
+ "size_tolerance": 0.03,
+ "seats": [
+  {
+   "position": [
+    0,
+    -0.05,
+    0.48
+   ],
+   "facing": 0,
+   "eye": 1.2,
+   "stand": [
+    0,
+    -0.6
+   ]
+  }
+ ]
+}

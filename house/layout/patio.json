@@ -1,0 +1,153 @@
+{
+ "room": "patio",
+ "items": [
+  {
+   "id": "patio-chair-1",
+   "asset": "patio-chair-black-cast",
+   "position": [
+    2.95,
+    9.05,
+    -2.567
+   ],
+   "rotation": 138,
+   "size": [
+    0.62,
+    0.8,
+    0.91
+   ],
+   "look": "Black cast metal armchair with a crossed back",
+   "seen": "O 1:00, 1:01",
+   "basis": "place read from the video +/- 0.4",
+   "touches": [
+    "patio-table"
+   ],
+   "mount": [
+    2.95,
+    9.05,
+    -2.687
+   ]
+  },
+  {
+   "id": "patio-chair-2",
+   "asset": "patio-chair-black-cast",
+   "position": [
+    4.35,
+    8.95,
+    0.0
+   ],
+   "rotation": 211,
+   "size": [
+    0.62,
+    0.8,
+    0.91
+   ],
+   "look": "Black cast metal armchair with a crossed back",
+   "seen": "O 1:00, 1:01",
+   "basis": "place read from the video +/- 0.4",
+   "touches": [
+    "patio-table"
+   ],
+   "mount": [
+    4.35,
+    8.95,
+    -2.685
+   ]
+  },
+  {
+   "id": "patio-chair-3",
+   "asset": "patio-chair-black-cast",
+   "position": [
+    4.95,
+    10.2,
+    0.0
+   ],
+   "rotation": 282,
+   "size": [
+    0.62,
+    0.8,
+    0.91
+   ],
+   "look": "Black cast metal armchair with a crossed back",
+   "seen": "O 1:00, 1:01",
+   "basis": "place read from the video +/- 0.4",
+   "touches": [
+    "patio-table"
+   ],
+   "mount": [
+    4.95,
+    10.2,
+    -2.696
+   ]
+  },
+  {
+   "id": "patio-table",
+   "asset": "patio-table-black-round",
+   "position": [
+    3.75,
+    9.95,
+    0.0
+   ],
+   "rotation": 20,
+   "size": [
+    1.04,
+    1.04,
+    0.45
+   ],
+   "look": "Low round black table with a crossed top",
+   "seen": "O 1:01",
+   "basis": "place read from the video +/- 0.4",
+   "mount": [
+    3.75,
+    9.95,
+    -2.694
+   ]
+  },
+  {
+   "id": "patio-grill",
+   "asset": "patio-grill-gray",
+   "position": [
+    -5.25,
+    9.35,
+    0.0
+   ],
+   "rotation": 195,
+   "size": [
+    1.12,
+    0.65,
+    1.18
+   ],
+   "look": "Gas grill with a gray lid, closed and clean",
+   "seen": "O 1:52, 1:54",
+   "basis": "place read from the video +/- 0.4",
+   "mount": [
+    -5.25,
+    9.35,
+    -2.669
+   ]
+  },
+  {
+   "id": "patio-cabinet",
+   "asset": "patio-cabinet-brown",
+   "position": [
+    -3.55,
+    8.36,
+    0.0
+   ],
+   "rotation": 180,
+   "size": [
+    1.43,
+    0.82,
+    1.72
+   ],
+   "look": "Brown resin cabinet with two grooved doors, beside the deck stairs",
+   "seen": "O 1:52, 1:54",
+   "basis": "measured +/- 0.2",
+   "mount": [
+    -3.55,
+    8.36,
+    -2.668
+   ]
+  }
+ ],
+ "art": []
+}

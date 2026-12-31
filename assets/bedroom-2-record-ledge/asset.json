@@ -1,0 +1,23 @@
+{
+  "id": "bedroom-2-record-ledge",
+  "name": "Narrow dark walnut ledge for a record sleeve",
+  "size": [
+    0.32,
+    0.055,
+    0.028
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 700
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-upstairs 42",
+    "video-upstairs 44.5"
+  ],
+  "estimated": [],
+  "moving": [],
+  "about": "Origin: middle of the back on the wall, at the top of the board"
+}

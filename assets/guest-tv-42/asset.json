@@ -1,0 +1,23 @@
+{
+  "id": "guest-tv-42",
+  "name": "Older 42 inch television with a glossy frame on an oval foot, screen off",
+  "size": [
+    1.02,
+    0.26,
+    0.69
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-basement 136, 160, 164"
+  ],
+  "estimated": [
+    "foot, partly hidden"
+  ],
+  "moving": []
+}

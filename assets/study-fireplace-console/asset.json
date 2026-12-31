@@ -1,0 +1,142 @@
+{
+  "id": "study-fireplace-console",
+  "name": "Pale electric fireplace with side shelves",
+  "size": [
+    1.33,
+    0.342,
+    0.93
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 87.5"
+  ],
+  "estimated": [
+    "depth"
+  ],
+  "moving": [],
+  "shelves": [
+    {
+      "name": "top",
+      "z": 0.93,
+      "min": [
+        -0.36,
+        -0.14
+      ],
+      "max": [
+        0.36,
+        0.14
+      ],
+      "clear": 0.6
+    },
+    {
+      "name": "left-low",
+      "z": 0.09,
+      "min": [
+        -0.61,
+        -0.12
+      ],
+      "max": [
+        -0.4,
+        0.13
+      ],
+      "clear": 0.23
+    },
+    {
+      "name": "left-middle",
+      "z": 0.34,
+      "min": [
+        -0.61,
+        -0.12
+      ],
+      "max": [
+        -0.4,
+        0.13
+      ],
+      "clear": 0.22
+    },
+    {
+      "name": "left-high",
+      "z": 0.585,
+      "min": [
+        -0.61,
+        -0.12
+      ],
+      "max": [
+        -0.4,
+        0.13
+      ],
+      "clear": 0.21
+    },
+    {
+      "name": "left-top",
+      "z": 0.83,
+      "min": [
+        -0.61,
+        -0.12
+      ],
+      "max": [
+        -0.4,
+        0.13
+      ],
+      "clear": 0.5
+    },
+    {
+      "name": "right-low",
+      "z": 0.09,
+      "min": [
+        0.4,
+        -0.12
+      ],
+      "max": [
+        0.61,
+        0.13
+      ],
+      "clear": 0.23
+    },
+    {
+      "name": "right-middle",
+      "z": 0.34,
+      "min": [
+        0.4,
+        -0.12
+      ],
+      "max": [
+        0.61,
+        0.13
+      ],
+      "clear": 0.22
+    },
+    {
+      "name": "right-high",
+      "z": 0.585,
+      "min": [
+        0.4,
+        -0.12
+      ],
+      "max": [
+        0.61,
+        0.13
+      ],
+      "clear": 0.21
+    },
+    {
+      "name": "right-top",
+      "z": 0.83,
+      "min": [
+        0.4,
+        -0.12
+      ],
+      "max": [
+        0.61,
+        0.13
+      ],
+      "clear": 0.5
+    }
+  ]
+}

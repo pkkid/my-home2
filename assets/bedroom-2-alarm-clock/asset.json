@@ -1,0 +1,23 @@
+{
+  "id": "bedroom-2-alarm-clock",
+  "name": "Twin bell alarm clock in polished steel",
+  "size": [
+    0.123,
+    0.06,
+    0.194
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 46",
+    "video-upstairs 50"
+  ],
+  "estimated": [],
+  "moving": [],
+  "size_tolerance": 0.02
+}

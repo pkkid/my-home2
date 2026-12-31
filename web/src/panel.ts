@@ -2,6 +2,7 @@
 // the sheet with everything there is to do. While Tab is held, a pointer of our own clicks on all of it, and the game keeps the mouse.
 import { chores, worthwhile, type Line } from './chores';
 import { touch, type Pointer } from './engine/controls';
+import { on as has } from './house';
 import { HELP, NEEDS, needs, type Need } from './needs';
 import { BEGUN, FINISHED } from '../server/chores';
 import NOTE from './paper/note.webp';
@@ -57,7 +58,7 @@ export class Panel implements Pointer {
   private arrow: HTMLElement;
   private rings: HTMLElement[];
   private rows: HTMLElement[];
-  private open = { big: false, note: !touch, sheet: false };
+  private open = { big: false, note: !touch && has.chores, sheet: false };
   private was = { big: false, note: false, sheet: false };
   private shown = -1;
   private listed = '';
@@ -101,6 +102,11 @@ export class Panel implements Pointer {
     this.rings = [...bar.querySelectorAll<HTMLElement>('.ring')];
     this.rows = ([...this.big.children] as HTMLElement[]).slice(0, NEEDS.length);
     this.sound(true);
+    for (const [id, there] of [
+      ['needsbutton', has.needs],
+      ['todobutton', has.chores],
+    ] as const)
+      $(id).hidden = ($(id).nextElementSibling as HTMLElement).hidden = !there;
     if (touch) document.body.classList.add('fingers');
     const on = (id: string, act: () => void) => {
       $(id).onclick = () => {
@@ -124,7 +130,7 @@ export class Panel implements Pointer {
   }
   /** The key for the note. Returns whether it was that. */
   key(code: string) {
-    if (code !== 'KeyT') return false;
+    if (code !== 'KeyT' || !has.chores) return false;
     if (!this.away) {
       if (!chores.tour) this.turn('note');
       this.tell();
@@ -146,7 +152,7 @@ export class Panel implements Pointer {
   }
   private turn(what: keyof Panel['open'], to = !this.open[what]) {
     const { open } = this;
-    if (open[what] === to) return;
+    if (open[what] === to || !(what === 'big' ? has.needs : has.chores)) return;
     open[what] = to;
     if (touch && to && what !== 'sheet') open[what === 'big' ? 'note' : 'big'] = false;
     this.since = 9;
@@ -262,6 +268,7 @@ export class Panel implements Pointer {
     Promise.all([document.fonts.load('18px "Suburbia Hand"'), pic.decode()]).then(go, go);
   }
   private fill() {
+    if (!has.needs && !has.chores) return;
     const go = chores.tour ? 0 : needs.bathroom;
     const key = NEEDS.reduce((k, n) => k * 101 + Math.round(needs.level[n] * 100), go);
     if (key !== this.shown) {
@@ -308,7 +315,7 @@ export class Panel implements Pointer {
     if (text === this.listed) return;
     this.listed = text;
     $('count').textContent = sure ? String(all.length) : ''; // the lawn is measured first
-    $('todobutton').hidden = ($('todobutton').nextElementSibling as HTMLElement).hidden = chores.tour;
+    $('todobutton').hidden = ($('todobutton').nextElementSibling as HTMLElement).hidden = chores.tour || !has.chores;
     if (!this.ready.note) return;
     this.note.querySelector('.list')!.innerHTML =
       top.map(l => this.line(l, l.short, this.about(l))).join('') || (sure ? '<div class="none">All done.</div>' : '');
@@ -351,7 +358,7 @@ export class Panel implements Pointer {
   private left = 0;
   private said = '';
   get useful() {
-    return !this.away;
+    return !this.away && (has.needs || has.chores);
   }
   free(on: boolean) {
     if (on === this.held) return;
@@ -403,6 +410,7 @@ export class Panel implements Pointer {
   private tell() {
     if (
       touch ||
+      !this.useful ||
       this.held ||
       this.said ||
       !document.pointerLockElement ||

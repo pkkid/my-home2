@@ -1,0 +1,16 @@
+{
+  "id": "art-entry-autumn",
+  "color": "#ffffff",
+  "roughness": 0.7,
+  "metallic": 0,
+  "size_m": [
+    0.455,
+    0.66
+  ],
+  "texels_per_m": 1400,
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "the owner's wall art, from a video frame, cropped to the picture",
+  "license": "owner's artwork, only for this walkthrough"
+}

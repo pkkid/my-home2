@@ -1,0 +1,99 @@
+{
+ "garden": true,
+ "name": "Green spirea mound",
+ "seed": 76,
+ "bark": "bark-twig-gray",
+ "gloss": 0.7,
+ "form": {
+  "step": 0.07,
+  "stem_radius": 0.008,
+  "tip": 0.0012,
+  "pipe": 2.6,
+  "bark_m": 0.1,
+  "heart": 0.35,
+  "dense": 0.6,
+  "stems": [
+   {
+    "count": 44,
+    "angle": [
+     3,
+     62
+    ],
+    "spread": 0.42,
+    "length": [
+     0.75,
+     1.1
+    ],
+    "up": 0.04,
+    "wiggle": 0.06,
+    "side": [
+     {
+      "every": 0.11,
+      "ratio": 0.42,
+      "angle": 38,
+      "up": 0.1,
+      "wiggle": 0.08,
+      "from": 0.25,
+      "deeper": false
+     }
+    ]
+   }
+  ]
+ },
+ "sprigs": [
+  {
+   "type": "shoot",
+   "cells": [
+    "spirea-1"
+   ],
+   "twig": 0.1,
+   "count": 11,
+   "order": "spiral",
+   "leaf": 0.036,
+   "tint": [
+    0.62,
+    0.82,
+    0.55
+   ],
+   "angle": 55,
+   "light": 0.7,
+   "lift": 0.8,
+   "droop": 0.35,
+   "fold": 0.2,
+   "rows": 2,
+   "cols": 2,
+   "stalk": 0.05,
+   "new": [
+    "spirea-2"
+   ],
+   "new_from": 0.95,
+   "new_size": 0.75,
+   "spacing": 0.055,
+   "max_radius": 0.0035,
+   "twig_angle": 36,
+   "reach_up": 0.55,
+   "reach_out": 0.25,
+   "variants": 4,
+   "stem": "#96703f",
+   "twig_radius": 0.001
+  }
+ ],
+ "sway": {
+  "trunk": 0.008,
+  "limb": 0.05,
+  "side": 0.05,
+  "leaf": 0.4,
+  "speed": 0.55
+ },
+ "steps": {
+  "lod": [
+   1.6,
+   6
+  ],
+  "thin": [
+   7,
+   30,
+   0.25
+  ]
+ }
+}

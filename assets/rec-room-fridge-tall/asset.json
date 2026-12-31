@@ -1,0 +1,119 @@
+{
+ "id": "rec-room-fridge-tall",
+ "name": "Small fridge with a freezer on top, steel doors",
+ "size": [
+  0.48,
+  0.504,
+  1.18
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 16000
+ },
+ "origin": "floor",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 175 to 275"
+ ],
+ "estimated": [
+  "handles and inside"
+ ],
+ "moving": [
+  {
+   "object": "door",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": -105,
+   "default": 0
+  },
+  {
+   "object": "freezer-door",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": -105,
+   "default": 0
+  }
+ ],
+ "opens": [
+  {
+   "say": "bar fridge",
+   "parts": [
+    "door"
+   ]
+  },
+  {
+   "say": "bar fridge freezer",
+   "parts": [
+    "freezer-door"
+   ]
+  }
+ ],
+ "shelves": [
+  {
+   "name": "floor",
+   "z": 0.077,
+   "min": [
+    -0.185,
+    -0.135
+   ],
+   "max": [
+    0.185,
+    0.16499999999999998
+   ],
+   "clear": 0.16,
+   "behind": "bar fridge"
+  },
+  {
+   "name": "shelf-1",
+   "z": 0.33,
+   "min": [
+    -0.185,
+    -0.135
+   ],
+   "max": [
+    0.185,
+    0.16499999999999998
+   ],
+   "clear": 0.16,
+   "behind": "bar fridge"
+  },
+  {
+   "name": "shelf-2",
+   "z": 0.554,
+   "min": [
+    -0.185,
+    -0.135
+   ],
+   "max": [
+    0.185,
+    0.16499999999999998
+   ],
+   "clear": 0.16,
+   "behind": "bar fridge"
+  },
+  {
+   "name": "freezer",
+   "z": 0.852,
+   "min": [
+    -0.185,
+    -0.135
+   ],
+   "max": [
+    0.185,
+    0.16499999999999998
+   ],
+   "clear": 0.14,
+   "behind": "bar fridge freezer"
+  }
+ ]
+}

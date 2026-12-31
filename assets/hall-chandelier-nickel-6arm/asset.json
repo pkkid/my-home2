@@ -1,0 +1,24 @@
+{
+  "id": "hall-chandelier-nickel-6arm",
+  "name": "Nickel chandelier, six frosted bells, on a chain",
+  "size": [
+    0.66,
+    0.6,
+    1.535
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 40000
+  },
+  "origin": "ceiling",
+  "status": "done",
+  "seen": [
+    "video-main 60, 62, video-upstairs 70"
+  ],
+  "estimated": [
+    "section of the arms"
+  ],
+  "moving": [],
+  "size_tolerance": 0.05
+}

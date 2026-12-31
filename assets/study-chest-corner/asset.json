@@ -1,0 +1,23 @@
+{
+  "id": "study-chest-corner",
+  "name": "Small cherry chest",
+  "size": [
+    0.45,
+    0.4,
+    0.55
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 87.5"
+  ],
+  "estimated": [
+    "front"
+  ],
+  "moving": []
+}

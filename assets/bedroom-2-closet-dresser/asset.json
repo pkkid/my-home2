@@ -1,0 +1,29 @@
+{
+  "id": "bedroom-2-closet-dresser",
+  "name": "Oak dresser with seven drawers and dark drop handles",
+  "size": [
+    1.24,
+    0.45,
+    0.8
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 22000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 28",
+    "video-upstairs 30",
+    "video-upstairs 54"
+  ],
+  "estimated": [
+    "depth",
+    "lower rows"
+  ],
+  "moving": [],
+  "surfaces": {
+    "top": 0.8
+  }
+}

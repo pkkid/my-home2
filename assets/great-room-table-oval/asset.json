@@ -1,0 +1,22 @@
+{
+  "id": "great-room-table-oval",
+  "name": "Oval walnut coffee table",
+  "size": [
+    1.1,
+    0.75,
+    0.42
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "status": "done",
+  "seen": [
+    "video-main 95-133"
+  ],
+  "estimated": [
+    "exact size"
+  ],
+  "moving": []
+}

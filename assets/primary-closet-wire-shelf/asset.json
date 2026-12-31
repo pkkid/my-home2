@@ -1,0 +1,23 @@
+{
+ "id": "primary-closet-wire-shelf",
+ "name": "White wire shelf between two walls",
+ "size": [
+  0.786,
+  0.4,
+  0.032
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 5000
+ },
+ "status": "done",
+ "origin": "floor",
+ "seen": [
+  "video-upstairs 201"
+ ],
+ "estimated": [
+  "sizes, +/- 0.02"
+ ],
+ "moving": []
+}

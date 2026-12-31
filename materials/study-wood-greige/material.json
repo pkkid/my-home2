@@ -1,0 +1,20 @@
+{
+  "id": "study-wood-greige",
+  "about": "Pale gray-brown wood, washed",
+  "source": "https://polyhaven.com/a/walnut_veneer_02, stained by materials/wood-walnut-espresso/make.py, stained by materials/fish-orange/make.py, recolored by materials/study-velvet-gray/make.py",
+  "license": "CC0-1.0",
+  "size_m": [
+    0.6,
+    0.6
+  ],
+  "normal_strength": 0.3,
+  "roughness_range": [
+    0.45,
+    0.6
+  ],
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

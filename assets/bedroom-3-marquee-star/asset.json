@@ -1,0 +1,25 @@
+{
+  "id": "bedroom-3-marquee-star",
+  "name": "Galvanized star with small bulbs",
+  "size": [
+    0.24,
+    0.045,
+    0.23
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 96",
+    "video-upstairs 97"
+  ],
+  "estimated": [
+    "a star in place of a letter"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02
+}

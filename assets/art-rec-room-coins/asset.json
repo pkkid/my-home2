@@ -1,0 +1,24 @@
+{
+ "id": "art-rec-room-coins",
+ "name": "Old coins and stamps, black frame",
+ "size": [
+  0.34,
+  0.018,
+  0.44
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 1500
+ },
+ "origin": "wall",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 178 to 270"
+ ],
+ "estimated": [
+  "size, depth of the frame"
+ ],
+ "moving": []
+}

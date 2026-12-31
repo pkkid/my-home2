@@ -1,0 +1,15 @@
+{
+ "id": "glass-shower-rain",
+ "about": "Shower glass with a fine rain texture. Only light and vague shapes come through",
+ "source": "made for this project",
+ "license": "Original work",
+ "roughness": 0.5,
+ "size_m": [
+  0.25,
+  0.25
+ ],
+ "files": {},
+ "kind": "glass",
+ "color": "#e6e8e4",
+ "milky": 0.72
+}

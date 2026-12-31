@@ -1,0 +1,24 @@
+{
+ "id": "primary-pillow-coral",
+ "name": "King pillow, coral with pale twigs, leaning",
+ "size": [
+  0.93,
+  0.317,
+  0.441
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 7000
+ },
+ "status": "done",
+ "seen": [
+  "video-upstairs 126",
+  "video-upstairs 134"
+ ],
+ "estimated": [
+  "size, from known sizes in the same frame"
+ ],
+ "moving": [],
+ "size_tolerance": 0.08
+}

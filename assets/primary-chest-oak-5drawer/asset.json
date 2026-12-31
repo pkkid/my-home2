@@ -1,0 +1,37 @@
+{
+ "id": "primary-chest-oak-5drawer",
+ "name": "Tall oak chest, five lapped drawers",
+ "size": [
+  0.84,
+  0.44,
+  1.22
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 14000
+ },
+ "status": "done",
+ "seen": [
+  "video-upstairs 133 to 137"
+ ],
+ "estimated": [
+  "size, from known sizes in the same frame"
+ ],
+ "moving": [],
+ "shelves": [
+  {
+   "name": "top",
+   "z": 1.22,
+   "min": [
+    -0.39999999999999997,
+    -0.2
+   ],
+   "max": [
+    0.39999999999999997,
+    0.2
+   ],
+   "clear": 1.0
+  }
+ ]
+}

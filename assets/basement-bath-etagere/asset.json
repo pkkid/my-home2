@@ -1,0 +1,24 @@
+{
+  "id": "basement-bath-etagere",
+  "name": "Black metal shelf that stands over the toilet, with arched tops",
+  "size": [
+    0.64,
+    0.27,
+    1.78
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 14000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-basement 40, 44"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02
+}

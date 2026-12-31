@@ -1,0 +1,22 @@
+{
+  "id": "great-room-hurricane",
+  "name": "Hurricane candle holder with an ivory candle",
+  "size": [
+    0.177,
+    0.177,
+    0.42
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "status": "done",
+  "seen": [
+    "video-main 95-133"
+  ],
+  "estimated": [
+    "foot"
+  ],
+  "moving": []
+}

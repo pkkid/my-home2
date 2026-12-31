@@ -1,0 +1,150 @@
+{
+ "room": "street",
+ "items": [
+  {
+   "id": "neighbor-1",
+   "asset": "house-colonial-bluegray",
+   "position": [
+    -47,
+    -2,
+    -0.0
+   ],
+   "rotation": 0,
+   "size": [
+    13.94,
+    10.165,
+    9.812
+   ],
+   "look": "A neighbor in the distance",
+   "seen": "O 0:02, 1:37, aerial",
+   "basis": "aerial +/- 2, invented design",
+   "mount": [
+    -47,
+    -2,
+    -1.159
+   ],
+   "solid": false
+  },
+  {
+   "id": "neighbor-2",
+   "asset": "house-gable-butter",
+   "position": [
+    -50,
+    -26,
+    0.0
+   ],
+   "rotation": 0,
+   "size": [
+    13.635,
+    10.045,
+    9.413
+   ],
+   "look": "A neighbor in the distance",
+   "seen": "O 0:02, 1:37, aerial",
+   "basis": "aerial +/- 2, invented design",
+   "mount": [
+    -50,
+    -26,
+    -1.174
+   ],
+   "solid": false
+  },
+  {
+   "id": "neighbor-3",
+   "asset": "house-brick-brown",
+   "position": [
+    48,
+    -13,
+    0.0
+   ],
+   "rotation": 270,
+   "size": [
+    16,
+    12.5,
+    8
+   ],
+   "look": "A neighbor in the distance",
+   "seen": "O 0:02, 1:37, aerial",
+   "basis": "aerial +/- 2, invented design",
+   "mount": [
+    48,
+    -13,
+    -1.659
+   ],
+   "solid": false
+  },
+  {
+   "id": "neighbor-4",
+   "asset": "house-ranch-white",
+   "position": [
+    14,
+    -86,
+    0.0
+   ],
+   "rotation": 180,
+   "size": [
+    13.24,
+    11.655,
+    6.5
+   ],
+   "look": "A neighbor in the distance",
+   "seen": "O 0:02, 1:37, aerial",
+   "basis": "aerial +/- 2, invented design",
+   "mount": [
+    14,
+    -86,
+    -1.501
+   ],
+   "solid": false
+  },
+  {
+   "id": "neighbor-5",
+   "asset": "house-cape-cream",
+   "position": [
+    -18,
+    -84,
+    -0.0
+   ],
+   "rotation": 180,
+   "size": [
+    10.44,
+    15.03,
+    8.21
+   ],
+   "look": "A neighbor in the distance",
+   "seen": "O 0:02, 1:37, aerial",
+   "basis": "aerial +/- 2, invented design",
+   "mount": [
+    -18,
+    -84,
+    -1.502
+   ],
+   "solid": false
+  },
+  {
+   "id": "neighbor-6",
+   "asset": "house-ranch-white",
+   "position": [
+    -44,
+    -82,
+    0.0
+   ],
+   "rotation": 180,
+   "size": [
+    13.24,
+    11.655,
+    6.5
+   ],
+   "look": "A neighbor in the distance",
+   "seen": "O 0:02, 1:37, aerial",
+   "basis": "aerial +/- 2, invented design",
+   "mount": [
+    -44,
+    -82,
+    -1.5
+   ],
+   "solid": false
+  }
+ ],
+ "art": []
+}

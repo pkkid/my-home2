@@ -1,0 +1,22 @@
+{
+  "id": "great-room-table-tray",
+  "name": "Small rustic side table on steel legs",
+  "size": [
+    0.51,
+    0.38,
+    0.55
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "status": "done",
+  "seen": [
+    "video-main 95-133"
+  ],
+  "estimated": [
+    "exact size"
+  ],
+  "moving": []
+}

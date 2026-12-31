@@ -1,0 +1,24 @@
+{
+  "id": "entry-closet-rod",
+  "name": "White closet shelf with a chrome rod, 1.28 m",
+  "size": [
+    1.28,
+    0.34,
+    0.146
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-main 188 to 242"
+  ],
+  "estimated": [
+    "exact sizes, hidden sides"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02
+}

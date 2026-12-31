@@ -1,0 +1,16 @@
+{
+ "id": "art-primary-bath-field",
+ "color": "#ffffff",
+ "roughness": 0.5,
+ "metallic": 0,
+ "size_m": [
+  0.29,
+  0.238
+ ],
+ "texels_per_m": 3103,
+ "files": {
+  "color": "color.jpg"
+ },
+ "source": "made for this project, a stand-in with the subject and colors of the real's print",
+ "license": "Original work"
+}

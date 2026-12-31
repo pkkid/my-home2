@@ -1,0 +1,24 @@
+{
+  "id": "dining-sewing-table",
+  "name": "Small old sewing table with three drawers",
+  "size": [
+    0.696,
+    0.376,
+    0.73
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 12 to 30"
+  ],
+  "estimated": [
+    "depth and hidden sides"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02
+}

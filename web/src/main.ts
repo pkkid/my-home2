@@ -10,6 +10,7 @@ import { Company } from './company';
 import type { Furniture } from './dev/furniture';
 import { MIRROR_LAYER, NEAR_LAYER, STILL_LAYER } from './engine/camera-layers';
 import { Chase } from './engine/chase';
+import { toThree } from './engine/coords';
 import { calm, Controls, takers, touch } from './engine/controls';
 import { develop } from './engine/desks';
 import { bytes, MissingFile } from './engine/files';
@@ -28,6 +29,7 @@ import { BENCH, World } from './engine/world';
 import { Entrance } from './entrance';
 import { Hide } from './hide';
 import { Housework } from './housework';
+import { on } from './house';
 import { hooks } from './lab';
 import { Lawn } from './lawn';
 import { Lens } from './lens';
@@ -56,17 +58,17 @@ import { Woes } from './woes';
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
 const query = new URLSearchParams(location.search);
 if (import.meta.env.DEV && query.has('alone')) Lender.alone = true;
-/** Visitors see the whole house. The old living room and the lighting test room are kept to check the engine, in development only. */
+/** Visitors see the whole house. The lighting test room is kept to check the engine, in development only. */
 const asked = query.get('scene') ?? '';
-const place = import.meta.env.DEV && ['calibration', 'living'].includes(asked) ? asked : 'house';
+const place = import.meta.env.DEV && asked === 'calibration' ? asked : 'house';
 
 // Developer notes (F1) exist only in development. The build drops this line and the whole module with it.
-const notes = import.meta.env.DEV ? import('./dev/notes') : null;
+const notes = import.meta.env.DEV && on.notes ? import('./dev/notes') : null;
 // So does moving the furniture (B).
-const furniture = import.meta.env.DEV && place === 'house' ? import('./dev/furniture') : null;
+const furniture = import.meta.env.DEV && on.furniture && place === 'house' ? import('./dev/furniture') : null;
 
 /** Visitors see each other. While developing, `?together` connects to the service on this computer (web/server). */
-const guests = place === 'house' && (!import.meta.env.DEV || query.has('together'));
+const guests = on.together && place === 'house' && (!import.meta.env.DEV || query.has('together'));
 /** Which character a visitor without that service is. While developing, a click on the first screen changes it in the address. */
 const person = Number(query.get('person') ?? 0);
 if (import.meta.env.DEV && place === 'house' && !guests) void import('./dev/cast').then(c => c.cast(person));
@@ -92,7 +94,7 @@ async function start() {
       who => link!.be(who),
       () => link!.here(),
     );
-  const voice = link && new VoiceChat(link);
+  const voice = link && on.voices ? new VoiceChat(link) : null;
   talk('in');
   firstKeys(!!link);
 
@@ -138,7 +140,7 @@ async function start() {
   };
   await world.load(place, draw, s => wait(s * 0.8));
   performance.mark('walk');
-  world.recital.ukulele = new Ukulele(world, touch);
+  if (on.carry) world.recital.ukulele = new Ukulele(world, touch);
   world.sit = (seat, left) => player.sit(seat, left);
   world.seated = () => player.seated;
   world.perch = () => player.seatNow;
@@ -171,7 +173,7 @@ async function start() {
   };
   addEventListener('resize', resize);
   resize();
-  lens.view(world.cfg.start ?? 'outside');
+  lens.view(world.start);
   world.day.setTime(world.day.timeName, true);
   const again = back<Whereabouts>();
   if (again) {
@@ -211,38 +213,46 @@ async function start() {
 
   const watching = new Watching(world, player, output, !query.has('nostream'));
   let mover: Furniture | null = null;
-  const tiles = new TileTable(world);
-  const cards = new CardTable(world);
-  const rails = new RailTable(world);
-  const hide = new Hide(world, player, link);
-  const closet = new Closet(world, player, link);
-  const race = new Race(world, player, link);
-  const mile = new Mile(world, player, link);
-  const book = new LogBook(world);
-  const signs = new Signs(world, player, link, () => walks() && !busy('signs'));
+  // What house.ts has switched off is not there at all.
+  const tiles = on.games ? new TileTable(world) : null;
+  const cards = on.games ? new CardTable(world) : null;
+  const rails = on.games ? new RailTable(world) : null;
+  const hide = on.games ? new Hide(world, player, link) : null;
+  const closet = on.closets ? new Closet(world, player, link) : null;
+  const race = on.mower ? new Race(world, player, link) : null;
+  const mile = on.chores ? new Mile(world, player, link) : null;
+  const book = on.chores ? new LogBook(world) : null;
+  const signs = on.games ? new Signs(world, player, link, () => walks() && !busy('signs')) : null;
   const busy = activities({ world, player, hide, signs, race, book, mover: () => mover });
-  const throwing = new Throwing(
-    world,
-    () => walks() && !aim.game && !busy('throw'),
-    () => aim.down(),
-  );
+  const throwing = on.carry
+    ? new Throwing(
+        world,
+        () => walks() && !aim.game && !busy('throw'),
+        () => aim.down(),
+      )
+    : null;
   const controls = new Controls(
     canvas,
     player,
     clicked => {
       if (touch && world.scope.on) return;
-      if (!hide.blind && !mover?.use(clicked)) aim.use();
+      if (!hide?.blind && !mover?.use(clicked)) aim.use();
     },
     (code, e) => {
-      if (signs.key(code) || closet.key(code) || panel.key(code) || (!hide.blind && world.recital.ukulele!.key(code)))
+      if (
+        signs?.key(code) ||
+        closet?.key(code) ||
+        panel.key(code) ||
+        (!hide?.blind && world.recital.ukulele?.key(code))
+      )
         return;
-      if (code === 'KeyH') {
+      if (code === 'KeyH' && hide) {
         hide.press();
         return;
       }
-      if ((hide.blind && /^Key[QFG]$/.test(code)) || mover?.key(code, e)) return;
+      if ((hide?.blind && /^Key[QFG]$/.test(code)) || mover?.key(code, e)) return;
       if (code === 'KeyQ') {
-        if (!throwing.press()) aim.down();
+        if (!throwing?.press()) aim.down();
       } else if (code === 'KeyF') aim.also();
       else if (code === 'KeyN') nextTime();
       else if (code === 'KeyM') switchSound();
@@ -286,14 +296,21 @@ async function start() {
     panel,
     door,
     voice,
-    reads: () => book.busy,
-    shut: () => book.shut(),
+    reads: () => !!book?.busy,
+    shut: () => !!book?.shut(),
     acts: {
-      hide: link && (() => hide.press()),
+      hide: link && hide && (() => hide.press()),
       time: nextTime,
       sound: switchSound,
       quiet: () => quiet,
       furniture: () => mover,
+      visit: async name => {
+        const { eye } = world.cfg.cameras[name];
+        await world.loading.visit(toThree(eye));
+        if (world.mower?.riding || world.ladder?.mine || world.tool) aim.down();
+        lens.view(name);
+        lens.open();
+      },
     },
   });
   const thumbs = touch
@@ -309,24 +326,26 @@ async function start() {
   voice?.join(world, () => controls.entered && !chores.tour);
 
   // The log book gets a real pointer, and the game takes the mouse again afterwards. After Esc the browser gives it only with the next click.
-  book.taken = on => {
-    controls.keys.clear();
-    player.halt();
-    if (on) document.exitPointerLock?.();
-    else if (walks()) controls.enter();
-  };
-  book.quiet = since =>
-    walks() &&
-    !controls.keys.size &&
-    player.move.lengthSq() === 0 &&
-    !document.hidden &&
-    world.fairly() &&
-    !busy('book') &&
-    !race.on &&
-    !training.on &&
-    !scores.asks &&
-    !!praise?.quiet &&
-    (since > 20 || !(chores.done && chores.left === null && chores.claim)); // after the very last chore, the fireworks take a moment to begin
+  if (book) {
+    book.taken = on => {
+      controls.keys.clear();
+      player.halt();
+      if (on) document.exitPointerLock?.();
+      else if (walks()) controls.enter();
+    };
+    book.quiet = since =>
+      walks() &&
+      !controls.keys.size &&
+      player.move.lengthSq() === 0 &&
+      !document.hidden &&
+      world.fairly() &&
+      !busy('book') &&
+      !race?.on &&
+      !training.on &&
+      !scores.asks &&
+      !!praise?.quiet &&
+      (since > 20 || !(chores.done && chores.left === null && chores.claim)); // after the very last chore, the fireworks take a moment to begin
+  }
 
   if (!door) {
     // alone, without the choice at the entrance
@@ -341,28 +360,31 @@ async function start() {
     player.pitch += (Math.atan2(d.y, Math.hypot(d.x, d.z)) - player.pitch) * k;
   };
   world.striding = () => (controls.held ? 0 : player.move.x);
-  world.fairly = () => hide.idle && !chores.tour;
+  world.fairly = () => (!hide || hide.idle) && !chores.tour;
 
   // ------------------------------------------------ chores and needs
 
-  const lawn = new Lawn(world, race);
-  const clean = new Clean(world, chores);
-  const living = place === 'house' ? new Living(world, player, chores) : null;
+  const lawn = race ? new Lawn(world, race) : null;
+  const clean = on.chores ? new Clean(world, chores) : null;
+  const living = on.chores && place === 'house' ? new Living(world, player, chores) : null;
   const housework = living ? new Housework(world, chores) : null;
-  const woes = living
-    ? new Woes(
-        world,
-        player,
-        () => chores.tour,
-        () => (link?.on && link.who >= 0 ? link.who : world.who),
-      )
-    : null;
+  const woes =
+    living && on.woes
+      ? new Woes(
+          world,
+          player,
+          () => chores.tour,
+          () => (link?.on && link.who >= 0 ? link.who : world.who),
+        )
+      : null;
   if (woes) woes.excused = () => busy('woes');
-  needs.load(sessionStorage);
-  addEventListener('pagehide', () => needs.save(sessionStorage));
-  if (link) chores.link = (id, add, set) => link.ask('chore', id, add, set);
+  if (on.needs) {
+    needs.load(sessionStorage);
+    addEventListener('pagehide', () => needs.save(sessionStorage));
+  }
+  if (link && on.chores) chores.link = (id, add, set) => link.ask('chore', id, add, set);
   /** Something else fills the whole picture. */
-  const elsewhere = () => !hide.idle || world.desks.busy !== null || world.scope.on || world.headset.on;
+  const elsewhere = () => (!!hide && !hide.idle) || world.desks.busy !== null || world.scope.on || world.headset.on;
   const praise = living && new Praise(world, chores, panel, elsewhere);
   chores.worn = id => {
     if (id === 'lawn') world.materials.cut?.start(renderer);
@@ -372,11 +394,11 @@ async function start() {
     }
   };
   world.home.chores = () => chores.left !== null;
-  chores.measure('breaker', () => world.power.share);
-  world.power.mended = () => chores.work('breaker', 1);
+  if (on.chores) chores.measure('breaker', () => world.power.share);
+  world.power.mended = () => on.chores && chores.work('breaker', 1);
   world.home.told.push((_by, dark) => {
     world.power.reset(dark);
-    if (!world.power.link) {
+    if (!world.power.link && on.chores) {
       world.lock.start();
       chores.renew();
       chores.hurry();
@@ -385,7 +407,7 @@ async function start() {
   world.home.refused.push(s => world.power.refused(s));
   panel.name = p => living?.name(p) ?? '';
   panel.here = p => !!living?.here(p);
-  panel.aside = () => elsewhere() || !!world.lock.busy || book.busy || !!world.chess?.busy;
+  panel.aside = () => elsewhere() || !!world.lock.busy || !!book?.busy || !!world.chess?.busy;
   const company = new Company({ world, player, signs, link, share, voice, woes });
 
   // Just looking: a walk through the clean house, with every chore done and nothing to do. Always alone, so it needs none of the four places.
@@ -394,14 +416,15 @@ async function start() {
       location.reload();
       return;
     }
-    chores.tour = book.tour = true;
+    chores.tour = true;
+    if (book) book.tour = true;
     link?.leave();
     scores.lost();
-    tiles.tidy();
-    cards.tidy();
-    rails.tidy();
+    tiles?.tidy();
+    cards?.tidy();
+    rails?.tidy();
     if (door?.look()) world.home.now(world.who, 0, () => false);
-    world.grime!.shown.value = 0;
+    if (world.grime) world.grime.shown.value = 0;
     world.materials.cut?.tidy(renderer);
     $('start').classList.add('tour');
     $('tour').textContent = 'Join the others';
@@ -415,7 +438,7 @@ async function start() {
   const gaze = (dt: number) => {
     const { piano } = world.recital;
     if (!piano) return;
-    piano.mine = player.settled && player.seatNow?.id === `${BENCH}#0`;
+    piano.mine = on.piano && player.settled && player.seatNow?.id === `${BENCH}#0`;
     const { gaze: to } = piano;
     if (to === null || !piano.mine || calm) {
       gazed = null;
@@ -440,7 +463,7 @@ async function start() {
       else player.leave();
     }
     if (mower) {
-      if (mower.riding) mower.drive(player.move, player.fast || race.on);
+      if (mower.riding) mower.drive(player.move, player.fast || !!race?.on);
       const turned = mower.update(dt);
       if (mower.riding) player.yaw += turned;
     }
@@ -456,7 +479,7 @@ async function start() {
       player.ducks = false;
       if (player.posture) player.jump();
     }
-    if (hide.blind) {
+    if (hide?.blind) {
       world.desks.leave();
       world.chess?.leave();
       world.boards.leave();
@@ -464,7 +487,7 @@ async function start() {
       world.lock.leave();
       if ((world.scope.on || world.headset.on) && player.settled) player.leave();
     }
-    if (!hide.idle) book.close();
+    if (hide && !hide.idle) book?.close();
   };
 
   /** Turns the head to what the eyes are close to, before the player moves. */
@@ -494,18 +517,19 @@ async function start() {
   let odd = false;
   const tick = (dt: number) => {
     controls.steer();
-    hide.tick(dt);
-    signs.tick(dt, camera);
-    closet.tick(controls.entered && !hide.blind && !world.tool);
-    if (hide.blind) player.move.set(0, 0);
+    hide?.tick(dt);
+    signs?.tick(dt, camera);
+    closet?.tick(controls.entered && !hide?.blind && !world.tool);
+    if (hide?.blind) player.move.set(0, 0);
     ride(dt);
-    race.tick(dt);
-    mile.tick(dt);
-    tiles.tick(dt, camera.position);
-    cards.tick(dt, camera.position);
-    rails.tick(dt, camera.position);
-    lawn.tick(dt);
-    clean.tick(dt);
+    race?.tick(dt);
+    mile?.tick(dt);
+    tiles?.tick(dt, camera.position);
+    cards?.tick(dt, camera.position);
+    rails?.tick(dt, camera.position);
+    lawn?.tick(dt);
+    if (!lawn) world.materials.cut?.tick(renderer, dt);
+    clean?.tick(dt);
     praise?.tick(dt);
     living?.tick(dt, walks());
     housework?.tick(dt, camera.position);
@@ -513,7 +537,7 @@ async function start() {
     player.load = world.tool?.load ?? 1;
     woes?.tick(dt, walks());
     settle();
-    book.tick(dt);
+    book?.tick(dt);
     closeups(dt);
     world.swings.tick(dt, player, calm);
     player.strain = world.arms.strain;
@@ -531,7 +555,7 @@ async function start() {
     world.grime?.tick(dt);
     player.tip = world.carry.update(dt, camera);
     gaze(dt);
-    throwing.tick(dt);
+    throwing?.tick(dt);
     chase.tick(dt);
     document.body.classList.toggle('behind', chase.on);
     if (!world.closeup?.busy && !world.chess?.busy) document.body.classList.remove('wiping', 'board'); // whatever ended it, the dot comes back
@@ -627,25 +651,27 @@ async function start() {
       if (t) {
         t.link = (...m: any[]) => link!.ask(name, ...m);
         t.hear(told);
-      } else if (name === 'rps') signs.hear(told);
-      else if (name === 'race') race.hear(told);
-      else if (name === 'mile') mile.hear(told);
-      else if (name === 'chores') chores.hear(told);
-      else if (name === 'scores') {
+      } else if (name === 'rps') signs?.hear(told);
+      else if (name === 'race') race?.hear(told);
+      else if (name === 'mile') mile?.hear(told);
+      else if (name === 'chores') {
+        if (on.chores) chores.hear(told);
+      } else if (name === 'scores') {
+        if (!on.games && !on.chores) return;
         scores.link ??= (...m) => link!.ask('scores', ...m);
         scores.hear(told);
-      } else if (name === 'book') {
+      } else if (name === 'book' && book) {
         book.link ??= (...m) => link!.ask('book', ...m);
         book.hear(told);
-      } else if (name === 'round') {
+      } else if (name === 'round' && on.chores) {
         chores.claim ??= () => link!.ask('round');
         chores.turn(told);
       }
     },
     lost() {
       for (const t of Object.values(this.all)) t?.lost();
-      for (const t of [chores, signs, race, mile, scores, world.power, world.lock]) t.lost();
-      book.forget();
+      for (const t of [on.chores ? chores : null, signs, race, mile, scores, world.power, world.lock]) t?.lost();
+      book?.forget();
     },
   };
   if (door && share)
@@ -656,12 +682,12 @@ async function start() {
       home: names => share.home(names),
       wait: s => world.home.wait(s),
       sit: (w, s) => share.sit(w, s),
-      mow: n => share.mow(n),
-      lawn: l => share.lawn(l),
+      mow: n => on.mower && share.mow(n),
+      lawn: l => on.mower && share.lawn(l),
       strip: (j, n) => share.strip(j, n),
       strips: (j, all) => share.strips(j, all),
       whole: (j, part) => share.whole(j, part),
-      game: r => hide.hear(r),
+      game: r => hide?.hear(r),
       table: (n, told) => tables.hear(n, told),
       gone: w => share.gone(w),
       ring: () => world.bell?.hear(),
@@ -675,7 +701,7 @@ async function start() {
       },
       again: () => {
         share.alone();
-        hide.alone();
+        hide?.alone();
         tables.lost();
       },
       power: s => {
@@ -692,13 +718,14 @@ async function start() {
     });
   else {
     $('progress').hidden = true;
-    $('enter').hidden = $('tour').hidden = false;
+    $('enter').hidden = false;
+    $('tour').hidden = !on.chores;
   }
 
   // ------------------------------------------------ development and tests
 
-  if (import.meta.env.DEV)
-    (await notes!).start({
+  if (import.meta.env.DEV && notes)
+    (await notes).start({
       scene: place,
       canvas,
       renderer,

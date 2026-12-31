@@ -1,0 +1,160 @@
+{
+ "id": "kitchen-base-coffee",
+ "name": "White base cabinet, two drawers over two doors, quartz top",
+ "size": [
+  0.63,
+  0.6505,
+  1.014
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 12000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-main 165",
+  "video-main 180"
+ ],
+ "estimated": [
+  "insides",
+  "widths of the units, from standard sizes and the video"
+ ],
+ "seats": [],
+ "moving": [
+  {
+   "object": "drawer-1",
+   "type": "slide",
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "travel": 0.36,
+   "default": 0
+  },
+  {
+   "object": "drawer-2",
+   "type": "slide",
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "travel": 0.36,
+   "default": 0
+  },
+  {
+   "object": "door-1",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": -95,
+   "default": 0
+  },
+  {
+   "object": "door-2",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": 95,
+   "default": 0
+  }
+ ],
+ "opens": [
+  {
+   "say": "drawer",
+   "parts": [
+    "drawer-1"
+   ],
+   "free": true
+  },
+  {
+   "say": "drawer",
+   "parts": [
+    "drawer-2"
+   ],
+   "free": true
+  },
+  {
+   "say": "cupboard",
+   "parts": [
+    "door-1",
+    "door-2"
+   ],
+   "free": true,
+   "unlit": true
+  }
+ ],
+ "shelves": [
+  {
+   "name": "drawer-1",
+   "z": 0.746,
+   "min": [
+    -0.247,
+    -0.2425
+   ],
+   "max": [
+    -0.054,
+    0.1825
+   ],
+   "clear": 0.085,
+   "on": "drawer-1",
+   "behind": "drawer"
+  },
+  {
+   "name": "drawer-2",
+   "z": 0.746,
+   "min": [
+    0.054,
+    -0.2425
+   ],
+   "max": [
+    0.247,
+    0.1825
+   ],
+   "clear": 0.085,
+   "on": "drawer-2",
+   "behind": "drawer"
+  },
+  {
+   "name": "unit-1-1",
+   "z": 0.119,
+   "min": [
+    -0.275,
+    -0.2475
+   ],
+   "max": [
+    0.275,
+    0.3025
+   ],
+   "clear": 0.263,
+   "behind": "cupboard"
+  },
+  {
+   "name": "unit-1-2",
+   "z": 0.4,
+   "min": [
+    -0.275,
+    -0.1775
+   ],
+   "max": [
+    0.275,
+    0.3025
+   ],
+   "clear": 0.284,
+   "behind": "cupboard"
+  }
+ ],
+ "surfaces": {
+  "counter": 0.914
+ },
+ "about": "Origin: the middle of the footprint of the cabinets and their counter, on the floor. Back against the wall"
+}

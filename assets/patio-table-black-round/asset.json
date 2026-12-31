@@ -1,0 +1,26 @@
+{
+ "id": "patio-table-black-round",
+ "name": "Low round black patio table",
+ "size": [
+  1.04,
+  1.04,
+  0.45
+ ],
+ "size_tolerance": 0.1,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 15000
+ },
+ "origin": "floor",
+ "status": "draft",
+ "seen": [
+  "video-outside 1:01"
+ ],
+ "estimated": [
+  "Pattern of the top"
+ ],
+ "moving": [],
+ "opens": [],
+ "seats": []
+}

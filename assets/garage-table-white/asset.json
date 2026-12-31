@@ -1,0 +1,23 @@
+{
+  "id": "garage-table-white",
+  "name": "White folding table with a plastic top on gray legs",
+  "size": [
+    1.22,
+    0.61,
+    0.74
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-outside 154"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": []
+}

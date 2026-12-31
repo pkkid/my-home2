@@ -1,0 +1,52 @@
+{
+ "id": "rec-room-loveseat",
+ "name": "Tan chenille loveseat with rolled arms",
+ "size": [
+  1.802,
+  0.951,
+  0.893
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 23000
+ },
+ "origin": "floor",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 175 to 275"
+ ],
+ "estimated": [
+  "back, underside, exact size"
+ ],
+ "moving": [],
+ "seats": [
+  {
+   "position": [
+    -0.37,
+    -0.16,
+    0.45
+   ],
+   "facing": 0,
+   "eye": 1.16,
+   "stand": [
+    -0.37,
+    -0.8
+   ]
+  },
+  {
+   "position": [
+    0.37,
+    -0.16,
+    0.45
+   ],
+   "facing": 0,
+   "eye": 1.16,
+   "stand": [
+    0.37,
+    -0.8
+   ]
+  }
+ ]
+}

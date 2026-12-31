@@ -2,9 +2,11 @@
 import * as THREE from 'three/webgpu';
 import type { Finds } from '../stars/finds';
 import type { Heaven } from '../stars/heaven';
-import { toHouse3 } from './coords';
+import { toHouse3, toThree } from './coords';
 import type { Player, Seat } from './player';
 import type { Usable, World } from './world';
+
+import { on } from '../house';
 
 const ID = 'telescope';
 const RAD = Math.PI / 180;
@@ -92,7 +94,7 @@ export class Telescope {
   /** What the thing in the middle of the view has to do with the telescope. at: where it was hit. */
   offer(at: THREE.Vector3): Usable | null {
     const p = this.world.cfg.placed?.[ID];
-    if (!p || this.on || this.world.taken(ID)) return null;
+    if (!on.telescope || !p || this.on || this.world.taken(ID)) return null;
     const h = at.y - p[2];
     if (h < 0.03 || h > 1.24 || Math.hypot(at.x - p[0], -at.z - p[1]) > (h > 0.8 ? 0.27 : 0.2)) return null;
     return { label: () => 'Look through the telescope', use: () => this.look(p) };
@@ -255,8 +257,9 @@ export class Telescope {
   /** Just outside the window it stands at. From there, neither the glass nor a shade is in the way. */
   private window() {
     const p = this.world.cfg.placed![ID];
+    const home = this.world.plan.zoneAt(toThree([p[0], p[1], p[2] + 1]));
     const all = (this.world.cfg.gaps ?? [])
-      .filter(g => g.b === 'outside' && g.a === 'living')
+      .filter(g => g.b === 'outside' && g.a === home)
       .map(g => {
         const m = [0, 1, 2].map(i => g.corners.reduce((s, c) => s + c[i], 0) / g.corners.length);
         return { m, way: g.way, far: Math.hypot(m[0] - p[0], m[1] - p[1]) };

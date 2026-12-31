@@ -1,0 +1,24 @@
+{
+  "id": "great-room-wall-birches",
+  "name": "Birch trunks and birds in a black metal frame",
+  "size": [
+    0.44,
+    0.045,
+    0.6
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "status": "done",
+  "seen": [
+    "video-main 95-133"
+  ],
+  "estimated": [
+    "birds and branches, blurred in the video"
+  ],
+  "moving": [],
+  "origin": "wall",
+  "size_tolerance": 0.1
+}

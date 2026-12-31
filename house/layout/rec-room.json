@@ -1,0 +1,1513 @@
+{
+ "room": "rec-room",
+ "items": [
+  {
+   "id": "rec-room-bar-cabinet",
+   "asset": "rec-room-bar-cabinet",
+   "position": [
+    -2.49,
+    3.945,
+    -2.638
+   ],
+   "rotation": 180,
+   "size": [
+    1.06,
+    0.504,
+    1.217
+   ],
+   "look": "Rustic pine bar cabinet with a steel sink and a black gooseneck tap",
+   "seen": "B 172-275",
+   "basis": "read from the video +/- 0.15"
+  },
+  {
+   "id": "rec-room-bar-cart",
+   "asset": "rec-room-bar-cart",
+   "position": [
+    -3.245,
+    3.896,
+    -2.638
+   ],
+   "rotation": 180,
+   "size": [
+    0.36,
+    0.39,
+    0.82
+   ],
+   "look": "Narrow pine cart with a black tray and two wine racks",
+   "seen": "B 172-275",
+   "basis": "read from the video +/- 0.15"
+  },
+  {
+   "id": "rec-room-bottle-red",
+   "asset": "bottle-wine-red",
+   "position": [
+    -3.305,
+    3.866,
+    -1.818
+   ],
+   "rotation": 180,
+   "size": [
+    0.0752,
+    0.0752,
+    0.3
+   ],
+   "look": "Bottle of red wine, plain label",
+   "seen": "B 172-275",
+   "basis": "staging, place as in the video",
+   "on": "rec-room-bar-cart",
+   "solid": false
+  },
+  {
+   "id": "rec-room-bottle-white",
+   "asset": "bottle-wine-white",
+   "position": [
+    -3.175,
+    3.826,
+    -1.818
+   ],
+   "rotation": 180,
+   "size": [
+    0.0752,
+    0.0752,
+    0.3
+   ],
+   "look": "Bottle of white wine, plain label",
+   "seen": "B 172-275",
+   "basis": "staging, place as in the video",
+   "on": "rec-room-bar-cart",
+   "solid": false
+  },
+  {
+   "id": "rec-room-growler",
+   "asset": "rec-room-growler",
+   "position": [
+    -2.69,
+    3.855,
+    -1.718
+   ],
+   "rotation": 200,
+   "size": [
+    0.124,
+    0.125,
+    0.247
+   ],
+   "look": "Dark glass jug with a handle",
+   "seen": "B 172-275",
+   "basis": "staging, place as in the video",
+   "on": "rec-room-bar-cabinet",
+   "solid": false
+  },
+  {
+   "id": "rec-room-bar-book",
+   "asset": "book-cloth-sage",
+   "position": [
+    -2.87,
+    3.995,
+    -1.718
+   ],
+   "rotation": 255,
+   "size": [
+    0.215,
+    0.145,
+    0.026
+   ],
+   "look": "Cloth-bound book lying flat, no title",
+   "seen": "B 172-275",
+   "basis": "staging, place as in the video",
+   "on": "rec-room-bar-cabinet",
+   "solid": false
+  },
+  {
+   "id": "rec-room-fridge-tall",
+   "asset": "rec-room-fridge-tall",
+   "position": [
+    -3.205,
+    7.254,
+    -2.638
+   ],
+   "rotation": 0,
+   "size": [
+    0.48,
+    0.504,
+    1.18
+   ],
+   "look": "Small fridge with a freezer on top, steel doors",
+   "seen": "B 172-275",
+   "basis": "read from the video +/- 0.15"
+  },
+  {
+   "id": "rec-room-fridge-low",
+   "asset": "rec-room-fridge-low",
+   "position": [
+    -2.725,
+    7.254,
+    -2.638
+   ],
+   "rotation": 0,
+   "size": [
+    0.47,
+    0.504,
+    0.84
+   ],
+   "look": "Small fridge with one steel door",
+   "seen": "B 172-275",
+   "basis": "read from the video +/- 0.15"
+  },
+  {
+   "id": "rec-room-globe",
+   "asset": "rec-room-globe",
+   "position": [
+    -3.205,
+    7.254,
+    -1.458
+   ],
+   "rotation": 15,
+   "size": [
+    0.228,
+    0.228,
+    0.313
+   ],
+   "look": "Small globe of thin plywood",
+   "seen": "B 172-275",
+   "basis": "staging, place as in the video",
+   "on": "rec-room-fridge-tall",
+   "solid": false
+  },
+  {
+   "id": "rec-room-bar-plant",
+   "asset": "plant-pothos",
+   "position": [
+    -2.725,
+    7.274,
+    -1.798
+   ],
+   "rotation": 30,
+   "size": [
+    0.334,
+    0.33,
+    0.339
+   ],
+   "look": "Pothos in a white cylinder pot",
+   "seen": "B 172-275",
+   "basis": "staging, place as in the video",
+   "on": "rec-room-fridge-low",
+   "solid": false,
+   "mount": [
+    -2.725,
+    7.274,
+    -1.798
+   ]
+  },
+  {
+   "id": "rec-room-weight-rack",
+   "asset": "rec-room-weight-rack",
+   "position": [
+    -1.98,
+    7.274,
+    -2.638
+   ],
+   "rotation": 0,
+   "size": [
+    0.76,
+    0.46,
+    0.86
+   ],
+   "look": "Black rack with three rows of dumbbells",
+   "seen": "B 172-275",
+   "basis": "place read from the video, squared up +/- 0.3"
+  },
+  {
+   "id": "rec-room-weight-bench",
+   "asset": "rec-room-weight-bench",
+   "position": [
+    -1.9,
+    6.79,
+    -2.638
+   ],
+   "rotation": 90,
+   "size": [
+    0.48,
+    1.2,
+    0.461
+   ],
+   "look": "Folding black weight bench, laid flat",
+   "seen": "B 172-275",
+   "basis": "moved out of the way of the door, staging"
+  },
+  {
+   "id": "rec-room-game-table",
+   "asset": "rec-room-game-table",
+   "position": [
+    -0.85,
+    5.35,
+    -2.638
+   ],
+   "rotation": 0,
+   "size": [
+    2.188,
+    1.152,
+    0.819
+   ],
+   "look": "Game table under a brown vinyl cover, balls in their racks",
+   "seen": "B 172-275",
+   "basis": "read from the video +/- 0.15"
+  },
+  {
+   "id": "rec-room-rocker",
+   "asset": "rec-room-rocker",
+   "position": [
+    0.55,
+    4.25,
+    -2.638
+   ],
+   "rotation": 172,
+   "size": [
+    0.627,
+    0.852,
+    1.103
+   ],
+   "look": "Red brown rocking chair with slats and a woven rush seat",
+   "seen": "B 172-275",
+   "basis": "read from the video +/- 0.15"
+  },
+  {
+   "id": "rec-room-barrel",
+   "asset": "rec-room-barrel",
+   "position": [
+    1.6,
+    4.08,
+    -2.638
+   ],
+   "rotation": 170,
+   "size": [
+    0.681,
+    0.686,
+    0.89
+   ],
+   "look": "Oak wine barrel with zinc hoops",
+   "seen": "B 172-275",
+   "basis": "read from the video +/- 0.15"
+  },
+  {
+   "id": "rec-room-bottle-big",
+   "asset": "rec-room-bottle-big",
+   "position": [
+    1.7674,
+    4.0505,
+    -1.778
+   ],
+   "rotation": 170,
+   "size": [
+    0.124,
+    0.125,
+    0.401
+   ],
+   "look": "Big green bottle with a plain label",
+   "seen": "B 172-275",
+   "basis": "staging, place as in the video",
+   "on": "rec-room-barrel",
+   "solid": false
+  },
+  {
+   "id": "rec-room-jug",
+   "asset": "rec-room-growler",
+   "position": [
+    1.4175,
+    4.0817,
+    -1.778
+   ],
+   "rotation": 320,
+   "size": [
+    0.124,
+    0.125,
+    0.247
+   ],
+   "look": "Dark glass jug with a handle",
+   "seen": "B 172-275",
+   "basis": "staging, place as in the video",
+   "on": "rec-room-barrel",
+   "solid": false
+  },
+  {
+   "id": "rec-room-tram",
+   "asset": "rec-room-tram-model",
+   "position": [
+    1.6081,
+    4.241,
+    -1.778
+   ],
+   "rotation": 178,
+   "size": [
+    0.25,
+    0.07,
+    0.126
+   ],
+   "look": "Tram model of thin plywood",
+   "seen": "B 172-275",
+   "basis": "staging, place as in the video",
+   "on": "rec-room-barrel",
+   "solid": false
+  },
+  {
+   "id": "rec-room-loveseat",
+   "asset": "rec-room-loveseat",
+   "position": [
+    2.94,
+    5.06,
+    -2.638
+   ],
+   "rotation": 90,
+   "size": [
+    1.802,
+    0.951,
+    0.893
+   ],
+   "look": "Tan chenille loveseat with rolled arms",
+   "seen": "B 172-275",
+   "basis": "read from the video +/- 0.15"
+  },
+  {
+   "id": "rec-room-throw-navy",
+   "asset": "rec-room-throw-navy",
+   "position": [
+    2.6455,
+    5.3401,
+    -2.272
+   ],
+   "rotation": 90,
+   "size": [
+    0.956,
+    0.418,
+    0.543
+   ],
+   "look": "Navy and red fleece over the back of the loveseat",
+   "seen": "B 172-275",
+   "basis": "staging, place as in the video",
+   "solid": false,
+   "touches": [
+    "rec-room-loveseat"
+   ]
+  },
+  {
+   "id": "rec-room-bookcase",
+   "asset": "rec-room-bookcase",
+   "position": [
+    2.31,
+    4.95,
+    -2.638
+   ],
+   "rotation": 270,
+   "size": [
+    0.66,
+    0.27,
+    0.78
+   ],
+   "look": "Low cherry bookcase with two shelves",
+   "seen": "B 172-275",
+   "basis": "read from the video +/- 0.15"
+  },
+  {
+   "id": "rec-room-recliner",
+   "asset": "rec-room-recliner",
+   "position": [
+    3.1,
+    7.03,
+    -2.638
+   ],
+   "rotation": 90,
+   "size": [
+    0.941,
+    0.887,
+    1.044
+   ],
+   "look": "Wide recliner in taupe suede cloth",
+   "seen": "B 172-275",
+   "basis": "read from the video +/- 0.15"
+  },
+  {
+   "id": "rec-room-pedestal",
+   "asset": "rec-room-pedestal-table",
+   "position": [
+    1.42,
+    7.08,
+    -2.638
+   ],
+   "rotation": 0,
+   "size": [
+    0.68,
+    0.68,
+    0.7
+   ],
+   "look": "Round dark pedestal table on four scrolled feet",
+   "seen": "B 172-275",
+   "basis": "read from the video +/- 0.15"
+  },
+  {
+   "id": "rec-room-pedestal-book",
+   "asset": "book-single",
+   "position": [
+    1.3,
+    6.96,
+    -1.938
+   ],
+   "rotation": 25,
+   "size": [
+    0.24,
+    0.17,
+    0.029
+   ],
+   "look": "Novel, lying flat",
+   "seen": "B 172-275",
+   "basis": "staging, place as in the video",
+   "on": "rec-room-pedestal",
+   "solid": false
+  },
+  {
+   "id": "rec-room-stove",
+   "asset": "rec-room-stove",
+   "position": [
+    2.12,
+    7.329,
+    -2.638
+   ],
+   "rotation": 0,
+   "size": [
+    0.52,
+    0.346,
+    0.582
+   ],
+   "look": "Little black electric stove",
+   "seen": "B 172-275",
+   "basis": "read from the video +/- 0.15"
+  },
+  {
+   "id": "rec-room-lantern",
+   "asset": "rec-room-lantern",
+   "position": [
+    1.98,
+    7.349,
+    -2.058
+   ],
+   "rotation": 10,
+   "size": [
+    0.14,
+    0.14,
+    0.32
+   ],
+   "look": "Small lantern of gray wood and zinc",
+   "seen": "B 172-275",
+   "basis": "staging, place as in the video",
+   "on": "rec-room-stove",
+   "solid": false
+  },
+  {
+   "id": "rec-room-kettle",
+   "asset": "rec-room-kettle",
+   "position": [
+    2.23,
+    7.319,
+    -2.058
+   ],
+   "rotation": -20,
+   "size": [
+    0.246,
+    0.188,
+    0.225
+   ],
+   "look": "Black iron kettle",
+   "seen": "B 172-275",
+   "basis": "staging, place as in the video",
+   "on": "rec-room-stove",
+   "solid": false
+  },
+  {
+   "id": "rec-room-news-stand",
+   "asset": "rec-room-news-stand",
+   "position": [
+    0.8,
+    7.184,
+    -2.638
+   ],
+   "rotation": 0,
+   "size": [
+    0.45,
+    0.417,
+    0.921
+   ],
+   "look": "Folding wooden stand with an old newspaper",
+   "seen": "B 172-275",
+   "basis": "read from the video +/- 0.15"
+  },
+  {
+   "id": "rec-room-sofa",
+   "asset": "rec-room-sofa-tan",
+   "position": [
+    4.5,
+    3.787,
+    -2.638
+   ],
+   "rotation": 180,
+   "size": [
+    2.067,
+    0.948,
+    0.868
+   ],
+   "look": "Tan chenille sofa with two wide cushions",
+   "seen": "B 172-275",
+   "basis": "read from the video +/- 0.15"
+  },
+  {
+   "id": "rec-room-throw-slate",
+   "asset": "rec-room-throw-slate",
+   "position": [
+    4.5998,
+    3.4599,
+    -1.9965
+   ],
+   "rotation": 180,
+   "size": [
+    1.259,
+    0.33,
+    0.238
+   ],
+   "look": "Slate plush throw over the back of the wall sofa",
+   "seen": "B 172-275",
+   "basis": "staging, place as in the video",
+   "solid": false,
+   "touches": [
+    "rec-room-sofa"
+   ]
+  },
+  {
+   "id": "rec-room-pillow-1",
+   "asset": "rec-room-pillow-leaf",
+   "position": [
+    4.16,
+    3.837,
+    -2.183
+   ],
+   "rotation": 174,
+   "size": [
+    0.462,
+    0.152,
+    0.452
+   ],
+   "look": "Cream pillow with tan and sage leaves",
+   "seen": "B 172-275",
+   "basis": "staging, place as in the video",
+   "on": "rec-room-sofa",
+   "solid": false
+  },
+  {
+   "id": "rec-room-pillow-2",
+   "asset": "rec-room-pillow-leaf",
+   "position": [
+    3.83,
+    3.807,
+    -2.183
+   ],
+   "rotation": 168,
+   "size": [
+    0.462,
+    0.152,
+    0.452
+   ],
+   "look": "Cream pillow with tan and sage leaves",
+   "seen": "B 172-275",
+   "basis": "staging, place as in the video",
+   "on": "rec-room-sofa",
+   "solid": false
+  },
+  {
+   "id": "rec-room-end-table",
+   "asset": "rec-room-end-table",
+   "position": [
+    5.86,
+    3.597,
+    -2.638
+   ],
+   "rotation": 180,
+   "size": [
+    0.55,
+    0.55,
+    0.6
+   ],
+   "look": "Cherry end table with a low drawer",
+   "seen": "B 172-275",
+   "basis": "read from the video +/- 0.15"
+  },
+  {
+   "id": "rec-room-end-frame",
+   "asset": "picture-frame-tabletop-oak",
+   "position": [
+    6.02,
+    3.577,
+    -2.038
+   ],
+   "rotation": 192,
+   "size": [
+    0.2,
+    0.07,
+    0.25
+   ],
+   "look": "Light oak frame with a white mat and sea cliffs",
+   "seen": "B 172-275",
+   "basis": "staging, place as in the video",
+   "on": "rec-room-end-table",
+   "solid": false,
+   "mount": [
+    6.02,
+    3.577,
+    -2.038
+   ]
+  },
+  {
+   "id": "rec-room-rug",
+   "asset": "rec-room-rug-red",
+   "position": [
+    4.62,
+    5.28,
+    -2.638
+   ],
+   "rotation": 0,
+   "size": [
+    2.3,
+    1.6,
+    0.009
+   ],
+   "look": "Red rug with cream scrolls, 2.3 by 1.6 m",
+   "seen": "B 172-275",
+   "basis": "read from the video +/- 0.15",
+   "solid": false
+  },
+  {
+   "id": "rec-room-ottoman",
+   "asset": "rec-room-ottoman",
+   "position": [
+    4.62,
+    5.22,
+    -2.629
+   ],
+   "rotation": 0,
+   "size": [
+    1.132,
+    0.692,
+    0.462
+   ],
+   "look": "Tufted ottoman in cream linen on black feet",
+   "seen": "B 172-275",
+   "basis": "read from the video +/- 0.15",
+   "on": "rec-room-rug"
+  },
+  {
+   "id": "rec-room-console",
+   "asset": "rec-room-console",
+   "position": [
+    6.075,
+    5.3,
+    -2.638
+   ],
+   "rotation": 270,
+   "size": [
+    1.25,
+    0.42,
+    0.76
+   ],
+   "look": "Cherry TV console with two low drawers",
+   "seen": "B 172-275",
+   "basis": "read from the video +/- 0.15"
+  },
+  {
+   "id": "rec-room-console-frame",
+   "asset": "picture-frame-tabletop-silver",
+   "position": [
+    6.095,
+    5.74,
+    -1.878
+   ],
+   "rotation": 282,
+   "size": [
+    0.18,
+    0.05,
+    0.13
+   ],
+   "look": "Narrow silver frame with a hill above the clouds",
+   "seen": "B 172-275",
+   "basis": "staging, place as in the video",
+   "on": "rec-room-console",
+   "solid": false,
+   "mount": [
+    6.095,
+    5.74,
+    -1.878
+   ]
+  },
+  {
+   "id": "rec-room-remote",
+   "asset": "tv-remote-black",
+   "position": [
+    5.995,
+    5.0,
+    -1.878
+   ],
+   "rotation": 290,
+   "size": [
+    0.045,
+    0.17,
+    0.02
+   ],
+   "look": "TV remote, slim, black",
+   "seen": "B 172-275",
+   "basis": "staging, place as in the video",
+   "on": "rec-room-console",
+   "solid": false
+  },
+  {
+   "id": "rec-room-console-bowl",
+   "asset": "bowl-fruit-stoneware",
+   "position": [
+    6.075,
+    4.87,
+    -1.878
+   ],
+   "rotation": 270,
+   "size": [
+    0.287,
+    0.287,
+    0.15
+   ],
+   "look": "Stoneware bowl with apples, oranges, and lemons",
+   "seen": "B 172-275",
+   "basis": "staging, place as in the video",
+   "on": "rec-room-console",
+   "solid": false
+  },
+  {
+   "id": "rec-room-tv",
+   "asset": "rec-room-tv",
+   "position": [
+    6.315,
+    5.3,
+    -1.708
+   ],
+   "rotation": 270,
+   "size": [
+    1.23,
+    0.06,
+    0.76
+   ],
+   "look": "Black 55 inch TV with a silver bar below, screen off",
+   "seen": "B 172-275",
+   "basis": "read from the video +/- 0.15",
+   "solid": false,
+   "mount": [
+    6.315,
+    5.3,
+    -1.708
+   ]
+  },
+  {
+   "id": "rec-room-clock",
+   "asset": "rec-room-clock",
+   "position": [
+    6.315,
+    6.28,
+    -1.038
+   ],
+   "rotation": 270,
+   "size": [
+    0.281,
+    0.032,
+    0.281
+   ],
+   "look": "Round pewter wall clock",
+   "seen": "B 172-275",
+   "basis": "read from the video +/- 0.15",
+   "solid": false,
+   "mount": [
+    6.315,
+    6.28,
+    -1.038
+   ]
+  },
+  {
+   "id": "rec-room-sled",
+   "asset": "rec-room-sled",
+   "position": [
+    6.155,
+    6.24,
+    -2.638
+   ],
+   "rotation": 270,
+   "size": [
+    0.48,
+    0.235,
+    1.169
+   ],
+   "look": "Old wooden sled with iron runners, leaning",
+   "seen": "B 172-275",
+   "basis": "without its bow, staging"
+  },
+  {
+   "id": "rec-room-corner-shelf",
+   "asset": "rec-room-corner-shelf",
+   "position": [
+    6.025,
+    7.234,
+    -2.638
+   ],
+   "rotation": 0,
+   "size": [
+    0.56,
+    0.56,
+    1.92
+   ],
+   "look": "Tall black corner shelf, scalloped frame, pine back",
+   "seen": "B 172-275",
+   "basis": "read from the video +/- 0.15"
+  },
+  {
+   "id": "rec-room-shelf-books",
+   "asset": "books-two-upright",
+   "position": [
+    6.135,
+    7.354,
+    -1.798
+   ],
+   "rotation": -45,
+   "size": [
+    0.075,
+    0.128,
+    0.19
+   ],
+   "look": "Two standing paperbacks",
+   "seen": "B 172-275",
+   "basis": "staging, place as in the video",
+   "on": "rec-room-corner-shelf",
+   "solid": false
+  },
+  {
+   "id": "rec-room-shelf-frame",
+   "asset": "picture-frame-tabletop-square",
+   "position": [
+    6.125,
+    7.334,
+    -1.458
+   ],
+   "rotation": -45,
+   "size": [
+    0.25,
+    0.065,
+    0.25
+   ],
+   "look": "Square print on a board, standing on a shelf",
+   "seen": "B 172-275",
+   "basis": "staging, place as in the video",
+   "on": "rec-room-corner-shelf",
+   "solid": false,
+   "mount": [
+    6.125,
+    7.334,
+    -1.458
+   ]
+  },
+  {
+   "id": "rec-room-shelf-plant",
+   "asset": "plant-pothos",
+   "position": [
+    6.125,
+    7.334,
+    -0.738
+   ],
+   "rotation": -30,
+   "size": [
+    0.334,
+    0.33,
+    0.339
+   ],
+   "look": "Pothos in a white cylinder pot",
+   "seen": "B 172-275",
+   "basis": "staging, place as in the video",
+   "solid": false,
+   "mount": [
+    6.125,
+    7.334,
+    -0.738
+   ],
+   "touches": [
+    "rec-room-corner-shelf"
+   ]
+  },
+  {
+   "id": "rec-room-ferris-wheel",
+   "asset": "rec-room-ferris-wheel",
+   "position": [
+    0.515,
+    7.5225,
+    -1.568
+   ],
+   "rotation": 0,
+   "size": [
+    0.162,
+    0.036,
+    0.193
+   ],
+   "look": "Ferris wheel model of thin plywood",
+   "seen": "B 172-275",
+   "basis": "read from the video +/- 0.15",
+   "solid": false
+  },
+  {
+   "id": "rec-room-outlet-bar",
+   "asset": "outlet-gfci-white-decorative",
+   "position": [
+    -3.02,
+    3.691,
+    -1.478
+   ],
+   "rotation": 180,
+   "size": [
+    0.0772,
+    0.01,
+    0.1208
+   ],
+   "look": "Safety outlet in a plate with crown molding",
+   "seen": "B 172-275",
+   "basis": "read from the video +/- 0.15",
+   "solid": false,
+   "mount": [
+    -3.02,
+    3.691,
+    -1.478
+   ]
+  },
+  {
+   "id": "rec-room-outlet-tv",
+   "asset": "outlet-white",
+   "position": [
+    6.315,
+    4.5,
+    -2.258
+   ],
+   "rotation": 270,
+   "size": [
+    0.07,
+    0.0069,
+    0.1144
+   ],
+   "look": "Wall outlet, two sockets, white",
+   "seen": "B 172-275",
+   "basis": "read from the video +/- 0.15",
+   "solid": false,
+   "mount": [
+    6.315,
+    4.5,
+    -2.258
+   ]
+  },
+  {
+   "id": "rec-room-outlet-sofa",
+   "asset": "outlet-white",
+   "position": [
+    3.38,
+    3.277,
+    -2.258
+   ],
+   "rotation": 180,
+   "size": [
+    0.07,
+    0.0069,
+    0.1144
+   ],
+   "look": "Wall outlet, two sockets, white",
+   "seen": "B 172-275",
+   "basis": "read from the video +/- 0.15",
+   "solid": false,
+   "mount": [
+    3.38,
+    3.277,
+    -2.258
+   ]
+  },
+  {
+   "id": "rec-room-flags",
+   "asset": "art-rec-room-flags",
+   "position": [
+    -2.36,
+    3.696,
+    -1.608
+   ],
+   "rotation": 180,
+   "size": [
+    0.68,
+    0.018,
+    0.206
+   ],
+   "look": "Flags of two centuries in a long black frame",
+   "seen": "B 172-275",
+   "basis": "staging, place as in the video",
+   "solid": false,
+   "mount": [
+    -2.36,
+    3.696,
+    -1.608
+   ],
+   "touches": [
+    "rec-room-bar-cabinet"
+   ]
+  }
+ ],
+ "art": [
+  {
+   "id": "rec-room-rail-map",
+   "wall": "front",
+   "center": [
+    0.62,
+    3.691,
+    -1.078
+   ],
+   "size": [
+    1.46,
+    1.02
+   ],
+   "picture": "Railroad map of the states in a black frame",
+   "look": "Railroad map of the states in a black frame",
+   "source": "cut from the owner's video"
+  },
+  {
+   "id": "rec-room-tavern",
+   "wall": "front",
+   "center": [
+    -2.56,
+    3.691,
+    -0.978
+   ],
+   "size": [
+    0.56,
+    0.46
+   ],
+   "picture": "Print of men in red coats at a tavern table",
+   "look": "Print of men in red coats at a tavern table",
+   "source": "cut from the owner's video"
+  },
+  {
+   "id": "rec-room-horse",
+   "wall": "front",
+   "center": [
+    -3.13,
+    3.691,
+    -0.998
+   ],
+   "size": [
+    0.24,
+    0.34
+   ],
+   "picture": "Small painted inn sign with a horse",
+   "look": "Small painted inn sign with a horse",
+   "source": "cut from the owner's video"
+  },
+  {
+   "id": "rec-room-eagle",
+   "wall": "front",
+   "center": [
+    -2.07,
+    3.691,
+    -1.018
+   ],
+   "size": [
+    0.29,
+    0.46
+   ],
+   "picture": "Painted inn sign with an eagle",
+   "look": "Painted inn sign with an eagle",
+   "source": "cut from the owner's video"
+  },
+  {
+   "id": "rec-room-constitution",
+   "wall": "left",
+   "center": [
+    -3.454,
+    4.3,
+    -1.118
+   ],
+   "size": [
+    0.68,
+    0.83
+   ],
+   "picture": "Old parchment with the opening of the Constitution",
+   "look": "Old parchment with the opening of the Constitution",
+   "source": "drawn for this project"
+  },
+  {
+   "id": "rec-room-harbor",
+   "wall": "left",
+   "center": [
+    -3.454,
+    7.235,
+    -1.038
+   ],
+   "size": [
+    0.5,
+    0.39
+   ],
+   "picture": "Print of a harbor in blue",
+   "look": "Print of a harbor in blue",
+   "source": "cut from the owner's video"
+  },
+  {
+   "id": "rec-room-gates",
+   "wall": "back",
+   "center": [
+    -2.1,
+    7.544,
+    -1.018
+   ],
+   "size": [
+    0.66,
+    0.54
+   ],
+   "picture": "Old photograph of a fair in a gold frame, black mat",
+   "look": "Old photograph of a fair in a gold frame, black mat",
+   "source": "cut from the owner's video"
+  },
+  {
+   "id": "rec-room-battle-map",
+   "wall": "back",
+   "center": [
+    0.91,
+    7.544,
+    -1.108
+   ],
+   "size": [
+    0.6,
+    0.78
+   ],
+   "picture": "Old map of battlefields in a black frame",
+   "look": "Old map of battlefields in a black frame",
+   "source": "drawn for this project"
+  },
+  {
+   "id": "rec-room-panorama",
+   "wall": "back",
+   "center": [
+    1.76,
+    7.544,
+    -1.038
+   ],
+   "size": [
+    1.08,
+    0.76
+   ],
+   "picture": "Bird's eye view of a battlefield in a gold frame",
+   "look": "Bird's eye view of a battlefield in a gold frame",
+   "source": "cut from the owner's video"
+  },
+  {
+   "id": "rec-room-tower",
+   "wall": "right",
+   "center": [
+    1.971,
+    3.925,
+    -1.018
+   ],
+   "size": [
+    0.48,
+    0.57
+   ],
+   "picture": "Old photograph of a tower, white mat",
+   "look": "Old photograph of a tower, white mat",
+   "source": "cut from the owner's video"
+  },
+  {
+   "id": "rec-room-valley",
+   "wall": "front",
+   "center": [
+    2.35,
+    4.161,
+    -1.018
+   ],
+   "size": [
+    0.5,
+    0.39
+   ],
+   "picture": "Black and white valley, black frame, white mat",
+   "look": "Black and white valley, black frame, white mat",
+   "source": "stand-in, polyhaven.com landscape, CC0"
+  },
+  {
+   "id": "rec-room-hill",
+   "wall": "front",
+   "center": [
+    2.88,
+    4.161,
+    -1.018
+   ],
+   "size": [
+    0.24,
+    0.19
+   ],
+   "picture": "Small mountain picture in a dark frame",
+   "look": "Small mountain picture in a dark frame",
+   "source": "stand-in, polyhaven.com landscape, CC0"
+  },
+  {
+   "id": "rec-room-city",
+   "wall": "front",
+   "center": [
+    4.55,
+    3.277,
+    -1.118
+   ],
+   "size": [
+    1.16,
+    0.46
+   ],
+   "picture": "Long old photograph of a city in a red brown frame",
+   "look": "Long old photograph of a city in a red brown frame",
+   "source": "cut from the owner's video"
+  },
+  {
+   "id": "rec-room-canal",
+   "wall": "front",
+   "center": [
+    5.72,
+    3.277,
+    -1.018
+   ],
+   "size": [
+    0.42,
+    0.33
+   ],
+   "picture": "Colored old postcard of a canal",
+   "look": "Colored old postcard of a canal",
+   "source": "cut from the owner's video"
+  },
+  {
+   "id": "rec-room-street",
+   "wall": "right",
+   "center": [
+    6.315,
+    3.98,
+    -1.018
+   ],
+   "size": [
+    0.66,
+    0.54
+   ],
+   "picture": "Old photograph of a street, dark mat, gold frame",
+   "look": "Old photograph of a street, dark mat, gold frame",
+   "source": "cut from the owner's video"
+  },
+  {
+   "id": "rec-room-coins",
+   "wall": "back",
+   "center": [
+    2.49,
+    7.544,
+    -0.958
+   ],
+   "size": [
+    0.34,
+    0.44
+   ],
+   "picture": "Old coins and stamps, black frame",
+   "look": "Old coins and stamps, black frame",
+   "source": "drawn for this project"
+  },
+  {
+   "id": "rec-room-ships",
+   "wall": "back",
+   "center": [
+    -2.72,
+    7.544,
+    -1.436
+   ],
+   "size": [
+    0.3,
+    0.26
+   ],
+   "picture": "Drawing of ships, black frame",
+   "look": "Drawing of ships, black frame",
+   "source": "cut from the owner's video"
+  },
+  {
+   "id": "rec-room-shore",
+   "wall": "back",
+   "center": [
+    2.44,
+    7.544,
+    -1.481
+   ],
+   "size": [
+    0.22,
+    0.17
+   ],
+   "picture": "Small seaside picture in a red frame",
+   "look": "Small seaside picture in a red frame",
+   "source": "stand-in, polyhaven.com landscape, CC0"
+  },
+  {
+   "id": "rec-room-welcome",
+   "wall": "back",
+   "center": [
+    2.83,
+    7.544,
+    -1.491
+   ],
+   "size": [
+    0.42,
+    0.15
+   ],
+   "picture": "Gray plank that says welcome",
+   "look": "Gray plank that says welcome",
+   "source": "drawn for this project"
+  }
+ ],
+ "inside": [
+  {
+   "id": "rec-room-books-1",
+   "asset": "books-upright-tall",
+   "in": "rec-room-bookcase",
+   "shelf": "low",
+   "at": [
+    -0.14,
+    0
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "rec-room-books-2",
+   "asset": "books-flat-stack",
+   "in": "rec-room-bookcase",
+   "shelf": "low",
+   "at": [
+    0.17,
+    0
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "rec-room-books-3",
+   "asset": "books-upright-paperback",
+   "in": "rec-room-bookcase",
+   "shelf": "high",
+   "at": [
+    -0.13,
+    0.02
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "rec-room-books-4",
+   "asset": "books-two-flat",
+   "in": "rec-room-bookcase",
+   "shelf": "high",
+   "at": [
+    0.17,
+    0
+   ],
+   "rotation": 8
+  },
+  {
+   "id": "rec-room-cold-1",
+   "asset": "food-fridge-juice",
+   "in": "rec-room-fridge-tall",
+   "shelf": "shelf-2",
+   "at": [
+    -0.1,
+    0.04
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "rec-room-cold-3",
+   "asset": "food-fridge-jars",
+   "in": "rec-room-fridge-tall",
+   "shelf": "shelf-1",
+   "at": [
+    0,
+    0.04
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "rec-room-cold-4",
+   "asset": "food-fridge-peppers",
+   "in": "rec-room-fridge-tall",
+   "shelf": "floor",
+   "at": [
+    0,
+    0.05
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "rec-room-cold-5",
+   "asset": "food-fridge-containers",
+   "in": "rec-room-fridge-low",
+   "shelf": "floor",
+   "at": [
+    0,
+    0.05
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "rec-room-cold-6",
+   "asset": "food-fridge-jars",
+   "in": "rec-room-fridge-low",
+   "shelf": "shelf-1",
+   "at": [
+    0,
+    0.04
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "rec-room-bar-1",
+   "asset": "glass-wine-stem",
+   "in": "rec-room-bar-cabinet",
+   "shelf": "mid",
+   "at": [
+    -0.06,
+    0.04
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "rec-room-bar-2",
+   "asset": "glass-wine-stem",
+   "in": "rec-room-bar-cabinet",
+   "shelf": "mid",
+   "at": [
+    0.05,
+    0.04
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "rec-room-bar-3",
+   "asset": "bowl-cereal-blue",
+   "in": "rec-room-bar-cabinet",
+   "shelf": "right",
+   "at": [
+    0,
+    0.05
+   ],
+   "rotation": 0
+  }
+ ],
+ "finishes": {
+  "walls": {
+   "front": "#9fb3a0",
+   "back": "#33443a",
+   "left": "#9fb3a0",
+   "right": "#9fb3a0"
+  },
+  "ceiling": "#372f2e",
+  "floor_material": "floor-plank-pine-knotty"
+ },
+ "trim": {
+  "baseboard": 0.135
+ }
+}

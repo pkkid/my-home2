@@ -1,0 +1,24 @@
+{
+  "id": "bedroom-3-shelf",
+  "name": "White floating shelf, 57 cm",
+  "size": [
+    0.57,
+    0.11,
+    0.028
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 400
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-upstairs 102",
+    "video-upstairs 104",
+    "video-upstairs 110"
+  ],
+  "estimated": [],
+  "moving": [],
+  "about": "Origin: middle of the back on the wall, at the top"
+}

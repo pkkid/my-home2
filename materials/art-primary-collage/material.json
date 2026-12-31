@@ -1,0 +1,16 @@
+{
+ "id": "art-primary-collage",
+ "color": "#ffffff",
+ "roughness": 0.5,
+ "metallic": 0,
+ "size_m": [
+  0.42,
+  0.483
+ ],
+ "texels_per_m": 2381,
+ "files": {
+  "color": "color.jpg"
+ },
+ "source": "made for this project, neutral landscapes in place of family photos",
+ "license": "Original work"
+}

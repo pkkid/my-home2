@@ -1,0 +1,24 @@
+{
+ "id": "rec-room-ottoman",
+ "name": "Tufted ottoman in cream linen on black feet",
+ "size": [
+  1.132,
+  0.692,
+  0.462
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 14000
+ },
+ "origin": "floor",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 175 to 275"
+ ],
+ "estimated": [
+  "back, underside, exact size"
+ ],
+ "moving": []
+}

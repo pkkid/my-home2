@@ -1,0 +1,52 @@
+{
+ "lights": [
+  {
+   "id": "primary-bath-vanity-light",
+   "asset": "primary-bath-light-4bell",
+   "mount": [
+    -3.245,
+    7.742,
+    4.948
+   ],
+   "rotation": 0,
+   "room": "primary-bath",
+   "kind": "sconce",
+   "position": [
+    -3.245,
+    7.637,
+    4.838
+   ],
+   "bulbs": 4,
+   "lumens": 1600,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Chrome bar, four frosted bells",
+   "basis": "measured +/- 0.05"
+  }
+ ],
+ "switches": [
+  {
+   "id": "primary-bath-switch",
+   "asset": "switch-plate-toggle-single",
+   "room": "primary-bath",
+   "wall": "left",
+   "position": [
+    -4.006,
+    7.19,
+    3.868
+   ],
+   "levers": [
+    {
+     "runs": [
+      "primary-bath-vanity-light"
+     ]
+    }
+   ],
+   "style": "white triple plate",
+   "lights": [
+    "primary-bath-vanity-light"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "fabric-satin-pink",
+  "about": "Pink satin of the pillowcases",
+  "source": "drawn by assets/bedrooms-kit/fabrics.py",
+  "license": "made for this project",
+  "size_m": [
+    0.12,
+    0.12
+  ],
+  "roughness": 0.5,
+  "sheen": 0.25,
+  "sheen_color": "#f7dbe6",
+  "sheen_roughness": 0.3,
+  "normal_strength": 0.5,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

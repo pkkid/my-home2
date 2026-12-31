@@ -1,0 +1,110 @@
+{
+ "room": "closet-linen",
+ "items": [
+  {
+   "id": "closet-linen-shelves",
+   "asset": "hall-shelves-linen",
+   "position": [
+    0.095,
+    4.014,
+    2.718
+   ],
+   "rotation": 270,
+   "size": [
+    0.636,
+    0.35,
+    1.2
+   ],
+   "look": "Four white shelves",
+   "seen": "",
+   "basis": "never seen open",
+   "mount": [
+    0.095,
+    4.014,
+    2.718
+   ]
+  }
+ ],
+ "art": [],
+ "inside": [
+  {
+   "id": "linen-towels-1",
+   "asset": "towels-folded-stack-white",
+   "in": "closet-linen-shelves",
+   "shelf": "level-3",
+   "at": [
+    -0.13,
+    0
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "linen-towels-2",
+   "asset": "towels-folded-stack-slate",
+   "in": "closet-linen-shelves",
+   "shelf": "level-3",
+   "at": [
+    0.17,
+    0
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "linen-towels-3",
+   "asset": "towels-folded-stack-beige",
+   "in": "closet-linen-shelves",
+   "shelf": "level-2",
+   "at": [
+    -0.12,
+    0
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "linen-sheets",
+   "asset": "fabric-folded-stack",
+   "in": "closet-linen-shelves",
+   "shelf": "level-2",
+   "at": [
+    0.18,
+    0
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "linen-towels-4",
+   "asset": "towels-folded-stack-white",
+   "in": "closet-linen-shelves",
+   "shelf": "level-1",
+   "at": [
+    0.1,
+    0
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "linen-sheets-2",
+   "asset": "fabric-folded-stack",
+   "in": "closet-linen-shelves",
+   "shelf": "level-4",
+   "at": [
+    -0.1,
+    0
+   ],
+   "rotation": 6
+  }
+ ],
+ "finishes": {
+  "walls": {
+   "front": "#e9e6df",
+   "back": "#e9e6df",
+   "left": "#e9e6df",
+   "right": "#e9e6df"
+  },
+  "ceiling": "#efede8",
+  "floor_material": "floor-oak-umber-wide"
+ },
+ "trim": {
+  "baseboard": 0.13
+ }
+}

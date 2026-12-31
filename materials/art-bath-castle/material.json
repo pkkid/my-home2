@@ -1,0 +1,16 @@
+{
+  "id": "art-bath-castle",
+  "color": "#ffffff",
+  "roughness": 0.6,
+  "metallic": 0,
+  "size_m": [
+    0.35,
+    0.262
+  ],
+  "texels_per_m": 1500,
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "the owner's wall art, from video-basement 104, cropped to the picture, flattened",
+  "license": "owner's artwork, only for this walkthrough"
+}

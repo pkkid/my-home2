@@ -1,0 +1,16 @@
+{
+  "id": "art-study-bridge",
+  "color": "#ffffff",
+  "roughness": 0.6,
+  "metallic": 0,
+  "size_m": [
+    0.28,
+    0.19
+  ],
+  "texels_per_m": 3000,
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "made for this project (assets/foyer-kit/pictures.py)",
+  "license": "Original work"
+}

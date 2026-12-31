@@ -1,0 +1,26 @@
+{
+ "id": "outside-lantern-black",
+ "name": "Slim black wall lantern with clear glass",
+ "size": [
+  0.14,
+  0.153,
+  0.36
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 4000
+ },
+ "origin": "wall",
+ "status": "done",
+ "seen": [
+  "video-outside 8 to 20"
+ ],
+ "estimated": [
+  "Depth",
+  "Bulb"
+ ],
+ "moving": [],
+ "opens": [],
+ "seats": []
+}

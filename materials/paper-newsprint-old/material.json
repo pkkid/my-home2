@@ -1,0 +1,14 @@
+{
+  "id": "paper-newsprint-old",
+  "about": "Old newspaper with drawn lines instead of words",
+  "source": "made for this project (assets/rec-room-kit/materials.py)",
+  "license": "Original work",
+  "size_m": [
+    0.35,
+    0.45
+  ],
+  "roughness": 0.9,
+  "files": {
+    "color": "color.jpg"
+  }
+}

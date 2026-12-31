@@ -1,0 +1,17 @@
+{
+  "id": "print-mat-yellow-sea",
+  "about": "Yellow gaming mat with our own little submarine and bubbles",
+  "source": "drawn by assets/bedrooms-kit/pictures.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "roughness": 0.85,
+  "metallic": 0,
+  "size_m": [
+    0.8,
+    0.34
+  ],
+  "texels_per_m": 1900,
+  "files": {
+    "color": "color.jpg"
+  }
+}

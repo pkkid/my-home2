@@ -51,8 +51,7 @@ const doc = await io.read(from);
 const done = new Set();
 
 // The yard is one large surface per material. Cut into parts, those behind the visitor or behind the house need not be drawn.
-const part = ([x, , z]) =>
-  z > 14.2 ? 'street' : z > -0.45 ? 'front' : x < -9 && z < -12 ? 'shed' : x < 0.2 ? 'left' : 'right';
+const part = ([x, , z]) => (z > 14.2 ? 'street' : z > -0.45 ? 'front' : z < -12 ? 'pool' : x < 0 ? 'left' : 'right');
 const MANY = 1200;
 for (const node of doc.getRoot().listNodes()) {
   const mesh = node.getMesh();

@@ -1,0 +1,23 @@
+{
+  "id": "guest-dresser-tall",
+  "name": "Tall honey maple chest: two small drawers over four wide ones, round knobs",
+  "size": [
+    0.95,
+    0.495,
+    1.18
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-basement 134, 160, 164"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": []
+}

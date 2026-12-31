@@ -1,0 +1,13 @@
+{
+ "id": "plastic-shed-roof",
+ "note": "Garden shed roof, gray green resin",
+ "source": "made for this project",
+ "license": "Original work",
+ "color": "#5f6a66",
+ "roughness": 0.7,
+ "metallic": 0,
+ "size_m": [
+  1,
+  1
+ ]
+}

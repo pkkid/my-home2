@@ -1,0 +1,24 @@
+{
+  "id": "entry-vanity-light-nickel",
+  "name": "Nickel bath light with three clear bells",
+  "size": [
+    0.504,
+    0.182,
+    0.21
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 12000
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-main 188 to 242"
+  ],
+  "estimated": [
+    "exact sizes, hidden sides"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02
+}

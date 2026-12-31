@@ -1,0 +1,23 @@
+{
+ "id": "outside-outlet-cover-gray",
+ "name": "Outdoor outlet under a flap",
+ "size": [
+  0.08,
+  0.062,
+  0.125
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 1500
+ },
+ "origin": "wall",
+ "status": "done",
+ "seen": [],
+ "estimated": [
+  "Everything, a code required outlet that the video does not show"
+ ],
+ "moving": [],
+ "opens": [],
+ "seats": []
+}

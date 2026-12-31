@@ -42,6 +42,8 @@ export class ChessTable implements Taker {
   constructor(
     readonly world: World,
     readonly at: number[],
+    /** The part of the house it stands in. */
+    readonly chunk: string,
   ) {
     this.center = new THREE.Vector3(at[0], at[2], -at[1]);
     const c = world.cfg.placed?.['chess-clock'];

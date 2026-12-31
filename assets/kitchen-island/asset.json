@@ -1,0 +1,195 @@
+{
+ "id": "kitchen-island",
+ "name": "Blue island with a white quartz top that reaches over its end",
+ "size": [
+  1.55,
+  0.95,
+  0.914
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 16000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-main 157 to 158",
+  "video-main 166 to 170"
+ ],
+ "estimated": [
+  "length and depth, +/- 0.1",
+  "insides"
+ ],
+ "seats": [],
+ "moving": [
+  {
+   "object": "drawer-1",
+   "type": "slide",
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "travel": 0.36,
+   "default": 0
+  },
+  {
+   "object": "door-1",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": -95,
+   "default": 0
+  },
+  {
+   "object": "drawer-2",
+   "type": "slide",
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "travel": 0.36,
+   "default": 0
+  },
+  {
+   "object": "door-2",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": 95,
+   "default": 0
+  }
+ ],
+ "opens": [
+  {
+   "say": "drawer",
+   "parts": [
+    "drawer-1"
+   ],
+   "free": true
+  },
+  {
+   "say": "drawer",
+   "parts": [
+    "drawer-2"
+   ],
+   "free": true
+  },
+  {
+   "say": "island cupboard",
+   "parts": [
+    "door-1"
+   ],
+   "free": true,
+   "unlit": true
+  },
+  {
+   "say": "island cupboard",
+   "parts": [
+    "door-2"
+   ],
+   "free": true,
+   "unlit": true
+  }
+ ],
+ "shelves": [
+  {
+   "name": "drawer-1",
+   "z": 0.746,
+   "min": [
+    -0.317,
+    -0.395
+   ],
+   "max": [
+    0.177,
+    0.03
+   ],
+   "clear": 0.085,
+   "on": "drawer-1",
+   "behind": "drawer"
+  },
+  {
+   "name": "drawer-2",
+   "z": 0.746,
+   "min": [
+    0.293,
+    -0.395
+   ],
+   "max": [
+    0.687,
+    0.03
+   ],
+   "clear": 0.085,
+   "on": "drawer-2",
+   "behind": "drawer"
+  },
+  {
+   "name": "unit-1-1",
+   "z": 0.119,
+   "min": [
+    -0.345,
+    -0.4
+   ],
+   "max": [
+    0.205,
+    0.17
+   ],
+   "clear": 0.263,
+   "behind": "island cupboard"
+  },
+  {
+   "name": "unit-1-2",
+   "z": 0.4,
+   "min": [
+    -0.345,
+    -0.33
+   ],
+   "max": [
+    0.205,
+    0.17
+   ],
+   "clear": 0.284,
+   "behind": "island cupboard"
+  },
+  {
+   "name": "unit-2-1",
+   "z": 0.119,
+   "min": [
+    0.265,
+    -0.4
+   ],
+   "max": [
+    0.715,
+    0.17
+   ],
+   "clear": 0.263,
+   "behind": "island cupboard"
+  },
+  {
+   "name": "unit-2-2",
+   "z": 0.4,
+   "min": [
+    0.265,
+    -0.33
+   ],
+   "max": [
+    0.715,
+    0.17
+   ],
+   "clear": 0.284,
+   "behind": "island cupboard"
+  }
+ ],
+ "surfaces": {
+  "counter": 0.914
+ },
+ "about": "Origin: the middle of the top, on the floor"
+}

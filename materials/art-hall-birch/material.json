@@ -1,0 +1,16 @@
+{
+  "id": "art-hall-birch",
+  "color": "#ffffff",
+  "roughness": 0.6,
+  "metallic": 0,
+  "size_m": [
+    0.51,
+    0.76
+  ],
+  "texels_per_m": 1400,
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "made for this project (assets/foyer-kit/pictures.py)",
+  "license": "Original work"
+}

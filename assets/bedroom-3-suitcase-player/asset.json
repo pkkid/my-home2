@@ -1,0 +1,23 @@
+{
+  "id": "bedroom-3-suitcase-player",
+  "name": "White suitcase record player, closed",
+  "size": [
+    0.363,
+    0.3,
+    0.126
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4500
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 85",
+    "video-upstairs 90"
+  ],
+  "estimated": [],
+  "moving": [],
+  "size_tolerance": 0.05
+}

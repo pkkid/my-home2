@@ -1,0 +1,473 @@
+{
+ "room": "hall-bath",
+ "items": [
+  {
+   "id": "hall-bath-tub",
+   "asset": "tub-alcove-white-60in",
+   "position": [
+    -3.638,
+    4.64,
+    2.718
+   ],
+   "rotation": 90,
+   "size": [
+    1.48,
+    0.735,
+    0.35
+   ],
+   "look": "White alcove tub, plain apron",
+   "seen": [],
+   "basis": "not filmed. Place from the plan, style of the primary bath"
+  },
+  {
+   "id": "hall-bath-shower-set",
+   "asset": "hand-shower-chrome",
+   "position": [
+    -3.693,
+    4.053,
+    3.8883
+   ],
+   "rotation": 180,
+   "size": [
+    0.106,
+    0.3059,
+    0.8784
+   ],
+   "look": "Chrome hand shower on a hose",
+   "seen": [],
+   "basis": "not filmed. Place from the plan, style of the primary bath",
+   "mount": [
+    -3.693,
+    4.06,
+    3.888
+   ],
+   "solid": false,
+   "label": "Hand shower"
+  },
+  {
+   "id": "hall-bath-tub-valve",
+   "asset": "shower-valve-oval-chrome",
+   "position": [
+    -3.693,
+    3.928,
+    3.433
+   ],
+   "rotation": 180,
+   "size": [
+    0.31,
+    0.056,
+    0.19
+   ],
+   "look": "Oval chrome plate with one lever",
+   "seen": [],
+   "basis": "not filmed. Place from the plan, style of the primary bath",
+   "solid": false,
+   "label": "Tub and shower handle"
+  },
+  {
+   "id": "hall-bath-tub-spout",
+   "asset": "tub-spout-chrome",
+   "position": [
+    -3.693,
+    3.9722,
+    3.278
+   ],
+   "rotation": 180,
+   "size": [
+    0.0604,
+    0.1434,
+    0.074
+   ],
+   "look": "Short chrome tub spout",
+   "seen": [],
+   "basis": "not filmed. Place from the plan, style of the primary bath",
+   "solid": false,
+   "label": "Tub faucet"
+  },
+  {
+   "id": "hall-bath-shower-rod",
+   "asset": "shower-rod-nickel-curved",
+   "position": [
+    -3.2743,
+    4.64,
+    4.7365
+   ],
+   "rotation": 270,
+   "size": [
+    1.4849,
+    0.0737,
+    0.063
+   ],
+   "look": "Curved shower rod in brushed nickel",
+   "seen": [],
+   "basis": "not filmed. Place from the plan, style of the primary bath",
+   "mount": [
+    -3.268,
+    4.64,
+    4.753
+   ],
+   "solid": false
+  },
+  {
+   "id": "hall-bath-curtain",
+   "asset": "shower-curtain-blue-ogee",
+   "position": [
+    -3.3504,
+    4.1522,
+    2.7957
+   ],
+   "rotation": 90,
+   "size": [
+    0.5116,
+    0.3721,
+    1.9876
+   ],
+   "look": "Blue gray curtain with a white lattice, pulled open",
+   "seen": [],
+   "basis": "not filmed. Place from the plan, style of the primary bath",
+   "mount": [
+    -3.268,
+    4.133,
+    2.798
+   ],
+   "solid": false
+  },
+  {
+   "id": "hall-bath-soap-shelf",
+   "asset": "corner-shelf-marble",
+   "position": [
+    -3.898,
+    5.262,
+    3.968
+   ],
+   "rotation": 0,
+   "size": [
+    0.21,
+    0.21,
+    0.02
+   ],
+   "look": "White marble corner shelf",
+   "seen": [],
+   "basis": "not filmed. Place from the plan, style of the primary bath",
+   "solid": false
+  },
+  {
+   "id": "hall-bath-soap-bar",
+   "asset": "soap-bar-cream",
+   "position": [
+    -3.92,
+    5.3,
+    3.988
+   ],
+   "rotation": 40,
+   "size": [
+    0.086,
+    0.055,
+    0.0248
+   ],
+   "look": "Bar of cream soap",
+   "seen": [],
+   "basis": "not filmed. Place from the plan, style of the primary bath",
+   "solid": false,
+   "on": "hall-bath-soap-shelf"
+  },
+  {
+   "id": "hall-bath-toilet",
+   "asset": "toilet-white-elongated-lever",
+   "position": [
+    -2.7984,
+    4.9598,
+    2.718
+   ],
+   "rotation": 0,
+   "size": [
+    0.4468,
+    0.8005,
+    0.745
+   ],
+   "look": "White two piece toilet, lid down",
+   "seen": [],
+   "basis": "not filmed. Place from the plan, style of the primary bath"
+  },
+  {
+   "id": "hall-bath-vanity",
+   "asset": "hall-bath-vanity",
+   "position": [
+    -1.872,
+    5.0866,
+    2.718
+   ],
+   "rotation": 0,
+   "size": [
+    0.76,
+    0.5829,
+    0.97
+   ],
+   "look": "Maple vanity with a pale stone top and an undermount basin",
+   "seen": [],
+   "basis": "not filmed. Place from the plan, style of the primary bath",
+   "mount": [
+    -1.872,
+    5.103,
+    2.718
+   ]
+  },
+  {
+   "id": "hall-bath-faucet",
+   "asset": "primary-faucet-nickel",
+   "position": [
+    -1.872,
+    5.2638,
+    3.588
+   ],
+   "rotation": 0,
+   "size": [
+    0.052,
+    0.1782,
+    0.1884
+   ],
+   "look": "Single hole faucet in brushed nickel",
+   "seen": [],
+   "basis": "not filmed. Place from the plan, style of the primary bath",
+   "mount": [
+    -1.872,
+    5.302,
+    3.588
+   ],
+   "on": "hall-bath-vanity",
+   "touches": [
+    "hall-bath-vanity"
+   ]
+  },
+  {
+   "id": "hall-bath-mirror",
+   "asset": "hall-bath-mirror",
+   "position": [
+    -1.872,
+    5.369,
+    3.818
+   ],
+   "rotation": 0,
+   "size": [
+    0.66,
+    0.022,
+    0.86
+   ],
+   "look": "Mirror in a pewter colored frame",
+   "seen": [],
+   "basis": "not filmed. Place from the plan, style of the primary bath",
+   "mount": [
+    -1.872,
+    5.38,
+    4.248
+   ],
+   "solid": false
+  },
+  {
+   "id": "hall-bath-soap",
+   "asset": "soap-pump-plum",
+   "position": [
+    -1.62,
+    5.264,
+    3.588
+   ],
+   "rotation": 0,
+   "size": [
+    0.0575,
+    0.0696,
+    0.1623
+   ],
+   "look": "Plum glass soap pump",
+   "seen": [],
+   "basis": "not filmed. Place from the plan, style of the primary bath",
+   "mount": [
+    -1.62,
+    5.27,
+    3.588
+   ],
+   "on": "hall-bath-vanity"
+  },
+  {
+   "id": "hall-bath-succulent",
+   "asset": "succulent-white-cube",
+   "position": [
+    -2.15,
+    5.2617,
+    3.588
+   ],
+   "rotation": 0,
+   "size": [
+    0.088,
+    0.0937,
+    0.134
+   ],
+   "look": "Small succulent",
+   "seen": [],
+   "basis": "not filmed. Place from the plan, style of the primary bath",
+   "on": "hall-bath-vanity"
+  },
+  {
+   "id": "hall-bath-paper-holder",
+   "asset": "paper-holder-chrome",
+   "position": [
+    -2.2576,
+    5.02,
+    3.3332
+   ],
+   "rotation": 270,
+   "size": [
+    0.197,
+    0.1093,
+    0.1046
+   ],
+   "look": "Chrome paper holder on the side of the vanity",
+   "seen": [],
+   "basis": "not filmed. Place from the plan, style of the primary bath",
+   "mount": [
+    -2.248,
+    5.02,
+    3.338
+   ],
+   "solid": false,
+   "touches": [
+    "hall-bath-vanity"
+   ]
+  },
+  {
+   "id": "hall-bath-towel-bar",
+   "asset": "towel-bar-chrome-bell-18in",
+   "position": [
+    -1.5183,
+    4.5,
+    3.6983
+   ],
+   "rotation": 270,
+   "size": [
+    0.4764,
+    0.0786,
+    0.3659
+   ],
+   "look": "Chrome towel bar with a folded towel",
+   "seen": [],
+   "basis": "not filmed. Place from the plan, style of the primary bath",
+   "mount": [
+    -1.514,
+    4.5,
+    4.018
+   ],
+   "solid": false
+  },
+  {
+   "id": "hall-bath-mat",
+   "asset": "primary-bath-mat-white",
+   "position": [
+    -1.93,
+    4.5,
+    2.718
+   ],
+   "rotation": 0,
+   "size": [
+    0.732,
+    0.492,
+    0.0141
+   ],
+   "look": "White bath mat",
+   "seen": [],
+   "basis": "not filmed. Place from the plan, style of the primary bath",
+   "solid": false
+  },
+  {
+   "id": "hall-bath-outlet",
+   "asset": "outlet-gfci-white",
+   "position": [
+    -2.33,
+    5.3762,
+    3.7408
+   ],
+   "rotation": 0,
+   "size": [
+    0.07,
+    0.0077,
+    0.1144
+   ],
+   "look": "White outlet",
+   "seen": [],
+   "basis": "not filmed. Place from the plan, style of the primary bath",
+   "mount": [
+    -2.33,
+    5.38,
+    3.798
+   ],
+   "solid": false
+  },
+  {
+   "id": "hall-bath-register",
+   "asset": "ceiling-register-white-4way-25x15",
+   "position": [
+    -2.45,
+    4.95,
+    5.1664
+   ],
+   "rotation": 0,
+   "size": [
+    0.25,
+    0.15,
+    0.0186
+   ],
+   "look": "White ceiling register",
+   "seen": [],
+   "basis": "not filmed. Place from the plan, style of the primary bath",
+   "mount": [
+    -2.45,
+    4.95,
+    5.185
+   ],
+   "solid": false
+  }
+ ],
+ "art": [
+  {
+   "id": "hall-bath-flower-aqua",
+   "wall": "back",
+   "center": [
+    -2.985,
+    5.38,
+    4.338
+   ],
+   "size": [
+    0.33,
+    0.28
+   ],
+   "look": "Flower print, aqua, pewter frame",
+   "source": "own drawing, the room was not filmed"
+  },
+  {
+   "id": "hall-bath-flower-plum",
+   "wall": "back",
+   "center": [
+    -2.615,
+    5.38,
+    4.338
+   ],
+   "size": [
+    0.33,
+    0.28
+   ],
+   "look": "Flower print, plum, pewter frame",
+   "source": "own drawing, the room was not filmed"
+  }
+ ],
+ "finishes": {
+  "walls": {
+   "front": "#517d88",
+   "back": "#517d88",
+   "left": "#517d88",
+   "right": "#517d88"
+  },
+  "ceiling": "#f1efeb",
+  "floor_material": "tile-floor-white"
+ },
+ "trim": {
+  "baseboard": 0.13
+ }
+}

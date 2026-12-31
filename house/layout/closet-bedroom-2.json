@@ -1,0 +1,192 @@
+{
+ "room": "closet-bedroom-2",
+ "items": [
+  {
+   "id": "closet-bedroom-2-shelf",
+   "asset": "closet-rod-shelf-133",
+   "position": [
+    1.0535,
+    3.861,
+    4.317
+   ],
+   "rotation": 180,
+   "size": [
+    1.33,
+    0.34,
+    0.146
+   ],
+   "look": "White closet shelf with a chrome rod, 1.33 m wide",
+   "seen": [
+    "video-upstairs 28",
+    "video-upstairs 30",
+    "video-upstairs 54"
+   ],
+   "basis": "measured +/- 0.05",
+   "mount": [
+    1.0535,
+    3.691,
+    2.718
+   ],
+   "solid": false
+  },
+  {
+   "id": "closet-bedroom-2-clothes-1",
+   "asset": "clothes-row-bedroom-a",
+   "position": [
+    0.7569,
+    3.9762,
+    3.726
+   ],
+   "rotation": 90,
+   "size": [
+    0.4099,
+    0.6299,
+    0.6424
+   ],
+   "look": "Children's T-shirts, sweater, and hoodie on hangers",
+   "seen": [
+    "video-upstairs 28",
+    "video-upstairs 54"
+   ],
+   "basis": "staging",
+   "mount": [
+    0.76,
+    3.976,
+    4.363
+   ],
+   "solid": false,
+   "touches": [
+    "closet-bedroom-2-shelf"
+   ]
+  },
+  {
+   "id": "closet-bedroom-2-clothes-2",
+   "asset": "clothes-row-bedroom-b",
+   "position": [
+    1.3764,
+    3.9747,
+    3.725
+   ],
+   "rotation": 90,
+   "size": [
+    0.3996,
+    0.4823,
+    0.6434
+   ],
+   "look": "Children's hoodie, T-shirt, and two sweaters on hangers",
+   "seen": [
+    "video-upstairs 28",
+    "video-upstairs 54"
+   ],
+   "basis": "staging",
+   "mount": [
+    1.37,
+    3.976,
+    4.363
+   ],
+   "solid": false,
+   "touches": [
+    "closet-bedroom-2-shelf"
+   ]
+  },
+  {
+   "id": "closet-bedroom-2-dresser",
+   "asset": "bedroom-2-closet-dresser",
+   "position": [
+    1.0535,
+    3.9348,
+    2.718
+   ],
+   "rotation": 180,
+   "size": [
+    1.24,
+    0.4595,
+    0.8
+   ],
+   "look": "Oak dresser with seven drawers and dark drop handles",
+   "seen": [
+    "video-upstairs 28",
+    "video-upstairs 30",
+    "video-upstairs 54"
+   ],
+   "basis": "measured +/- 0.05",
+   "mount": [
+    1.0535,
+    3.93,
+    2.718
+   ]
+  },
+  {
+   "id": "closet-bedroom-2-box-1",
+   "asset": "storage-box-lid-gray",
+   "position": [
+    0.72,
+    3.843,
+    4.463
+   ],
+   "rotation": 180,
+   "size": [
+    0.38,
+    0.28,
+    0.2
+   ],
+   "look": "Gray cloth box",
+   "seen": [],
+   "basis": "staging",
+   "solid": false,
+   "on": "closet-bedroom-2-shelf"
+  },
+  {
+   "id": "closet-bedroom-2-box-2",
+   "asset": "storage-box-lid-gray",
+   "position": [
+    1.36,
+    3.843,
+    4.463
+   ],
+   "rotation": 180,
+   "size": [
+    0.38,
+    0.28,
+    0.2
+   ],
+   "look": "Gray cloth box",
+   "seen": [],
+   "basis": "staging",
+   "solid": false,
+   "on": "closet-bedroom-2-shelf"
+  },
+  {
+   "id": "closet-bedroom-2-basket",
+   "asset": "basket-woven",
+   "position": [
+    1.05,
+    3.931,
+    3.518
+   ],
+   "rotation": 180,
+   "size": [
+    0.3672,
+    0.2698,
+    0.2377
+   ],
+   "look": "Woven basket",
+   "seen": [],
+   "basis": "staging",
+   "on": "closet-bedroom-2-dresser"
+  }
+ ],
+ "finishes": {
+  "walls": {
+   "front": "#a8a49d",
+   "back": "#a8a49d",
+   "left": "#a8a49d",
+   "right": "#a8a49d"
+  },
+  "ceiling": "#f1efeb",
+  "floor_material": "floor-oak-umber-wide"
+ },
+ "trim": {
+  "baseboard": 0.13
+ }
+}

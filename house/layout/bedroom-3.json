@@ -1,0 +1,1016 @@
+{
+ "room": "bedroom-3",
+ "items": [
+  {
+   "id": "bedroom-3-bed",
+   "asset": "bedroom-3-bed",
+   "position": [
+    -4.357,
+    0.012,
+    2.718
+   ],
+   "rotation": 90,
+   "size": [
+    1.41,
+    2.02,
+    1.12
+   ],
+   "look": "White bed with an arched headboard of slats",
+   "seen": [
+    "video-upstairs 78",
+    "video-upstairs 97",
+    "video-upstairs 104"
+   ],
+   "basis": "measured +/- 0.05"
+  },
+  {
+   "id": "bedroom-3-bedding",
+   "asset": "bedroom-3-bedding",
+   "position": [
+    -4.2365,
+    0.0771,
+    2.739
+   ],
+   "rotation": 90,
+   "size": [
+    1.5942,
+    2.1061,
+    0.9134
+   ],
+   "look": "White quilt, pink plush blanket, satin pillows and sherpa cushions",
+   "seen": [
+    "video-upstairs 78",
+    "video-upstairs 97",
+    "video-upstairs 100",
+    "video-upstairs 108"
+   ],
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -4.357,
+    0.012,
+    2.718
+   ],
+   "solid": false,
+   "on": "bedroom-3-bed",
+   "touches": [
+    "bedroom-3-bed"
+   ]
+  },
+  {
+   "id": "bedroom-3-bear",
+   "asset": "bedroom-3-plush-bear",
+   "position": [
+    -4.56,
+    -0.12,
+    3.285
+   ],
+   "rotation": 70,
+   "size": [
+    0.157,
+    0.1583,
+    0.2169
+   ],
+   "look": "Small brown teddy, own design",
+   "seen": [
+    "video-upstairs 78",
+    "video-upstairs 96"
+   ],
+   "basis": "staging",
+   "solid": false,
+   "on": "bedroom-3-bedding"
+  },
+  {
+   "id": "bedroom-3-crown-shelf-1",
+   "asset": "bedroom-3-crown-shelf",
+   "position": [
+    -5.3235,
+    -0.255,
+    4.468
+   ],
+   "rotation": 90,
+   "size": [
+    0.58,
+    0.115,
+    0.05
+   ],
+   "look": "White shelf with a molded edge, 58 cm",
+   "seen": [
+    "video-upstairs 96",
+    "video-upstairs 97"
+   ],
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -5.381,
+    -0.255,
+    4.518
+   ],
+   "solid": false
+  },
+  {
+   "id": "bedroom-3-crown-shelf-2",
+   "asset": "bedroom-3-crown-shelf",
+   "position": [
+    -5.3235,
+    0.115,
+    4.138
+   ],
+   "rotation": 90,
+   "size": [
+    0.58,
+    0.115,
+    0.05
+   ],
+   "look": "White shelf with a molded edge, 58 cm",
+   "seen": [
+    "video-upstairs 96",
+    "video-upstairs 97"
+   ],
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -5.381,
+    0.115,
+    4.188
+   ],
+   "solid": false
+  },
+  {
+   "id": "bedroom-3-star",
+   "asset": "bedroom-3-marquee-star",
+   "position": [
+    -5.3255,
+    -0.4,
+    4.5165
+   ],
+   "rotation": 90,
+   "size": [
+    0.2409,
+    0.043,
+    0.2291
+   ],
+   "look": "Galvanized star with small bulbs",
+   "seen": [
+    "video-upstairs 96",
+    "video-upstairs 97"
+   ],
+   "basis": "measured +/- 0.05",
+   "solid": false,
+   "on": "bedroom-3-crown-shelf-1"
+  },
+  {
+   "id": "bedroom-3-succulent-1",
+   "asset": "succulent-small-white-pot",
+   "position": [
+    -5.3205,
+    -0.1698,
+    4.518
+   ],
+   "rotation": 127,
+   "size": [
+    0.0704,
+    0.069,
+    0.0937
+   ],
+   "look": "Small plant in a white pot",
+   "seen": [
+    "video-upstairs 96",
+    "video-upstairs 97"
+   ],
+   "basis": "measured +/- 0.05",
+   "solid": false,
+   "on": "bedroom-3-crown-shelf-1"
+  },
+  {
+   "id": "bedroom-3-succulent-2",
+   "asset": "plant-grass-mini-white-pot",
+   "position": [
+    -5.319,
+    -0.0505,
+    4.518
+   ],
+   "rotation": 164,
+   "size": [
+    0.0534,
+    0.0583,
+    0.0923
+   ],
+   "look": "Small plant in a white pot",
+   "seen": [
+    "video-upstairs 96",
+    "video-upstairs 97"
+   ],
+   "basis": "measured +/- 0.05",
+   "solid": false,
+   "on": "bedroom-3-crown-shelf-1"
+  },
+  {
+   "id": "bedroom-3-succulent-3",
+   "asset": "succulent-white-cube",
+   "position": [
+    -5.3204,
+    -0.0216,
+    4.188
+   ],
+   "rotation": 201,
+   "size": [
+    0.088,
+    0.0937,
+    0.134
+   ],
+   "look": "Small plant in a white pot",
+   "seen": [
+    "video-upstairs 96",
+    "video-upstairs 97"
+   ],
+   "basis": "measured +/- 0.05",
+   "solid": false,
+   "on": "bedroom-3-crown-shelf-2"
+  },
+  {
+   "id": "bedroom-3-succulent-4",
+   "asset": "succulent-small-white-pot",
+   "position": [
+    -5.3213,
+    0.2704,
+    4.188
+   ],
+   "rotation": 238,
+   "size": [
+    0.0704,
+    0.069,
+    0.0937
+   ],
+   "look": "Small plant in a white pot",
+   "seen": [
+    "video-upstairs 96",
+    "video-upstairs 97"
+   ],
+   "basis": "measured +/- 0.05",
+   "solid": false,
+   "on": "bedroom-3-crown-shelf-2"
+  },
+  {
+   "id": "bedroom-3-dresser",
+   "asset": "bedroom-3-dresser",
+   "position": [
+    -2.1375,
+    0.86,
+    2.718
+   ],
+   "rotation": 270,
+   "size": [
+    1.404,
+    0.471,
+    0.86
+   ],
+   "look": "White dresser with seven framed drawers, round knobs, and a glass top",
+   "seen": [
+    "video-upstairs 104",
+    "video-upstairs 106.5"
+   ],
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -2.132,
+    0.86,
+    2.718
+   ]
+  },
+  {
+   "id": "bedroom-3-dresser-mirror",
+   "asset": "bedroom-3-dresser-mirror",
+   "position": [
+    -1.932,
+    0.9,
+    3.578
+   ],
+   "rotation": 270,
+   "size": [
+    0.86,
+    0.05,
+    1.06
+   ],
+   "look": "White dresser mirror with a soft arch",
+   "seen": [
+    "video-upstairs 102",
+    "video-upstairs 104"
+   ],
+   "basis": "measured +/- 0.05",
+   "on": "bedroom-3-dresser"
+  },
+  {
+   "id": "bedroom-3-tv",
+   "asset": "bedroom-3-tv",
+   "position": [
+    -2.088,
+    0.47,
+    3.578
+   ],
+   "rotation": 262,
+   "size": [
+    0.56,
+    0.18,
+    0.395
+   ],
+   "look": "Small TV on a round stand, screen off",
+   "seen": [
+    "video-upstairs 102",
+    "video-upstairs 104",
+    "video-upstairs 106.5"
+   ],
+   "basis": "measured +/- 0.05",
+   "on": "bedroom-3-dresser",
+   "touches": [
+    "bedroom-3-dresser-mirror"
+   ]
+  },
+  {
+   "id": "bedroom-3-dresser-plant",
+   "asset": "plant-jade",
+   "position": [
+    -2.084,
+    1.3646,
+    3.578
+   ],
+   "rotation": 20,
+   "size": [
+    0.1683,
+    0.1329,
+    0.1801
+   ],
+   "look": "Small jade plant",
+   "seen": [],
+   "basis": "staging",
+   "mount": [
+    -2.088,
+    1.36,
+    3.578
+   ],
+   "on": "bedroom-3-dresser"
+  },
+  {
+   "id": "bedroom-3-dresser-books",
+   "asset": "books-two-flat",
+   "position": [
+    -2.1699,
+    1.02,
+    3.5779
+   ],
+   "rotation": 262,
+   "size": [
+    0.225,
+    0.1531,
+    0.0503
+   ],
+   "look": "Two books",
+   "seen": [],
+   "basis": "staging",
+   "on": "bedroom-3-dresser"
+  },
+  {
+   "id": "bedroom-3-desk",
+   "asset": "bedroom-3-desk",
+   "position": [
+    -2.132,
+    -0.285,
+    2.718
+   ],
+   "rotation": 270,
+   "size": [
+    0.86,
+    0.4596,
+    0.73
+   ],
+   "look": "Pine desk on a black steel frame with wire sides",
+   "seen": [
+    "video-upstairs 108",
+    "video-upstairs 110"
+   ],
+   "basis": "measured +/- 0.05"
+  },
+  {
+   "id": "bedroom-3-bulb-mirror",
+   "asset": "bedroom-3-bulb-mirror",
+   "position": [
+    -1.9861,
+    -0.3304,
+    3.448
+   ],
+   "rotation": 268,
+   "size": [
+    0.334,
+    0.1339,
+    0.4451
+   ],
+   "look": "Makeup mirror with round bulbs, unlit",
+   "seen": [
+    "video-upstairs 108",
+    "video-upstairs 110"
+   ],
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -1.998,
+    -0.33,
+    3.448
+   ],
+   "on": "bedroom-3-desk"
+  },
+  {
+   "id": "bedroom-3-desk-book",
+   "asset": "book-cloth-sage",
+   "position": [
+    -2.2101,
+    -0.1,
+    3.448
+   ],
+   "rotation": 255,
+   "size": [
+    0.215,
+    0.1451,
+    0.026
+   ],
+   "look": "Notebook in green cloth",
+   "seen": [],
+   "basis": "staging",
+   "on": "bedroom-3-desk"
+  },
+  {
+   "id": "bedroom-3-shelf-1",
+   "asset": "bedroom-3-shelf",
+   "position": [
+    -1.943,
+    -0.445,
+    4.02
+   ],
+   "rotation": 270,
+   "size": [
+    0.57,
+    0.11,
+    0.028
+   ],
+   "look": "White floating shelf, 57 cm",
+   "seen": [
+    "video-upstairs 102",
+    "video-upstairs 110"
+   ],
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -1.888,
+    -0.445,
+    4.048
+   ],
+   "solid": false
+  },
+  {
+   "id": "bedroom-3-shelf-2",
+   "asset": "bedroom-3-shelf",
+   "position": [
+    -1.943,
+    -0.135,
+    4.35
+   ],
+   "rotation": 270,
+   "size": [
+    0.57,
+    0.11,
+    0.028
+   ],
+   "look": "White floating shelf, 57 cm",
+   "seen": [
+    "video-upstairs 102",
+    "video-upstairs 110"
+   ],
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -1.888,
+    -0.135,
+    4.378
+   ],
+   "solid": false
+  },
+  {
+   "id": "bedroom-3-shelf-plant-1",
+   "asset": "succulent-white-cube",
+   "position": [
+    -1.9453,
+    -0.5984,
+    4.048
+   ],
+   "rotation": 10,
+   "size": [
+    0.088,
+    0.0937,
+    0.134
+   ],
+   "look": "Small succulent",
+   "seen": [
+    "video-upstairs 110"
+   ],
+   "basis": "staging",
+   "solid": false,
+   "on": "bedroom-3-shelf-1"
+  },
+  {
+   "id": "bedroom-3-shelf-panda",
+   "asset": "brick-built-panda",
+   "position": [
+    -1.945,
+    -0.32,
+    4.048
+   ],
+   "rotation": 265,
+   "size": [
+    0.096,
+    0.088,
+    0.1265
+   ],
+   "look": "Panda of small bricks",
+   "seen": [],
+   "basis": "staging",
+   "solid": false,
+   "on": "bedroom-3-shelf-1"
+  },
+  {
+   "id": "bedroom-3-shelf-flowers",
+   "asset": "plant-grass-mini-white-pot",
+   "position": [
+    -1.9471,
+    -0.3204,
+    4.378
+   ],
+   "rotation": 10,
+   "size": [
+    0.0534,
+    0.0583,
+    0.0923
+   ],
+   "look": "Small plant",
+   "seen": [],
+   "basis": "staging",
+   "solid": false,
+   "on": "bedroom-3-shelf-2"
+  },
+  {
+   "id": "bedroom-3-shelf-plant-2",
+   "asset": "succulent-small-white-pot",
+   "position": [
+    -1.9445,
+    0.0499,
+    4.378
+   ],
+   "rotation": 100,
+   "size": [
+    0.0704,
+    0.069,
+    0.0937
+   ],
+   "look": "Small succulent",
+   "seen": [
+    "video-upstairs 110"
+   ],
+   "basis": "staging",
+   "solid": false,
+   "on": "bedroom-3-shelf-2"
+  },
+  {
+   "id": "bedroom-3-chair",
+   "asset": "bedroom-3-chair",
+   "position": [
+    -2.97,
+    -0.4733,
+    2.715
+   ],
+   "rotation": 180,
+   "size": [
+    0.43,
+    0.4767,
+    0.9008
+   ],
+   "look": "White chair with wooden slats and a cream seat",
+   "seen": [
+    "video-upstairs 78",
+    "video-upstairs 100",
+    "video-upstairs 108"
+   ],
+   "basis": "measured +/- 0.05"
+  },
+  {
+   "id": "bedroom-3-nightstand",
+   "asset": "bedroom-3-nightstand",
+   "position": [
+    -4.72,
+    2.1955,
+    2.718
+   ],
+   "rotation": 0,
+   "size": [
+    0.464,
+    0.391,
+    0.62
+   ],
+   "look": "White nightstand with one drawer, an open shelf, and a glass top",
+   "seen": [
+    "video-upstairs 85",
+    "video-upstairs 90",
+    "video-upstairs 92"
+   ],
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -4.72,
+    2.201,
+    2.718
+   ]
+  },
+  {
+   "id": "bedroom-3-suitcase-player",
+   "asset": "bedroom-3-suitcase-player",
+   "position": [
+    -4.72,
+    2.1798,
+    3.3374
+   ],
+   "rotation": 0,
+   "size": [
+    0.3624,
+    0.3028,
+    0.1262
+   ],
+   "look": "White suitcase record player, closed",
+   "seen": [
+    "video-upstairs 85",
+    "video-upstairs 90"
+   ],
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -4.72,
+    2.195,
+    3.338
+   ],
+   "on": "bedroom-3-nightstand"
+  },
+  {
+   "id": "bedroom-3-nightstand-books",
+   "asset": "books-two-flat",
+   "position": [
+    -4.72,
+    2.2051,
+    2.8339
+   ],
+   "rotation": 0,
+   "size": [
+    0.225,
+    0.1531,
+    0.0503
+   ],
+   "look": "Two books",
+   "seen": [],
+   "basis": "staging",
+   "on": "bedroom-3-nightstand",
+   "touches": [
+    "bedroom-3-nightstand"
+   ]
+  },
+  {
+   "id": "bedroom-3-hammock",
+   "asset": "bedroom-3-hammock-chair",
+   "position": [
+    -4.0231,
+    1.6294,
+    3.143
+   ],
+   "rotation": 18,
+   "size": [
+    1.02,
+    0.7512,
+    2.042
+   ],
+   "look": "Natural cotton hammock chair on a wooden bar, hung from the ceiling",
+   "seen": [
+    "video-upstairs 78",
+    "video-upstairs 82",
+    "video-upstairs 85",
+    "video-upstairs 86",
+    "video-upstairs 88"
+   ],
+   "basis": "hook measured +/- 0.15",
+   "mount": [
+    -4.02,
+    1.62,
+    2.718
+   ]
+  },
+  {
+   "id": "bedroom-3-bench",
+   "asset": "bedroom-3-bench",
+   "position": [
+    -3.3498,
+    2.2009,
+    2.718
+   ],
+   "rotation": 0,
+   "size": [
+    0.7614,
+    0.3814,
+    0.3805
+   ],
+   "look": "Dusty rose velvet storage bench with a tufted lid",
+   "seen": [
+    "video-upstairs 80",
+    "video-upstairs 85",
+    "video-upstairs 92"
+   ],
+   "basis": "measured +/- 0.05"
+  },
+  {
+   "id": "bedroom-3-leaning-mirror",
+   "asset": "bedroom-3-leaning-mirror",
+   "position": [
+    -3.52,
+    2.3305,
+    3.098
+   ],
+   "rotation": 0,
+   "size": [
+    0.35,
+    0.1489,
+    1.2151
+   ],
+   "look": "Tall white framed mirror, leaning back",
+   "seen": [
+    "video-upstairs 82",
+    "video-upstairs 85",
+    "video-upstairs 114"
+   ],
+   "basis": "measured +/- 0.05",
+   "solid": false,
+   "on": "bedroom-3-bench"
+  },
+  {
+   "id": "bedroom-3-bear-large",
+   "asset": "bedroom-3-plush-bear-large",
+   "position": [
+    -3.14,
+    2.17,
+    3.098
+   ],
+   "rotation": -12,
+   "size": [
+    0.3512,
+    0.3503,
+    0.4519
+   ],
+   "look": "Big tan bear, own design",
+   "seen": [
+    "video-upstairs 78",
+    "video-upstairs 90"
+   ],
+   "basis": "filmed in the hammock chair, moved so that people can sit there",
+   "solid": false,
+   "on": "bedroom-3-bench"
+  },
+  {
+   "id": "bedroom-3-dog",
+   "asset": "bedroom-3-plush-dog",
+   "position": [
+    -4.36,
+    0.33,
+    3.283
+   ],
+   "rotation": 60,
+   "size": [
+    0.4331,
+    0.3768,
+    0.3697
+   ],
+   "look": "Big round cushion dog, own design",
+   "seen": [
+    "video-upstairs 85",
+    "video-upstairs 90"
+   ],
+   "basis": "filmed in the hammock chair, moved so that people can sit there",
+   "solid": false,
+   "on": "bedroom-3-bedding"
+  },
+  {
+   "id": "bedroom-3-shade-1",
+   "asset": "bedroom-3-shade",
+   "position": [
+    -2.744,
+    -0.7537,
+    4.646
+   ],
+   "rotation": 180,
+   "size": [
+    0.788,
+    0.0425,
+    0.15
+   ],
+   "look": "Gray cellular shade",
+   "seen": [
+    "video-upstairs 97",
+    "video-upstairs 100",
+    "video-upstairs 102"
+   ],
+   "basis": "raised",
+   "solid": false
+  },
+  {
+   "id": "bedroom-3-shade-2",
+   "asset": "bedroom-3-shade",
+   "position": [
+    -4.469,
+    -0.7537,
+    4.646
+   ],
+   "rotation": 180,
+   "size": [
+    0.788,
+    0.0425,
+    0.15
+   ],
+   "look": "Gray cellular shade",
+   "seen": [
+    "video-upstairs 97",
+    "video-upstairs 100",
+    "video-upstairs 102"
+   ],
+   "basis": "raised",
+   "solid": false
+  },
+  {
+   "id": "bedroom-3-outlet-1",
+   "asset": "outlet-duplex-white",
+   "position": [
+    -3.62,
+    -0.7285,
+    3.011
+   ],
+   "rotation": 180,
+   "size": [
+    0.07,
+    0.0069,
+    0.114
+   ],
+   "look": "White outlet",
+   "seen": [],
+   "basis": "estimate",
+   "mount": [
+    -3.62,
+    -0.732,
+    3.068
+   ],
+   "solid": false
+  },
+  {
+   "id": "bedroom-3-outlet-2",
+   "asset": "outlet-duplex-white",
+   "position": [
+    -4.25,
+    2.4015,
+    3.011
+   ],
+   "rotation": 0,
+   "size": [
+    0.07,
+    0.0069,
+    0.114
+   ],
+   "look": "White outlet",
+   "seen": [],
+   "basis": "estimate",
+   "mount": [
+    -4.25,
+    2.405,
+    3.068
+   ],
+   "solid": false
+  },
+  {
+   "id": "bedroom-3-register",
+   "asset": "wall-register-white",
+   "position": [
+    -3.45,
+    -0.727,
+    2.778
+   ],
+   "rotation": 180,
+   "size": [
+    0.33,
+    0.01,
+    0.2
+   ],
+   "look": "White register",
+   "seen": [],
+   "basis": "estimate",
+   "mount": [
+    -3.45,
+    -0.732,
+    2.878
+   ],
+   "solid": false
+  }
+ ],
+ "art": [
+  {
+   "id": "bedroom-3-cover-3",
+   "wall": "right",
+   "center": [
+    -1.888,
+    1.485,
+    4.438
+   ],
+   "size": [
+    0.31,
+    0.31
+   ],
+   "look": "Record sleeve, own design 3",
+   "source": "own design in the palette and mood of the real picture, assets/bedrooms-kit/pictures.py"
+  },
+  {
+   "id": "bedroom-3-cover-4",
+   "wall": "right",
+   "center": [
+    -1.888,
+    1.485,
+    4.098
+   ],
+   "size": [
+    0.31,
+    0.31
+   ],
+   "look": "Record sleeve, own design 4",
+   "source": "own design in the palette and mood of the real picture, assets/bedrooms-kit/pictures.py"
+  },
+  {
+   "id": "bedroom-3-cover-1",
+   "wall": "front",
+   "center": [
+    -3.42,
+    -0.732,
+    4.078
+   ],
+   "size": [
+    0.31,
+    0.31
+   ],
+   "look": "Record sleeve, own design 1",
+   "source": "own design in the palette and mood of the real picture, assets/bedrooms-kit/pictures.py"
+  },
+  {
+   "id": "bedroom-3-cover-2",
+   "wall": "front",
+   "center": [
+    -3.8,
+    -0.732,
+    4.398
+   ],
+   "size": [
+    0.31,
+    0.31
+   ],
+   "look": "Record sleeve, own design 2",
+   "source": "own design in the palette and mood of the real picture, assets/bedrooms-kit/pictures.py"
+  },
+  {
+   "id": "bedroom-3-nine-frames",
+   "wall": "back",
+   "center": [
+    -4.62,
+    2.405,
+    4.218
+   ],
+   "size": [
+    0.44,
+    0.5
+   ],
+   "look": "Nine small black frames in one, landscapes in place of the family photos",
+   "source": "CC0 landscapes"
+  },
+  {
+   "id": "bedroom-3-dancers",
+   "wall": "back",
+   "center": [
+    -3.03,
+    2.405,
+    4.338
+   ],
+   "size": [
+    0.4,
+    0.27
+   ],
+   "look": "Dancers in a rehearsal room, wide tan mat, antique frame",
+   "source": "the real print, a public domain painting, from video-upstairs 114"
+  }
+ ],
+ "finishes": {
+  "walls": {
+   "front": "#b9c1c6",
+   "back": "#b9c1c6",
+   "left": "#b9c1c6",
+   "right": "#b9c1c6"
+  },
+  "ceiling": "#f1efeb",
+  "floor_material": "floor-oak-umber-wide"
+ },
+ "trim": {
+  "baseboard": 0.13
+ }
+}

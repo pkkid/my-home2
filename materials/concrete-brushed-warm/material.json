@@ -1,0 +1,17 @@
+{
+  "id": "concrete-brushed-warm",
+  "note": "Broom finished concrete, warm gray, clean. Brush lines run along u. Made by materials/concrete-brushed-warm/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    2.0,
+    2.0
+  ],
+  "texels_per_m": 1024,
+  "untile": 2.2,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

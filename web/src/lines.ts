@@ -1,4 +1,4 @@
-// What the first screen says below the title, one line at a time, and what somebody hears who finished a chore.
+// What the first screen says below the title, one line at a time. `done` and `all` belong to the chores and are heard only with them.
 import { calm } from './engine/controls';
 
 const HOLD = 20000;
@@ -6,30 +6,16 @@ const FADE = calm ? 0 : 1000; // how long a line stays, and the fade to the next
 /** The first of each is always the first one to be seen. */
 const LINES = {
   in: [
-    "The mower's in the shed. The soda's in the fridge.",
-    'Look around. Touch things. Maybe mow.',
-    "Nothing much happens here. You'll love it.",
-    'A nice house, a long lawn, and nowhere to be.',
-    "There's a lawn to mow and a couch to avoid it from.",
-    'Snoop around. Help out. Mow something.',
-    "The dishes are soaking. They've been soaking since Tuesday.",
-    'Vacuum first. Then everyone can walk on it.',
-    "One sock is missing. It's always one sock.",
-    'The laundry is folded. Nobody will admit to it.',
-    "Make the bed. You'll only mess it up again.",
-    "It's trash day. It's always trash day.",
-    "The gutters are fine. Don't look at the gutters.",
-    'Sweep the porch. The wind will take it from there.',
-    'Water the plants. The fake one too, just in case.',
-    "Feed the fish. They'll tell you nobody did.",
-    'Change the air filter. Feel something.',
-    "Not that towel. That one's for looking at.",
-    'Somebody left a light on. Somebody always does.',
-    "Close the fridge. You're not hungry, you're bored.",
-    'The good remote is around here somewhere.',
-    "Burgers are on you. The grill's out back.",
-    "There's a ladder in the shed and nobody to stop you.",
-    'If it keeps running, jiggle the handle.',
+    'The door is open.',
+    'Look around. Touch things.',
+    'Doors open. Lights switch. That is about it.',
+    'Shoes are fine. Nobody is checking.',
+    'Upstairs, downstairs, and out the back.',
+    'Take a seat. There are plenty.',
+    'The pool is open. The water is staying where it is.',
+    'It is always spring here.',
+    'Try the light switches. Everybody does.',
+    'Nobody is home. Come in anyway.',
   ],
   done: [
     'Well. That took a while.',
@@ -64,12 +50,10 @@ const LINES = {
     "Fireworks. For chores. I'll allow it.",
   ],
   rest: [
-    "Taking five? Fine. The grass isn't getting any shorter.",
-    'The lawn will wait. It has nowhere to be.',
-    "Sit a minute. The chores aren't going anywhere.",
-    'The dishes saw you leave.',
-    'Take your time. The dust is.',
-    "A short break. We've all said that.",
+    'Taking five? The house will wait.',
+    'Everything stays where you left it.',
+    'Take your time.',
+    'Pick a chair. Any chair.',
   ],
 };
 type Kind = keyof typeof LINES;
@@ -119,10 +103,10 @@ export function talk(about: Kind) {
 
 /** What the house is up to while it loads. */
 const JOBS = [
-  'Fluffing the pillows',
-  'Hiding the laundry',
-  'Untangling the garden hose',
-  'Looking for the good remote',
+  'Opening the curtains',
+  'Squaring the chairs',
+  'Unlocking the front door',
+  'Filling the pool',
   'Waiting for the grass to grow',
 ];
 export function progress(share: number) {

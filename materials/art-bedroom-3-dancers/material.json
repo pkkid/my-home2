@@ -1,0 +1,17 @@
+{
+  "id": "art-bedroom-3-dancers",
+  "about": "Dancers resting, a print in a wide mat",
+  "source": "the owner's wall art, from three video frames, cropped to the picture. The painting is from the 1880s",
+  "license": "public domain painting, only for this walkthrough",
+  "color": "#ffffff",
+  "roughness": 0.4,
+  "metallic": 0,
+  "size_m": [
+    0.235,
+    0.112
+  ],
+  "texels_per_m": 2600,
+  "files": {
+    "color": "color.jpg"
+  }
+}

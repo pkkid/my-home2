@@ -1,0 +1,23 @@
+{
+  "id": "garage-bike-teal",
+  "name": "Teal city bike hanging on the wall",
+  "size": [
+    1.72,
+    0.6,
+    1.26
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 34000
+  },
+  "origin": "custom",
+  "seen": [
+    "video-outside 160, 164"
+  ],
+  "estimated": "chain side, cables, mount",
+  "moving": [],
+  "status": "done",
+  "size_tolerance": 0.05,
+  "about": "Middle between the hubs at x = 0, wall at y = 0.30, lowest point of the front tire at z = 0. Nose left and 20 degrees down"
+}

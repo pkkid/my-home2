@@ -1,0 +1,157 @@
+{
+ "lights": [
+  {
+   "id": "basement-bath-dome",
+   "asset": "light-dome-white-small",
+   "mount": [
+    -3.5,
+    2.1,
+    -0.35199999999999987
+   ],
+   "rotation": 0,
+   "room": "basement-bath",
+   "kind": "ceiling",
+   "position": [
+    -3.5,
+    2.1,
+    -0.402
+   ],
+   "bulbs": 1,
+   "lumens": 1500,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "White dome on the tiles",
+   "basis": "estimate +/- 0.15",
+   "layer": "basement-bath-ceiling"
+  },
+  {
+   "id": "basement-bath-sconce-left",
+   "asset": "basement-bath-sconce",
+   "mount": [
+    -4.225,
+    1.204,
+    -1.0179999999999998
+   ],
+   "rotation": 180,
+   "room": "basement-bath",
+   "kind": "sconce",
+   "position": [
+    -4.225,
+    1.299,
+    -0.938
+   ],
+   "bulbs": 1,
+   "lumens": 600,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Cream glass bell facing up on a dark arm",
+   "basis": "estimate +/- 0.15",
+   "layer": "basement-bath-sconces"
+  },
+  {
+   "id": "basement-bath-sconce-right",
+   "asset": "basement-bath-sconce",
+   "mount": [
+    -3.515,
+    1.204,
+    -1.0179999999999998
+   ],
+   "rotation": 180,
+   "room": "basement-bath",
+   "kind": "sconce",
+   "position": [
+    -3.515,
+    1.299,
+    -0.938
+   ],
+   "bulbs": 1,
+   "lumens": 600,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Cream glass bell facing up on a dark arm",
+   "basis": "estimate +/- 0.15",
+   "layer": "basement-bath-sconces"
+  },
+  {
+   "id": "closet-guest-light",
+   "asset": "light-dome-white-small",
+   "mount": [
+    -4.8,
+    2.3,
+    -0.34799999999999986
+   ],
+   "rotation": 0,
+   "room": "closet-guest",
+   "kind": "ceiling",
+   "position": [
+    -4.8,
+    2.3,
+    -0.3979999999999997
+   ],
+   "bulbs": 1,
+   "lumens": 900,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Small white dome, never in view",
+   "basis": "guess"
+  }
+ ],
+ "switches": [
+  {
+   "id": "basement-bath-switch",
+   "asset": "switch-plate-toggle-double",
+   "room": "basement-bath",
+   "wall": "left",
+   "position": [
+    -4.338,
+    2.015,
+    -1.458
+   ],
+   "levers": [
+    {
+     "runs": [
+      "basement-bath-dome"
+     ]
+    },
+    {
+     "runs": [
+      "basement-bath-sconce-left",
+      "basement-bath-sconce-right"
+     ]
+    }
+   ],
+   "style": "white",
+   "lights": [
+    "basement-bath-dome",
+    "basement-bath-sconce-left",
+    "basement-bath-sconce-right"
+   ]
+  },
+  {
+   "id": "closet-guest-switch",
+   "asset": "switch-plate-toggle-single",
+   "room": "closet-guest",
+   "wall": "right",
+   "position": [
+    -4.46,
+    2.96,
+    -1.458
+   ],
+   "levers": [
+    {
+     "runs": [
+      "closet-guest-light"
+     ]
+    }
+   ],
+   "style": "white",
+   "lights": [
+    "closet-guest-light"
+   ]
+  }
+ ]
+}

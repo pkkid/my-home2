@@ -1,0 +1,716 @@
+{
+ "room": "garage",
+ "items": [
+  {
+   "id": "garage-loppers",
+   "asset": "garage-loppers",
+   "position": [
+    -11.841,
+    -2.61,
+    0.7398
+   ],
+   "rotation": 90,
+   "size": [
+    0.32,
+    0.08,
+    0.655
+   ],
+   "look": "Two loppers on hooks",
+   "seen": "O 138-170",
+   "basis": "estimate +/- 0.1",
+   "mount": [
+    -11.876,
+    -2.62,
+    1.4000000000000001
+   ]
+  },
+  {
+   "id": "garage-spreader",
+   "asset": "garage-spreader",
+   "position": [
+    -11.6992,
+    -2.02,
+    0.29
+   ],
+   "rotation": 90,
+   "size": [
+    0.5,
+    0.4,
+    1.12
+   ],
+   "look": "Green lawn spreader hung by its handle on hooks",
+   "seen": "O 138-170",
+   "basis": "estimate +/- 0.1",
+   "mount": [
+    -11.876,
+    -2.02,
+    1.4000000000000001
+   ]
+  },
+  {
+   "id": "garage-bow-saw",
+   "asset": "garage-bow-saw",
+   "position": [
+    -11.841,
+    -1.5161,
+    0.735
+   ],
+   "rotation": 90,
+   "size": [
+    0.462,
+    0.07,
+    0.74
+   ],
+   "look": "Bow saw and pruning saw on hooks",
+   "seen": "O 138-170",
+   "basis": "estimate +/- 0.1",
+   "mount": [
+    -11.876,
+    -1.5,
+    1.4000000000000001
+   ]
+  },
+  {
+   "id": "garage-spade",
+   "asset": "garage-spade",
+   "position": [
+    -11.8386,
+    -1.09,
+    0.3491
+   ],
+   "rotation": 90,
+   "size": [
+    0.21,
+    0.11,
+    1.05
+   ],
+   "look": "Shovel with a D handle on hooks",
+   "seen": "O 138-170",
+   "basis": "estimate +/- 0.1",
+   "mount": [
+    -11.876,
+    -1.09,
+    1.4000000000000001
+   ]
+  },
+  {
+   "id": "garage-rake",
+   "asset": "garage-rake",
+   "position": [
+    -11.834,
+    -0.74,
+    -0.185
+   ],
+   "rotation": 90,
+   "size": [
+    0.349,
+    0.1,
+    1.62
+   ],
+   "look": "Green leaf rake on hooks",
+   "seen": "O 138-170",
+   "basis": "estimate +/- 0.1",
+   "mount": [
+    -11.876,
+    -0.74,
+    1.4000000000000001
+   ]
+  },
+  {
+   "id": "garage-snow-shovel-1",
+   "asset": "garage-snow-shovel",
+   "position": [
+    -11.8165,
+    -0.2,
+    -0.025
+   ],
+   "rotation": 90,
+   "size": [
+    0.5,
+    0.128,
+    1.42
+   ],
+   "look": "Teal snow shovel on hooks",
+   "seen": "O 138-170",
+   "basis": "estimate +/- 0.1",
+   "mount": [
+    -11.876,
+    -0.2,
+    1.4000000000000001
+   ]
+  },
+  {
+   "id": "garage-snow-shovel-2",
+   "asset": "garage-snow-shovel",
+   "position": [
+    -11.8165,
+    0.36,
+    -0.025
+   ],
+   "rotation": 90,
+   "size": [
+    0.5,
+    0.128,
+    1.42
+   ],
+   "look": "Teal snow shovel on hooks",
+   "seen": "O 138-170",
+   "basis": "estimate +/- 0.1",
+   "mount": [
+    -11.876,
+    0.36,
+    1.4000000000000001
+   ]
+  },
+  {
+   "id": "garage-poles",
+   "asset": "garage-poles",
+   "position": [
+    -11.8282,
+    1.055,
+    -0.23
+   ],
+   "rotation": 90,
+   "size": [
+    0.69,
+    0.12,
+    1.66
+   ],
+   "look": "Broom, hoe, garden rake on hooks",
+   "seen": "O 138-170",
+   "basis": "estimate +/- 0.1",
+   "mount": [
+    -11.876,
+    1.02,
+    1.4000000000000001
+   ]
+  },
+  {
+   "id": "garage-racket",
+   "asset": "garage-racket",
+   "position": [
+    -11.841,
+    1.7075,
+    0.74
+   ],
+   "rotation": 90,
+   "size": [
+    0.55,
+    0.07,
+    0.72
+   ],
+   "look": "Two rackets on hooks",
+   "seen": "O 138-170",
+   "basis": "estimate +/- 0.1",
+   "mount": [
+    -11.876,
+    1.72,
+    1.4000000000000001
+   ]
+  },
+  {
+   "id": "garage-table",
+   "asset": "garage-table-white",
+   "position": [
+    -11.235,
+    -1.18,
+    -0.42
+   ],
+   "rotation": 90,
+   "size": [
+    1.22,
+    0.61,
+    0.74
+   ],
+   "look": "White folding table in front of the tools, empty",
+   "seen": "O 140, 154",
+   "basis": "estimate +/- 0.1"
+  },
+  {
+   "id": "garage-basket",
+   "asset": "garage-basket-chains",
+   "position": [
+    -11.5,
+    -2.6,
+    -0.42
+   ],
+   "rotation": 0,
+   "size": [
+    0.62,
+    0.62,
+    1.396
+   ],
+   "look": "Practice basket with chains in the front corner",
+   "seen": "O 142, 156",
+   "basis": "estimate +/- 0.1"
+  },
+  {
+   "id": "garage-shelf",
+   "asset": "garage-shelf-gray",
+   "position": [
+    -11.42,
+    3.32,
+    -0.42
+   ],
+   "rotation": 0,
+   "size": [
+    0.91,
+    0.45,
+    1.83
+   ],
+   "look": "Gray plastic shelf, five levels",
+   "seen": "O 146, 148",
+   "basis": "estimate +/- 0.1"
+  },
+  {
+   "id": "garage-shelf-item-1",
+   "asset": "tote-clear-lid",
+   "position": [
+    -11.62,
+    3.32,
+    -0.315
+   ],
+   "rotation": 0,
+   "size": [
+    0.42,
+    0.3,
+    0.22
+   ],
+   "look": "Tidy supply",
+   "seen": "O 146, 148",
+   "basis": "estimate +/- 0.1",
+   "on": "garage-shelf",
+   "touches": [
+    "garage-shelf"
+   ]
+  },
+  {
+   "id": "garage-shelf-item-2",
+   "asset": "storage-box-lid-gray",
+   "position": [
+    -11.2,
+    3.32,
+    -0.315
+   ],
+   "rotation": 0,
+   "size": [
+    0.38,
+    0.28,
+    0.2
+   ],
+   "look": "Tidy supply",
+   "seen": "O 146, 148",
+   "basis": "estimate +/- 0.1",
+   "on": "garage-shelf",
+   "touches": [
+    "garage-shelf"
+   ]
+  },
+  {
+   "id": "garage-shelf-item-3",
+   "asset": "toolbox-red",
+   "position": [
+    -11.62,
+    3.32,
+    0.11
+   ],
+   "rotation": 0,
+   "size": [
+    0.407,
+    0.196,
+    0.209
+   ],
+   "look": "Tidy supply",
+   "seen": "O 146, 148",
+   "basis": "estimate +/- 0.1",
+   "on": "garage-shelf",
+   "touches": [
+    "garage-shelf"
+   ]
+  },
+  {
+   "id": "garage-shelf-item-4",
+   "asset": "storage-box-lid-tan",
+   "position": [
+    -11.22,
+    3.32,
+    0.11
+   ],
+   "rotation": 0,
+   "size": [
+    0.42,
+    0.32,
+    0.26
+   ],
+   "look": "Tidy supply",
+   "seen": "O 146, 148",
+   "basis": "estimate +/- 0.1",
+   "on": "garage-shelf",
+   "touches": [
+    "garage-shelf"
+   ]
+  },
+  {
+   "id": "garage-shelf-item-5",
+   "asset": "paint-can-plain",
+   "position": [
+    -11.74,
+    3.32,
+    0.54
+   ],
+   "rotation": 0,
+   "size": [
+    0.17,
+    0.17,
+    0.195
+   ],
+   "look": "Tidy supply",
+   "seen": "O 146, 148",
+   "basis": "estimate +/- 0.1",
+   "on": "garage-shelf",
+   "touches": [
+    "garage-shelf"
+   ]
+  },
+  {
+   "id": "garage-shelf-item-6",
+   "asset": "paint-can-plain",
+   "position": [
+    -11.54,
+    3.32,
+    0.54
+   ],
+   "rotation": 40,
+   "size": [
+    0.17,
+    0.17,
+    0.195
+   ],
+   "look": "Tidy supply",
+   "seen": "O 146, 148",
+   "basis": "estimate +/- 0.1",
+   "on": "garage-shelf",
+   "touches": [
+    "garage-shelf"
+   ]
+  },
+  {
+   "id": "garage-shelf-item-7",
+   "asset": "watering-can-galvanized",
+   "position": [
+    -11.22,
+    3.32,
+    0.54
+   ],
+   "rotation": 0,
+   "size": [
+    0.401,
+    0.162,
+    0.274
+   ],
+   "look": "Tidy supply",
+   "seen": "O 146, 148",
+   "basis": "estimate +/- 0.1",
+   "on": "garage-shelf",
+   "touches": [
+    "garage-shelf"
+   ]
+  },
+  {
+   "id": "garage-shelf-item-8",
+   "asset": "tote-clear-lid",
+   "position": [
+    -11.62,
+    3.32,
+    0.97
+   ],
+   "rotation": 0,
+   "size": [
+    0.42,
+    0.3,
+    0.22
+   ],
+   "look": "Tidy supply",
+   "seen": "O 146, 148",
+   "basis": "estimate +/- 0.1",
+   "on": "garage-shelf",
+   "touches": [
+    "garage-shelf"
+   ]
+  },
+  {
+   "id": "garage-shelf-item-9",
+   "asset": "basket-woven-roots",
+   "position": [
+    -11.19,
+    3.32,
+    0.97
+   ],
+   "rotation": 0,
+   "size": [
+    0.367,
+    0.27,
+    0.238
+   ],
+   "look": "Tidy supply",
+   "seen": "O 146, 148",
+   "basis": "estimate +/- 0.1",
+   "on": "garage-shelf",
+   "touches": [
+    "garage-shelf"
+   ]
+  },
+  {
+   "id": "garage-shelf-item-10",
+   "asset": "storage-box-lid-gray",
+   "position": [
+    -11.42,
+    3.32,
+    1.41
+   ],
+   "rotation": 0,
+   "size": [
+    0.38,
+    0.28,
+    0.2
+   ],
+   "look": "Tidy supply",
+   "seen": "O 146, 148",
+   "basis": "estimate +/- 0.1",
+   "on": "garage-shelf",
+   "touches": [
+    "garage-shelf"
+   ]
+  },
+  {
+   "id": "garage-kayak",
+   "asset": "garage-kayak",
+   "position": [
+    -9.15,
+    2.15,
+    2.467
+   ],
+   "rotation": 0,
+   "size": [
+    3.9,
+    0.66,
+    0.92
+   ],
+   "look": "Kayak in a black cover in pink straps, under pulleys",
+   "seen": "O 146-150",
+   "basis": "estimate +/- 0.1",
+   "mount": [
+    -9.15,
+    2.15,
+    2.467
+   ],
+   "solid": false
+  },
+  {
+   "id": "garage-opener",
+   "asset": "garage-door-opener",
+   "position": [
+    -8.677,
+    -0.1375,
+    2.0658
+   ],
+   "rotation": 0,
+   "size": [
+    0.36,
+    0.45,
+    0.27
+   ],
+   "look": "Opener under a board at the ceiling",
+   "seen": "O 150",
+   "basis": "estimate +/- 0.1",
+   "mount": [
+    -8.677,
+    -0.133,
+    2.067
+   ]
+  },
+  {
+   "id": "garage-opener-buttons",
+   "asset": "opener-wall-button-black",
+   "position": [
+    -5.64,
+    3.575,
+    1.06
+   ],
+   "rotation": 0,
+   "size": [
+    0.2,
+    0.0247,
+    0.115
+   ],
+   "look": "Wall buttons beside the door to the house",
+   "seen": "",
+   "basis": "guess"
+  },
+  {
+   "id": "garage-mat",
+   "asset": "doormat-rubber-black",
+   "position": [
+    -6.258,
+    2.96,
+    -0.42
+   ],
+   "rotation": 0,
+   "size": [
+    0.76,
+    0.46,
+    0.01
+   ],
+   "look": "Black rubber mat in front of the step",
+   "seen": "M 247",
+   "basis": "estimate +/- 0.1",
+   "solid": false
+  },
+  {
+   "id": "garage-bench",
+   "asset": "garage-bench",
+   "position": [
+    -5.692,
+    2.25,
+    -0.42
+   ],
+   "rotation": 270,
+   "size": [
+    1.0,
+    0.34,
+    0.46
+   ],
+   "look": "Low black bench",
+   "seen": "M 247, 258",
+   "basis": "estimate +/- 0.1"
+  },
+  {
+   "id": "garage-boots",
+   "asset": "boots-pair",
+   "position": [
+    -5.69,
+    2.47,
+    -0.282
+   ],
+   "rotation": 270,
+   "size": [
+    0.243,
+    0.322,
+    0.189
+   ],
+   "look": "Boots under the bench",
+   "seen": "",
+   "basis": "estimate +/- 0.1",
+   "on": "garage-bench",
+   "touches": [
+    "garage-bench"
+   ]
+  },
+  {
+   "id": "garage-bench-pot",
+   "asset": "planter-pink-round",
+   "position": [
+    -5.69,
+    1.95,
+    0.04
+   ],
+   "rotation": 0,
+   "size": [
+    0.328,
+    0.346,
+    0.447
+   ],
+   "look": "Pink flower pot",
+   "seen": "M 247, 258",
+   "basis": "estimate +/- 0.1",
+   "on": "garage-bench",
+   "touches": [
+    "garage-bench"
+   ]
+  },
+  {
+   "id": "garage-charger",
+   "asset": "garage-charger",
+   "position": [
+    -5.5585,
+    0.744,
+    0.02
+   ],
+   "rotation": 270,
+   "size": [
+    0.62,
+    0.2,
+    1.1
+   ],
+   "look": "Black car charger with its cable on a holster. No car",
+   "seen": "O 166, 168",
+   "basis": "estimate +/- 0.1",
+   "mount": [
+    -5.49,
+    0.95,
+    0.9300000000000002
+   ]
+  },
+  {
+   "id": "garage-bike-teal",
+   "asset": "garage-bike-teal",
+   "position": [
+    -5.7864,
+    -1.55,
+    0.88
+   ],
+   "rotation": 270,
+   "size": [
+    1.72,
+    0.6,
+    1.26
+   ],
+   "look": "Teal bike hung on the wall",
+   "seen": "O 160, 164",
+   "basis": "estimate +/- 0.1",
+   "mount": [
+    -5.79,
+    -1.55,
+    0.8800000000000001
+   ]
+  },
+  {
+   "id": "garage-bike-dark",
+   "asset": "garage-bike-dark",
+   "position": [
+    -5.8864,
+    -1.5,
+    -0.42
+   ],
+   "rotation": 270,
+   "size": [
+    1.742,
+    0.6,
+    1.03
+   ],
+   "look": "Dark mountain bike under it",
+   "seen": "O 162",
+   "basis": "estimate +/- 0.1",
+   "mount": [
+    -5.890000000000001,
+    -1.5,
+    -0.42
+   ]
+  }
+ ],
+ "art": [],
+ "inside": [],
+ "finishes": {
+  "walls": {
+   "front": "#d2c8b8",
+   "back": "#d2c8b8",
+   "left": "#d2c8b8",
+   "right": "#d2c8b8"
+  },
+  "ceiling": "#d2c8b8",
+  "floor_material": "floor-garage-tan"
+ },
+ "trim": {
+  "baseboard": 0
+ }
+}

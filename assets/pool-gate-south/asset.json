@@ -1,0 +1,47 @@
+{
+ "id": "pool-gate-south",
+ "name": "Leaf of the south pool gate",
+ "size": [
+  1.346,
+  0.07,
+  1.2
+ ],
+ "size_tolerance": 0.1,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 6000
+ },
+ "origin": "custom",
+ "status": "draft",
+ "seen": [
+  "video-outside 1:02",
+  "video-outside 1:52"
+ ],
+ "estimated": [
+  "Latch and hinges"
+ ],
+ "moving": [
+  {
+   "object": "leaf",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": -95,
+   "default": 0
+  }
+ ],
+ "opens": [
+  {
+   "say": "gate",
+   "parts": [
+    "leaf"
+   ]
+  }
+ ],
+ "seats": [],
+ "place": "Origin: middle of the hinge post at the ground. The leaf reaches along +X"
+}

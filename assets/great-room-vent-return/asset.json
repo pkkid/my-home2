@@ -1,0 +1,24 @@
+{
+  "id": "great-room-vent-return",
+  "name": "Long white return air grille",
+  "size": [
+    0.8,
+    0.0095,
+    0.2
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4500
+  },
+  "status": "done",
+  "seen": [
+    "video-main 95-133"
+  ],
+  "estimated": [
+    "exact size"
+  ],
+  "moving": [],
+  "origin": "wall",
+  "size_tolerance": 0.1
+}

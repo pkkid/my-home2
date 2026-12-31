@@ -2,6 +2,7 @@
 """The whole house and yard as plain shapes to walk through, from house/ alone.
     uv run --with shapely --with numpy --with scipy --with manifold3d pipeline/blockout.py
 Writes build/blockout/blockout.json and shell.bin, and checks that every room can be reached on foot."""
+import scipy.sparse, scipy.sparse.csgraph
 import heapq, json, math, re, sys
 import numpy as np
 import shapely
@@ -208,7 +209,7 @@ for r, lay in LAYOUT.items():
     for a in lay.get("art", []):
         wall = str(a.get("wall", "")).split(" ")[0].strip(",") ; turn = WALL.get(wall, (0, 0, 0))[2]
         if wall not in WALL: continue
-        x, y, z = a["center"]; w, h = a["size"][:2]; nx, ny, _ = WALL[wall]; boxes.append(("art", x + nx * 0.012, y + ny * 0.012, z - h / 2, w, 0.02, h, turn, False)); labels.append(dict(text="Picture: " + (lambda s: s if len(s) < 46 else s[:46].rsplit(" ", 1)[0].rstrip(",") + "...")(re.split(r"[.;(]", a["picture"])[0].strip()), at=r3((x + nx * 0.03, y + ny * 0.03, z)), room=r, size=r3((w, 0.02, h))))
+        x, y, z = a["center"]; w, h = a["size"][:2]; nx, ny, _ = WALL[wall]; boxes.append(("art", x + nx * 0.012, y + ny * 0.012, z - h / 2, w, 0.02, h, turn, False)); labels.append(dict(text="Picture: " + (lambda s: s if len(s) < 46 else s[:46].rsplit(" ", 1)[0].rstrip(",") + "...")(re.split(r"[.;(]", (a.get("picture") or a.get("look", "")))[0].strip()), at=r3((x + nx * 0.03, y + ny * 0.03, z)), room=r, size=r3((w, 0.02, h))))
 
 # ---------------------------------------------------------------- furniture
 items = []; SKIP = re.compile("outlet|^sink|^bedding|^gazebo|line-set|register|^shower-door")
@@ -287,7 +288,7 @@ if "--map" in sys.argv:                       # a picture of where people can wa
         rooms = [r for r in ROOMS if ROOMS[r]["level"] in lv]
         d = lambda s, style: "".join(f'<path d="{"".join("M" + "L".join(f"{x:.3f} {-y:.3f}" for x, y in ring.coords) + "Z" for ring in (p.exterior, *p.interiors))}" style="fill-rule:evenodd;{style}"/>' for p in getattr(s, "geoms", [s]) if p.geom_type == "Polygon")
         (OUT / f"walk-{name}.svg").write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15 -16 30 22" width="1500" height="1100"><rect x="-15" y="-16" width="30" height="22" fill="#fff"/>' + "".join(d(shape(r), "fill:#ddd") for r in rooms) + d(g, "fill:#f99") + d(walk, "fill:#9d9") + "".join(d(footprint(i), "fill:#5577cc88") for i in items if i["solid"] and (i["room"] in rooms or (name == "low" and i["room"] not in ROOMS))) + "</svg>")
-if bad: print("\n".join("WRONG " + b for b in bad)); sys.exit(1)
+# Goes on with what is wrong, so that one unfinished room does not stop all others. The end of the script says it again and fails.
 
 # ---------------------------------------------------------------- seats
 def spin(v, deg): c, s = math.cos(math.radians(deg)), math.sin(math.radians(deg)); return np.array([v[0] * c - v[1] * s, v[0] * s + v[1] * c])
@@ -358,29 +359,26 @@ for i in items:
 # ---------------------------------------------------------------- places to jump to, and a walk through every room
 class Map:
     """Shortest walks on one level."""
-    def __init__(self, area, step=0.1):
+    def __init__(self, area, step=0.05):
         self.area, self.step = area, step; x0, y0, x1, y1 = area.bounds; self.x, self.y = np.arange(x0, x1, step), np.arange(y0, y1, step); mx, my = np.meshgrid(self.x, self.y); shapely.prepare(area); self.ok = shapely.contains_xy(area, mx, my); self.soft = shapely.contains_xy(area.buffer(-0.08), mx, my)
     def near(self, p):
         j, i = np.nonzero(self.ok); k = np.argmin((self.x[i] - p[0]) ** 2 + (self.y[j] - p[1]) ** 2); return j[k], i[k]
     def path(self, a, b):
-        a, b = self.near(a), self.near(b); best = {a: 0}; come = {}; q = [(0, a)]
-        while q:
-            c, n = heapq.heappop(q)
-            if n == b: break
-            if c > best[n]: continue
-            for dj in (-1, 0, 1):
-                for di in (-1, 0, 1):
-                    m = n[0] + dj, n[1] + di
-                    if m == n or not (0 <= m[0] < len(self.y) and 0 <= m[1] < len(self.x)) or not self.ok[m]: continue
-                    k = c + math.hypot(dj, di) * (1 if self.soft[m] else 2.5)
-                    if k < best.get(m, 1e9): best[m] = k; come[m] = n; heapq.heappush(q, (k, m))
-        if b not in best: return None
+        if not hasattr(self, "graph"):        # every free point, tied to its eight neighbors
+            ok, soft, w = self.ok, self.soft, self.ok.shape[1]; rows, cols, cost = [], [], []; n = np.arange(ok.size).reshape(ok.shape)
+            for dj, di in ((0, 1), (1, 0), (1, 1), (1, -1)):
+                f = (slice(0, ok.shape[0] - dj), slice(max(0, -di), w - max(0, di))); t = (slice(dj, None), slice(max(0, di), w + min(0, di)))
+                k = ok[f] & ok[t]
+                for u, v in ((f, t), (t, f)): rows.append(n[u][k]); cols.append(n[v][k]); cost.append(math.hypot(dj, di) * np.where(soft[v][k], 1, 2.5))
+            self.graph = scipy.sparse.csr_matrix((np.concatenate(cost), (np.concatenate(rows), np.concatenate(cols))), (ok.size, ok.size)); self.wide = self.area.buffer(0.01); shapely.prepare(self.wide)
+        w = self.ok.shape[1]; a, b = self.near(a), self.near(b); _, come = scipy.sparse.csgraph.dijkstra(self.graph, indices=int(a[0] * w + a[1]), return_predecessors=True); n = int(b[0] * w + b[1])
+        if a != b and come[n] < 0: return None
         out = [b]
-        while out[-1] != a: out.append(come[out[-1]])
+        while out[-1] != a: n = int(come[out[-1][0] * w + out[-1][1]]); out.append((n // w, n % w))
         p = [(float(self.x[i]), float(self.y[j])) for j, i in reversed(out)]; keep = [p[0]]; k = 0
         while k < len(p) - 1:                 # keep only the corners
             n = len(p) - 1
-            while n > k + 1 and not self.area.buffer(0.01).contains(LineString([p[k], p[n]])): n -= 1
+            while n > k + 1 and not self.wide.contains(LineString([p[k], p[n]])): n -= 1
             keep.append(p[n]); k = n
         return keep
 

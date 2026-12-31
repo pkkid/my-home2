@@ -1,0 +1,19 @@
+{
+  "id": "art-bedroom-2-tapestry",
+  "about": "Our own cartoon town with an airship and a big yellow burst, printed on thin cloth",
+  "source": "drawn by assets/bedrooms-kit/pictures.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "roughness": 0.9,
+  "metallic": 0,
+  "size_m": [
+    1.12,
+    1.12
+  ],
+  "texels_per_m": 1900,
+  "files": {
+    "color": "color.jpg"
+  },
+  "translucency": 0.06,
+  "sheen": 0.1
+}

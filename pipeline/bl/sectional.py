@@ -5,16 +5,16 @@ the axes of the door asset: z = 0 is the garage floor, y = 0 the middle of the w
 """
 import math
 
-WALL = 0.165 / 2                                          # half the thickness of the outer wall
-HIGH, THICK, FACE = 2.13, 0.045, -WALL - 0.010 - 0.045     # the door, and the y of its room side
+WALL = 0.14 / 2                                          # half the thickness of the outer wall
+HIGH, THICK, FACE = 2.337, 0.045, -WALL - 0.010 - 0.045     # the door, and the y of its room side
 STEP = HIGH / 4                                          # the height of one section
 ROLL = FACE - 0.038                                        # the y of the rollers in the upright part of the track
-BEND, CORNER, BACK = 0.305, 1.965, -2.52                    # radius of the bend, where it starts, and how far the track goes back
+BEND, CORNER, BACK = 0.305, 2.172, -2.72                    # radius of the bend, where it starts, and how far the track goes back
 PIN = 0.028                                                # the hinge pins lie this far inside the track, toward the door
-PINS = [0.065, STEP, 2 * STEP, 3 * STEP, 2.0]                # the height of every pin while the door is closed. The last one is the roller at the top
-TRAVEL = 2.08                                              # how far the door runs. Open, its lower edge stays just inside the opening
-CABLE = (-WALL - 0.048, 2.345), (FACE - 0.010, 0.075)         # a cable: where it leaves its drum, and where it holds the lowest section
-RAIL, REST, HOLD = 2.424, -0.34, (FACE - 0.045, 2.066)        # the arm: the height of its pin on the trolley, where that is with the door closed, and its pin on the top section
+PINS = [0.065, STEP, 2 * STEP, 3 * STEP, 2.207]                # the height of every pin while the door is closed. The last one is the roller at the top
+TRAVEL = 2.287                                              # how far the door runs. Open, its lower edge stays just inside the opening
+CABLE = (-WALL - 0.048, 2.552), (FACE - 0.010, 0.075)         # a cable: where it leaves its drum, and where it holds the lowest section
+RAIL, REST, HOLD = 2.631, -0.3275, (FACE - 0.045, 2.273)        # the arm: the height of its pin on the trolley, where that is with the door closed, and its pin on the top section
 
 
 def track(n=10):

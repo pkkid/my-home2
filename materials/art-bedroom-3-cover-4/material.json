@@ -1,0 +1,17 @@
+{
+  "id": "art-bedroom-3-cover-4",
+  "about": "Album sleeve: a paper moon in a lilac room",
+  "source": "drawn by assets/bedrooms-kit/pictures.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "roughness": 0.4,
+  "metallic": 0,
+  "size_m": [
+    0.305,
+    0.305
+  ],
+  "texels_per_m": 1900,
+  "files": {
+    "color": "color.jpg"
+  }
+}

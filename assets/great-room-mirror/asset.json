@@ -1,0 +1,23 @@
+{
+  "id": "great-room-mirror",
+  "name": "Large ornate mirror, black with silver moldings and a rope of beads",
+  "size": [
+    1.24,
+    0.05,
+    1.0
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 32000
+  },
+  "status": "done",
+  "seen": [
+    "video-main 95-133"
+  ],
+  "estimated": [
+    "exact size"
+  ],
+  "moving": [],
+  "origin": "wall"
+}

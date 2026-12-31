@@ -1,0 +1,24 @@
+{
+  "id": "guest-bench-flat",
+  "name": "Flat black weight bench",
+  "size": [
+    1.1,
+    0.42,
+    0.45
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-basement 146, 161"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": [],
+  "size_tolerance": 0.03
+}

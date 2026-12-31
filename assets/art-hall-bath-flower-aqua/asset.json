@@ -1,0 +1,21 @@
+{
+  "id": "art-hall-bath-flower-aqua",
+  "name": "Flower print, aqua, pewter frame",
+  "size": [
+    0.33,
+    0.02,
+    0.28
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [],
+  "estimated": [
+    "everything, the room was not filmed"
+  ],
+  "moving": []
+}

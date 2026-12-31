@@ -1,0 +1,158 @@
+{
+ "lights": [
+  {
+   "id": "guest-recessed-1",
+   "asset": "light-recessed-eyeball-white",
+   "mount": [
+    -6.4008,
+    5.7912,
+    -0.35199999999999987
+   ],
+   "rotation": 0,
+   "room": "guest-room",
+   "kind": "recessed",
+   "position": [
+    -6.4008,
+    5.7912,
+    -0.382
+   ],
+   "bulbs": 1,
+   "lumens": 650,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "White recessed light in a ceiling tile",
+   "basis": "estimate +/- 0.15",
+   "layer": "guest-recessed"
+  },
+  {
+   "id": "guest-recessed-2",
+   "asset": "light-recessed-eyeball-white",
+   "mount": [
+    -4.572,
+    5.7912,
+    -0.35199999999999987
+   ],
+   "rotation": 0,
+   "room": "guest-room",
+   "kind": "recessed",
+   "position": [
+    -4.572,
+    5.7912,
+    -0.382
+   ],
+   "bulbs": 1,
+   "lumens": 650,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "White recessed light in a ceiling tile",
+   "basis": "estimate +/- 0.15",
+   "layer": "guest-recessed"
+  },
+  {
+   "id": "guest-recessed-3",
+   "asset": "light-recessed-eyeball-white",
+   "mount": [
+    -6.4008,
+    7.0104,
+    -0.35199999999999987
+   ],
+   "rotation": 0,
+   "room": "guest-room",
+   "kind": "recessed",
+   "position": [
+    -6.4008,
+    7.0104,
+    -0.382
+   ],
+   "bulbs": 1,
+   "lumens": 650,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "White recessed light in a ceiling tile",
+   "basis": "estimate +/- 0.15",
+   "layer": "guest-recessed"
+  },
+  {
+   "id": "guest-recessed-4",
+   "asset": "light-recessed-eyeball-white",
+   "mount": [
+    -4.572,
+    7.0104,
+    -0.35199999999999987
+   ],
+   "rotation": 0,
+   "room": "guest-room",
+   "kind": "recessed",
+   "position": [
+    -4.572,
+    7.0104,
+    -0.382
+   ],
+   "bulbs": 1,
+   "lumens": 650,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "White recessed light in a ceiling tile",
+   "basis": "estimate +/- 0.15",
+   "layer": "guest-recessed"
+  },
+  {
+   "id": "guest-torchiere",
+   "asset": "torchiere-black-bowl",
+   "mount": [
+    -7.385,
+    7.3,
+    -2.638
+   ],
+   "rotation": 0,
+   "room": "guest-room",
+   "kind": "floor",
+   "position": [
+    -7.385,
+    7.3,
+    -0.8379999999999999
+   ],
+   "bulbs": 1,
+   "lumens": 1500,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [],
+   "look": "Black torchiere with a white bowl beside the headboard",
+   "basis": "estimate +/- 0.15"
+  }
+ ],
+ "switches": [
+  {
+   "id": "guest-switch",
+   "asset": "switch-plate-toggle-single",
+   "room": "guest-room",
+   "wall": "right",
+   "position": [
+    -3.576,
+    6.935,
+    -1.518
+   ],
+   "levers": [
+    {
+     "runs": [
+      "guest-recessed-1",
+      "guest-recessed-2",
+      "guest-recessed-3",
+      "guest-recessed-4"
+     ]
+    }
+   ],
+   "style": "white",
+   "lights": [
+    "guest-recessed-1",
+    "guest-recessed-2",
+    "guest-recessed-3",
+    "guest-recessed-4"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "lights": [
+  {
+   "id": "foyer-chandelier",
+   "asset": "hall-chandelier-nickel-6arm",
+   "mount": [
+    0.03,
+    1.25,
+    5.185
+   ],
+   "rotation": 0,
+   "room": "foyer",
+   "kind": "chandelier",
+   "position": [
+    0.03,
+    1.25,
+    3.86
+   ],
+   "bulbs": 6,
+   "lumens": 2600,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Nickel, six frosted bells",
+   "basis": "measured +/- 0.05"
+  },
+  {
+   "id": "foyer-dormer-light",
+   "asset": "light-recessed-eyeball-white",
+   "mount": [
+    0,
+    -0.26,
+    4.968
+   ],
+   "rotation": 0,
+   "room": "foyer",
+   "kind": "ceiling",
+   "position": [
+    0,
+    -0.26,
+    4.93
+   ],
+   "bulbs": 1,
+   "lumens": 500,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Small recessed light over the dormer shelf",
+   "basis": "measured +/- 0.05"
+  },
+  {
+   "id": "hall-light",
+   "asset": "hall-light-mushroom",
+   "mount": [
+    -2.9,
+    3.0,
+    5.185
+   ],
+   "rotation": 0,
+   "room": "hall",
+   "kind": "ceiling",
+   "position": [
+    -2.9,
+    3.0,
+    5.1
+   ],
+   "bulbs": 2,
+   "lumens": 1100,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Frosted flush light",
+   "basis": "place +/- 0.2"
+  },
+  {
+   "id": "stairs-landing-light",
+   "asset": "hall-light-mushroom",
+   "mount": [
+    1.24,
+    3.0,
+    1.014
+   ],
+   "rotation": 0,
+   "room": "stairs",
+   "kind": "ceiling",
+   "position": [
+    1.24,
+    3.0,
+    0.93
+   ],
+   "bulbs": 2,
+   "lumens": 900,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Warm light over the lower landing. Its fixture is never seen",
+   "basis": "fixture estimated"
+  },
+  {
+   "id": "stairs-library-lamp",
+   "in": "stairs-lamp",
+   "room": "stairs",
+   "kind": "table-lamp",
+   "position": [
+    1.64,
+    3.12,
+    -0.4204000000000001
+   ],
+   "bulbs": 1,
+   "lumens": 300,
+   "color": "#ffc98a",
+   "at_lamp": true,
+   "on_at": [],
+   "look": "Brass reading lamp",
+   "basis": "estimated"
+  }
+ ],
+ "switches": [
+  {
+   "id": "foyer-switch-door",
+   "asset": "switch-plate-toggle-toggle-rocker",
+   "room": "foyer",
+   "wall": "front",
+   "position": [
+    1.12,
+    0.03,
+    1.2
+   ],
+   "levers": [
+    {
+     "runs": [
+      "foyer-chandelier"
+     ]
+    },
+    {
+     "runs": [
+      "foyer-dormer-light"
+     ]
+    },
+    {
+     "runs": [
+      "ext-entry-lantern-left",
+      "ext-entry-lantern-right"
+     ]
+    }
+   ],
+   "style": "White, three switches, part of a wider plate in the video",
+   "lights": [
+    "foyer-chandelier",
+    "foyer-dormer-light",
+    "ext-entry-lantern-left",
+    "ext-entry-lantern-right"
+   ]
+  },
+  {
+   "id": "foyer-switch-stairs",
+   "asset": "switch-plate-toggle-double",
+   "room": "foyer",
+   "wall": "left",
+   "position": [
+    -1.772,
+    3.1,
+    1.21
+   ],
+   "levers": [
+    {
+     "runs": [
+      "foyer-chandelier"
+     ]
+    },
+    {
+     "runs": [
+      "stairs-landing-light"
+     ]
+    }
+   ],
+   "style": "White toggles",
+   "lights": [
+    "foyer-chandelier",
+    "stairs-landing-light"
+   ]
+  },
+  {
+   "id": "hall-switch",
+   "asset": "switch-plate-toggle-double",
+   "room": "hall",
+   "wall": "diagonal",
+   "position": [
+    -1.662,
+    3.816,
+    3.9
+   ],
+   "levers": [
+    {
+     "runs": [
+      "hall-light"
+     ]
+    },
+    {
+     "runs": [
+      "foyer-chandelier"
+     ]
+    }
+   ],
+   "style": "White toggles",
+   "lights": [
+    "hall-light",
+    "foyer-chandelier"
+   ]
+  }
+ ]
+}

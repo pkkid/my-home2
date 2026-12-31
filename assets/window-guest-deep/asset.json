@@ -1,0 +1,19 @@
+{
+  "id": "window-guest-deep",
+  "name": "Pair of double-hung windows of the guest room, far out in the thick wall",
+  "size": [
+    1.7699999809265137,
+    0.33000001311302185,
+    1.3630000352859497
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "origin": "custom",
+  "seen": "video-basement 140 to 155, video-outside 112",
+  "estimated": "locks",
+  "moving": [],
+  "status": "done"
+}

@@ -1,0 +1,25 @@
+{
+ "id": "outside-direct-vent-beige",
+ "name": "Outlet of the gas fireplace",
+ "size": [
+  0.36,
+  0.24,
+  0.36
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 2500
+ },
+ "origin": "wall",
+ "status": "done",
+ "seen": [
+  "video-outside 47"
+ ],
+ "estimated": [
+  "Depth"
+ ],
+ "moving": [],
+ "opens": [],
+ "seats": []
+}

@@ -187,12 +187,13 @@ export class Seen {
 
   /** Something new in a room that was not built with it. */
   include(zone: string, mesh: THREE.Mesh) {
-    this.locate(mesh, this.world.chunks.get(this.world.cfg.zones[zone]?.chunk ?? zone)!, { zone }, [], 0);
+    const c = this.world.chunks.get(this.world.cfg.zones[zone]?.chunk ?? zone);
+    if (c) this.locate(mesh, c, { zone }, [], 0);
   }
 
   /** Whether the mower stands in the shed, all of it. */
   get shedded() {
-    if (!this.world.mower) return false;
+    if (!this.world.mower || !this.world.cfg.zones.shed) return false;
     const [lo, hi] = this.world.plan.walls('shed');
     const p = this.world.mower.at;
     return p.x > lo[0] + 0.6 && p.x < hi[0] - 0.6 && -p.z > lo[1] + 0.6 && -p.z < hi[1] - 0.6;

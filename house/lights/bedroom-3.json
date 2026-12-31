@@ -1,0 +1,56 @@
+{
+ "lights": [
+  {
+   "id": "bedroom-3-fan",
+   "asset": "fan-white-5blade-bowl",
+   "mount": [
+    -3.36,
+    0.84,
+    5.1850000000000005
+   ],
+   "rotation": 0,
+   "room": "bedroom-3",
+   "kind": "fan-light",
+   "position": [
+    -3.36,
+    0.84,
+    4.915
+   ],
+   "bulbs": 1,
+   "lumens": 1600,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "White fan with five blades and a frosted bowl",
+   "basis": "middle of the room +/- 0.15",
+   "layer": "bedroom-3-ceiling"
+  }
+ ],
+ "switches": [
+  {
+   "id": "bedroom-3-switch",
+   "asset": "switch-plate-dimmer-rocker",
+   "room": "bedroom-3",
+   "wall": "back",
+   "position": [
+    -2.87,
+    2.405,
+    3.918
+   ],
+   "levers": [
+    {
+     "runs": [
+      "bedroom-3-fan"
+     ]
+    },
+    {
+     "runs": "fan"
+    }
+   ],
+   "style": "white double plate",
+   "lights": [
+    "bedroom-3-fan"
+   ]
+  }
+ ]
+}

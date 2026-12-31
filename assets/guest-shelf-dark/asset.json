@@ -1,0 +1,23 @@
+{
+  "id": "guest-shelf-dark",
+  "name": "Dark floating shelf",
+  "size": [
+    1.14,
+    0.2,
+    0.045
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 600
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-basement 160 to 162"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": []
+}

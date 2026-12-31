@@ -1,8 +1,14 @@
 // Walks the whole blockout like a visitor: every room, every doorway, every seat, everything that opens,
-// and a lot of pushing against walls to find gaps.   node tools/blockout-walk.mjs [--webgl] [--page file.html]
+// and a lot of pushing against walls to find gaps. Rooms, doors, and seats come from the blockout itself, so it fits any house.
+//   node tools/blockout-walk.mjs [--webgl] [--page file.html]
 import { launch } from './browser.mjs';
 import { createServer } from 'vite';
+import { readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
+/** Level railings: nobody may get over them or through them. */
+const RAILS = JSON.parse(readFileSync(new URL('../../house/house.json', import.meta.url), 'utf8')).railings.filter(
+  r => !r.skip && r.path.length === 2 && r.foot[0] === r.foot[1],
+);
 const webgl = process.argv.includes('--webgl');
 const at = process.argv.indexOf('--page');
 const file = at < 0 ? '' : pathToFileURL(process.argv[at + 1]).href;
@@ -47,6 +53,65 @@ try {
           m.set(t);
         }
     };
+    /** Doors to the outside, and those that slide, by their movers. */
+    window.OUTER = lab.data.doors.filter(d => d.rooms.includes('outside')).flatMap(d => d.movers);
+    window.SMALL = /fridge|range|closet|pantry|shower/;
+    window.within = (poly, x, y) => {
+      let c = false;
+      for (let i = 0, j = poly.length - 1; i < poly.length; j = i++)
+        if (
+          poly[i][1] > y !== poly[j][1] > y &&
+          x < ((poly[j][0] - poly[i][0]) * (y - poly[i][1])) / (poly[j][1] - poly[i][1]) + poly[i][0]
+        )
+          c = !c;
+      return c;
+    };
+    /** Whether somebody who started at that place has left the house or the property. */
+    window.lost = place => {
+      const [x, y, z] = where();
+      if (z < -6 || z > 4) return true;
+      if (place.floor === 'Outside') return !within(lab.data.edge, x, y);
+      if (lab.data.doors.some(d => Math.hypot(d.center[0] - x, d.center[1] - y) < 0.35)) return false;
+      const spots = [
+        [x, y],
+        ...[0, 1, 2, 3, 4, 5, 6, 7]
+          .map(k => (k * Math.PI) / 4)
+          .map(a => [x + Math.cos(a) * 0.25, y + Math.sin(a) * 0.25]),
+      ];
+      if (spots.some(([a, b]) => [0, 0.5, 1, -0.5].some(k => h.room(a, b, z - k)))) return false; // on the floor, on furniture, or in the air
+      return !lab.data.rooms.some(r => /stairs|hall|foyer/.test(r.id) && within(r.floor, x, y)); // between two floors
+    };
+    /** Runs against every level railing from both sides and returns where somebody came through or over. */
+    window.rails = (all, turns, before, go) => {
+      const out = [];
+      for (const r of all) {
+        const [a, b] = r.path;
+        const long = Math.hypot(b[0] - a[0], b[1] - a[1]);
+        const u = [(b[0] - a[0]) / long, (b[1] - a[1]) / long];
+        const side = () => {
+          const [x, y] = [p.feet.x - a[0], -p.feet.z - a[1]];
+          return [x * u[0] + y * u[1], x * -u[1] + y * u[0]];
+        };
+        for (const s of [-1, 1])
+          for (let t = 0.15; t < long - 0.1; t += 0.12)
+            for (const turn of turns) {
+              const at = [a[0] + u[0] * t - u[1] * s * 0.55, a[1] + u[1] * t + u[0] * s * 0.55, r.foot[0]];
+              stand(at, [at[0] + u[1] * s, at[1] - u[0] * s, r.foot[0] + 1.6]);
+              if (h.solids.some(q => p.touches(q, -0.03))) continue;
+              tick(0.3);
+              if (Math.abs(p.feet.y - r.foot[0]) > 0.06) continue; // nobody can stand on this side
+              before?.();
+              const yaw = p.yaw + turn;
+              let bad = false;
+              go(yaw, () => {
+                const [along, off] = side();
+                if (off * s < -0.1 && along > 0.1 && along < long - 0.1 && p.feet.y > r.foot[0] - 0.4) bad = true;
+              });
+              if (bad) out.push([r.id, s, +t.toFixed(2), turn, ...where()]);
+            }
+      }
+      return out;
+    };
     // Heads for a point and returns how far short it stopped.
     window.head = (x, y, limit = 12) => {
       let best = 1e9;
@@ -80,25 +145,43 @@ try {
   const tour = await page.evaluate(() => {
     const out = [];
     doors(1);
+    /** A closet with two doors is a way through. */
+    const passage = id => {
+      const d = lab.data.doors.find(d => d.movers.includes(id));
+      return d?.rooms.some(r => /closet/.test(r) && lab.data.doors.filter(e => e.rooms.includes(r)).length > 1);
+    };
     for (const m of lab.house.movers.values())
-      if (/fridge|range|closet|pantry|shower|under-stairs/.test(m.id)) {
+      if (SMALL.test(m.id) && !passage(m.id)) {
         m.t = m.target = 0;
         m.set(0);
       }
+    // Of two sliding panels only one can be out of the way
+    const pairs = lab.data.doors
+      .filter(d => d.movers.length > 1 && lab.data.movers.some(m => m.slide && m.id === d.movers[0]))
+      .map(d => d.movers);
+    let half = 0;
+    const slide = () => {
+      half = 1 - half;
+      for (const [a, b] of pairs) {
+        doors(half, [a]);
+        doors(1 - half, [b]);
+      }
+    };
+    slide();
     lab.go('front');
     tick(0.5);
     for (const leg of lab.data.tour) {
-      if (leg.to === 'basement')
-        for (const m of lab.house.movers.values())
-          if (m.id.startsWith('under-stairs')) {
-            m.t = m.target = 1;
-            m.set(1);
-          } // it stands in the passage when open
       let miss = 0;
       let step = 0;
+      const from = out.length && lab.data.places.find(p => p.id === out.at(-1)[0]);
+      if (from && !out.at(-1)[1]) stand(from.at, from.look); // the leg before went wrong, and this one should not suffer from it
       for (const [x, y] of leg.path) {
         step++;
-        const d = head(x, y);
+        let d = head(x, y);
+        if (d > 0.12) {
+          slide();
+          d = head(x, y);
+        }
         if (d > 0.12 && !miss) miss = [step, x, y, d, where()];
       }
       const want = lab.data.places.find(p => p.id === leg.to).at;
@@ -106,7 +189,7 @@ try {
       out.push([
         leg.to,
         !miss && Math.abs(got[2] - want[2]) < 0.05 && Math.hypot(got[0] - want[0], got[1] - want[1]) < 0.2,
-        miss,
+        miss || 'the path does not end at the place, see tour in pipeline/blockout.py',
         got,
       ]);
     }
@@ -123,28 +206,28 @@ try {
       const out = [];
       const closet = d.rooms.some(r => /closet|pantry|shower/.test(r));
       const along = [Math.cos(a), Math.sin(a)];
-      const shift =
-        d.movers.length > 1 && !/doors-0|front/.test(d.movers[0])
-          ? d.width / 4
-          : /closet-.*doors|slider|shower/.test(d.id)
-            ? ((d.id === 'family-slider' ? -1 : 1) * d.width) / 4
-            : 0;
+      // A sliding panel leaves only its own half open
+      const panel = lab.data.movers.find(m => m.id === d.movers[0] && m.slide);
+      const m = panel && (panel.turn * Math.PI) / 180;
+      const mid = panel && [
+        panel.at[0] + Math.cos(m) * panel.parts[0][0],
+        panel.at[1] + Math.sin(m) * panel.parts[0][0],
+      ];
+      const shift = !panel ? 0 : Math.sign((mid[0] - x) * along[0] + (mid[1] - y) * along[1]) * (d.width / 4);
       for (const s of [-1, 1]) {
         doors(0);
         const stop = 0.55;
         const from = [x + along[0] * shift - s * n[0] * stop, y + along[1] * shift - s * n[1] * stop];
         const to = [x + along[0] * shift + s * n[0] * 0.5, y + along[1] * shift + s * n[1] * 0.5];
         const r = lab.house.room(from[0], from[1], z);
-        const zz = d.id === 'under-stairs-door' && s < 0 ? -0.55 : r ? r.z : z;
+        const zz = r ? r.z : z;
         const inCloset = closet && r && /closet|pantry|shower/.test(r.id);
         if (inCloset || (closet && !r)) continue;
         stand([from[0], from[1], zz], [to[0], to[1], zz + 1.65]);
         const passed = ((lab.player.feet.x - x) * n[0] + (-lab.player.feet.z - y) * n[1]) * s > 0.12;
         if (passed) out.push(`side ${s}: closed door lets people through ${where()}`);
         stand([from[0], from[1], zz], [to[0], to[1], zz + 1.0]);
-        if (d.movers.length > 1 && (d.id.includes('slider') || d.id.includes('closet') || d.id.includes('shower')))
-          doors(1, [d.movers[shift < 0 ? 0 : 1]]);
-        else doors(1, d.movers);
+        doors(1, panel ? [panel.id] : d.movers);
         if (closet && d.width < 0.6) continue;
         const left = head(to[0], to[1], 4);
         if (left > (closet ? 0.65 : 0.1)) out.push(`side ${s}: open doorway stops people ${left} short, at ${where()}`);
@@ -164,7 +247,7 @@ try {
     for (const m of h.movers.values()) {
       doors(0);
       for (const k of h.movers.values())
-        if (!/fridge|range|closet|pantry|shower|front|slider|nook|garage|shed/.test(k.id)) {
+        if (!SMALL.test(k.id) && !OUTER.includes(k.id)) {
           k.t = k.target = 1;
           k.set(1);
         }
@@ -179,8 +262,8 @@ try {
           const x = mid.x + Math.cos((a * Math.PI) / 8) * r;
           const z = mid.z + Math.sin((a * Math.PI) / 8) * r;
           const room = h.room(x, -z, box.min.y + 0.05) ?? h.room(x, -z, box.min.y - 1.2);
-          if (/front|nook|slider|shed/.test(m.id) ? false : !room || /closet|pantry|shower/.test(room.id)) continue;
-          stand([x, -z, room ? room.z : box.min.y - (/front/.test(m.id) ? 0.2 : 0.02)], [mid.x, -mid.z, mid.y]);
+          if (!OUTER.includes(m.id) && (!room || /closet|pantry|shower/.test(room.id))) continue;
+          stand([x, -z, room ? room.z : box.min.y - 0.02], [mid.x, -mid.z, mid.y]);
           if (h.solids.some(s => p.touches(s, -0.02))) continue;
           for (const dy of [0, 0.25, -0.3]) {
             const look = mid.clone();
@@ -255,29 +338,6 @@ try {
   });
   for (const [id, ok, info] of seats) check(`seat ${id}`, ok, ok ? '' : info);
 
-  const extra = await page.evaluate(() => {
-    const at = (a, b) => {
-      stand(a, b);
-      lab.camera.updateMatrixWorld();
-      const r = new lab.THREE.Ray(lab.camera.position.clone(), lab.toThree(b).sub(lab.camera.position).normalize());
-      return lab.house.aim(r, 2.1)?.action ?? '';
-    };
-    doors(0);
-    const i = id => lab.data.items.find(k => k.id === id);
-    const up = (k, z) => [k.at[0], k.at[1], k.at[2] + z];
-    const range = i('kitchen-range');
-    const pillow = i('sofa-1-pillow-left');
-    return [
-      at([range.at[0], range.at[1] + 1, 0], up(range, 0.91)),
-      at([pillow.at[0], pillow.at[1] - 1.1, 0.812], up(pillow, 0.3)),
-    ];
-  });
-  check(
-    'the stove top offers the oven, a pillow offers the sofa',
-    /oven/.test(extra[0]) && /^Sit/.test(extra[1]),
-    extra,
-  );
-
   // Every ceiling fan starts and stops at the wall switch of its room.
   const fans = await page.evaluate(() => {
     const { house: h, data, camera, toThree, THREE } = lab;
@@ -319,22 +379,12 @@ try {
     return [out, data.fans.length, new Set(data.switches.filter(s => s.fan).map(s => s.room)).size];
   });
   for (const [id, ok, info] of fans[0]) check(`fan switch ${id}`, ok, info);
-  check('every ceiling fan has a switch', fans[1] === fans[2] && fans[1] === 6, `${fans[1]} fans`);
+  check('every ceiling fan has a switch', fans[1] === fans[2], `${fans[1]} fans`);
 
   // Pushing against everything. Doors to the outside are shut, so nobody may leave the house, fall, or cross the fence.
   const leaks = await page.evaluate(() => {
     const out = [];
-    const { house: h, data } = lab;
-    const inside = (poly, x, y) => {
-      let c = false;
-      for (let i = 0, j = poly.length - 1; i < poly.length; j = i++)
-        if (
-          poly[i][1] > y !== poly[j][1] > y &&
-          x < ((poly[j][0] - poly[i][0]) * (y - poly[i][1])) / (poly[j][1] - poly[i][1]) + poly[i][0]
-        )
-          c = !c;
-      return c;
-    };
+    const { data } = lab;
     let n = 0;
     const push = a => {
       lab.player.yaw = a;
@@ -344,7 +394,7 @@ try {
       lab.player.move.set(0, 0);
     };
     doors(1);
-    doors(0, ['front-doors-0', 'front-doors-1', 'nook-deck-door', 'family-slider-0', 'family-slider-1']);
+    doors(0, OUTER);
     for (const p of data.places)
       for (let i = 0; i < 20; i++) {
         stand(p.at, p.look);
@@ -352,90 +402,22 @@ try {
         push((i * Math.PI) / 10 + 1.2);
         push((i * Math.PI) / 10 + 2.6);
         n++;
-        const [x, y, z] = where();
-        const out0 = p.floor === 'Outside';
-        const r =
-          h.room(x, y, z) ||
-          [0, 1, 2, 3, 4, 5, 6, 7].some(k =>
-            h.room(x + Math.cos((k * Math.PI) / 4) * 0.25, y + Math.sin((k * Math.PI) / 4) * 0.25, z),
-          );
-        if (
-          z < -4 ||
-          z > 3 ||
-          (out0
-            ? !inside(data.edge, x, y) || (r && r.id !== 'shed')
-            : !r && !(z > 0.1 && z < 2.7 && x > -1.8 && x < 1.3 && y > 4.3 && y < 6.4))
-        ) {
-          const near = data.doors.some(d => Math.hypot(d.center[0] - x, d.center[1] - y) < 0.35);
-          if (!near) out.push([p.id, i, x, y, z]);
-        }
+        if (lost(p)) out.push([p.id, i, ...where()]);
       }
     return [n, out];
   });
   check(`nobody gets out through walls (${leaks[0]} walks)`, !leaks[1].length, leaks[1].slice(0, 12));
 
-  // Onto the deck and off again, from every side without a railing.
-  const deck = await page.evaluate(() => {
-    const out = [];
-    for (const [name, a, b] of [
-      ['left opening', [0.1, 12.75], [2.0, 12.75]],
-      ['next to the grill', [9.2, 11.6], [9.2, 10.1]],
-      ['back of the side deck', [7.2, 15.8], [7.2, 14.2]],
-      ['bed side', [8.75, 13.8], [7.4, 13.8]],
-    ]) {
-      const go = (p, q) => {
-        stand([p[0], p[1], 0.05], [q[0], q[1], 1.2]);
-        tick(0.6);
-        const from = where()[2];
-        const short = head(q[0], q[1], 4);
-        return [short < 0.1, +from.toFixed(2), where()[2]];
-      };
-      out.push([name, go(a, b), go(b, a)]);
-    }
-    return out;
-  });
-  for (const [name, up, down] of deck)
-    check(`deck, ${name}`, up[0] && up[2] > -0.05 && up[1] < -0.15 && down[0] && down[2] < -0.15, [up, down]);
-
   // Jumping: how high, what it clears, what it does not, and that it opens no way out.
-  const jump = await page.evaluate(() => {
+  const jump = await page.evaluate(RAILS => {
     const { player: p, house: h, data } = lab;
     const dt = 1 / 60;
-    const it = id => data.items.find(i => i.id === id);
     const res = {};
     doors(1);
-    doors(0, ['front-doors-0', 'front-doors-1', 'nook-deck-door', 'family-slider-0', 'family-slider-1']);
-    const inside = (poly, x, y) => {
-      let c = false;
-      for (let i = 0, j = poly.length - 1; i < poly.length; j = i++)
-        if (
-          poly[i][1] > y !== poly[j][1] > y &&
-          x < ((poly[j][0] - poly[i][0]) * (y - poly[i][1])) / (poly[j][1] - poly[i][1]) + poly[i][0]
-        )
-          c = !c;
-      return c;
-    };
+    doors(0, OUTER);
     let head = 0;
-    const run = (yaw, time, hop = true) => {
-      let top = -9;
-      p.yaw = yaw;
-      p.pitch = 0;
-      p.move.set(0, 1);
-      for (let t = 0; t < time; t += dt) {
-        if (hop) p.jump();
-        p.update(dt);
-        h.update(dt);
-        top = Math.max(top, p.feet.y);
-      }
-      p.move.set(0, 0);
-      tick(0.8);
-      return top;
-    };
-    const to = (x, y) => {
-      const [a, b] = where();
-      return Math.atan2(-(x - a), y - b);
-    };
-    stand([-3.5, 19.5, -0.9], [0, 19.5, 0]);
+    const flat = data.places.find(q => q.id === 'garage') ?? data.places.find(q => q.floor !== 'Outside');
+    stand(flat.at, flat.look);
     tick(0.5);
     const z0 = p.feet.y;
     p.jump();
@@ -448,40 +430,18 @@ try {
     } while (p.jumping && time < 3);
     tick(0.3);
     res.height = [+(top - z0).toFixed(2), +time.toFixed(2), Math.abs(p.feet.y - z0) < 0.03];
-    const bed = it('raised-2');
-    const over = hop => {
-      stand([bed.at[0], bed.at[1] + 1.6, bed.at[2]], [bed.at[0], 11, 0.5]);
-      tick(0.3);
-      run(0, 0.01, false);
-      p.yaw = Math.PI;
-      run(Math.PI, 0.9, hop);
-      return where();
-    };
-    res.bed = [over(false), over(true)];
-    const t = it('coffee-table');
-    stand([t.at[0] + 1.1, t.at[1], 0.812], [t.at[0], t.at[1], 1.2]);
-    tick(0.2);
-    run(to(t.at[0], t.at[1]), 0.42);
-    res.table = [where(), +(t.at[2] + t.size[2]).toFixed(2)];
-    res.rail = [];
-    for (let x = -1.55; x < 0.9; x += 0.12)
-      for (const turn of [-0.7, -0.3, 0, 0.3, 0.7]) {
-        stand([x, 4.2, 2.639], [x, 6, 3.5]);
-        if (h.solids.some(s => p.touches(s, -0.03))) continue;
-        let low = 9;
-        p.yaw = turn;
-        p.move.set(0, 1);
-        p.fast = true;
-        for (let k = 0; k < 75; k++) {
-          p.jump();
-          p.update(dt);
-          low = Math.min(low, p.feet.y);
-        }
-        p.fast = false;
-        p.move.set(0, 0);
-        const [a, b, z] = where();
-        if (a < 0.5 && (low < 2.55 || b > 4.75)) res.rail.push([+x.toFixed(2), turn, a, b, z]);
+    res.rail = rails(RAILS, [-0.7, -0.3, 0, 0.3, 0.7], null, (yaw, watch) => {
+      p.yaw = yaw;
+      p.move.set(0, 1);
+      p.fast = true;
+      for (let k = 0; k < 75; k++) {
+        p.jump();
+        p.update(dt);
+        watch();
       }
+      p.fast = false;
+      p.move.set(0, 0);
+    });
     const ceiling = () => {
       const ray = new lab.THREE.Ray(p.feet.clone().setY(p.feet.y + 1.2), new lab.THREE.Vector3(0, 1, 0));
       let y = 99;
@@ -506,7 +466,10 @@ try {
             p.update(dt);
             if (k % 6 === 0) {
               const c = ceiling();
-              if (p.feet.y + 1.7 > c) head++;
+              if (p.feet.y + 1.7 > c) {
+                head++;
+                res.low ??= [q.id, ...where(), +c.toFixed(2)];
+              }
             }
           }
           p.move.set(0, 0);
@@ -514,67 +477,29 @@ try {
         p.fast = false;
         tick(0.8);
         n++;
-        const [x, y, z] = where();
-        const out0 = q.floor === 'Outside';
-        const near = data.doors.some(d => Math.hypot(d.center[0] - x, d.center[1] - y) < 0.35);
-        const up = z > 2.5 ? 2.639 : z;
-        const r =
-          [0, 0.5, 1].some(k => h.room(x, y, up - k)) ||
-          [0, 1, 2, 3, 4, 5, 6, 7].some(k =>
-            [0, 0.5, 1].some(j =>
-              h.room(x + Math.cos((k * Math.PI) / 4) * 0.25, y + Math.sin((k * Math.PI) / 4) * 0.25, up - j),
-            ),
-          );
-        if (
-          z < -4 ||
-          z > 4 ||
-          (out0
-            ? !inside(data.edge, x, y)
-            : !r && !near && !(z > 0.1 && z < 2.7 && x > -1.8 && x < 1.3 && y > 4.3 && y < 6.4))
-        )
-          res.out.push([q.id, i, x, y, z]);
+        if (lost(q)) res.out.push([q.id, i, ...where()]);
       }
     res.n = n;
     res.head = head;
     return res;
-  });
+  }, RAILS);
   check(
     'a jump lifts the feet half a meter and lands again',
     Math.abs(jump.height[0] - 0.5) < 0.04 && jump.height[1] < 0.8 && jump.height[2],
     jump.height,
   );
-  check(
-    'a raised garden bed stops walking, a jump gets over or onto it',
-    jump.bed[0][1] > 13.5 && jump.bed[1][1] < jump.bed[0][1] - 0.6,
-    jump.bed,
-  );
-  check(
-    'a jump lands on the coffee table, or on the chess set',
-    jump.table[0][2] > jump.table[1] - 0.02 && jump.table[0][2] < jump.table[1] + 0.2,
-    jump.table,
-  );
-  check('nobody jumps over the loft railing', !jump.rail.length, jump.rail.slice(0, 8));
-  check('heads stay under the ceilings', !jump.head, `${jump.head} times`);
+  check('nobody jumps over a railing', !jump.rail.length, jump.rail.slice(0, 8));
+  check('heads stay under the ceilings', !jump.head, `${jump.head} times, first ${jump.low}`);
   check(`nobody gets out by jumping (${jump.n} runs)`, !jump.out.length, jump.out.slice(0, 12));
 
   // Ducking: in every room against everything, with nobody getting out, stuck, or through a table top.
-  const duck = await page.evaluate(() => {
+  const duck = await page.evaluate(RAILS => {
     const { player: p, house: h, data, THREE } = lab;
     const dt = 1 / 60;
     const res = { out: [], stuck: [], clip: [], under: [], rail: [], n: 0 };
     const UP = new THREE.Vector3(0, 1, 0);
     doors(1);
-    doors(0, ['front-doors-0', 'front-doors-1', 'nook-deck-door', 'family-slider-0', 'family-slider-1']);
-    const inside = (poly, x, y) => {
-      let c = false;
-      for (let i = 0, j = poly.length - 1; i < poly.length; j = i++)
-        if (
-          poly[i][1] > y !== poly[j][1] > y &&
-          x < ((poly[j][0] - poly[i][0]) * (y - poly[i][1])) / (poly[j][1] - poly[i][1]) + poly[i][0]
-        )
-          c = !c;
-      return c;
-    };
+    doors(0, OUTER);
     const above = () => {
       const ray = new THREE.Ray(p.feet.clone().setY(p.feet.y + 0.4), UP);
       let y = 99;
@@ -629,34 +554,21 @@ try {
         tick(0.8);
         clear();
         res.n++;
-        const [x, y, z] = where();
-        const out0 = q.floor === 'Outside';
-        const near = data.doors.some(d => Math.hypot(d.center[0] - x, d.center[1] - y) < 0.35);
-        const r =
-          h.room(x, y, z) ||
-          [0, 1, 2, 3, 4, 5, 6, 7].some(k =>
-            h.room(x + Math.cos((k * Math.PI) / 4) * 0.25, y + Math.sin((k * Math.PI) / 4) * 0.25, z),
-          ) ||
-          [0.5, 0.9, -0.5].some(k => h.room(x, y, z - k)); // on furniture, or on stairs
-        if (
-          z < -4 ||
-          z > 4 ||
-          (out0
-            ? !inside(data.edge, x, y)
-            : !r && !near && !(z > 0.1 && z < 2.7 && x > -1.8 && x < 1.3 && y > 4.3 && y < 6.4))
-        )
-          res.out.push([q.id, i, x, y, z]);
+        if (lost(q)) res.out.push([q.id, i, ...where()]);
         if (!up()) res.stuck.push([q.id, i, ...where(), +p.tall.toFixed(2)]);
       }
-    for (let x = -1.55; x < 0.4; x += 0.12)
-      for (const turn of [-0.7, 0, 0.7]) {
-        stand([x, 4.2, 2.639], [x, 6, 3.5]);
+    res.rail = rails(
+      RAILS,
+      [-0.7, 0, 0.7],
+      () => {
         p.duck();
         tick(0.5);
-        go(turn, 1.5);
-        const [a, b, z] = where();
-        if (a < 0.5 && (z < 2.55 || b > 4.75)) res.rail.push([+x.toFixed(2), turn, a, b, z]);
-      }
+      },
+      (yaw, watch) => {
+        go(yaw, 1.5);
+        watch();
+      },
+    );
     // Every table and desk: where somebody can get under it, they stay down until they come out again
     for (const it of data.items.filter(i => /table|desk|bench$/.test(i.id))) {
       const [cx, cy, cz] = it.at;
@@ -687,19 +599,15 @@ try {
     }
     res.low = low.size;
     return res;
-  });
+  }, RAILS);
   check(`nobody gets out by ducking (${duck.n} runs)`, !duck.out.length, duck.out.slice(0, 12));
   check('nobody gets stuck down there', !duck.stuck.length, duck.stuck.slice(0, 12));
   check(`eyes stay under what is above them (${duck.low} spots)`, !duck.clip.length, [
     duck.clip.length,
     ...duck.clip.slice(0, 8),
   ]);
-  check('nobody ducks through the loft railing', !duck.rail.length, duck.rail.slice(0, 8));
+  check('nobody ducks through a railing', !duck.rail.length, duck.rail.slice(0, 8));
   for (const [id, ok, high] of duck.under.filter(u => u[1] !== null)) check(`under ${id}`, ok, `${high} m high`);
-  check(
-    'the desk in the family room can be crawled under',
-    duck.under.some(u => u[0] === 'family-desk' && u[1]),
-  );
   console.log(
     '     chairs or panels are in the way:',
     duck.under
@@ -713,17 +621,15 @@ try {
     doors(0);
     delete lab.controls.steer;
     lab.pause(false);
-    stand([0, -1.2, -0.2], [0.2, 0.05, 1.1]);
+    const d = lab.data.doors.find(d => d.id === 'front-door');
+    stand([d.center[0], d.center[1] - 1.1, 0], [d.center[0], d.center[1], 1.1]);
   });
   await page.waitForTimeout(400);
   const prompt = () => page.evaluate(() => document.getElementById('prompt').textContent);
   check('prompt at the front door', /Open front door/.test(await prompt()), await prompt());
   await page.keyboard.press('KeyE');
   await page.waitForTimeout(1300);
-  check(
-    'E opens it',
-    await page.evaluate(() => ['front-doors-0', 'front-doors-1'].some(d => lab.house.movers.get(d).t === 1)),
-  );
+  check('E opens it', await page.evaluate(() => lab.house.movers.get('front-door').t === 1));
   const low = await page.evaluate(() => lab.player.feet.y);
   await page.keyboard.press('Space');
   await page.waitForTimeout(250);
@@ -732,14 +638,22 @@ try {
   await page.keyboard.press('KeyM');
   await page.waitForTimeout(100);
   check('M opens the room list', await page.isVisible('#rooms'));
-  await page.click('[data-place=living]');
+  /** The place with the most furniture around it. */
+  const full = await page.evaluate(() => {
+    const { places, rooms, items } = lab.data;
+    const many = id => items.filter(i => i.room === id).length;
+    const [id] = places
+      .map(p => p.id)
+      .filter(id => rooms.some(r => r.id === id))
+      .sort((a, b) => many(b) - many(a));
+    return { id, name: rooms.find(r => r.id === id).name, many: many(id) };
+  });
+  await page.click(`[data-place=${full.id}]`);
   await page.waitForTimeout(400);
-  check(
-    'jump to the living room',
-    /Living room/.test(await page.evaluate(() => document.getElementById('here').textContent)),
-  );
+  const here = await page.evaluate(() => document.getElementById('here').textContent);
+  check(`jump to ${full.id}`, here.startsWith(full.name), here);
   const shown = await page.evaluate(() => document.querySelectorAll('#tags span:not([hidden])').length);
-  check('names are shown', shown > 5, `${shown}`);
+  check('names are shown', shown > Math.min(5, full.many / 4), `${shown}`);
   await page.keyboard.press('KeyL');
   await page.waitForTimeout(100);
   check('L hides them', await page.evaluate(() => !document.querySelectorAll('#tags span:not([hidden])').length));

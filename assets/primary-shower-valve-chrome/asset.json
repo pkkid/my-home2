@@ -1,0 +1,36 @@
+{
+ "id": "primary-shower-valve-chrome",
+ "name": "Shower handle, chrome, round plate, one short lever",
+ "size": [
+  0.15,
+  0.066,
+  0.15
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 6000
+ },
+ "status": "done",
+ "origin": "custom",
+ "seen": [
+  "video-upstairs 195"
+ ],
+ "estimated": [
+  "sizes, +/- 0.02"
+ ],
+ "moving": [
+  {
+   "object": "lever",
+   "type": "hinge",
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "travel": -100,
+   "default": 0
+  }
+ ],
+ "size_tolerance": 0.02
+}

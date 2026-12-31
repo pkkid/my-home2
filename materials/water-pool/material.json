@@ -1,0 +1,21 @@
+{
+ "id": "water-pool",
+ "note": "Still pool water with soft ripples. The bump picture tiles over 4 m; the browser may slide two copies of it over each other. Made by materials/concrete-brushed-warm/make.py",
+ "source": "made for this project",
+ "license": "Original work",
+ "kind": "glass",
+ "milky": 0.04,
+ "color": "#cfeef2",
+ "roughness": 0.03,
+ "ior": 1.33,
+ "ripples": "normal.jpg",
+ "ripple_m": [
+  4,
+  4
+ ],
+ "absorb_per_m": [
+  0.42,
+  0.09,
+  0.05
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "primary-fan-washed",
+ "name": "Ceiling fan, pewter with five gray washed blades, no lamp",
+ "size": [
+  1.46,
+  1.4,
+  0.972
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 16000
+ },
+ "status": "done",
+ "origin": "ceiling",
+ "seen": [
+  "video-upstairs 122"
+ ],
+ "estimated": [
+  "span",
+  "motor"
+ ],
+ "moving": [
+  {
+   "object": "spin",
+   "type": "spin",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": 360,
+   "default": 0
+  }
+ ]
+}

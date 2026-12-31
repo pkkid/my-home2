@@ -1,0 +1,23 @@
+{
+  "id": "guest-dresser-low",
+  "name": "Honey maple dresser with three drawers and a taller cabinet on its right",
+  "size": [
+    1.12,
+    0.475,
+    0.98
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-basement 138, 140, 158"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": []
+}

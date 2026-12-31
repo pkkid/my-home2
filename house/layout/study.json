@@ -1,0 +1,719 @@
+{
+ "room": "study",
+ "items": [
+  {
+   "id": "study-sofa",
+   "asset": "study-sofa-gray-velvet",
+   "position": [
+    4.93,
+    1.822,
+    0
+   ],
+   "rotation": 0,
+   "size": [
+    2.06,
+    0.95,
+    0.87
+   ],
+   "look": "Gray velvet sofa with pale piping, made up as a sofa",
+   "seen": "M 1:08, 1:27",
+   "basis": "estimated +/- 0.1: in the video it is folded out as a bed"
+  },
+  {
+   "id": "study-table-corner",
+   "asset": "hall-table-demilune",
+   "position": [
+    3.437,
+    2.01,
+    0
+   ],
+   "rotation": 41.6,
+   "size": [
+    0.56,
+    0.28,
+    0.7
+   ],
+   "look": "Half-round dark table in front of the angled wall",
+   "seen": "M 1:13",
+   "basis": "measured +/- 0.08"
+  },
+  {
+   "id": "study-table-plant",
+   "asset": "plant-boxwood-small-white-pot",
+   "position": [
+    3.44,
+    2.01,
+    0.7
+   ],
+   "rotation": 0,
+   "size": [
+    0.14,
+    0.14,
+    0.165
+   ],
+   "look": "",
+   "seen": "",
+   "basis": "staged: toys and papers lay here",
+   "solid": false
+  },
+  {
+   "id": "study-chest",
+   "asset": "study-chest-corner",
+   "position": [
+    6.265,
+    2.095,
+    0
+   ],
+   "rotation": 0,
+   "size": [
+    0.45,
+    0.4,
+    0.55
+   ],
+   "look": "Small dark cherry chest in the corner beside the sofa",
+   "seen": "M 1:08, 1:27",
+   "basis": "estimated +/- 0.1"
+  },
+  {
+   "id": "study-chest-books",
+   "asset": "books-two-flat",
+   "position": [
+    6.27,
+    2.09,
+    0.55
+   ],
+   "rotation": 5,
+   "size": [
+    0.225,
+    0.153,
+    0.05
+   ],
+   "look": "",
+   "seen": "",
+   "basis": "staged",
+   "solid": false
+  },
+  {
+   "id": "study-fireplace",
+   "asset": "study-fireplace-console",
+   "position": [
+    6.322,
+    0.93,
+    0
+   ],
+   "rotation": 270,
+   "size": [
+    1.33,
+    0.342,
+    0.93
+   ],
+   "look": "Pale electric fireplace, raised middle, side shelves",
+   "seen": "M 1:08, 1:27",
+   "basis": "measured +/- 0.08"
+  },
+  {
+   "id": "study-side-table",
+   "asset": "study-side-table-black",
+   "position": [
+    6.235,
+    -0.965,
+    0
+   ],
+   "rotation": 180,
+   "size": [
+    0.5,
+    0.4,
+    0.55
+   ],
+   "look": "Small table with plants in the front corner",
+   "seen": "M 1:23",
+   "basis": "estimated +/- 0.1"
+  },
+  {
+   "id": "study-plant-zz",
+   "asset": "plant-zz",
+   "position": [
+    6.24,
+    -0.95,
+    0.55
+   ],
+   "rotation": 20,
+   "size": [
+    0.4,
+    0.4,
+    0.513
+   ],
+   "look": "Dark green plant",
+   "seen": "M 1:23",
+   "basis": "closest plant we have",
+   "solid": false
+  },
+  {
+   "id": "study-yucca",
+   "asset": "study-yucca-tall",
+   "position": [
+    5.99,
+    -0.36,
+    0
+   ],
+   "rotation": 40,
+   "size": [
+    0.84,
+    0.81,
+    1.56
+   ],
+   "look": "Tall yucca on two canes",
+   "seen": "M 1:23, 1:27",
+   "basis": "estimated +/- 0.1"
+  },
+  {
+   "id": "study-desk",
+   "asset": "study-desk-black",
+   "position": [
+    4.65,
+    -0.875,
+    0
+   ],
+   "rotation": 180,
+   "size": [
+    1.4,
+    0.6,
+    0.74
+   ],
+   "look": "Dark desk in two parts under the window",
+   "seen": "M 1:18",
+   "basis": "estimated +/- 0.08"
+  },
+  {
+   "id": "study-monitor",
+   "asset": "monitor-27in",
+   "position": [
+    4.35,
+    -1.03,
+    0.74
+   ],
+   "rotation": 180,
+   "size": [
+    0.61,
+    0.18,
+    0.5
+   ],
+   "look": "Black monitor, off",
+   "seen": "M 1:18",
+   "basis": "estimated +/- 0.08",
+   "solid": false
+  },
+  {
+   "id": "study-keyboard",
+   "asset": "keyboard-black",
+   "position": [
+    4.38,
+    -0.7,
+    0.74
+   ],
+   "rotation": 180,
+   "size": [
+    0.44,
+    0.14,
+    0.03
+   ],
+   "look": "",
+   "seen": "",
+   "basis": "staged",
+   "solid": false
+  },
+  {
+   "id": "study-mouse",
+   "asset": "mouse-black",
+   "position": [
+    4.07,
+    -0.7,
+    0.74
+   ],
+   "rotation": 180,
+   "size": [
+    0.064,
+    0.114,
+    0.038
+   ],
+   "look": "",
+   "seen": "",
+   "basis": "staged",
+   "solid": false
+  },
+  {
+   "id": "study-desk-book",
+   "asset": "book-cloth-sage",
+   "position": [
+    4.95,
+    -0.84,
+    0.74
+   ],
+   "rotation": 14,
+   "size": [
+    0.215,
+    0.145,
+    0.026
+   ],
+   "look": "Green cloth-bound book",
+   "seen": "M 1:18",
+   "basis": "",
+   "solid": false
+  },
+  {
+   "id": "study-chair",
+   "asset": "office-chair-mesh-task",
+   "position": [
+    4.35,
+    -0.33,
+    0
+   ],
+   "rotation": 0,
+   "size": [
+    0.62,
+    0.62,
+    0.98
+   ],
+   "look": "Black task chair, pushed in",
+   "seen": "M 1:18, 1:27",
+   "basis": "estimated: it was covered with clothes",
+   "touches": [
+    "study-desk"
+   ]
+  },
+  {
+   "id": "study-bookcase",
+   "asset": "study-bookcase-honey",
+   "position": [
+    3.168,
+    -0.735,
+    0
+   ],
+   "rotation": 90,
+   "size": [
+    0.9,
+    0.324,
+    1.95
+   ],
+   "look": "Honey oak bookcase, open shelves over two doors",
+   "seen": "M 1:18, 1:21",
+   "basis": "measured +/- 0.08"
+  },
+  {
+   "id": "study-blind-left",
+   "asset": "study-blind-copper",
+   "position": [
+    5.1875,
+    -1.225,
+    1.945
+   ],
+   "rotation": 180,
+   "size": [
+    0.815,
+    0.064,
+    0.13
+   ],
+   "look": "Copper-colored wooden blind, raised",
+   "seen": "M 1:18, 1:23",
+   "basis": "in the video it is down",
+   "solid": false
+  },
+  {
+   "id": "study-blind-right",
+   "asset": "study-blind-copper",
+   "position": [
+    4.3625,
+    -1.225,
+    1.945
+   ],
+   "rotation": 180,
+   "size": [
+    0.815,
+    0.064,
+    0.13
+   ],
+   "look": "Copper-colored wooden blind, raised",
+   "seen": "M 1:18, 1:23",
+   "basis": "in the video it is down",
+   "solid": false
+  },
+  {
+   "id": "study-fan",
+   "asset": "study-fan-washed-oak",
+   "position": [
+    4.75,
+    0.557,
+    2.031
+   ],
+   "rotation": 12,
+   "size": [
+    1.02,
+    0.983,
+    0.436
+   ],
+   "look": "White fan, five pale oak blades, pull chain, no light",
+   "seen": "M 1:25",
+   "basis": "measured +/- 0.08",
+   "solid": false
+  },
+  {
+   "id": "study-grille",
+   "asset": "study-grille-wall",
+   "position": [
+    4.02,
+    2.299,
+    2.03
+   ],
+   "rotation": 0,
+   "size": [
+    0.4,
+    0.013,
+    0.25
+   ],
+   "look": "White return grille high on the wall",
+   "seen": "M 1:12",
+   "basis": "measured +/- 0.06",
+   "solid": false
+  },
+  {
+   "id": "study-outlet",
+   "asset": "outlet-duplex-white",
+   "position": [
+    3.8,
+    -1.186,
+    0.3
+   ],
+   "rotation": 180,
+   "size": [
+    0.07,
+    0.0069,
+    0.114
+   ],
+   "look": "White outlet",
+   "seen": "",
+   "basis": "estimated",
+   "solid": false
+  }
+ ],
+ "art": [
+  {
+   "id": "study-ridge",
+   "wall": "diagonal",
+   "center": [
+    3.28,
+    2.059,
+    1.6
+   ],
+   "size": [
+    0.6,
+    0.64
+   ],
+   "look": "Brown mountain ridges",
+   "source": "stand-in, drawn for this project, a family photo hangs here"
+  },
+  {
+   "id": "study-trio",
+   "wall": "back",
+   "center": [
+    3.735,
+    2.304,
+    1.62
+   ],
+   "size": [
+    0.28,
+    0.56
+   ],
+   "look": "Three small landscapes",
+   "source": "stand-in, drawn for this project, family photos hang here"
+  },
+  {
+   "id": "study-grapes",
+   "wall": "back",
+   "center": [
+    4.76,
+    2.304,
+    1.62
+   ],
+   "size": [
+    0.5,
+    0.54
+   ],
+   "look": "Ink painting of grapes",
+   "source": "video frame, cropped. The written column at its side stays unreadable"
+  },
+  {
+   "id": "study-nebula",
+   "wall": "back",
+   "center": [
+    6.18,
+    2.304,
+    1.66
+   ],
+   "size": [
+    0.26,
+    0.31
+   ],
+   "look": "Night blue print in a blue mat",
+   "source": "stand-in, drawn for this project, too small in the video"
+  },
+  {
+   "id": "study-lily",
+   "wall": "right",
+   "center": [
+    6.497,
+    2.0,
+    1.66
+   ],
+   "size": [
+    0.3,
+    0.25
+   ],
+   "look": "Water lily in a dark red mat",
+   "source": "stand-in, drawn for this project, too small in the video"
+  },
+  {
+   "id": "study-waterfall",
+   "wall": "right",
+   "center": [
+    6.497,
+    0.8,
+    1.74
+   ],
+   "size": [
+    0.9,
+    0.53
+   ],
+   "look": "A city above a waterfall at sunset",
+   "source": "video frame, cropped"
+  },
+  {
+   "id": "study-boats",
+   "wall": "front",
+   "center": [
+    3.6,
+    -1.189,
+    1.7
+   ],
+   "size": [
+    0.43,
+    0.59
+   ],
+   "look": "Two long boats on dark water",
+   "source": "stand-in, drawn for this project, the real poster carries text"
+  }
+ ],
+ "inside": [
+  {
+   "id": "study-books-1",
+   "asset": "books-upright-tall",
+   "in": "study-bookcase",
+   "shelf": "low",
+   "at": [
+    -0.24,
+    0.02
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "study-books-2",
+   "asset": "books-upright-thin",
+   "in": "study-bookcase",
+   "shelf": "low",
+   "at": [
+    0.06,
+    0.02
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "study-books-3",
+   "asset": "books-flat-stack",
+   "in": "study-bookcase",
+   "shelf": "low",
+   "at": [
+    0.3,
+    0
+   ],
+   "rotation": 4
+  },
+  {
+   "id": "study-books-4",
+   "asset": "books-upright-series",
+   "in": "study-bookcase",
+   "shelf": "middle",
+   "at": [
+    -0.22,
+    0
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "study-books-5",
+   "asset": "books-upright-paperback",
+   "in": "study-bookcase",
+   "shelf": "middle",
+   "at": [
+    0.1,
+    0
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "study-books-6",
+   "asset": "books-upright-paperback",
+   "in": "study-bookcase",
+   "shelf": "high",
+   "at": [
+    -0.24,
+    0
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "study-books-7",
+   "asset": "books-upright-paperback",
+   "in": "study-bookcase",
+   "shelf": "high",
+   "at": [
+    0.1,
+    0
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "study-books-8",
+   "asset": "books-row-three",
+   "in": "study-bookcase",
+   "shelf": "upper",
+   "at": [
+    -0.32,
+    0
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "study-books-9",
+   "asset": "books-upright-series",
+   "in": "study-bookcase",
+   "shelf": "upper",
+   "at": [
+    0.0,
+    0
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "study-books-10",
+   "asset": "books-row-three",
+   "in": "study-bookcase",
+   "shelf": "upper",
+   "at": [
+    0.26,
+    0
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "study-books-11",
+   "asset": "books-stack-large",
+   "in": "study-bookcase",
+   "shelf": "cabinet",
+   "at": [
+    -0.18,
+    0
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "study-books-12",
+   "asset": "books-flat-stack",
+   "in": "study-bookcase",
+   "shelf": "cabinet",
+   "at": [
+    0.2,
+    0
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "study-spider-plant",
+   "asset": "study-spider-plant",
+   "in": "study-bookcase",
+   "shelf": "top",
+   "at": [
+    0.12,
+    0.01
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "study-bridge",
+   "asset": "study-frame-bridge",
+   "in": "study-fireplace",
+   "shelf": "top",
+   "at": [
+    0.0,
+    0.02
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "study-fire-plant",
+   "asset": "plant-grass-small-white-pot",
+   "in": "study-fireplace",
+   "shelf": "right-top",
+   "at": [
+    -0.02,
+    0
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "study-fire-book-1",
+   "asset": "book-cloth-sage",
+   "in": "study-fireplace",
+   "shelf": "left-middle",
+   "at": [
+    0,
+    0
+   ],
+   "rotation": 90
+  },
+  {
+   "id": "study-fire-plant-2",
+   "asset": "plant-boxwood-small-white-pot",
+   "in": "study-fireplace",
+   "shelf": "right-high",
+   "at": [
+    0,
+    0
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "study-fire-book-2",
+   "asset": "books-row-three",
+   "in": "study-fireplace",
+   "shelf": "left-high",
+   "at": [
+    0,
+    0
+   ],
+   "rotation": 0
+  }
+ ],
+ "finishes": {
+  "walls": {
+   "front": "#b3a698",
+   "back": "#b3a698",
+   "left": "#b3a698",
+   "right": "#b3a698",
+   "diagonal": "#b3a698"
+  },
+  "ceiling": "#efede8",
+  "floor_material": "floor-oak-umber-wide"
+ },
+ "trim": {
+  "baseboard": 0.13
+ }
+}

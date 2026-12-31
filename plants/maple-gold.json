@@ -1,0 +1,118 @@
+{
+ "note": "Yellow green maple on the front lawn, a round full crown",
+ "form": "crown",
+ "seed": 73,
+ "bark": "bark-maple-gray",
+ "trunks": [
+  {
+   "path": [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0.03,
+     0.02,
+     1.4
+    ],
+    [
+     -0.04,
+     0.05,
+     3
+    ],
+    [
+     0.05,
+     0,
+     5.5
+    ],
+    [
+     0,
+     0.05,
+     8
+    ]
+   ],
+   "r": 0.17
+  }
+ ],
+ "crown": {
+  "base": 1.9,
+  "top": 9.6,
+  "radius": 4.2,
+  "profile": [
+   0.55,
+   0.9,
+   1,
+   1,
+   0.9,
+   0.7,
+   0.36
+  ],
+  "points": 4200,
+  "step": 0.24,
+  "reach": 1.7,
+  "kill": 0.42,
+  "seed": 12
+ },
+ "limbs": {
+  "n": [
+   7,
+   4,
+   4
+  ],
+  "z": [
+   1.9,
+   6.2
+  ],
+  "up": [
+   24,
+   60
+  ],
+  "reach": 0.78
+ },
+ "leaves": {
+  "kind": "norway-maple",
+  "twigs": 3000,
+  "size": 1.2,
+  "cull": 0.12,
+  "inner": 0.5
+ },
+ "under": [
+  1.25,
+  1.2,
+  1.7
+ ],
+ "steps": {
+  "lod": [
+   6,
+   22
+  ],
+  "thin": [
+   9,
+   56,
+   0.3
+  ]
+ },
+ "sway": {
+  "trunk": 0.012,
+  "limb": 0.034,
+  "side": 0.036,
+  "leaf": 0.7,
+  "speed": 0.38
+ },
+ "gloss": 0.7,
+ "leaders": {
+  "n": 2,
+  "z": [
+   2.2,
+   4.0
+  ],
+  "spread": 0.5,
+  "turn": 2.5
+ },
+ "tint": [
+  1.75,
+  1.35,
+  0.55
+ ]
+}

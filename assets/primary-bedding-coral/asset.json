@@ -1,0 +1,24 @@
+{
+ "id": "primary-bedding-coral",
+ "name": "King mattress in a white sheet with gray blossoms, coral duvet with pale twigs",
+ "size": [
+  2.226,
+  2.178,
+  0.575
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 30000
+ },
+ "status": "done",
+ "seen": [
+  "video-upstairs 125 to 134",
+  "video-upstairs 215.5"
+ ],
+ "estimated": [
+  "size, from known sizes in the same frame"
+ ],
+ "moving": [],
+ "size_tolerance": 0.06
+}

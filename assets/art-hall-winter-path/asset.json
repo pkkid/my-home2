@@ -1,0 +1,23 @@
+{
+  "id": "art-hall-winter-path",
+  "name": "Canvas, blue winter path",
+  "size": [
+    0.68,
+    0.035,
+    0.45
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, cropped from one video frame. Only for this walkthrough",
+  "budget": {
+    "triangles": 3000
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-basement 3"
+  ],
+  "estimated": [
+    "size, within 3 cm"
+  ],
+  "moving": []
+}

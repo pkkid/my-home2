@@ -1,0 +1,24 @@
+{
+  "id": "entry-print-small",
+  "name": "Small framed print that leans",
+  "size": [
+    0.175,
+    0.054,
+    0.15
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2500
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 188 to 242"
+  ],
+  "estimated": [
+    "exact sizes, hidden sides"
+  ],
+  "moving": [],
+  "size_tolerance": 0.03
+}

@@ -1,0 +1,31 @@
+{
+  "id": "bedroom-3-tv",
+  "name": "Small TV on a round stand, screen off",
+  "size": [
+    0.56,
+    0.18,
+    0.395
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 102",
+    "video-upstairs 104",
+    "video-upstairs 106.5"
+  ],
+  "estimated": [],
+  "moving": [],
+  "picture": {
+    "object": "screen",
+    "size": [
+      0.524,
+      0.309
+    ]
+  },
+  "size_tolerance": 0.05
+}

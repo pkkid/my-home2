@@ -1,0 +1,16 @@
+{
+  "id": "art-entry-laundry-2",
+  "color": "#ffffff",
+  "roughness": 0.7,
+  "metallic": 0,
+  "size_m": [
+    0.14,
+    0.21
+  ],
+  "texels_per_m": 3000,
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "cropped from media/tv-slides, Poly Haven, see slides.json there",
+  "license": "CC0-1.0"
+}

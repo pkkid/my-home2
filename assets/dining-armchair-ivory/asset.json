@@ -1,0 +1,39 @@
+{
+  "id": "dining-armchair-ivory",
+  "name": "Wide ivory linen armchair with sloping round arms and a loose back cushion",
+  "size": [
+    0.95,
+    0.88,
+    0.8
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 12000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 12 to 30"
+  ],
+  "estimated": [
+    "depth and hidden sides"
+  ],
+  "moving": [],
+  "size_tolerance": 0.03,
+  "seats": [
+    {
+      "position": [
+        0,
+        -0.12,
+        0.43
+      ],
+      "facing": 0,
+      "eye": 1.14,
+      "stand": [
+        0,
+        -0.78
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bedroom-3-shade-cloth",
+  "source": "drawn by materials/leaf-snake-gold/make.py",
+  "license": "made for this project",
+  "color": "#e6e8eb",
+  "about": "Gray cloth of the shades",
+  "size_m": [
+    0.1,
+    0.1
+  ],
+  "roughness": 0.85,
+  "normal_strength": 0.4,
+  "translucency": 0.34,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  },
+  "sheet": true
+}

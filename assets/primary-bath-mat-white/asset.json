@@ -1,0 +1,23 @@
+{
+ "id": "primary-bath-mat-white",
+ "name": "White terry bath mat",
+ "size": [
+  0.74,
+  0.5,
+  0.014
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 9000
+ },
+ "status": "done",
+ "origin": "floor",
+ "seen": [
+  "video-upstairs 180"
+ ],
+ "estimated": [
+  "sizes, +/- 0.02"
+ ],
+ "moving": []
+}

@@ -1,0 +1,23 @@
+{
+  "id": "art-great-room-sunset",
+  "name": "Framed abstract, brown, red and dark teal",
+  "size": [
+    1.19,
+    0.032,
+    1.15
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 600
+  },
+  "status": "done",
+  "seen": [
+    "video-main 95-133"
+  ],
+  "estimated": [
+    "drawn stand-in, the video shows it with reflections"
+  ],
+  "moving": [],
+  "origin": "wall"
+}

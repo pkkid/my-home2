@@ -1,0 +1,25 @@
+{
+  "id": "bedroom-3-desk",
+  "name": "Pine desk on a black steel frame with wire sides",
+  "size": [
+    0.86,
+    0.46,
+    0.73
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 108",
+    "video-upstairs 110"
+  ],
+  "estimated": [],
+  "moving": [],
+  "surfaces": {
+    "top": 0.73
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "dining-pillow-ivory",
+  "name": "Square ivory linen throw pillow",
+  "size": [
+    0.42,
+    0.103,
+    0.408
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 12 to 30"
+  ],
+  "estimated": [
+    "depth and hidden sides"
+  ],
+  "moving": [],
+  "size_tolerance": 0.06,
+  "loose": true
+}

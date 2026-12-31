@@ -1,0 +1,23 @@
+{
+  "id": "dining-sideboard-cherry",
+  "name": "Narrow dark cherry sideboard with a deep cornice",
+  "size": [
+    1.12,
+    0.36,
+    0.96
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 8000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 12 to 30"
+  ],
+  "estimated": [
+    "everything below the top edge is hidden behind plants, the doors are a guess"
+  ],
+  "moving": []
+}

@@ -1,0 +1,39 @@
+{
+  "id": "great-room-fireplace",
+  "name": "Field stone fireplace with white mantel, raised hearth, and gas insert",
+  "size": [
+    1.77,
+    0.505,
+    1.368
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 40000
+  },
+  "status": "done",
+  "seen": [
+    "video-main 95-133"
+  ],
+  "estimated": [
+    "depth of the insert, which is shallow because it stands in front of the wall",
+    "single stones"
+  ],
+  "moving": [],
+  "origin": "custom",
+  "shelves": [
+    {
+      "name": "mantel",
+      "z": 1.368,
+      "min": [
+        -0.87,
+        -0.33
+      ],
+      "max": [
+        0.87,
+        -0.02
+      ],
+      "clear": 0.08
+    }
+  ]
+}

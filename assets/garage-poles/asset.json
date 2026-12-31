@@ -1,0 +1,24 @@
+{
+  "id": "garage-poles",
+  "name": "Broom, hoe, and garden rake with long handles",
+  "size": [
+    0.69,
+    0.12,
+    1.66
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-outside 142-158"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": [],
+  "size_tolerance": 0.05
+}

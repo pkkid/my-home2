@@ -113,7 +113,7 @@ export class Stream {
   private async choose(channel?: string): Promise<{ id: string } | { list: string; index: number }> {
     const all = await programme();
     const of = (c: string) => recent(all?.channels[c]).map(v => v[0]);
-    const room = ROOMS[this.room!] ?? ROOMS.living;
+    const room = ROOMS[this.room!] ?? ROOMS.usual;
     const can = room.filter(c => !all?.channels[c] || of(c).length);
     const others = can.filter(c => c !== this.channel);
     this.channel = channel ?? any(others.length ? others : can.length ? can : room);

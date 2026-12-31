@@ -1,0 +1,23 @@
+{
+ "id": "kitchen-dinette-table",
+ "name": "Oval dining table, dark top on cream turned legs",
+ "size": [
+  1.75,
+  1.07,
+  0.765
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 14000
+ },
+ "origin": "floor",
+ "status": "done",
+ "seen": [
+  "video-main 133 to 137"
+ ],
+ "estimated": [
+  "size, +/- 0.08"
+ ],
+ "moving": []
+}

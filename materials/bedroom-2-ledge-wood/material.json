@@ -1,0 +1,21 @@
+{
+  "id": "bedroom-2-ledge-wood",
+  "source": "wood-shelf-walnut-dark, made lighter for bedroom-2",
+  "license": "Original work",
+  "roughness": 0.52,
+  "roughness_range": [
+    0.38,
+    0.68
+  ],
+  "normal_strength": 0.6,
+  "size_m": [
+    0.6,
+    0.6
+  ],
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  },
+  "about": "Walnut stain of the picture ledges"
+}

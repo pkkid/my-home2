@@ -1,0 +1,23 @@
+{
+  "id": "art-basement-newspaper",
+  "name": "Old newspaper page behind a red mat, black frame",
+  "size": [
+    0.76,
+    0.03,
+    0.62
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: page made for this project",
+  "budget": {
+    "triangles": 2500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-basement 12, 24"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": []
+}

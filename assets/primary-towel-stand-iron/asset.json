@@ -1,0 +1,24 @@
+{
+ "id": "primary-towel-stand-iron",
+ "name": "Black iron stand with scrolled ends, a white and a teal towel over its rails",
+ "size": [
+  0.7,
+  0.3,
+  0.86
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 24000
+ },
+ "status": "done",
+ "seen": [
+  "video-upstairs 159 to 161",
+  "video-upstairs 215.5"
+ ],
+ "estimated": [
+  "size, from known sizes in the same frame"
+ ],
+ "moving": [],
+ "size_tolerance": 0.04
+}

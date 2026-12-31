@@ -1,0 +1,119 @@
+{
+ "room": "stairs",
+ "items": [
+  {
+   "id": "stairs-table",
+   "asset": "hall-table-demilune",
+   "position": [
+    1.674,
+    3.0,
+    -1.4204
+   ],
+   "rotation": 270,
+   "size": [
+    0.56,
+    0.28,
+    0.7
+   ],
+   "look": "Half-round dark table on the lower landing",
+   "seen": "B 0:06, 0:08",
+   "basis": "measured +/- 0.08"
+  },
+  {
+   "id": "stairs-books",
+   "asset": "hall-books-law",
+   "position": [
+    1.7,
+    2.9,
+    -0.7204000000000002
+   ],
+   "rotation": 270,
+   "size": [
+    0.245,
+    0.165,
+    0.226
+   ],
+   "look": "Old tan and red books, no titles",
+   "seen": "B 0:08",
+   "basis": "estimated +/- 0.04",
+   "solid": false
+  },
+  {
+   "id": "stairs-lamp",
+   "asset": "hall-lamp-library-brass",
+   "position": [
+    1.7,
+    3.135,
+    -0.7204000000000002
+   ],
+   "rotation": 290,
+   "size": [
+    0.302,
+    0.19,
+    0.341
+   ],
+   "look": "Brass reading lamp",
+   "seen": "B 0:08",
+   "basis": "estimated +/- 0.04",
+   "solid": false
+  }
+ ],
+ "art": [
+  {
+   "id": "hall-red-tree",
+   "wall": "back",
+   "center": [
+    0.55,
+    3.575,
+    3.42
+   ],
+   "size": [
+    1.52,
+    0.51
+   ],
+   "look": "Red tree on white and gray, a wide canvas",
+   "source": "video frame, cropped"
+  },
+  {
+   "id": "hall-forest",
+   "wall": "back",
+   "center": [
+    -0.05,
+    3.575,
+    1.03
+   ],
+   "size": [
+    0.76,
+    0.61
+   ],
+   "look": "Dark trunks in a misty pink forest",
+   "source": "video frame, cropped"
+  },
+  {
+   "id": "hall-chapel",
+   "wall": "right",
+   "center": [
+    1.829,
+    3.0,
+    0.13
+   ],
+   "size": [
+    0.34,
+    0.3
+   ],
+   "look": "Engraving of a chapel",
+   "source": "stand-in, drawn for this project, the real one carries a readable name"
+  }
+ ],
+ "inside": [],
+ "finishes": {
+  "walls": {
+   "front": "#a99c91",
+   "back": "#a99c91",
+   "left": "#a99c91",
+   "right": "#537a85"
+  },
+  "ceiling": "#efede8",
+  "floor_material": "floor-oak-umber-wide"
+ }
+}

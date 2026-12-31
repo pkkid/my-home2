@@ -1,0 +1,24 @@
+{
+  "id": "basement-furnace",
+  "name": "Furnace in dark sheet metal with its plenum, a return duct beside it, and a filter slot",
+  "size": [
+    1.06,
+    0.76,
+    2.36
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-basement 104-112"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": [],
+  "size_tolerance": 0.05
+}

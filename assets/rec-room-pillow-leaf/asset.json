@@ -1,0 +1,25 @@
+{
+ "id": "rec-room-pillow-leaf",
+ "name": "Cream pillow with tan and sage leaves",
+ "size": [
+  0.462,
+  0.152,
+  0.452
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 4200
+ },
+ "origin": "floor",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 175 to 275"
+ ],
+ "estimated": [
+  "back, underside, exact size"
+ ],
+ "moving": [],
+ "loose": true
+}

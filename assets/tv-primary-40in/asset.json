@@ -1,0 +1,33 @@
+{
+ "id": "tv-primary-40in",
+ "name": "Wall TV, 40 inch class, wide black rim, on a bracket, screen off",
+ "size": [
+  0.94,
+  0.105,
+  0.57
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 4000
+ },
+ "status": "done",
+ "origin": "custom",
+ "seen": [
+  "video-upstairs 149",
+  "video-upstairs 155"
+ ],
+ "estimated": [
+  "size",
+  "bracket"
+ ],
+ "moving": [],
+ "picture": {
+  "object": "screen",
+  "size": [
+   0.8854,
+   0.498
+  ]
+ },
+ "about": "Origin: middle of the lower edge of the back, on the wall"
+}

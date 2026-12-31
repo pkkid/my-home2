@@ -1,0 +1,39 @@
+{
+ "id": "primary-slipper-chair-coral",
+ "name": "Armless slipper chair, cream cloth with coral medallions, dark legs",
+ "size": [
+  0.56,
+  0.7,
+  0.84
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 14000
+ },
+ "status": "done",
+ "seen": [
+  "video-upstairs 161 to 163",
+  "video-upstairs 215.5"
+ ],
+ "estimated": [
+  "size, from known sizes in the same frame"
+ ],
+ "moving": [],
+ "size_tolerance": 0.02,
+ "seats": [
+  {
+   "position": [
+    0,
+    -0.08,
+    0.445
+   ],
+   "facing": 0,
+   "eye": 1.17,
+   "stand": [
+    0,
+    -0.62
+   ]
+  }
+ ]
+}

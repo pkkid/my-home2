@@ -1,0 +1,23 @@
+{
+  "id": "guest-mirror-panels",
+  "name": "Two frameless mirror panels side by side, held by clear clips",
+  "size": [
+    1.524,
+    0.012,
+    1.067
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-basement 146, 161, 162"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": []
+}

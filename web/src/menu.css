@@ -275,6 +275,56 @@
   text-underline-offset: 3px;
 }
 
+/* The places of the house, after Esc, instead of the keys and the big button */
+#places {
+  grid-area: hello / 1 / foot / 1;
+  align-self: center;
+  justify-self: center;
+  z-index: 1;
+  padding: calc(24 * var(--u)) 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: calc(20 * var(--u)) calc(64 * var(--u));
+  text-align: left;
+}
+#places section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+#places h2 {
+  margin: 0 0 calc(8 * var(--u));
+  font: 400 calc(22 * var(--u)) var(--title);
+  color: #ece6dab0;
+}
+#start #places button {
+  padding: calc(5 * var(--u)) 0;
+}
+#start #places button:hover {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+#places .going {
+  opacity: 0.5;
+}
+#start.places :is(#who, #go, #keys, #hello) {
+  display: none;
+}
+#start:not(.again) :is(#where, #places),
+#start.choose #where {
+  display: none;
+}
+#start #where {
+  color: #ece6dad0;
+  padding: calc(6 * var(--u)) 0;
+  margin-left: calc(48 * var(--u));
+}
+#start #where:hover {
+  color: #fff;
+}
+
 /* The bar at the bottom */
 #foot {
   grid-row: foot;
@@ -392,6 +442,13 @@ body:has(#start.over) :is(canvas, #stream) {
   #start.again #other {
     padding: 14px 0;
   }
+  #start #where {
+    min-height: 40px;
+  }
+  #start #places button {
+    min-height: 40px;
+    padding: 0 10px 0 0;
+  }
 }
 
 /* A phone or a narrow window, upright */
@@ -412,8 +469,7 @@ body:has(#start.over) :is(canvas, #stream) {
   #start h1 {
     font-size: 12.4vw;
     line-height: 1.08;
-    width: min-content;
-    justify-self: center;
+    white-space: nowrap;
   }
   #hello {
     font-size: calc(20 * var(--u));
@@ -467,6 +523,9 @@ body:has(#start.over) :is(canvas, #stream) {
   }
   #start h1 {
     font-size: calc(36 * var(--u));
+  }
+  #start.places h1 {
+    display: none;
   }
   #hello {
     font-size: calc(17 * var(--u));

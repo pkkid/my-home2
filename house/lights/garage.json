@@ -1,0 +1,120 @@
+{
+ "automatic": [
+  "garage-motor-light"
+ ],
+ "lights": [
+  {
+   "id": "garage-light-1",
+   "asset": "light-bulb-porcelain",
+   "mount": [
+    -7.0,
+    0.6,
+    2.467
+   ],
+   "rotation": 0,
+   "room": "garage",
+   "kind": "ceiling",
+   "position": [
+    -7.0,
+    0.6,
+    2.357
+   ],
+   "bulbs": 1,
+   "lumens": 1400,
+   "color": "#ffe2c0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Bulb in a white porcelain base",
+   "basis": "estimate +/- 0.15",
+   "layer": "garage-lights"
+  },
+  {
+   "id": "garage-light-2",
+   "asset": "light-bulb-porcelain",
+   "mount": [
+    -10.4,
+    0.6,
+    2.467
+   ],
+   "rotation": 0,
+   "room": "garage",
+   "kind": "ceiling",
+   "position": [
+    -10.4,
+    0.6,
+    2.357
+   ],
+   "bulbs": 1,
+   "lumens": 1400,
+   "color": "#ffe2c0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Bulb in a white porcelain base",
+   "basis": "estimate +/- 0.15",
+   "layer": "garage-lights"
+  },
+  {
+   "id": "garage-motor-light",
+   "in": "garage-opener",
+   "room": "garage",
+   "kind": "ceiling",
+   "position": [
+    -8.677,
+    -0.235,
+    2.147
+   ],
+   "bulbs": 1,
+   "lumens": 900,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "with": {
+    "door": "garage-overhead",
+    "seconds": 30
+   },
+   "look": "Light in the opener. Comes on when the door moves",
+   "basis": "like the sister house",
+   "layer": "garage-motor"
+  }
+ ],
+ "switches": [
+  {
+   "id": "garage-switch",
+   "asset": "switch-plate-toggle-triple",
+   "room": "garage",
+   "wall": "back",
+   "position": [
+    -6.9,
+    3.575,
+    0.98
+   ],
+   "levers": [
+    {
+     "runs": [
+      "garage-light-1",
+      "garage-light-2"
+     ]
+    },
+    {
+     "runs": [
+      "ext-garage-lantern-left",
+      "ext-garage-lantern-right"
+     ]
+    },
+    {
+     "runs": [
+      "ext-service-lantern"
+     ]
+    }
+   ],
+   "style": "white",
+   "lights": [
+    "ext-garage-lantern-left",
+    "ext-garage-lantern-right",
+    "ext-service-lantern",
+    "garage-light-1",
+    "garage-light-2"
+   ]
+  }
+ ]
+}

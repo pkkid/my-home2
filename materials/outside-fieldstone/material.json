@@ -1,0 +1,16 @@
+{
+  "id": "outside-fieldstone",
+  "note": "Sixteen kinds of brown, tan, and gray field stone, half a meter each. The stones are real geometry. Made by materials/outside-fieldstone/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    2.0,
+    2.0
+  ],
+  "texels_per_m": 1024,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

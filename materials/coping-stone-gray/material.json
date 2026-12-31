@@ -1,0 +1,17 @@
+{
+ "id": "coping-stone-gray",
+ "note": "Cast stone of the pool coping: concrete-slab-gray a little darker and warmer",
+ "source": "made for this project",
+ "license": "Original work",
+ "size_m": [
+  2.0,
+  2.0
+ ],
+ "texels_per_m": 600,
+ "files": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "roughness": "roughness.jpg"
+ },
+ "color": "#cfc9c0"
+}

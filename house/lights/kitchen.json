@@ -1,0 +1,191 @@
+{
+ "lights": [
+  {
+   "id": "kitchen-pendant-1",
+   "asset": "kitchen-pendant-island",
+   "mount": [
+    -2.12,
+    5.62,
+    2.467
+   ],
+   "rotation": 0,
+   "room": "kitchen",
+   "kind": "pendant",
+   "position": [
+    -2.12,
+    5.62,
+    1.817
+   ],
+   "bulbs": 1,
+   "lumens": 500,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Clear glass cylinder on a black cord",
+   "basis": "measured +/- 0.08",
+   "layer": "kitchen-island"
+  },
+  {
+   "id": "kitchen-pendant-2",
+   "asset": "kitchen-pendant-island",
+   "mount": [
+    -1.62,
+    5.62,
+    2.467
+   ],
+   "rotation": 0,
+   "room": "kitchen",
+   "kind": "pendant",
+   "position": [
+    -1.62,
+    5.62,
+    1.817
+   ],
+   "bulbs": 1,
+   "lumens": 500,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Clear glass cylinder on a black cord",
+   "basis": "measured +/- 0.08",
+   "layer": "kitchen-island"
+  },
+  {
+   "id": "kitchen-pendant-3",
+   "asset": "kitchen-pendant-island",
+   "mount": [
+    -1.12,
+    5.62,
+    2.467
+   ],
+   "rotation": 0,
+   "room": "kitchen",
+   "kind": "pendant",
+   "position": [
+    -1.12,
+    5.62,
+    1.817
+   ],
+   "bulbs": 1,
+   "lumens": 500,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Clear glass cylinder on a black cord",
+   "basis": "measured +/- 0.08",
+   "layer": "kitchen-island"
+  },
+  {
+   "id": "kitchen-pendant-sink",
+   "asset": "kitchen-pendant-sink",
+   "mount": [
+    -2.229,
+    7.4,
+    2.467
+   ],
+   "rotation": 0,
+   "room": "kitchen",
+   "kind": "pendant",
+   "position": [
+    -2.229,
+    7.4,
+    2.037
+   ],
+   "bulbs": 1,
+   "lumens": 500,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Clear glass cylinder, shorter cord",
+   "basis": "measured +/- 0.08",
+   "layer": "kitchen-sink"
+  },
+  {
+   "id": "dinette-chandelier",
+   "asset": "kitchen-chandelier-hoop",
+   "mount": [
+    0.45,
+    6.32,
+    2.467
+   ],
+   "rotation": 0,
+   "room": "kitchen",
+   "kind": "chandelier",
+   "position": [
+    0.45,
+    6.32,
+    1.877
+   ],
+   "bulbs": 6,
+   "lumens": 2100,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Black hoop with six glass cylinders on a chain",
+   "basis": "measured +/- 0.08",
+   "layer": "kitchen-dinette"
+  }
+ ],
+ "switches": [
+  {
+   "id": "kitchen-switches",
+   "asset": "switch-plate-toggle-double",
+   "room": "kitchen",
+   "wall": "back",
+   "position": [
+    -1.05,
+    7.742,
+    1.17
+   ],
+   "levers": [
+    {
+     "runs": [
+      "dinette-chandelier"
+     ]
+    },
+    {
+     "runs": [
+      "ext-deck-lantern"
+     ]
+    }
+   ],
+   "style": "White, two levers, the only plate the video shows near the deck door",
+   "lights": [
+    "dinette-chandelier",
+    "ext-deck-lantern"
+   ]
+  },
+  {
+   "id": "kitchen-switches-foyer",
+   "asset": "switch-plate-toggle-double",
+   "room": "kitchen",
+   "wall": "front",
+   "position": [
+    -0.8,
+    3.691,
+    1.17
+   ],
+   "levers": [
+    {
+     "runs": [
+      "kitchen-pendant-1",
+      "kitchen-pendant-2",
+      "kitchen-pendant-3"
+     ]
+    },
+    {
+     "runs": [
+      "kitchen-pendant-sink"
+     ]
+    }
+   ],
+   "style": "White, two levers, place guessed, beside the passage to the foyer",
+   "lights": [
+    "kitchen-pendant-1",
+    "kitchen-pendant-2",
+    "kitchen-pendant-3",
+    "kitchen-pendant-sink"
+   ]
+  }
+ ]
+}

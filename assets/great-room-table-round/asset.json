@@ -1,0 +1,22 @@
+{
+  "id": "great-room-table-round",
+  "name": "Round two-tier side table, dark cherry",
+  "size": [
+    0.51,
+    0.51,
+    0.6
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 7000
+  },
+  "status": "done",
+  "seen": [
+    "video-main 95-133"
+  ],
+  "estimated": [
+    "exact size"
+  ],
+  "moving": []
+}

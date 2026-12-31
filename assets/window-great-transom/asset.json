@@ -1,0 +1,19 @@
+{
+  "id": "window-great-transom",
+  "name": "Tall window of the great room: double-hung with a fixed pane on top, no grids",
+  "size": [
+    0.9570000171661377,
+    0.17100000381469727,
+    2.1500000953674316
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "origin": "custom",
+  "seen": "video-main 92 to 126, video-outside 46, 73",
+  "estimated": "depth in the wall, locks",
+  "moving": [],
+  "status": "done"
+}

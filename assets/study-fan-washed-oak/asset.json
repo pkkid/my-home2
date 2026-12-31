@@ -1,0 +1,34 @@
+{
+  "id": "study-fan-washed-oak",
+  "name": "White ceiling fan, pale oak blades, no light",
+  "size": [
+    1.02,
+    0.983,
+    0.436
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "origin": "ceiling",
+  "status": "done",
+  "seen": [
+    "video-main 85"
+  ],
+  "estimated": [],
+  "moving": [
+    {
+      "object": "spin",
+      "type": "spin",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "travel": 360,
+      "default": 0
+    }
+  ],
+  "size_tolerance": 0.05
+}

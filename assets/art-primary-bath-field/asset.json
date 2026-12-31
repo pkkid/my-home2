@@ -1,0 +1,23 @@
+{
+ "id": "art-primary-bath-field",
+ "name": "Wide field under an evening sky, stand-in, thin silver frame",
+ "size": [
+  0.5,
+  0.02,
+  0.43
+ ],
+ "source": "build.py",
+ "license": "frame made for this project. picture: drawn for this project",
+ "budget": {
+  "triangles": 9000
+ },
+ "status": "done",
+ "origin": "wall",
+ "seen": [
+  "video-upstairs 210"
+ ],
+ "estimated": [
+  "sizes, +/- 0.02"
+ ],
+ "moving": []
+}

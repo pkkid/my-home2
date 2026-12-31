@@ -1,0 +1,52 @@
+{
+ "lights": [
+  {
+   "id": "dining-chandelier",
+   "asset": "dining-chandelier-nickel-bell",
+   "mount": [
+    -3.6,
+    1.75,
+    2.467
+   ],
+   "rotation": 0,
+   "room": "dining",
+   "kind": "chandelier",
+   "position": [
+    -3.6,
+    1.75,
+    1.98
+   ],
+   "bulbs": 5,
+   "lumens": 2400,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Brushed nickel, five arms, white glass bells facing up, short chain",
+   "basis": "measured +/- 0.1"
+  }
+ ],
+ "switches": [
+  {
+   "id": "dining-switch",
+   "asset": "switch-plate-toggle-single",
+   "room": "dining",
+   "wall": "back wall, left of the mirror",
+   "position": [
+    -4.62,
+    3.557,
+    1.2
+   ],
+   "levers": [
+    {
+     "runs": [
+      "dining-chandelier"
+     ]
+    }
+   ],
+   "style": "white single plate",
+   "lights": [
+    "dining-chandelier"
+   ]
+  }
+ ]
+}

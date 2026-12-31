@@ -1,0 +1,81 @@
+{
+ "id": "kitchen-base-corner",
+ "name": "White corner base cabinet with a turning tray and an L-shaped door, quartz top",
+ "size": [
+  0.914,
+  0.914,
+  1.014
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 12000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-main 174",
+  "video-main 180 to 182"
+ ],
+ "estimated": [
+  "inside"
+ ],
+ "seats": [],
+ "about": "Origin: the middle of its square, on the floor. The corner of the room is at the back left",
+ "moving": [
+  {
+   "object": "door-1",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": -88,
+   "default": 0
+  }
+ ],
+ "opens": [
+  {
+   "say": "corner cupboard",
+   "parts": [
+    "door-1"
+   ],
+   "free": true,
+   "unlit": true
+  }
+ ],
+ "shelves": [
+  {
+   "name": "tray-low",
+   "z": 0.135,
+   "min": [
+    -0.31,
+    -0.08
+   ],
+   "max": [
+    0.08,
+    0.31
+   ],
+   "clear": 0.3,
+   "behind": "corner cupboard"
+  },
+  {
+   "name": "tray-high",
+   "z": 0.475,
+   "min": [
+    -0.31,
+    -0.08
+   ],
+   "max": [
+    0.08,
+    0.31
+   ],
+   "clear": 0.33,
+   "behind": "corner cupboard"
+  }
+ ],
+ "surfaces": {
+  "counter": 0.914
+ }
+}

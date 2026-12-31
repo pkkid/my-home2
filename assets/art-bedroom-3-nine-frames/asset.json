@@ -1,0 +1,25 @@
+{
+  "id": "art-bedroom-3-nine-frames",
+  "name": "Nine small black frames with landscapes",
+  "size": [
+    0.44,
+    0.02,
+    0.5
+  ],
+  "source": "build.py",
+  "license": "frames made for this project. Pictures: CC0-1.0 landscapes, see materials/print-small-landscapes",
+  "budget": {
+    "triangles": 4200
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-upstairs 85",
+    "video-upstairs 88"
+  ],
+  "estimated": [
+    "landscapes in place of family photos"
+  ],
+  "moving": [],
+  "size_tolerance": 0.03
+}

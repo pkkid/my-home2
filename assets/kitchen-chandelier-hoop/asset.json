@@ -1,0 +1,24 @@
+{
+ "id": "kitchen-chandelier-hoop",
+ "name": "Chandelier, black hoop with six glass cylinders",
+ "size": [
+  0.73,
+  0.646,
+  0.735
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 30000
+ },
+ "origin": "ceiling",
+ "status": "done",
+ "seen": [
+  "video-main 134 to 138, 184"
+ ],
+ "estimated": [
+  "diameter, +/- 0.05"
+ ],
+ "moving": [],
+ "size_tolerance": 0.04
+}

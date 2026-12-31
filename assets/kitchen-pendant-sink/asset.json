@@ -1,0 +1,23 @@
+{
+ "id": "kitchen-pendant-sink",
+ "name": "Short pendant, clear glass cylinder on a black cord",
+ "size": [
+  0.124,
+  0.124,
+  0.5
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 7000
+ },
+ "origin": "ceiling",
+ "status": "done",
+ "seen": [
+  "video-main 163 to 164"
+ ],
+ "estimated": [
+  "drop, +/- 0.05"
+ ],
+ "moving": []
+}

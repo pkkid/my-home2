@@ -1,0 +1,56 @@
+{
+  "id": "closet-bypass-white",
+  "name": "Two white six-panel closet doors that pass each other, bedroom 3",
+  "size": [
+    1.2170000076293945,
+    0.1120000034570694,
+    2.0390000343322754
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "origin": "custom",
+  "seen": "video-upstairs 84 to 96",
+  "estimated": "track",
+  "moving": [
+    {
+      "object": "panel-1",
+      "type": "slide",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "travel": 0.585,
+      "default": 0
+    },
+    {
+      "object": "panel-2",
+      "type": "slide",
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "travel": 0.585,
+      "default": 0
+    }
+  ],
+  "opens": [
+    {
+      "say": "closet",
+      "parts": [
+        "panel-1"
+      ]
+    },
+    {
+      "say": "closet",
+      "parts": [
+        "panel-2"
+      ]
+    }
+  ],
+  "status": "done"
+}

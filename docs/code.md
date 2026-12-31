@@ -16,6 +16,35 @@ Every file starts with a line that says what it does. This page says where to lo
 | `web/tools/` | Checks, pictures, and the way online. `stage.mjs` is what browser tests share, `tables/` has one file for each game at the dining table |
 | `web/lab/` | Pages that show one thing alone: people, fire |
 
+## What belongs to this house only
+
+`src/house.ts` is the one place for it: the title, the switches (`on`), which rooms have which floors, echo, and first lamps, the pool, and doors that hit each other. All other names of
+rooms and things come from the packed scene (`rooms/house/scene.json`, `house/`). Never write one into the engine.
+
+**Switching something on:** set it to `true` in `on`, give it what the table says, and take `off(...)` away from its test in `web/tools/tests.mjs`. Whatever is off is never built, its key is
+not listed, and `engine/switched.ts` drops its entries from the scene, so its things stand there as ordinary pieces. A thing that is missing never stops the page, even with its switch on.
+
+| Switch | What it needs besides `true` |
+|---|---|
+| `chores` | The things the chores name (`src/housework/`, `upkeep/`, `yard/`, `mail/` still name those of the sister house), beds and lawn in the layouts |
+| `needs`, `woes` | Food and drinks to carry. `woes` needs `needs` |
+| `breakers` | A panel in the layout, and the circuits of this house in `server/power.ts` |
+| `carry`, `cooking` | `carry` entries in the layouts. Remotes work without the switch |
+| `closets` | Which closet belongs to whom: `CLOSETS` in `src/closet.ts` |
+| `boards`, `mower`, `ladder`, `lock` | Their things in the layouts. `mower` needs a place to park it |
+| `games` | Hide and seek and the finger game need nothing. The games at the table need their boxes and seats |
+| `corn`, `darts`, `chess`, `telescope`, `headset` | Their thing in a layout. The engine finds them by their asset |
+| `pcs` | The desks in `DESKS`, `engine/desks.ts` |
+| `piano` | The piano in a layout. This house has one, so this is the easiest to switch on |
+| `car` | Its lane in `engine/car.ts`, which is still that of the sister's street |
+| `tvs` | On. A TV in a layout with its remote (`carry` kind `remote`), and the room in `ROOMS`, `server/channels.ts` |
+| `together`, `voices` | On, and used only if the service answers. Without it everybody is alone |
+
+**The pool** (`engine/pool.ts`): flat water outdoors, larger than 2 m, with the material `water-pool` or `liquid-water`. It reflects the sky, has ripples and a net of light on its floor, and gets
+darker with depth (`absorb_per_m` of the material, floor from `POOL` in `house.ts`). `shore()` puts an invisible wall along its edge, so nobody walks in. Ripples stand still with reduced motion.
+
+**Trying it with other files:** `HOUSE_FILES=<folder>` makes the dev server and the tests use that folder instead of `web/public`.
+
 ## main.ts and its parts
 
 | File | What it does |

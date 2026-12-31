@@ -1,0 +1,28 @@
+{
+  "id": "fabric-shell-midnight",
+  "source": [
+    "materials/fabric-shell-navy, recolored",
+    "https://polyhaven.com/a/stretch_poplin, dyed by materials/enamel-black-cabinet/make.py"
+  ],
+  "license": "CC0-1.0",
+  "about": "Dark navy coat shell",
+  "roughness_range": [
+    0.75,
+    0.98
+  ],
+  "normal_strength": 0.6,
+  "size_m": [
+    0.291,
+    0.281
+  ],
+  "texels_per_m": 7000,
+  "sheen": 0.12,
+  "sheen_color": "#7f8da3",
+  "sheen_roughness": 0.4,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  },
+  "dyed": "#131c2b"
+}

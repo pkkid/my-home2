@@ -1,0 +1,767 @@
+{
+ "room": "primary-bedroom",
+ "items": [
+  {
+   "id": "primary-bed",
+   "asset": "primary-bed-king-tufted-tan",
+   "position": [
+    -6.714,
+    5.22,
+    2.718
+   ],
+   "rotation": 90,
+   "size": [
+    1.98,
+    2.17,
+    1.13
+   ],
+   "look": "King bed, low frame and tufted headboard in tan",
+   "seen": [
+    "video-upstairs 125",
+    "video-upstairs 131"
+   ],
+   "basis": "measured +/- 0.05"
+  },
+  {
+   "id": "primary-bedding",
+   "asset": "primary-bedding-coral",
+   "position": [
+    -6.605,
+    5.215,
+    2.786
+   ],
+   "rotation": 90,
+   "size": [
+    2.226,
+    2.178,
+    0.575
+   ],
+   "look": "Coral cover with small white twigs over a white mattress",
+   "seen": [
+    "video-upstairs 122",
+    "video-upstairs 216"
+   ],
+   "basis": "measured +/- 0.05",
+   "solid": false
+  },
+  {
+   "id": "primary-pillow-1",
+   "asset": "primary-pillow-blossom",
+   "position": [
+    -7.514,
+    4.75,
+    3.318
+   ],
+   "rotation": 90,
+   "size": [
+    0.93,
+    0.275,
+    0.471
+   ],
+   "look": "White blossoms on gray",
+   "seen": [
+    "video-upstairs 131"
+   ],
+   "basis": "measured +/- 0.05",
+   "solid": false,
+   "on": "primary-bedding"
+  },
+  {
+   "id": "primary-pillow-2",
+   "asset": "primary-pillow-blossom",
+   "position": [
+    -7.514,
+    5.69,
+    3.318
+   ],
+   "rotation": 91,
+   "size": [
+    0.93,
+    0.275,
+    0.471
+   ],
+   "look": "White blossoms on gray",
+   "seen": [
+    "video-upstairs 131"
+   ],
+   "basis": "measured +/- 0.05",
+   "solid": false,
+   "on": "primary-bedding"
+  },
+  {
+   "id": "primary-pillow-3",
+   "asset": "primary-pillow-coral",
+   "position": [
+    -7.314,
+    4.76,
+    3.333
+   ],
+   "rotation": 92,
+   "size": [
+    0.93,
+    0.317,
+    0.441
+   ],
+   "look": "Same cloth as the cover",
+   "seen": [
+    "video-upstairs 131",
+    "video-upstairs 125"
+   ],
+   "basis": "measured +/- 0.05",
+   "solid": false,
+   "on": "primary-bedding"
+  },
+  {
+   "id": "primary-pillow-4",
+   "asset": "primary-pillow-coral",
+   "position": [
+    -7.314,
+    5.68,
+    3.333
+   ],
+   "rotation": 88,
+   "size": [
+    0.93,
+    0.317,
+    0.441
+   ],
+   "look": "Same cloth as the cover",
+   "seen": [
+    "video-upstairs 131",
+    "video-upstairs 125"
+   ],
+   "basis": "measured +/- 0.05",
+   "solid": false,
+   "on": "primary-bedding"
+  },
+  {
+   "id": "primary-chest",
+   "asset": "primary-chest-oak-5drawer",
+   "position": [
+    -7.579,
+    3.02,
+    2.718
+   ],
+   "rotation": 90,
+   "size": [
+    0.84,
+    0.44,
+    1.22
+   ],
+   "look": "Honey oak, five drawers",
+   "seen": [
+    "video-upstairs 134",
+    "video-upstairs 219"
+   ],
+   "basis": "measured +/- 0.05"
+  },
+  {
+   "id": "primary-nightstand-closet-side",
+   "asset": "primary-nightstand-oak-2drawer",
+   "position": [
+    -7.589,
+    3.835,
+    2.718
+   ],
+   "rotation": 90,
+   "size": [
+    0.55,
+    0.42,
+    0.56
+   ],
+   "look": "Honey oak, two drawers",
+   "seen": [
+    "video-upstairs 134"
+   ],
+   "basis": "measured +/- 0.05"
+  },
+  {
+   "id": "primary-nightstand-window-side",
+   "asset": "primary-nightstand-oak-2drawer",
+   "position": [
+    -7.589,
+    6.6,
+    2.718
+   ],
+   "rotation": 90,
+   "size": [
+    0.55,
+    0.42,
+    0.56
+   ],
+   "look": "Honey oak, two drawers",
+   "seen": [
+    "video-upstairs 216"
+   ],
+   "basis": "measured +/- 0.05"
+  },
+  {
+   "id": "primary-slipper-chair",
+   "asset": "primary-slipper-chair-coral",
+   "position": [
+    -7.35,
+    7.3,
+    2.718
+   ],
+   "rotation": 60,
+   "size": [
+    0.56,
+    0.7,
+    0.84
+   ],
+   "look": "White with coral medallions, black legs",
+   "seen": [
+    "video-upstairs 161",
+    "video-upstairs 216"
+   ],
+   "basis": "measured +/- 0.05"
+  },
+  {
+   "id": "primary-dresser",
+   "asset": "primary-dresser-oak-9drawer",
+   "position": [
+    -4.372,
+    4.97,
+    2.718
+   ],
+   "rotation": 270,
+   "size": [
+    1.65,
+    0.46,
+    0.8
+   ],
+   "look": "Honey oak, nine drawers, brown top",
+   "seen": [
+    "video-upstairs 149"
+   ],
+   "basis": "measured +/- 0.05"
+  },
+  {
+   "id": "primary-dresser-mirror",
+   "asset": "primary-mirror-oak-arched",
+   "position": [
+    -4.1795,
+    4.97,
+    3.518
+   ],
+   "rotation": 270,
+   "size": [
+    1.16,
+    0.075,
+    1.24
+   ],
+   "look": "Oak frame, the glass is arched on top",
+   "seen": [
+    "video-upstairs 149",
+    "video-upstairs 152"
+   ],
+   "basis": "measured +/- 0.05",
+   "on": "primary-dresser"
+  },
+  {
+   "id": "primary-side-chair",
+   "asset": "primary-side-chair-oak",
+   "position": [
+    -4.402,
+    6.03,
+    2.718
+   ],
+   "rotation": 270,
+   "size": [
+    0.44,
+    0.519,
+    0.893
+   ],
+   "look": "Oak chair with slats, brown seat",
+   "seen": [
+    "video-upstairs 149",
+    "video-upstairs 158"
+   ],
+   "basis": "measured +/- 0.05"
+  },
+  {
+   "id": "primary-tv",
+   "asset": "tv-primary-40in",
+   "position": [
+    -4.1755,
+    3.89,
+    4.083
+   ],
+   "rotation": 270,
+   "size": [
+    0.94,
+    0.105,
+    0.57
+   ],
+   "look": "About 40 inch, thick black rim, off",
+   "seen": [
+    "video-upstairs 149",
+    "video-upstairs 155"
+   ],
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -4.122,
+    3.89,
+    4.083
+   ]
+  },
+  {
+   "id": "primary-curtain-rod",
+   "asset": "primary-curtain-rod-silver",
+   "position": [
+    -5.993,
+    7.664,
+    4.943
+   ],
+   "rotation": 0,
+   "size": [
+    2.16,
+    0.09,
+    0.06
+   ],
+   "look": "Slim silver rod",
+   "seen": [
+    "video-upstairs 125",
+    "video-upstairs 171"
+   ],
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -5.993,
+    7.664,
+    4.943
+   ],
+   "solid": false
+  },
+  {
+   "id": "primary-curtain-left",
+   "asset": "primary-curtain-floral-left",
+   "position": [
+    -6.985,
+    7.664,
+    2.718
+   ],
+   "rotation": 0,
+   "size": [
+    0.5,
+    0.12,
+    1.95
+   ],
+   "look": "White with large bright flowers, tied to the side",
+   "seen": [
+    "video-upstairs 171",
+    "video-upstairs 161"
+   ],
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -6.985,
+    7.664,
+    2.718
+   ],
+   "solid": false
+  },
+  {
+   "id": "primary-curtain-right",
+   "asset": "primary-curtain-floral-right",
+   "position": [
+    -5.0,
+    7.664,
+    2.718
+   ],
+   "rotation": 0,
+   "size": [
+    0.5,
+    0.12,
+    1.95
+   ],
+   "look": "White with large bright flowers, tied to the side",
+   "seen": [
+    "video-upstairs 171",
+    "video-upstairs 161"
+   ],
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -5.0,
+    7.664,
+    2.718
+   ],
+   "solid": false
+  },
+  {
+   "id": "primary-towel-stand",
+   "asset": "primary-towel-stand-iron",
+   "position": [
+    -4.6,
+    7.567,
+    2.718
+   ],
+   "rotation": 0,
+   "size": [
+    0.7,
+    0.3,
+    0.86
+   ],
+   "look": "Black iron, scrolls at the ends, one white and one teal towel",
+   "seen": [
+    "video-upstairs 149",
+    "video-upstairs 158"
+   ],
+   "basis": "measured +/- 0.05"
+  },
+  {
+   "id": "primary-chime",
+   "asset": "primary-chime-butterfly",
+   "position": [
+    -7.09,
+    7.642,
+    4.168
+   ],
+   "rotation": 0,
+   "size": [
+    0.119,
+    0.074,
+    0.763
+   ],
+   "look": "Dark butterflies and silver tubes on a thread from the rod",
+   "seen": [
+    "video-upstairs 164",
+    "video-upstairs 170"
+   ],
+   "basis": "measured +/- 0.05",
+   "solid": false
+  },
+  {
+   "id": "primary-vase",
+   "asset": "primary-vase-green-ribbed",
+   "position": [
+    -7.629,
+    2.8,
+    3.938
+   ],
+   "rotation": 0,
+   "size": [
+    0.15,
+    0.15,
+    0.36
+   ],
+   "look": "Tall, green, ribbed",
+   "seen": [
+    "video-upstairs 137"
+   ],
+   "basis": "measured +/- 0.05",
+   "solid": false,
+   "on": "primary-chest"
+  },
+  {
+   "id": "primary-jewelry-box",
+   "asset": "primary-jewelry-box-oak",
+   "position": [
+    -7.649,
+    3.22,
+    3.938
+   ],
+   "rotation": 90,
+   "size": [
+    0.24,
+    0.16,
+    0.31
+   ],
+   "look": "Small oak chest with four drawers",
+   "seen": [
+    "video-upstairs 134"
+   ],
+   "basis": "measured +/- 0.05",
+   "solid": false,
+   "on": "primary-chest"
+  },
+  {
+   "id": "primary-photo-frame",
+   "asset": "picture-frame-tabletop-oak",
+   "position": [
+    -7.669,
+    6.75,
+    3.278
+   ],
+   "rotation": 72,
+   "size": [
+    0.2,
+    0.07,
+    0.25
+   ],
+   "look": "Small oak frame, neutral picture",
+   "seen": [
+    "video-upstairs 216"
+   ],
+   "basis": "measured +/- 0.05",
+   "solid": false,
+   "on": "primary-nightstand-window-side"
+  },
+  {
+   "id": "primary-book",
+   "asset": "book-cloth-sage",
+   "position": [
+    -7.499,
+    3.72,
+    3.278
+   ],
+   "rotation": 82,
+   "size": [
+    0.215,
+    0.145,
+    0.026
+   ],
+   "look": "One book",
+   "seen": [],
+   "basis": "our touch",
+   "solid": false,
+   "on": "primary-nightstand-closet-side"
+  },
+  {
+   "id": "primary-tv-remote",
+   "asset": "tv-remote-black",
+   "position": [
+    -4.44,
+    4.52,
+    3.518
+   ],
+   "rotation": 262,
+   "size": [
+    0.045,
+    0.17,
+    0.02
+   ],
+   "look": "Black remote",
+   "seen": [
+    "video-upstairs 149"
+   ],
+   "basis": "measured +/- 0.05",
+   "solid": false,
+   "on": "primary-dresser"
+  },
+  {
+   "id": "primary-dresser-plant",
+   "asset": "plant-jade",
+   "position": [
+    -4.36,
+    5.6,
+    3.518
+   ],
+   "rotation": 20,
+   "size": [
+    0.168,
+    0.133,
+    0.18
+   ],
+   "look": "Small jade plant, our touch in place of the bottles",
+   "seen": [],
+   "basis": "our touch",
+   "solid": false,
+   "on": "primary-dresser"
+  },
+  {
+   "id": "primary-return-grille",
+   "asset": "dining-return-grille",
+   "position": [
+    -4.72,
+    2.521,
+    4.8555
+   ],
+   "rotation": 180,
+   "size": [
+    0.5,
+    0.0104,
+    0.205
+   ],
+   "look": "White return grille high on the wall",
+   "seen": [
+    "video-upstairs 155",
+    "video-upstairs 219"
+   ],
+   "basis": "measured +/- 0.05",
+   "solid": false
+  },
+  {
+   "id": "primary-register",
+   "asset": "wall-register-white",
+   "position": [
+    -6.35,
+    7.742,
+    2.918
+   ],
+   "rotation": 0,
+   "size": [
+    0.33,
+    0.01,
+    0.2
+   ],
+   "look": "White register under the window",
+   "seen": [
+    "video-upstairs 161"
+   ],
+   "basis": "measured +/- 0.05",
+   "solid": false
+  },
+  {
+   "id": "primary-outlet-window",
+   "asset": "outlet-duplex-white",
+   "position": [
+    -5.55,
+    7.742,
+    2.968
+   ],
+   "rotation": 0,
+   "size": [
+    0.07,
+    0.0069,
+    0.114
+   ],
+   "look": "White outlet right of the register",
+   "seen": [
+    "video-upstairs 161"
+   ],
+   "basis": "measured +/- 0.05",
+   "solid": false
+  },
+  {
+   "id": "primary-outlet-front",
+   "asset": "outlet-duplex-white",
+   "position": [
+    -5.62,
+    2.521,
+    2.968
+   ],
+   "rotation": 180,
+   "size": [
+    0.07,
+    0.0069,
+    0.114
+   ],
+   "look": "White outlet",
+   "seen": [
+    "video-upstairs 219"
+   ],
+   "basis": "measured +/- 0.05",
+   "solid": false
+  }
+ ],
+ "art": [
+  {
+   "id": "primary-rainbow-trees",
+   "wall": "left",
+   "center": [
+    -7.819,
+    5.22,
+    4.378
+   ],
+   "size": [
+    1.22,
+    0.61
+   ],
+   "look": "Canvas: trees in all colors, mirrored in water",
+   "source": "video-upstairs 130, cut out"
+  },
+  {
+   "id": "primary-cafe",
+   "wall": "left",
+   "center": [
+    -7.819,
+    7.35,
+    4.268
+   ],
+   "size": [
+    0.4,
+    0.4
+   ],
+   "look": "Black and white: an old corner cafe",
+   "source": "video-upstairs 167, cut out"
+  },
+  {
+   "id": "primary-river",
+   "wall": "back",
+   "center": [
+    -7.44,
+    7.742,
+    4.268
+   ],
+   "size": [
+    0.4,
+    0.4
+   ],
+   "look": "Black and white: a river wall and a bridge",
+   "source": "video-upstairs 169.5, cut out"
+  },
+  {
+   "id": "primary-collage",
+   "wall": "back",
+   "center": [
+    -4.6,
+    7.742,
+    4.298
+   ],
+   "size": [
+    0.48,
+    0.55
+   ],
+   "look": "Sixteen small landscapes instead of family photos",
+   "source": "drawn"
+  },
+  {
+   "id": "primary-hydrangea",
+   "wall": "right",
+   "center": [
+    -4.122,
+    7.42,
+    4.238
+   ],
+   "size": [
+    0.42,
+    0.34
+   ],
+   "look": "Blue flowers, blurred, pewter frame",
+   "source": "video-upstairs 176, cut out"
+  },
+  {
+   "id": "primary-flower",
+   "wall": "front",
+   "center": [
+    -7.58,
+    2.521,
+    4.138
+   ],
+   "size": [
+    0.405,
+    0.405
+   ],
+   "look": "Canvas: large flower on pink",
+   "source": "video-upstairs 140, cut out"
+  },
+  {
+   "id": "primary-pair",
+   "wall": "front",
+   "center": [
+    -5.72,
+    2.521,
+    4.268
+   ],
+   "size": [
+    0.62,
+    0.47
+   ],
+   "look": "Two landscapes instead of family photos",
+   "source": "drawn"
+  }
+ ],
+ "inside": [],
+ "finishes": {
+  "walls": {
+   "front": "#587f83",
+   "back": "#587f83",
+   "left": "#587f83",
+   "right": "#587f83"
+  },
+  "ceiling": "#f1efeb",
+  "floor_material": "floor-oak-umber-wide"
+ },
+ "trim": {
+  "baseboard": 0.13
+ }
+}

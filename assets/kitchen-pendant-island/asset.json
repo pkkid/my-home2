@@ -1,0 +1,23 @@
+{
+ "id": "kitchen-pendant-island",
+ "name": "Pendant, clear glass cylinder on a black cord",
+ "size": [
+  0.127,
+  0.127,
+  0.76
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 7000
+ },
+ "origin": "ceiling",
+ "status": "done",
+ "seen": [
+  "video-main 165 to 171"
+ ],
+ "estimated": [
+  "drop, +/- 0.05"
+ ],
+ "moving": []
+}

@@ -1,0 +1,16 @@
+{
+  "id": "art-entry-small-print",
+  "color": "#ffffff",
+  "roughness": 0.7,
+  "metallic": 0,
+  "size_m": [
+    0.1,
+    0.075
+  ],
+  "texels_per_m": 4200,
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "cropped from media/tv-slides, Poly Haven, see slides.json there",
+  "license": "CC0-1.0"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "fabric-white-blossom-gray",
+ "about": "White cotton sheet with small gray blossoms",
+ "color": "#ffffff",
+ "size_m": [
+  0.3,
+  0.3
+ ],
+ "texels_per_m": 1707,
+ "files": {
+  "color": "color.jpg"
+ },
+ "source": "made for this project (code)",
+ "license": "Original work",
+ "roughness": 0.88
+}

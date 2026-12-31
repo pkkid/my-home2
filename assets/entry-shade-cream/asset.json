@@ -1,0 +1,36 @@
+{
+  "id": "entry-shade-cream",
+  "name": "Cream shade of the half bath window",
+  "size": [
+    0.59,
+    0.04,
+    0.15
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 24000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 188 to 242"
+  ],
+  "estimated": [
+    "exact sizes, hidden sides"
+  ],
+  "moving": [],
+  "covers": {
+    "say": "shade",
+    "kind": "drop",
+    "parts": [
+      "cloth",
+      "rail"
+    ],
+    "area": [
+      0.61,
+      0.965
+    ]
+  },
+  "size_tolerance": 0.02
+}

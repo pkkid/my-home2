@@ -1,0 +1,25 @@
+{
+ "id": "outside-meter-gray",
+ "name": "Electric meter with its pipe and two boxes beside it",
+ "size": [
+  0.69,
+  0.185,
+  1.41
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 9000
+ },
+ "origin": "wall",
+ "status": "done",
+ "seen": [
+  "video-outside 47"
+ ],
+ "estimated": [
+  "No figures on the meter"
+ ],
+ "moving": [],
+ "opens": [],
+ "seats": []
+}

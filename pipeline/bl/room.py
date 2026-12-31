@@ -10,6 +10,8 @@ Everything comes from the measured house: house/house.json, lights.json, layout/
 import hashlib, importlib.util, json, math, pathlib, re, shutil, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
 from bl.house import *
+import bl.house
+from bl.doors import CASE, boards_around, stops
 from bl.contacts import contacts
 from bl.live import key, moves, placed
 from bl.sectional import ways
@@ -51,6 +53,8 @@ def called(room, lamps):
     return {"stairs": "stair light", "hall-bath": "bathroom lights", "primary-bath": "bathroom lights", "basement-bath": "bathroom lights", "half-bath": "bathroom light", "basement-hall": "basement lights"}.get(next(iter(rooms)), f"{next(iter(rooms)).replace('-', ' ')} lights")
 
 
+bl.house.COLONIAL = CASE                                  # the trim of this house
+PINE = {"rec-room": "wood-pine-knotty-amber"}                # rooms whose doors have flat boards of wood around them
 FRAMED = set(WHOLE.get("framed", []))      # these bring their own trim
 
 
@@ -91,7 +95,7 @@ class Chunk:
             inner = [r for r in o["rooms"] if r in ROOMS]; mine = [r for r in inner if HOME.get(r) == self.id]
             if o["id"] in self.skip or not mine: continue
             for r in mine:
-                if "door" in o["kind"] and r not in self.closets and WHOLE["openings"].get(o["id"]) not in FRAMED: self.zoned(r, lambda: casing(f"{o['id']}-casing-{r}", o, r, self.atlas(r)))
+                if ("door" in o["kind"] and o["kind"] != "overhead-door" or o["id"].startswith("closet-")) and r not in self.closets and WHOLE["openings"].get(o["id"]) not in FRAMED: self.zoned(r, lambda: self.trim(o, r))
             if HOME.get(inner[0]) != self.id: continue
             r = inner[0]; paint_ = TRIM if "opening" not in o["kind"] and "pass" not in o["kind"] else finish(r)["walls"][o["wall"] if o["wall"] in FACING else "front"]
             self.zoned(r, lambda: reveal(o["id"], paint_, self.atlas(r))); self.fill(o, r)
@@ -99,6 +103,12 @@ class Chunk:
             if HOME.get(s["room"]) == self.id and s["id"] not in self.skip: self.zoned(s["room"], lambda: [mesh_of(f"{s['id']}-{q}", faces(q, s["id"]), TRIM, atlas=self.atlas(s["room"])) for q in ("wall", "floor", "ceiling")])
         for k, h in enumerate(HOUSE["heaters"]):
             if h["room"] in self.rooms and f"heater-{k}" not in self.skip: self.zoned(h["room"], lambda: heater(h, self.atlas(h["room"])))
+
+    def trim(self, o, r):
+        """The trim around a doorway on the side of one room."""
+        name = f"{o['id']}-casing-{r}"
+        if r not in PINE or "angle" in o: return casing(name, o, r, self.atlas(r))
+        k = 1 if o["wall"] in ("front", "back") else 0; c = list(o["center"]); c[k] += o["depth"] / 2 + 0.05; return boards_around(name, o, 1 if inside(ROOMS[r]["floor"], c) else -1, Z[o["level"]], PINE[r], atlas=self.atlas(r))
 
     def zoned(self, room, make):
         """Everything made here belongs to this room's light."""
@@ -111,11 +121,11 @@ class Chunk:
         """The door or window in an opening."""
         z = Z[o["level"]]; asset = WHOLE["openings"].get(o["id"]); outdoors = "outside" in o["rooms"]
         if asset and spec_of(asset) and (ROOT / "build/assets" / asset / "asset.blend").exists():
-            side = OPPOSITE.get(o["wall"]); turn = TURN[o["wall"]] if side else o["angle"]
+            side = OPPOSITE.get(o["wall"]); turn = TURN[o["wall"]] + o.get("angle", 0) if side else o["angle"]
             p = self.put(dict(id=o["id"], asset=asset, position=[*o["center"], z], rotation=turn), r)
-            other = self.zone_of.get(o["rooms"][1], o["rooms"][1]) if len(o["rooms"]) > 1 else ""; start = {m["id"]: m for m in PLAIN["movers"]}
+            other = self.zone_of.get(o["rooms"][1], o["rooms"][1]) if len(o["rooms"]) > 1 else ""; start = {m["id"]: m for m in PLAIN["movers"]}; begin = (start.get(o["id"]) or start.get(o["id"] + "-0") or {}).get("start", 0)
             for e in self.opens:                               # doors that come as an asset hang in this doorway
-                if e["id"].startswith(o["id"] + "/"): e.update(door=o["id"], start=start.get(o["id"], {}).get("start", 0), **({"outdoors": True} if outdoors else {}))
+                if e["id"].startswith(o["id"] + "/"): e.update(door=o["id"], start=begin, **({"outdoors": True} if outdoors else {}), **({"unlit": True} if begin else {}))
             for n, q in p.objects.items():
                 if n.startswith("threshold") and q.get("role") == "shell": q["role"] = "dynamic"; q.pop("atlas", None)      # metal takes its light from probes, and this one lies in two places: every pixel picks its side
                 if outdoors: q["both"] = True
@@ -137,9 +147,9 @@ class Chunk:
         start = {m["id"]: m for m in PLAIN["movers"]}; leaves = []
         for k, s in enumerate(o.get("swing") or []):
             w = s["width"] - 0.006; way = 1 if s["to"] > s["from"] else -1; name = o["id"] if len(o["swing"]) == 1 else f"{o['id']}-{k}"
-            leaf = panel_door(name, w, o["top"] - 0.012, columns=1 if w < 0.55 else 2); m = start.get(name, {})
+            leaf = panel_door(name, w, o["top"] - 0.012, columns=1 if w < 0.55 else 2, pins=-1 if way < 0 else 1); m = start.get(name, {})
             leaf.matrix_world = Matrix.Translation((*s["hinge"], z + 0.006)) @ Matrix.Rotation(math.radians(s["from"]), 4, "Z") @ Matrix.Translation((0.003, -0.035 if way > 0 else 0, 0))
-            leaf["moves"] = True; leaf["use"] = True; leaves.append(leaf)
+            leaf["moves"] = True; leaf["use"] = True; leaves.append(leaf); q = stops(f"{name}-stop", o, s, z, 0.035, TRIM, atlas=self.atlas(r)); q["zone"] = self.zone_of[r]
             for q in (leaf, *leaf.children_recursive): q["zone"] = self.zone_of[r]; q["role"] = q.get("role", "dynamic") if q.get("role") != "shell" else "dynamic"; q.pop("atlas", None); q["between"] = self.zone_of.get(o["rooms"][1]) or o["rooms"][1] if len(o["rooms"]) > 1 else ""
             self.opens.append(dict(id=name, door=o["id"], say=m.get("label", "door"), room=r, start=m.get("start", 0), parts=[dict(object=leaf.name, type="hinge", axis=[0, 0, 1], travel=s["to"] - s["from"])], **(dict(unlit=True) if m.get("start") else {})))      # light is baked without doors that stand open, or the wall behind would stay black. The page adds their shadow, see doorshade.ts
         if not leaves: print("  nothing fills", o["id"], o["kind"])

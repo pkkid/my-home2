@@ -58,7 +58,7 @@ export { inked } from './ink';
 
 const PICTURES: Record<string, (g: G, w: number, h: number, seed: number) => void> = {
   water: letter({
-    from: ['Mild Suburbia Water', 'We bring it. You pay for it.'],
+    from: ['Town Water', 'We bring it. You pay for it.'],
     logo: drop,
     tint: '#1f6a99',
     bulk: ['FIRST CLASS', 'POSTAGE', 'PAID'],

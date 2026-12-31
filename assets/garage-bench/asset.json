@@ -1,0 +1,23 @@
+{
+  "id": "garage-bench",
+  "name": "Low black bench for shoes, with an open shelf",
+  "size": [
+    1.0,
+    0.34,
+    0.46
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2500
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 247, 258"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": []
+}

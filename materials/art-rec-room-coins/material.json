@@ -1,0 +1,14 @@
+{
+  "id": "art-rec-room-coins",
+  "about": "Picture on a wall of the rec room",
+  "source": "Drawn for this project by assets/rec-room-kit/art.py",
+  "license": "Original work",
+  "size_m": [
+    0.28,
+    0.38
+  ],
+  "roughness": 0.6,
+  "files": {
+    "color": "color.jpg"
+  }
+}

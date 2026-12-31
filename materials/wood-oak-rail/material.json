@@ -1,0 +1,15 @@
+{
+  "id": "wood-oak-rail",
+  "note": "Red oak with open dark pores, brown stain, semi-gloss. Handrails and newels. Made by materials/wood-oak-umber/make.py",
+  "source": "https://polyhaven.com/a/red_oak_veneer",
+  "license": "CC0-1.0",
+  "size_m": [
+    1.0,
+    1.0
+  ],
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

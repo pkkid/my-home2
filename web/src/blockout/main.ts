@@ -180,19 +180,7 @@ async function start() {
       .map((t, k) => ({ t, k, d: t.at.distanceTo(camera.position) }))
       .sort((a, b) => a.d / (0.5 + Math.min(2, a.t.size)) - b.d / (0.5 + Math.min(2, b.t.size)));
     for (const { t, k, d } of near) {
-      let show =
-        d < (room ? 9 : 14) &&
-        d > 0.5 &&
-        (room
-          ? t.room === room ||
-            !!data.rooms.find(
-              r =>
-                r.id === t.room &&
-                r.z === 0 &&
-                ['kitchen', 'dining', 'nook'].includes(r.id) &&
-                ['kitchen', 'dining', 'nook'].includes(room),
-            )
-          : !data.rooms.some(r => r.id === t.room));
+      let show = d < (room ? 9 : 14) && d > 0.5 && (room ? t.room === room : !data.rooms.some(r => r.id === t.room));
       if (show) {
         v.copy(t.at).project(camera);
         show = v.z < 1 && Math.abs(v.x) < 0.97 && Math.abs(v.y) < 0.95;

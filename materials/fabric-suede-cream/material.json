@@ -1,0 +1,19 @@
+{
+  "id": "fabric-suede-cream",
+  "source": "drawn by materials/fabric-suede-cream/make.py",
+  "license": "made for this project",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  },
+  "size_m": [
+    0.22,
+    0.22
+  ],
+  "roughness": 0.92,
+  "normal_strength": 0.6,
+  "texels_per_m": 4655,
+  "sheen": 0.25,
+  "sheen_color": "#f2ebe0",
+  "sheen_roughness": 0.5
+}

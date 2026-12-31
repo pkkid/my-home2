@@ -1,0 +1,24 @@
+{
+  "id": "garage-snow-shovel",
+  "name": "Snow shovel, teal scoop, bent steel shaft",
+  "size": [
+    0.5,
+    0.128,
+    1.42
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 7000
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-outside 142-158"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": [],
+  "size_tolerance": 0.05
+}

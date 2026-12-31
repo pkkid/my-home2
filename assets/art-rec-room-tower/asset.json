@@ -1,0 +1,24 @@
+{
+ "id": "art-rec-room-tower",
+ "name": "Old photograph of a tower, white mat",
+ "size": [
+  0.48,
+  0.018,
+  0.57
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 1500
+ },
+ "origin": "wall",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 178 to 270"
+ ],
+ "estimated": [
+  "size, depth of the frame"
+ ],
+ "moving": []
+}

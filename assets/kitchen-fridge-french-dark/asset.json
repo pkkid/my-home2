@@ -1,0 +1,306 @@
+{
+ "id": "kitchen-fridge-french-dark",
+ "name": "French door refrigerator, dark stainless steel",
+ "size": [
+  0.909,
+  0.86,
+  1.77
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 34000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-main 173 to 191"
+ ],
+ "estimated": [
+  "both insides",
+  "how far things open"
+ ],
+ "moving": [
+  {
+   "object": "door-left",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": -95,
+   "default": 0
+  },
+  {
+   "object": "bins-left",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": -95,
+   "default": 0
+  },
+  {
+   "object": "door-right",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": 95,
+   "default": 0
+  },
+  {
+   "object": "bins-right",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": 95,
+   "default": 0
+  },
+  {
+   "object": "drawer-middle",
+   "type": "slide",
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "travel": 0.42,
+   "default": 0
+  },
+  {
+   "object": "drawer-low",
+   "type": "slide",
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "travel": 0.42,
+   "default": 0
+  }
+ ],
+ "opens": [
+  {
+   "say": "fridge",
+   "parts": [
+    "door-left",
+    "bins-left",
+    "door-right",
+    "bins-right"
+   ]
+  },
+  {
+   "say": "middle drawer",
+   "parts": [
+    "drawer-middle"
+   ]
+  },
+  {
+   "say": "freezer",
+   "parts": [
+    "drawer-low"
+   ]
+  }
+ ],
+ "shelves": [
+  {
+   "name": "top",
+   "z": 1.456,
+   "min": [
+    -0.375,
+    -0.22
+   ],
+   "max": [
+    0.375,
+    0.235
+   ],
+   "clear": 0.21,
+   "behind": "fridge"
+  },
+  {
+   "name": "middle",
+   "z": 1.226,
+   "min": [
+    -0.375,
+    -0.22
+   ],
+   "max": [
+    0.375,
+    0.235
+   ],
+   "clear": 0.2,
+   "behind": "fridge"
+  },
+  {
+   "name": "low",
+   "z": 1.001,
+   "min": [
+    -0.375,
+    -0.22
+   ],
+   "max": [
+    0.375,
+    0.235
+   ],
+   "clear": 0.2,
+   "behind": "fridge"
+  },
+  {
+   "name": "crisper-left",
+   "z": 0.7715,
+   "min": [
+    -0.36,
+    -0.2
+   ],
+   "max": [
+    -0.03,
+    0.2
+   ],
+   "clear": 0.18,
+   "behind": "fridge"
+  },
+  {
+   "name": "crisper-right",
+   "z": 0.7715,
+   "min": [
+    0.03,
+    -0.2
+   ],
+   "max": [
+    0.36,
+    0.2
+   ],
+   "clear": 0.18,
+   "behind": "fridge"
+  },
+  {
+   "name": "door-left-low",
+   "z": 0.8035,
+   "min": [
+    -0.364,
+    -0.32
+   ],
+   "max": [
+    -0.09,
+    -0.24
+   ],
+   "clear": 0.22,
+   "behind": "fridge",
+   "on": "door-left"
+  },
+  {
+   "name": "door-left-middle",
+   "z": 1.0735,
+   "min": [
+    -0.364,
+    -0.32
+   ],
+   "max": [
+    -0.09,
+    -0.24
+   ],
+   "clear": 0.22,
+   "behind": "fridge",
+   "on": "door-left"
+  },
+  {
+   "name": "door-left-top",
+   "z": 1.3335,
+   "min": [
+    -0.364,
+    -0.32
+   ],
+   "max": [
+    -0.09,
+    -0.24
+   ],
+   "clear": 0.22,
+   "behind": "fridge",
+   "on": "door-left"
+  },
+  {
+   "name": "door-right-low",
+   "z": 0.8035,
+   "min": [
+    0.09,
+    -0.32
+   ],
+   "max": [
+    0.364,
+    -0.24
+   ],
+   "clear": 0.22,
+   "behind": "fridge",
+   "on": "door-right"
+  },
+  {
+   "name": "door-right-middle",
+   "z": 1.0735,
+   "min": [
+    0.09,
+    -0.32
+   ],
+   "max": [
+    0.364,
+    -0.24
+   ],
+   "clear": 0.22,
+   "behind": "fridge",
+   "on": "door-right"
+  },
+  {
+   "name": "door-right-top",
+   "z": 1.3335,
+   "min": [
+    0.09,
+    -0.32
+   ],
+   "max": [
+    0.364,
+    -0.24
+   ],
+   "clear": 0.22,
+   "behind": "fridge",
+   "on": "door-right"
+  },
+  {
+   "name": "drawer",
+   "z": 0.467,
+   "min": [
+    -0.35,
+    -0.27
+   ],
+   "max": [
+    0.35,
+    0.19
+   ],
+   "clear": 0.17,
+   "behind": "middle drawer",
+   "on": "drawer-middle"
+  },
+  {
+   "name": "freezer",
+   "z": 0.117,
+   "min": [
+    -0.35,
+    -0.27
+   ],
+   "max": [
+    0.35,
+    0.19
+   ],
+   "clear": 0.2,
+   "behind": "freezer",
+   "on": "drawer-low"
+  }
+ ]
+}

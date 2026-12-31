@@ -1,0 +1,23 @@
+{
+  "id": "art-hall-red-tree",
+  "name": "Wide canvas, red tree",
+  "size": [
+    1.52,
+    0.038,
+    0.51
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, cropped from one video frame. Only for this walkthrough",
+  "budget": {
+    "triangles": 3000
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-upstairs 5"
+  ],
+  "estimated": [
+    "size, within 3 cm"
+  ],
+  "moving": []
+}

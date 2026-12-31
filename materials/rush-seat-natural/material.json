@@ -1,0 +1,14 @@
+{
+  "id": "rush-seat-natural",
+  "about": "Woven rush seat, one picture for the whole seat",
+  "source": "made for this project (assets/rec-room-kit/materials.py)",
+  "license": "Original work",
+  "size_m": [
+    0.48,
+    0.42
+  ],
+  "roughness": 0.85,
+  "files": {
+    "color": "color.jpg"
+  }
+}

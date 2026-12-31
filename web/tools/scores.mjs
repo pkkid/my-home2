@@ -14,7 +14,7 @@ const page = book ? Number(more.shift() ?? 0) : 0;
 const [place, ...rest] = more;
 const name = rest.join(' ');
 const WRANGLER = 'wrangler@4.177.0';
-const WORKER = 'my-home-walkthrough';
+const WORKER = 'house2-walkthrough';
 if (
   !host ||
   !/^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(host) ||

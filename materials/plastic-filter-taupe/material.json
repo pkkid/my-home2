@@ -1,0 +1,13 @@
+{
+ "id": "plastic-filter-taupe",
+ "note": "Pool filter tank",
+ "source": "made for this project",
+ "license": "Original work",
+ "color": "#8e857a",
+ "roughness": 0.5,
+ "metallic": 0,
+ "size_m": [
+  1,
+  1
+ ]
+}

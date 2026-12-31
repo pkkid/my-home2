@@ -1,0 +1,52 @@
+{
+ "id": "rec-room-sofa-tan",
+ "name": "Tan chenille sofa with two wide cushions",
+ "size": [
+  2.067,
+  0.948,
+  0.868
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 25000
+ },
+ "origin": "floor",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 175 to 275"
+ ],
+ "estimated": [
+  "back, underside, exact size"
+ ],
+ "moving": [],
+ "seats": [
+  {
+   "position": [
+    -0.42,
+    -0.14,
+    0.45
+   ],
+   "facing": 0,
+   "eye": 1.16,
+   "stand": [
+    -0.42,
+    -0.82
+   ]
+  },
+  {
+   "position": [
+    0.42,
+    -0.14,
+    0.45
+   ],
+   "facing": 0,
+   "eye": 1.16,
+   "stand": [
+    0.42,
+    -0.82
+   ]
+  }
+ ]
+}

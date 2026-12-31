@@ -1,127 +1,130 @@
-"""The deck as it is today: composite boards with gaps, white edge boards and railing, and the black metal gazebo."""
+"""The deck behind the kitchen: composite boards, white rails with black metal balusters, the stairs down to the terrace, and the lumber that carries it all."""
 from outkit import *
-from outground import Ground, area, clip, flat, tile
-from outwalls import OUT, TRIM
-from bl.house import LAYOUT, ROOT, mesh_of
+from outwalls import OUT, S, TRIM
+from bl.house import HOUSE, ROOT, faces
 
-BOARDS, BLACK, STEEL = "decking-composite-gray", "metal-black-powder", "metal-aluminum-satin"; W, GAP, THICK = 0.14, 0.005, 0.025
+BOARDS, LUMBER, IRON, STEEL = "outside-decking-brown", "lumber-treated-tan", "metal-black-powder", "metal-aluminum-satin"; W, GAP, THICK = 0.14, 0.005, 0.025
+D = json.loads((ROOT / "house/yard.json").read_text())["deck"]; Z0 = D["top_z"]; RIM = 0.225                # how tall the white edge boards are
+box_ = lambda P: (min(p[0] for p in P), max(p[0] for p in P), min(p[1] for p in P), max(p[1] for p in P))
+X0, X1, Y0, Y1 = box_(D["main"]); L0, _, _, LY = box_(D["landing"]); (SX0, SX1), (SY0, SY1), RISERS = D["stairs"]["x"], D["stairs"]["y"], D["stairs"]["risers"]
+WALL = 7.905                                                             # where boards begin, past the siding
 
 
-def boards():
-    s = Sheet(); rnd = random.Random(3); D = LAYOUT["deck"]["plan"]
-    def lay(P, z, angle, start, along=None):
-        """Fills a convex or bent area with boards that run at an angle. start: where the first board lies across them."""
-        c, q = math.cos(angle), math.sin(angle); to = lambda p: (p[0] * c + p[1] * q, -p[0] * q + p[1] * c); fro = lambda u, v: (u * c - v * q, u * q + v * c); V = [to(p) for p in P]; k = math.floor((min(v for _, v in V) - start) / (W + GAP)); u0, u1 = min(u for u, _ in V) - 1, max(u for u, _ in V) + 1
-        while start + k * (W + GAP) < max(v for _, v in V):
-            v0 = start + k * (W + GAP); Q = [fro(u0, v0), fro(u1, v0), fro(u1, v0 + W), fro(u0, v0 + W)]; k += 1; part = clip(list(P), Q)
-            if len(part) < 3 or abs(area(part)) < 0.0004: continue
-            one(part, z, c, q, v0)
-    def one(part, z, c, q, v0):
-        row, ju, h = rnd.randrange(4), rnd.uniform(0, 2.3), rnd.uniform(-0.0007, 0.0007); f = rnd.choice((-1, 1)); tile(s, part, lambda x, y: z + h, THICK, 0.0035, lambda x, y: ((ju + f * (x * c + y * q)) / 2.389, (row * W + min(max(-x * q + y * c - v0, 0.001), W - 0.001)) / 0.56))
-    rect = lambda x0, y0, x1, y1: [(x0, y0), (x1, y0), (x1, y1), (x0, y1)]; x0, y0, x1, y1 = 1.23, 10.572, 5.9, 14.9; g = GAP
-    lay(rect(x0 + W + g, y0 + 0.40 + g, x1 - W - g, y1 - W - g), 0.0, 0, y0 + 0.40 + g)      # boards from left to right
-    lay(rect(x0 + W + g, y0, x1 - W - g, y0 + 0.40), 0.0, math.pi / 2, -(x1 - W - g))              # short ones along the house
-    one([(x0, y0), (x0 + W, y0), (x0 + W, y1 - W), (x0, y1)], 0.0, 0, 1, -(x0 + W)); one([(x1 - W, y0), (x1, y0), (x1, y1), (x1 - W, y1 - W)], 0.0, 0, 1, -x1); one([(x0, y1), (x0 + W, y1 - W), (x1 - W, y1 - W), (x1, y1)], 0.0, 1, 0, y1 - W)
-    # the lower part at the side: a border board along its outer edge, and inside it only boards that run front to back (owner)
-    z = -0.035; e = [(9.427, 7.25), *[tuple(p) for p in D["side"]["outline"][3:8]], (5.905, 14.9)]
-    def border(line):
-        n = len(line); In, inside = [], []
-        for i in range(n):
-            a = Vector(line[i - 1]) if i else None; b = Vector(line[i]); c = Vector(line[i + 1]) if i < n - 1 else None; u = (b - a).normalized() if a else None; v = (c - b).normalized() if c else None; m = [Vector((-d.y, d.x)) for d in (u, v) if d]; t = sum(m, Vector((0, 0))); t = t / t.dot(m[0]); In.append(b + t * W); inside.append(tuple(b + t * (W + g)))
-        for i in range(n - 1): d = (Vector(line[i + 1]) - Vector(line[i])).normalized(); a, b = Vector(line[i]), Vector(line[i + 1]); k0, k1 = (0 if i == 0 else g / 2), (0 if i == n - 2 else g / 2); v0 = min(-p.x * d.y + p.y * d.x for p in (a, In[i])); one([tuple(p) for p in (a + d * k0, b - d * k1, In[i + 1] - d * k1, In[i] + d * k0)], z, d.x, d.y, v0)
-        return inside
-    # The outer end is a whole number of boards wide, so whole ones lie there and along the end of the angle. Only the one at the main deck is ripped.
-    lay([*border(e), (5.905, 10.565), (6.765, 10.565), (6.765, 7.232), (9.427, 7.232)], z, math.pi / 2, -(e[1][0] - W - g))
-    s.make("deck-boards", BOARDS, density=1.2, **OUT)
+class Level:
+    """How high the paving under the deck is."""
+    def __init__(self): self.t = np.concatenate([t for k in ("pavers", "concrete", "gravel") if len(t := faces(k, "outside"))]).astype(float); n = np.cross(self.t[:, 1] - self.t[:, 0], self.t[:, 2] - self.t[:, 0]); self.t = self.t[n[:, 2] > 1e-7]
+    def __call__(self, x, y):
+        a, b, c = self.t[:, 0], self.t[:, 1], self.t[:, 2]; d = (b[:, 1] - c[:, 1]) * (a[:, 0] - c[:, 0]) + (c[:, 0] - b[:, 0]) * (a[:, 1] - c[:, 1]); u = ((b[:, 1] - c[:, 1]) * (x - c[:, 0]) + (c[:, 0] - b[:, 0]) * (y - c[:, 1])) / d; v = ((c[:, 1] - a[:, 1]) * (x - c[:, 0]) + (a[:, 0] - c[:, 0]) * (y - c[:, 1])) / d; w = 1 - u - v
+        ok = np.nonzero(np.minimum(np.minimum(u, v), w) > -1e-6)[0]; return max([float(u[i] * a[i, 2] + v[i] * b[i, 2] + w[i] * c[i, 2]) for i in ok] or [-2.70])
 
-    # white boards around the edge, with two screws at every 0.6 m
-    f = Sheet(); tin = Sheet(); conc = Sheet(); ground = Ground("lawn", "mulch")
-    def fascia(a, b, z):
-        a, b = Vector(a), Vector(b); L = (b - a).length; d = (b - a) / L; n = Vector((d.y, -d.x)); place = lambda p: (a.x + d.x * p.x + n.x * p.y, a.y + d.y * p.x + n.y * p.y, p.z); f.block((0.0, -0.036, z - THICK - 0.19), (L, -0.014, z - THICK - 0.001), place, chamfer=0.003, size=(0.512, 0.512)); f.block((0.0, -0.075, z - THICK - 0.18), (L, -0.037, z - THICK - 0.002), place, size=(0.512, 0.512), skip="xXY")
-        x = 0.05
+
+def beam(s, a, b, w, h, seed=0.0, size=(2.048, 1.022), skip="", c=0.004):
+    """A piece of lumber from a to b, w wide and h tall, the grain along it. a and b are in the middle of its top edge."""
+    a, b = Vector(a), Vector(b); L = (b - a).length; d = (b - a) / L; m = Vector((-d.y, d.x, 0)) if abs(d.z) < 0.9 else Vector((0, 1, 0)); m.normalize(); u = d.cross(m); u = u if abs(d.z) > 0.9 or u.z > 0 else -u
+    s.block((0, -w / 2, -h), (L, w / 2, 0), lambda p: a + d * p.x + m * p.y + u * p.z, chamfer=c, size=size, at=(seed * 1.37 % 2.0, seed * 0.77 % 1.0), skip=skip)
+
+
+def nook(y):
+    """Left and right end of the small bay of the kitchen at a depth, with a finger of air."""
+    p = HOUSE["nook"]["plan"]; r0, r1 = p[1], p[2]; l1, l0 = p[3], p[4]; t = min(max((y - r0[1]) / (r1[1] - r0[1]), 0), 1); e = 0.03; return l0[0] + (l1[0] - l0[0]) * t - e, r0[0] + (r1[0] - r0[0]) * t + e
+
+
+def boards(s, dark):
+    rnd = random.Random(3); end = HOUSE["nook"]["plan"][2][1] + 0.03; y = WALL; row = 0; xa, xb = X0 + W + GAP, X1 - W - GAP
+    def lay(l, r, y0, y1, l1=None, r1=None, turn=False, z=Z0):
+        """One board. l, r: its ends at y0, l1, r1: at y1, where it is cut at an angle."""
+        l1, r1 = l if l1 is None else l1, r if r1 is None else r1; k, ju, h = rnd.randrange(4), rnd.uniform(0, 2.3), rnd.uniform(-0.0006, 0.0006)
+        if turn: s.block((y0, l, z - THICK + h), (y1, r, z + h), lambda p: (p.y, p.x, p.z), chamfer=0.0035, size=(2.3893, 0.56), at=(ju, k * W - l)); return
+        s.block((0, 0, z - THICK + h), (1, y1 - y0, z + h), lambda p: ((l + (l1 - l) * p.y / (y1 - y0)) * (1 - p.x) + (r + (r1 - r) * p.y / (y1 - y0)) * p.x, y0 + p.y, p.z), chamfer=0.0035, size=(2.3893 / max(r - l, 0.05), 0.56), at=(ju / max(r - l, 0.05), k * W))
+    while y + W < Y1 - W - GAP + 0.01:
+        l = L0 + W + GAP if y + W <= LY - W else xa; runs = [(l, xb, l, xb)] if y > end else [(l, nook(y)[0], l, nook(y + W)[0]), (nook(y)[1], xb, nook(y + W)[1], xb)]; row += 1
+        for a, b, a1, b1 in runs:
+            cut = (0.61, 1.83, 1.22)[row % 3]
+            if a < cut - 0.3 and b > cut + 0.3 and b - a > 4.9: lay(a, cut - 0.002, y, y + W, a1); lay(cut + 0.002, b, y, y + W, None, b1)
+            else: lay(a, b, y, y + W, a1, b1)
+        y += W + GAP
+    last = Y1 - W - GAP
+    if last - y > 0.03: lay(xa, xb, y, last)                          # one narrow board before the edge
+    lay(X0, X1, Y1 - W, Y1); lay(X1 - W, X1, WALL, Y1 - W - GAP, turn=True); lay(X0, X0 + W, LY + 0.0, Y1 - W - GAP, turn=True); lay(L0, L0 + W, WALL, LY - W - GAP, turn=True); lay(L0, X0 + W, LY - W, LY)
+    e = 0.04; z = Z0 - THICK - 0.012; a, b = nook(9.0); A = [(X0 + e, end, X1 - e, Y1 - e), (L0 + e, WALL - 0.02, -1.001 - 0.03, end), (1.529 + 0.03, WALL - 0.02, X1 - e, end)]
+    for x0, y0, x1, y1 in A: dark.face([(x0, y0, z), (x1, y0, z), (x1, y1, z), (x0, y1, z)], [(0, 0), (1, 0), (1, 1), (0, 1)])      # gaps between the boards are dark and not open
+
+
+def frame(wood, white, tin):
+    """Joists, beams, and posts. White boards around the edge."""
+    ground = Level(); top = Z0 - THICK - 0.001; deep = 0.185; end = HOUSE["nook"]["plan"][2][1] + 0.03; k = 0
+    for x in np.arange(X0 + 0.06, X1 - 0.02, 0.406):
+        y0 = WALL + 0.045; l, r = nook(7.0)
+        if l - 0.05 < x < r + 0.05: y0 = end + 0.045
+        k += 1; beam(wood, (x, y0, top), (x, Y1 - 0.04, top), 0.038, deep, k, skip="zZ" if False else "", c=0.003)
+    for x in np.arange(L0 + 0.05, X0, 0.36): k += 1; beam(wood, (x, WALL + 0.045, top), (x, LY - 0.04, top), 0.038, deep, k, c=0.003)
+    for a, b in (((L0 + 0.03, WALL + 0.02), (-1.05, WALL + 0.02)), ((1.58, WALL + 0.02), (X1 - 0.03, WALL + 0.02)), ((-0.33, end + 0.02), (0.86, end + 0.02))): k += 1; beam(wood, (*a, top), (*b, top), 0.038, deep + 0.03, k)      # the board on the wall
+    low = top - deep; bz = 0.235
+    for y, a, b in ((11.35, X0 + 0.02, X1 - 0.02), (9.4, X0 + 0.02, X1 - 0.02)):
+        for o in (-0.022, 0.022): k += 1; beam(wood, (a, y + o, low), (b, y + o, low), 0.040, bz, k)
+    k += 1; beam(wood, (L0 + 0.02, 8.85, low), (X0 + 0.02, 8.85, low), 0.045, 0.18, k)
+    for x, y in D["posts"]:
+        k += 1; g = ground(x, y); t = low - (bz if y > 9 else 0.18) + 0.001; h = 0.07; wood.block((0, -h, -h), (t - g, h, h), lambda p: (x + p.z, y + p.y, g + p.x), chamfer=0.008, size=(2.048, 1.022), at=(k * 0.61 % 2, k * 0.29 % 1), skip="xX")
+        tin.block((x - h - 0.004, y - h - 0.004, g), (x + h + 0.004, y + h + 0.004, g + 0.045), chamfer=0.002, skip="z")
+        for s_ in (-1, 1): tin.block((x - 0.012, y + s_ * h - (0.007 if s_ < 0 else 0), t - 0.10), (x + 0.012, y + s_ * h + (0.007 if s_ > 0 else 0), t - 0.076), chamfer=0.003)
+    # braces from the outer posts to the beam
+    def fascia(a, b, h=RIM):
+        a, b = Vector(a), Vector(b); L = (b - a).length; d = (b - a) / L; n = Vector((d.y, -d.x)); place = lambda p: (a.x + d.x * p.x + n.x * p.y, a.y + d.y * p.x + n.y * p.y, p.z); white.block((-0.0, -0.034, top - h), (L, -0.012, top), place, chamfer=0.003, size=S)
+        x = 0.06
         while x < L:
-            for u in (0.045, 0.145): tin.block((x - 0.004, -0.0142, z - THICK - u - 0.004), (x + 0.004, -0.0125, z - THICK - u + 0.004), place, chamfer=0.0012, skip="y")
-            x += (L - 0.1) / max(1, round((L - 0.1) / 0.6))
-        for i in range(max(2, round(L / 1.9) + 1)):                 # concrete piers, set back a little
-            t = 0.35 + (L - 0.7) * i / max(1, round(L / 1.9)); p = a + d * t - n * 0.19; h = ground(p.x, p.y); conc.block((p.x - 0.13, p.y - 0.13, h - 0.1), (p.x + 0.13, p.y + 0.13, z - THICK - 0.19), chamfer=0.008, skip="z", size=(2, 2))
-    fascia((x0, y1), (x0, y0), 0.0); fascia((x1, y1), (x0, y1), 0.0)
-    for a, b in zip(e, e[1:]): fascia(a, b, z)
-    # the lip between the two parts, and joists below so that gaps are dark and not open
-    f.block((x1 - 0.03, y0, z), (x1 - 0.004, y1 - 0.02, -THICK - 0.0005), size=(0.512, 0.512), skip="zZx")
-    dark = Sheet()
-    def under(P, h): [dark.face([(*P[k], h) for k in t], [P[k] for k in t]) for t in flat(P)]
-    under(rect(x0 + 0.04, y0 - 0.02, x1 - 0.03, y1 - 0.04), -THICK - 0.012); under([(5.88, 14.86), (5.88, 10.55), (6.75, 10.55), (6.75, 7.22), (9.41, 7.22), (9.41, 7.29), (10.425, 7.29), (10.425, 10.61), (8.72, 10.61), (7.96, 12.19), (7.96, 14.86)], z - THICK - 0.012)
-    dark.make("deck-under", "rubber-black", role="dynamic"); mesh_of("deck-soil", np.load(ROOT / "build/blockout/yard.npz")["under"], "soil-mulch", role="dynamic"); f.make("deck-edge", TRIM, **OUT); tin.make("deck-screws", STEEL, role="dynamic"); conc.make("deck-piers", "concrete-slab-gray", role="dynamic")
+            for u in (0.045, h - 0.045): tin.block((x - 0.004, -0.0125, top - u - 0.004), (x + 0.004, -0.011, top - u + 0.004), place, chamfer=0.001, skip="y")
+            x += (L - 0.12) / max(1, round((L - 0.12) / 0.8))
+    for a, b in (((X1, WALL), (X1, Y1)), ((X1, Y1), (X0, Y1)), ((X0, Y1), (X0, LY)), ((X0, LY), (L0, LY)), ((L0, LY), (L0, WALL))): b = tuple(b); fascia(b, a) if False else fascia(a, b)
 
 
-def railing():
-    s = Sheet(); S = (0.512, 0.512); posts = {}; joint = Sheet()
-    def post(x, y):
+def stairs(s, white, wood):
+    """Notched white stringers, white risers, and treads of two composite boards."""
+    foot = Level()(sum((SX0, SX1)) / 2, SY1 + 0.1); rise = (Z0 - foot) / RISERS; run = (SY1 - SY0) / (RISERS - 1); rnd = random.Random(8); t = THICK
+    for x0, x1 in ((SX0 - 0.002, SX0 + 0.036), ((SX0 + SX1) / 2 - 0.019, (SX0 + SX1) / 2 + 0.019), (SX1 - 0.036, SX1 + 0.002)):
+        side = [];                                                    # the outline, seen from the left: steps above, a straight line below
+        for i in range(1, RISERS): z = Z0 - rise * i - t; y = SY0 + run * (i - 1); side += [(y, z), (y + run, z)]
+        drop = 0.30; start = (SY0, Z0 - t - 0.02); low0, low1 = (SY0, Z0 - rise - t - drop), (SY1 - drop * run / rise * 0.62, foot)
+        for i in range(RISERS - 1):                                   # one tooth after the other, on one long board
+            y = SY0 + run * i; z = Z0 - rise * (i + 1) - t; under = lambda q: max(foot, low0[1] + (foot - low0[1]) * (q - SY0) / (low1[0] - SY0)); P = [(y, under(y)), (y + run, under(y + run)), (y + run, z), (y, z)]
+            for x, f in ((x0, 1), (x1, -1)): q = [(x, a, b) for a, b in P][::-f]; white.face(q, [(p[1] / S[0], p[2] / S[1]) for p in q], [(p[1], p[2], x * 50) for p in q])
+            for (a, b), (c, d) in ((P[0], P[1]), (P[1], P[2]) if i == RISERS - 2 else (P[0], P[0])):
+                if (a, b) == (c, d): continue
+                q = [(x0, a, b), (x1, a, b), (x1, c, d), (x0, c, d)]; e = Vector(q[1]) - Vector(q[0]); n = e.cross(Vector(q[2]) - Vector(q[1])); want = Vector((0, 0.3, -1)) if d < z - 0.01 or i < RISERS - 2 else Vector((0, 1, 0)); q = q if n.dot(want) > 0 else q[::-1]; white.face(q, [(p[0] * 2, p[1] * 2) for p in q])
+    for i in range(RISERS):
+        y = SY0 + run * i; z = Z0 - rise * i
+        white.block((SX0 + 0.036, y - 0.002, z - rise + 0.001), (SX1 - 0.036, y + 0.014, z - t), chamfer=0.002, size=S)
+        if i == 0: continue
+        for k in range(2): w = (run + 0.028 - GAP) / 2; a = y - run + 0.014 + k * (w + GAP) ; s.block((SX0 - 0.022, a, z - t), (SX1 + 0.022, a + w, z), chamfer=0.004, size=(2.3893, 0.56), at=(rnd.uniform(0, 2.3), rnd.randrange(4) * W - a))
+    return foot, rise, run
+
+
+def railing(white, iron, foot, rise, run):
+    posts = {}
+    def post(x, y, z0, z1):
         k = (round(x, 2), round(y, 2))
         if k in posts: return
-        posts[k] = 1; h = 0.065; s.block((x - h, y - h, 0.0), (x + h, y + h, 1.045), chamfer=0.004, skip="zZ", size=S)
-        for a, b, c, d in ((h + 0.017, 0.0, 0.022, 0.004), (h + 0.010, 0.022, 0.034, 0.005), (h + 0.010, 1.030, 1.045, 0.003), (h + 0.020, 1.045, 1.063, 0.005)): s.block((x - a, y - a, b), (x + a, y + a, c), chamfer=d, skip="", size=S)
-        b, t = h + 0.014, 1.080; q = [(-b, -b), (b, -b), (b, b), (-b, b)]; i_ = [(-0.02, -0.02), (0.02, -0.02), (0.02, 0.02), (-0.02, 0.02)]                      # a very flat pyramid on top
-        for i in range(4): j = (i + 1) % 4; s.face([(x + q[i][0], y + q[i][1], 1.0625), (x + q[j][0], y + q[j][1], 1.0625), (x + i_[j][0], y + i_[j][1], t), (x + i_[i][0], y + i_[i][1], t)], [(0, 0), (0.3, 0), (0.2, 0.15), (0.1, 0.15)])
-        s.face([(x + a, y + b_, t) for a, b_ in i_], [(0, 0), (0.1, 0), (0.1, 0.1), (0, 0.1)])
-    for r in LAYOUT["deck"]["railing"]["runs"]:
-        a, b = Vector(r["from"]), Vector(r["to"]); L = (b - a).length; n = max(1, round(L / 1.8)); d = (b - a) / L; m = Vector((-d.y, d.x))
-        for i in range(n + 1): post(*(a + d * L * i / n))
-        for i in range(n):
-            p = a + d * (L * i / n + 0.065); w = L / n - 0.13; place = lambda q: (p.x + d.x * q.x + m.x * q.y, p.y + d.y * q.x + m.y * q.y, q.z)
-            s.block((0, -0.045, 0.972), (w, 0.045, 1.0), place, chamfer=0.009, skip="xX", size=S); s.block((0, -0.028, 0.915), (w, 0.028, 0.973), place, chamfer=0.003, skip="xXZ", size=S); s.block((0, -0.026, 0.09), (w, 0.026, 0.15), place, chamfer=0.006, skip="xX", size=S); s.block((w / 2 - 0.02, -0.02, 0.0), (w / 2 + 0.02, 0.02, 0.092), place, chamfer=0.003, skip="zZ", size=S)
-            c = round((w + 0.035) / 0.135); g = (w - (c - 1) * 0.035) / c
-            for k in range(c - 1): x = g + k * (0.035 + g); s.block((x, -0.0175, 0.148), (x + 0.035, 0.0175, 0.917), place, chamfer=0.003, skip="zZ", size=S)
-    s.make("railing", TRIM, role="dynamic")
+        posts[k] = 1; h = 0.0525; white.block((x - h, y - h, z0), (x + h, y + h, z1), chamfer=0.004, skip="zZ", size=S)
+        for a, b, c, d in ((h + 0.014, z0, z0 + 0.03, 0.005), (h + 0.012, z1, z1 + 0.018, 0.005)): white.block((x - a, y - a, b), (x + a, y + a, c), chamfer=d, size=S)
+        b, t = h + 0.004, z1 + 0.018; q = [(-b, -b), (b, -b), (b, b), (-b, b)]; top = (x, y, t + 0.028)                                                                       # a flat pyramid
+        for i in range(4): j = (i + 1) % 4; white.face([(x + q[i][0], y + q[i][1], t - 0.0005), (x + q[j][0], y + q[j][1], t - 0.0005), top], [(0, 0), (0.2, 0), (0.1, 0.1)])
+    def rail(a, b, z0, z1, e=0.0525):
+        """Between two posts. z0, z1: the height of the floor at both ends."""
+        a, b = Vector(a), Vector(b); d = (b - a).normalized(); a, b = a + d * e, b - d * e; full = (b - a).length; m = Vector((-d.y, d.x)); at = lambda p: (a.x + d.x * p.x + m.x * p.y, a.y + d.y * p.x + m.y * p.y, z0 + (z1 - z0) * p.x / full + p.z)
+        white.block((0, -0.034, 0.925), (full, 0.034, 0.962), at, chamfer=0.007, skip="xX", size=S); white.block((0, -0.022, 0.880), (full, 0.022, 0.926), at, chamfer=0.004, skip="xXZ", size=S); white.block((0, -0.024, 0.075), (full, 0.024, 0.125), at, chamfer=0.006, skip="xX", size=S)
+        n = math.ceil(full / 0.118); w = full / n; t = 0.0095
+        for i in range(1, n): x = i * w; iron.block((x - t, -t, 0.12), (x + t, t, 0.885), at, chamfer=0.0015, skip="zZ")
+    H = 1.02
+    for a, b in D["rails"]:
+        a, b = Vector(a), Vector(b); L = (b - a).length; n = max(1, math.ceil(L / 2.0 - 0.05)); at = [a.lerp(b, i / n) for i in range(n + 1)]
+        for p in at: post(p.x, p.y, Z0, Z0 + H)
+        for p, q in zip(at, at[1:]): rail(p, q, Z0, Z0)
+    for x in (SX0 + 0.045, SX1 - 0.045):                               # down the stairs, with a post in the middle. They stand on the treads
+        y0, y1 = SY0 - 0.02, SY1 - run * 0.45; mid = SY0 + run * 5.5; z = lambda y: Z0 - rise * (1 + math.floor(max(y - SY0, 0) / run + 1e-6)) if y > SY0 else Z0; line = lambda y: Z0 + 0.06 - (y - SY0) * rise / run
+        if x > SX0 + 0.1: post(x + 0.0, y0 - 0.03, Z0, Z0 + H + 0.03)
+        post(x, mid, z(mid), line(mid) + H + 0.02); post(x, y1, z(y1), line(y1) + H + 0.02)
+        rail((x, y0 - 0.03), (x, mid), line(y0 - 0.03), line(mid)); rail((x, mid), (x, y1), line(mid), line(y1))
 
 
-def gazebo():
-    G = LAYOUT["deck"]["gazebo"]; s, tin = Sheet(), Sheet(); S = (0.25, 0.25); posts = [Vector(p) for p in G["posts"]]; ez, pz = G["roof"]["eave_z"], G["roof"]["peak_z"]; c0 = sum(posts, Vector((0, 0))) / 4
-    def bar(a, b, w, h, up=(0, 0, 1), sheet=s, c=0.003, lift=0.0, skip=""):
-        a, b = Vector(a), Vector(b); L = (b - a).length; d = (b - a) / L; m = Vector(up).cross(d).normalized(); u = d.cross(m); sheet.block((0, -w / 2, -h / 2 + lift), (L, w / 2, h / 2 + lift), lambda p: a + d * p.x + m * p.y + u * p.z, chamfer=c, size=S, skip=skip)
-    top = ez + 0.01; beam = top - 0.07
-    for p in posts:
-        h = 0.045; s.block((p.x - h + 0.004, p.y - h + 0.004, 0.0), (p.x + h - 0.004, p.y + h - 0.004, top - 0.13), size=S, skip="zZ")
-        for i in (-1, 1):                                            # pressed ribs on every side, thicker at the corners
-            for a, w in ((-1, 0.018), (0, 0.022), (1, 0.018)):
-                x = a * (h - w / 2) if a else 0
-                s.block((p.x + x - w / 2, min(p.y + i * h, p.y + i * (h - 0.005)), 0.0), (p.x + x + w / 2, max(p.y + i * h, p.y + i * (h - 0.005)), top - 0.13), chamfer=0.0018, skip="zZ" + ("y" if i > 0 else "Y"), size=S); s.block((min(p.x + i * h, p.x + i * (h - 0.005)), p.y + x - w / 2, 0.0), (max(p.x + i * h, p.x + i * (h - 0.005)), p.y + x + w / 2, top - 0.13), chamfer=0.0018, skip="zZ" + ("x" if i > 0 else "X"), size=S)
-        s.block((p.x - 0.09, p.y - 0.09, 0.0), (p.x + 0.09, p.y + 0.09, 0.007), chamfer=0.003, skip="z", size=S); s.block((p.x - 0.054, p.y - 0.054, 0.007), (p.x + 0.054, p.y + 0.054, 0.05), chamfer=0.003, skip="z", size=S)
-        for a in (-1, 1):
-            for b in (-1, 1): x, y = p.x + a * 0.072, p.y + b * 0.072; tin.block((x - 0.009, y - 0.009, 0.007), (x + 0.009, y + 0.009, 0.0095), chamfer=0.001, skip="z"); tin.block((x - 0.0055, y - 0.0055, 0.0095), (x + 0.0055, y + 0.0055, 0.016), chamfer=0.002, skip="z")
-        for q in posts:                                              # two braces on every post
-            d = q - p
-            if d.length < 0.1 or d.length > 3.6 or min(abs(d.x), abs(d.y)) > 1.0: continue
-            d.normalize(); a = p + d * 0.045; b = p + d * 0.60; bar((*a, 1.42), (*b, beam - 0.055), 0.036, 0.055); n = Vector((-d.y, d.x))
-            for e, z in ((a + d * 0.018, 1.445), (b - d * 0.035, beam - 0.095)):
-                for i in (-1, 1): o = e + n * i * 0.019; bar((*(e + n * i * 0.017), z), (*(e + n * i * 0.024), z), 0.012, 0.012, up=(0, 0, 1), sheet=tin, c=0.002)
-    order = [posts[0], posts[2], posts[3], posts[1]]
-    for a, b in zip(order, order[1:] + order[:1]): d = (b - a).normalized(); bar((*(a - d * 0.05), beam), (*(b + d * 0.05), beam), 0.05, 0.12)
-    # the roof: long ribs along the eaves on four slopes, a cover on every corner line, bright strips where the panels meet
-    out = [Vector(p) for p in G["roof"]["outline"]]; c = sum(out, Vector((0, 0))) / 4
-    def hip(ring, z0, k, z1, ribs, eave, close=False):
-        inner = [c + (p - c) * k for p in ring]
-        for i in range(4):
-            j = (i + 1) % 4; a, b, e, f = (Vector((*ring[i], z0)), Vector((*ring[j], z0)), Vector((*inner[j], z1)), Vector((*inner[i], z1))); n = (b - a).cross(e - b).normalized(); L = ((a + b) / 2 - (e + f) / 2).length; m = max(2, round(L / ribs)); r = 0.007; prof = []
-            for q in range(m): t = q / m; w = ribs / L; prof += [(t, r), (t + 0.30 * w, r), (t + 0.36 * w, 0.0), (min(t + 0.94 * w, 1), 0.0)]
-            prof.append((1.0, 0.0 if not close else r)); at = lambda t, side, o: ((a.lerp(f, t) if side == 0 else b.lerp(e, t)) + n * o); half = (b - a).length
-            for (t0, o0), (t1, o1) in zip(prof, prof[1:]):
-                if t1 - t0 < 1e-6: continue
-                q = [at(t0, 0, o0), at(t0, 1, o0), at(t1, 1, o1), at(t1, 0, o1)]; uv = [(0, t0 * L * 4), (half * 4, t0 * L * 4), (half * 4, t1 * L * 4), (0, t1 * L * 4)]; s.face(q, uv); s.face([v - n * 0.0015 for v in q[::-1]], uv[::-1])
-            bar(at(0.0, 0, 0.012), at(1.0, 0, 0.012), 0.055, 0.012, up=n); bar(at(0.02, 0, -0.030), at(1.0, 0, -0.030), 0.040, 0.045, up=n, skip="xX")
-            P = 2 if half > 3.5 and eave else 1
-            for g in range(1, P + 1):
-                t = g / (P + 1); u0, u1 = a.lerp(b, t), f.lerp(e, t)
-                if eave: bar(u0 + n * 0.0105, u1 + n * 0.0105, 0.045, 0.004, up=n, sheet=tin, c=0.001); bar(u0 - n * 0.028 + (u1 - u0) * 0.03, u1 - n * 0.028, 0.030, 0.040, up=n)
-            h = 0.075 if eave else 0.045; bar(a + Vector((0, 0, 0.012 - h / 2)), b + Vector((0, 0, 0.012 - h / 2)), 0.030, h, up=(0, 0, 1))
-        return inner
-    inner = hip(out, ez, 0.30, 2.545, 0.118, True)
-    ring = [Vector((*p, 2.53)) for p in inner]
-    for a, b in zip(ring, ring[1:] + ring[:1]): bar(a, b, 0.035, 0.05)
-    up = [Vector((c.x + sx * 0.80, c.y + sy * 0.62)) for sx, sy in ((-1, -1), (1, -1), (1, 1), (-1, 1))]; hip(up, 2.60, 0.10, pz, 0.11, False, True)
-    for a, b in zip(inner, [Vector((c.x + sx * 0.52, c.y + sy * 0.42)) for sx, sy in ((-1, -1), (1, -1), (1, 1), (-1, 1))]): bar((*a, 2.54), (*b, 2.69), 0.025, 0.025)
-    k = [c + (p - c) * 0.13 for p in up]; s.block((k[0].x, k[0].y, pz - 0.012), (k[2].x, k[2].y, pz + 0.012), chamfer=0.004, skip="", size=S)
-    s.make("gazebo", BLACK, role="dynamic"); tin.make("gazebo-strips", STEEL, role="dynamic")
-
-
-def build(): boards(); railing(); gazebo()
+def build(C):
+    s, dark, wood, white, tin, iron = (Sheet() for _ in range(6)); boards(s, dark); frame(wood, white, tin); foot, rise, run = stairs(s, white, wood); rails = Sheet(); railing(rails, iron, foot, rise, run)
+    s.make("deck-boards", BOARDS, density=1.2, **OUT); dark.make("deck-under", "rubber-black", role="dynamic"); wood.make("deck-lumber", LUMBER, density=0.8, **OUT); white.make("deck-edge", TRIM, **OUT); rails.make("deck-rails", TRIM, role="dynamic"); iron.make("deck-balusters", IRON, role="dynamic"); tin.make("deck-screws", STEEL, role="dynamic")

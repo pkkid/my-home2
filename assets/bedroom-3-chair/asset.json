@@ -1,0 +1,39 @@
+{
+  "id": "bedroom-3-chair",
+  "name": "White chair with wooden slats and a cream seat",
+  "size": [
+    0.43,
+    0.45,
+    0.9
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 78",
+    "video-upstairs 100",
+    "video-upstairs 108"
+  ],
+  "estimated": [],
+  "moving": [],
+  "size_tolerance": 0.04,
+  "seats": [
+    {
+      "position": [
+        0,
+        -0.02,
+        0.46
+      ],
+      "facing": 0,
+      "eye": 1.17,
+      "stand": [
+        0,
+        -0.55
+      ]
+    }
+  ]
+}

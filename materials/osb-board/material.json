@@ -1,0 +1,17 @@
+{
+  "id": "osb-board",
+  "color": "#ffffff",
+  "roughness": 0.8,
+  "metallic": 0,
+  "size_m": [
+    1.2,
+    1.2
+  ],
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  },
+  "source": "drawn by materials/osb-board/make.py",
+  "license": "made for this project"
+}

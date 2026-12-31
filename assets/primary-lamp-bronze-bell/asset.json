@@ -1,0 +1,24 @@
+{
+ "id": "primary-lamp-bronze-bell",
+ "name": "Bedside lamp, dark bronze baluster with small scrolls, cream bell shade with embroidered twigs",
+ "size": [
+  0.39,
+  0.39,
+  0.72
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 12000
+ },
+ "status": "done",
+ "seen": [
+  "video-upstairs 130",
+  "video-upstairs 134",
+  "video-upstairs 162"
+ ],
+ "estimated": [
+  "bulb and socket"
+ ],
+ "moving": []
+}

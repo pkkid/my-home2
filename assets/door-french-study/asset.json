@@ -1,0 +1,51 @@
+{
+  "id": "door-french-study",
+  "name": "French doors of the study, 3 x 5 panes, with gathered cloth behind the glass",
+  "size": [
+    1.4220000505447388,
+    0.1720000058412552,
+    2.0399999618530273
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 26000
+  },
+  "origin": "custom",
+  "seen": "video-main 0 to 2, 64 to 68, 90",
+  "estimated": "hinges, rods of the cloth",
+  "moving": [
+    {
+      "object": "leaf-1",
+      "type": "hinge",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "travel": -90,
+      "default": 0
+    },
+    {
+      "object": "leaf-2",
+      "type": "hinge",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "travel": 90,
+      "default": 0
+    }
+  ],
+  "opens": [
+    {
+      "say": "study doors",
+      "parts": [
+        "leaf-1",
+        "leaf-2"
+      ]
+    }
+  ],
+  "status": "done"
+}

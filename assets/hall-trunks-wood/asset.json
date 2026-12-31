@@ -1,0 +1,24 @@
+{
+  "id": "hall-trunks-wood",
+  "name": "Two wooden boxes on each other",
+  "size": [
+    0.37,
+    0.275,
+    0.28
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 70"
+  ],
+  "estimated": [
+    "bands"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02
+}

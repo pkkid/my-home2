@@ -1,0 +1,24 @@
+{
+  "id": "study-spider-plant",
+  "name": "Large spider plant with hanging runners",
+  "size": [
+    0.706,
+    0.476,
+    0.934
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 20000
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-main 81"
+  ],
+  "estimated": [
+    "course of the runners"
+  ],
+  "moving": [],
+  "size_tolerance": 0.15
+}

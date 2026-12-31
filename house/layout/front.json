@@ -1,0 +1,72 @@
+{
+ "room": "front",
+ "items": [
+  {
+   "id": "doorbell",
+   "asset": "doorbell-button-cream",
+   "position": [
+    0.87,
+    -0.183,
+    1.06
+   ],
+   "rotation": 0,
+   "size": [
+    0.042,
+    0.0135,
+    0.08
+   ],
+   "look": "Doorbell on the white frame to the right of the door",
+   "seen": "",
+   "basis": "guess",
+   "mount": [
+    0.87,
+    -0.176,
+    1.1
+   ],
+   "solid": false
+  },
+  {
+   "id": "front-mat",
+   "asset": "doormat-rubber-black",
+   "position": [
+    0,
+    -0.5,
+    -0.18
+   ],
+   "rotation": 0,
+   "size": [
+    0.76,
+    0.46,
+    0.01
+   ],
+   "look": "Plain black rubber mat",
+   "seen": "",
+   "basis": "guess, the video shows none clearly",
+   "solid": false
+  },
+  {
+   "id": "outlet-front",
+   "asset": "outside-outlet-cover-gray",
+   "position": [
+    3.05,
+    -1.376,
+    -0.163
+   ],
+   "rotation": 0,
+   "size": [
+    0.08,
+    0.062,
+    0.125
+   ],
+   "look": "Outdoor outlet",
+   "seen": "",
+   "basis": "guess",
+   "mount": [
+    3.05,
+    -1.345,
+    -0.1
+   ],
+   "solid": false
+  }
+ ]
+}

@@ -1,0 +1,331 @@
+{
+ "room": "entry",
+ "items": [
+  {
+   "id": "entry-hall-tree",
+   "asset": "entry-hall-tree-white",
+   "position": [
+    -5.05,
+    3.884,
+    0
+   ],
+   "rotation": 180,
+   "size": [
+    1.3,
+    0.386,
+    1.8
+   ],
+   "look": "White hall tree with a bench and shoe cubbies",
+   "seen": "main 3:08 to 4:02",
+   "basis": "measured +/- 0.15"
+  },
+  {
+   "id": "entry-basket-1",
+   "asset": "entry-basket-dark",
+   "position": [
+    -4.74,
+    3.851,
+    1.44
+   ],
+   "rotation": 180,
+   "size": [
+    0.54,
+    0.25,
+    0.2
+   ],
+   "look": "Long dark basket",
+   "seen": "main 3:08 to 4:02",
+   "basis": "measured +/- 0.15",
+   "on": "entry-hall-tree",
+   "solid": false
+  },
+  {
+   "id": "entry-basket-2",
+   "asset": "entry-basket-dark",
+   "position": [
+    -5.36,
+    3.851,
+    1.44
+   ],
+   "rotation": 180,
+   "size": [
+    0.54,
+    0.25,
+    0.2
+   ],
+   "look": "Long dark basket",
+   "seen": "main 3:08 to 4:02",
+   "basis": "measured +/- 0.15",
+   "on": "entry-hall-tree",
+   "solid": false
+  },
+  {
+   "id": "entry-coat-plum",
+   "asset": "entry-coat-plum",
+   "position": [
+    -4.65,
+    3.83,
+    0.298
+   ],
+   "rotation": 180,
+   "size": [
+    0.4,
+    0.19,
+    1.0
+   ],
+   "look": "Long plum coat hanging by its loop",
+   "seen": "main 3:08 to 4:02",
+   "basis": "measured +/- 0.15",
+   "mount": [
+    -4.6499999999999995,
+    3.735,
+    1.285
+   ],
+   "solid": false
+  },
+  {
+   "id": "entry-coat-black",
+   "asset": "entry-coat-black",
+   "position": [
+    -5.05,
+    3.83,
+    0.298
+   ],
+   "rotation": 180,
+   "size": [
+    0.4,
+    0.19,
+    1.0
+   ],
+   "look": "Long black coat hanging by its loop",
+   "seen": "main 3:08 to 4:02",
+   "basis": "measured +/- 0.15",
+   "mount": [
+    -5.05,
+    3.735,
+    1.285
+   ],
+   "solid": false
+  },
+  {
+   "id": "entry-coat-midnight",
+   "asset": "entry-coat-midnight",
+   "position": [
+    -5.45,
+    3.83,
+    0.298
+   ],
+   "rotation": 180,
+   "size": [
+    0.4,
+    0.19,
+    1.0
+   ],
+   "look": "Long midnight coat hanging by its loop",
+   "seen": "main 3:08 to 4:02",
+   "basis": "measured +/- 0.15",
+   "mount": [
+    -5.45,
+    3.735,
+    1.285
+   ],
+   "solid": false
+  },
+  {
+   "id": "entry-shoes-1",
+   "asset": "sneakers-pair",
+   "position": [
+    -4.585,
+    3.896,
+    0.042
+   ],
+   "rotation": 180,
+   "size": [
+    0.231,
+    0.31,
+    0.109
+   ],
+   "look": "Pair of charcoal sneakers with white soles",
+   "seen": "main 3:08 to 4:02",
+   "basis": "measured +/- 0.15",
+   "on": "entry-hall-tree",
+   "solid": false
+  },
+  {
+   "id": "entry-shoes-2",
+   "asset": "loafers-pair",
+   "position": [
+    -4.895,
+    3.896,
+    0.242
+   ],
+   "rotation": 180,
+   "size": [
+    0.213,
+    0.304,
+    0.077
+   ],
+   "look": "Pair of black loafers",
+   "seen": "main 3:08 to 4:02",
+   "basis": "measured +/- 0.15",
+   "on": "entry-hall-tree",
+   "solid": false
+  },
+  {
+   "id": "entry-shoes-3",
+   "asset": "flats-pair",
+   "position": [
+    -5.515,
+    3.896,
+    0.242
+   ],
+   "rotation": 180,
+   "size": [
+    0.188,
+    0.262,
+    0.059
+   ],
+   "look": "Pair of beige suede flats with a bow",
+   "seen": "main 3:08 to 4:02",
+   "basis": "measured +/- 0.15",
+   "on": "entry-hall-tree",
+   "solid": false
+  },
+  {
+   "id": "entry-shoes-4",
+   "asset": "sneakers-pair",
+   "position": [
+    -5.205,
+    3.896,
+    0.042
+   ],
+   "rotation": 180,
+   "size": [
+    0.231,
+    0.31,
+    0.109
+   ],
+   "look": "Pair of charcoal sneakers with white soles",
+   "seen": "main 3:08 to 4:02",
+   "basis": "measured +/- 0.15",
+   "on": "entry-hall-tree",
+   "solid": false
+  },
+  {
+   "id": "entry-shoes-5",
+   "asset": "loafers-pair",
+   "position": [
+    -4.585,
+    3.896,
+    0.242
+   ],
+   "rotation": 180,
+   "size": [
+    0.213,
+    0.304,
+    0.077
+   ],
+   "look": "Pair of black loafers",
+   "seen": "main 3:08 to 4:02",
+   "basis": "measured +/- 0.15",
+   "on": "entry-hall-tree",
+   "solid": false
+  },
+  {
+   "id": "entry-mat",
+   "asset": "entry-mat-taupe",
+   "position": [
+    -5.35,
+    4.68,
+    0
+   ],
+   "rotation": 0,
+   "size": [
+    1.1,
+    0.7,
+    0.009
+   ],
+   "look": "Flat brown gray mat",
+   "seen": "main 3:08 to 4:02",
+   "basis": "measured +/- 0.15",
+   "solid": false
+  },
+  {
+   "id": "entry-outlet",
+   "asset": "outlet-white",
+   "position": [
+    -4.3294,
+    4.27,
+    0.2728
+   ],
+   "rotation": 270,
+   "size": [
+    0.07,
+    0.0069,
+    0.1144
+   ],
+   "look": "Wall outlet, two sockets, white",
+   "seen": "main 3:08 to 4:02",
+   "basis": "measured +/- 0.15",
+   "mount": [
+    -4.326,
+    4.27,
+    0.33
+   ],
+   "solid": false
+  }
+ ],
+ "art": [
+  {
+   "id": "entry-autumn",
+   "wall": "left",
+   "center": [
+    -6.734,
+    3.985,
+    1.5
+   ],
+   "size": [
+    0.455,
+    0.66
+   ],
+   "picture": "Autumn trees over a path, canvas",
+   "source": "video frame, main 3:23.5"
+  },
+  {
+   "id": "entry-lake",
+   "wall": "right",
+   "center": [
+    -4.326,
+    4.235,
+    1.55
+   ],
+   "size": [
+    0.36,
+    0.3
+   ],
+   "picture": "Small print of a lake shore in a dark red frame",
+   "source": "stand-in, too dark in the video"
+  }
+ ],
+ "inside": [],
+ "surfaces": {
+  "entry-hall-tree": [
+   "two baskets",
+   "three coats",
+   "five pairs of shoes"
+  ]
+ },
+ "finishes": {
+  "walls": {
+   "front": "#a59c94",
+   "back": "#a59c94",
+   "left": "#a59c94",
+   "right": "#a59c94"
+  },
+  "ceiling": "#efede8",
+  "floor_material": "tile-floor-slate-plank"
+ },
+ "trim": {
+  "baseboard": 0.13
+ }
+}

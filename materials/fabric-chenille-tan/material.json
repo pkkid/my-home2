@@ -1,0 +1,18 @@
+{
+  "id": "fabric-chenille-tan",
+  "about": "Tan ribbed chenille of the rec room sofas",
+  "source": "made for this project (assets/rec-room-kit/materials.py)",
+  "license": "Original work",
+  "size_m": [
+    0.4,
+    0.4
+  ],
+  "sheen_color": "#d9c3a0",
+  "sheen": 0.25,
+  "sheen_roughness": 0.5,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

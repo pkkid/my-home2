@@ -1,0 +1,16 @@
+{
+  "id": "paver-tan-rust-gray",
+  "note": "Tumbled concrete pavers: tan in the first meter along u, rust in the second, gray in the third. Every paver takes its own spot. Made by materials/paver-tan-rust-gray/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    3.0,
+    1.0
+  ],
+  "texels_per_m": 1024,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

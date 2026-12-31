@@ -1,0 +1,24 @@
+{
+  "id": "great-room-pillow-ivory",
+  "name": "Ivory lumbar pillow",
+  "size": [
+    0.54,
+    0.22,
+    0.3
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3200
+  },
+  "status": "done",
+  "seen": [
+    "video-main 95-133"
+  ],
+  "estimated": [
+    "exact size"
+  ],
+  "moving": [],
+  "size_tolerance": 0.2,
+  "loose": true
+}

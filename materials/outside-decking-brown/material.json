@@ -1,0 +1,16 @@
+{
+  "id": "outside-decking-brown",
+  "note": "Warm gray brown composite deck boards, pressed wood grain along u, four different boards of 0.14 m along v. Made by materials/outside-decking-brown/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    2.3893,
+    0.56
+  ],
+  "texels_per_m": 857,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

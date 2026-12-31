@@ -1,0 +1,25 @@
+{
+ "id": "rec-room-throw-slate",
+ "name": "Slate plush throw over the back of the wall sofa",
+ "size": [
+  1.259,
+  0.33,
+  0.238
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 8000
+ },
+ "origin": "floor",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 175 to 275"
+ ],
+ "estimated": [
+  "back, underside, exact size"
+ ],
+ "moving": [],
+ "loose": true
+}

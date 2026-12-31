@@ -1,0 +1,236 @@
+{
+ "lights": [
+  {
+   "id": "basement-hall-light-1",
+   "asset": "light-recessed-eyeball-white",
+   "mount": [
+    0.9144,
+    0.9144,
+    -0.35199999999999987
+   ],
+   "rotation": 0,
+   "room": "basement-hall",
+   "kind": "recessed",
+   "position": [
+    0.9144,
+    0.9144,
+    -0.382
+   ],
+   "bulbs": 1,
+   "lumens": 600,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "White recessed light in a ceiling tile",
+   "basis": "estimate +/- 0.15",
+   "layer": "basement-hall-lights"
+  },
+  {
+   "id": "basement-hall-light-2",
+   "asset": "light-recessed-eyeball-white",
+   "mount": [
+    -0.3048,
+    0.9144,
+    -0.35199999999999987
+   ],
+   "rotation": 0,
+   "room": "basement-hall",
+   "kind": "recessed",
+   "position": [
+    -0.3048,
+    0.9144,
+    -0.382
+   ],
+   "bulbs": 1,
+   "lumens": 600,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "White recessed light in a ceiling tile",
+   "basis": "estimate +/- 0.15",
+   "layer": "basement-hall-lights"
+  },
+  {
+   "id": "basement-hall-light-3",
+   "asset": "light-recessed-eyeball-white",
+   "mount": [
+    -1.524,
+    1.524,
+    -0.35199999999999987
+   ],
+   "rotation": 0,
+   "room": "basement-hall",
+   "kind": "recessed",
+   "position": [
+    -1.524,
+    1.524,
+    -0.382
+   ],
+   "bulbs": 1,
+   "lumens": 600,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "White recessed light in a ceiling tile",
+   "basis": "estimate +/- 0.15",
+   "layer": "basement-hall-lights"
+  },
+  {
+   "id": "basement-hall-light-4",
+   "asset": "light-recessed-eyeball-white",
+   "mount": [
+    -2.1336,
+    2.7432,
+    -0.35199999999999987
+   ],
+   "rotation": 0,
+   "room": "basement-hall",
+   "kind": "recessed",
+   "position": [
+    -2.1336,
+    2.7432,
+    -0.382
+   ],
+   "bulbs": 1,
+   "lumens": 600,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "White recessed light in a ceiling tile",
+   "basis": "estimate +/- 0.15",
+   "layer": "basement-hall-lights"
+  },
+  {
+   "id": "storage-bulb",
+   "asset": "light-bulb-porcelain",
+   "mount": [
+    3.39,
+    0.95,
+    -0.32300000000000006
+   ],
+   "rotation": 0,
+   "room": "storage",
+   "kind": "ceiling",
+   "position": [
+    3.39,
+    0.95,
+    -0.433
+   ],
+   "bulbs": 1,
+   "lumens": 1100,
+   "color": "#ffd0a0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Bare warm bulb in a porcelain base",
+   "basis": "estimate +/- 0.15",
+   "layer": "storage-bulbs"
+  },
+  {
+   "id": "storage-bulb-2",
+   "asset": "light-bulb-porcelain",
+   "mount": [
+    5.014,
+    1.5,
+    -0.32300000000000006
+   ],
+   "rotation": 0,
+   "room": "storage",
+   "kind": "ceiling",
+   "position": [
+    5.014,
+    1.5,
+    -0.433
+   ],
+   "bulbs": 1,
+   "lumens": 1100,
+   "color": "#ffd0a0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Second bulb of the same kind",
+   "basis": "guess",
+   "layer": "storage-bulbs"
+  }
+ ],
+ "switches": [
+  {
+   "id": "basement-hall-switch",
+   "asset": "switch-plate-toggle-single",
+   "room": "basement-hall",
+   "wall": "left",
+   "position": [
+    -2.57,
+    3.42,
+    -1.518
+   ],
+   "levers": [
+    {
+     "runs": [
+      "basement-hall-light-1",
+      "basement-hall-light-2",
+      "basement-hall-light-3",
+      "basement-hall-light-4"
+     ]
+    }
+   ],
+   "style": "white",
+   "lights": [
+    "basement-hall-light-1",
+    "basement-hall-light-2",
+    "basement-hall-light-3",
+    "basement-hall-light-4"
+   ]
+  },
+  {
+   "id": "basement-hall-switch-stairs",
+   "asset": "switch-plate-toggle-single",
+   "room": "basement-hall",
+   "wall": "front",
+   "position": [
+    1.6,
+    0.198,
+    -1.458
+   ],
+   "levers": [
+    {
+     "runs": [
+      "basement-hall-light-1",
+      "basement-hall-light-2",
+      "basement-hall-light-3",
+      "basement-hall-light-4"
+     ]
+    }
+   ],
+   "style": "white",
+   "lights": [
+    "basement-hall-light-1",
+    "basement-hall-light-2",
+    "basement-hall-light-3",
+    "basement-hall-light-4"
+   ]
+  },
+  {
+   "id": "storage-switch",
+   "asset": "switch-plate-toggle-single",
+   "room": "storage",
+   "wall": "left",
+   "position": [
+    1.971,
+    1.17,
+    -1.458
+   ],
+   "levers": [
+    {
+     "runs": [
+      "storage-bulb",
+      "storage-bulb-2"
+     ]
+    }
+   ],
+   "style": "white",
+   "lights": [
+    "storage-bulb",
+    "storage-bulb-2"
+   ]
+  }
+ ]
+}

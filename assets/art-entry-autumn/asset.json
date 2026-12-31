@@ -1,0 +1,24 @@
+{
+  "id": "art-entry-autumn",
+  "name": "Autumn trees, canvas",
+  "size": [
+    0.455,
+    0.03,
+    0.66
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-main 188 to 242"
+  ],
+  "estimated": [
+    "exact sizes, hidden sides"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02
+}

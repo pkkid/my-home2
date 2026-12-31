@@ -1,0 +1,24 @@
+{
+ "id": "art-rec-room-city",
+ "name": "Long old photograph of a city in a red brown frame",
+ "size": [
+  1.16,
+  0.032,
+  0.46
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 1500
+ },
+ "origin": "wall",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 178 to 270"
+ ],
+ "estimated": [
+  "size, depth of the frame"
+ ],
+ "moving": []
+}

@@ -1,0 +1,25 @@
+{
+ "id": "rec-room-globe",
+ "name": "Small globe of thin plywood",
+ "size": [
+  0.228,
+  0.228,
+  0.313
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 12000
+ },
+ "origin": "floor",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 175 to 275"
+ ],
+ "estimated": [
+  "coast lines, simplified"
+ ],
+ "moving": [],
+ "loose": true
+}

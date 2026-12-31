@@ -1,0 +1,25 @@
+{
+ "id": "outside-pvc-vents-white",
+ "name": "Two white pipes of the furnace",
+ "size": [
+  0.784,
+  0.26,
+  0.238
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 6000
+ },
+ "origin": "wall",
+ "status": "done",
+ "seen": [
+  "video-outside 60"
+ ],
+ "estimated": [
+  "Lengths"
+ ],
+ "moving": [],
+ "opens": [],
+ "seats": []
+}

@@ -1,0 +1,21 @@
+{
+ "id": "stone-boulder-brown",
+ "source": "https://polyhaven.com/a/rock_boulder_dry",
+ "license": "CC0-1.0",
+ "authors": [
+  "Dimitrios Savva",
+  "Rico Cilliers"
+ ],
+ "files": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "roughness": "roughness.jpg"
+ },
+ "size_m": [
+  1.3,
+  1.3
+ ],
+ "resolution": "2k",
+ "note": "Weathered boulder, gray brown",
+ "edited": "Colors changed by materials/concrete-brushed-warm/make.py"
+}

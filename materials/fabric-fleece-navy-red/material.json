@@ -1,0 +1,18 @@
+{
+  "id": "fabric-fleece-navy-red",
+  "about": "Navy fleece with red and white stripes, our own design",
+  "source": "made for this project (assets/rec-room-kit/materials.py)",
+  "license": "Original work",
+  "size_m": [
+    1.0,
+    1.0
+  ],
+  "sheen": 0.3,
+  "sheen_color": "#8f97b0",
+  "sheen_roughness": 0.6,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

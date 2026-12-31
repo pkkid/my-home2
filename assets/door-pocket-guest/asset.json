@@ -1,0 +1,51 @@
+{
+  "id": "door-pocket-guest",
+  "name": "Two white six-panel doors that slide into the wall, guest room",
+  "size": [
+    1.496999979019165,
+    0.12200000137090683,
+    2.0399999618530273
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "origin": "custom",
+  "seen": "video-basement 135, 165 to 170, 275",
+  "estimated": "track",
+  "moving": [
+    {
+      "object": "leaf-1",
+      "type": "slide",
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "travel": 0.7,
+      "default": 0
+    },
+    {
+      "object": "leaf-2",
+      "type": "slide",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "travel": 0.7,
+      "default": 0
+    }
+  ],
+  "opens": [
+    {
+      "say": "doors",
+      "parts": [
+        "leaf-1",
+        "leaf-2"
+      ]
+    }
+  ],
+  "status": "done"
+}

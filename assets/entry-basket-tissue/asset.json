@@ -1,0 +1,24 @@
+{
+  "id": "entry-basket-tissue",
+  "name": "Small basket with tissues",
+  "size": [
+    0.29,
+    0.16,
+    0.15
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 14000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 188 to 242"
+  ],
+  "estimated": [
+    "exact sizes, hidden sides"
+  ],
+  "moving": [],
+  "size_tolerance": 0.05
+}

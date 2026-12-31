@@ -1,0 +1,24 @@
+{
+  "id": "dining-curio-cabinet",
+  "name": "Honey cherry display cabinet with leaded side windows",
+  "size": [
+    1.024,
+    0.482,
+    1.58
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 12 to 30"
+  ],
+  "estimated": [
+    "width, inside. The doors stay closed, the sofa stands in front"
+  ],
+  "moving": [],
+  "size_tolerance": 0.03
+}

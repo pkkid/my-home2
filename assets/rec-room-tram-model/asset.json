@@ -1,0 +1,25 @@
+{
+ "id": "rec-room-tram-model",
+ "name": "Tram model of thin plywood",
+ "size": [
+  0.25,
+  0.07,
+  0.126
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 3000
+ },
+ "origin": "floor",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 175 to 275"
+ ],
+ "estimated": [
+  "back, underside, exact size"
+ ],
+ "moving": [],
+ "loose": true
+}

@@ -1,0 +1,23 @@
+{
+  "id": "guest-lace-runner",
+  "name": "Ivory crocheted runner with a fringe, on the tall chest",
+  "size": [
+    0.9,
+    0.344,
+    0.003
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-basement 160, 164"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": []
+}

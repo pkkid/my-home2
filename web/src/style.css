@@ -29,13 +29,13 @@ canvas {
 }
 canvas.early {
   opacity: 0;
-} /* until the house is there, a picture of it */
+} /* until the house is there, only its colors. A picture of the front can go here once the house is finished */
 body::before {
   content: "";
   position: fixed;
   inset: 0;
   z-index: -2;
-  background: url("./front.webp") center / cover;
+  background: linear-gradient(#5f7384, #a9b0ae 52%, #5d6650 53%, #39412f);
 }
 #dot {
   position: fixed;

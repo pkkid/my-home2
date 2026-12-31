@@ -1,0 +1,32 @@
+{
+ "room": "hall",
+ "items": [],
+ "art": [
+  {
+   "id": "hall-daisy",
+   "wall": "diagonal",
+   "center": [
+    -1.662,
+    3.816,
+    4.3
+   ],
+   "size": [
+    0.66,
+    0.54
+   ],
+   "look": "One white daisy on dark blue",
+   "source": "video frame, cropped"
+  }
+ ],
+ "inside": [],
+ "finishes": {
+  "walls": {
+   "front": "#a99c91"
+  },
+  "ceiling": "#efede8",
+  "floor_material": "floor-oak-umber-wide"
+ },
+ "trim": {
+  "baseboard": 0.13
+ }
+}

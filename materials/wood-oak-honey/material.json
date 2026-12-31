@@ -1,0 +1,21 @@
+{
+ "id": "wood-oak-honey",
+ "source": "https://polyhaven.com/a/wood_table_001, dyed and turned by make.py",
+ "license": "CC0-1.0",
+ "size_m": [
+  0.75,
+  0.75
+ ],
+ "roughness_range": [
+  0.38,
+  0.62
+ ],
+ "normal_strength": 0.25,
+ "files": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "roughness": "roughness.jpg"
+ },
+ "about": "Oak in a warm honey varnish, open grain along u",
+ "dyed": "#a9682f"
+}

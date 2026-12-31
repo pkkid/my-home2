@@ -1,0 +1,16 @@
+{
+  "id": "outside-block-cream",
+  "note": "Concrete block painted cream, a course every 0.203 m, a bed joint on v = 0. Made by materials/outside-block-cream/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    1.624,
+    0.812
+  ],
+  "texels_per_m": 1261,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

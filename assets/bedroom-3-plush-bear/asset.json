@@ -1,0 +1,25 @@
+{
+  "id": "bedroom-3-plush-bear",
+  "name": "Small brown teddy, own design",
+  "size": [
+    0.155,
+    0.17,
+    0.215
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 15000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 78",
+    "video-upstairs 90",
+    "video-upstairs 96"
+  ],
+  "estimated": [],
+  "moving": [],
+  "size_tolerance": 0.05,
+  "loose": true
+}

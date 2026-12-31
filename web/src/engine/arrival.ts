@@ -1,5 +1,6 @@
 // A room comes in: every thing in it gets its material, its place, and what can be done with it. One step for each kind of thing, in the order of run().
 import * as THREE from 'three/webgpu';
+import { CLASH, on } from '../house';
 import { type SceneConfig, type TvConfig, type SeatConfig, type DoesConfig } from './scene';
 import { type OpeningConfig, Opening } from './openings';
 import { Tv } from './tv';
@@ -29,6 +30,7 @@ import { Mower } from './mower';
 import { Corn } from './corn';
 import { Ladder } from './ladder';
 import { reshape } from './flat';
+import { isPool, shore } from './pool';
 import { tsl } from './tsl';
 import {
   type World,
@@ -52,13 +54,6 @@ const DIALS: Record<string, FaceStyle | undefined> = {
   'display-clock-gray': 'drum',
 };
 const DIAL_GLOW = 0.013; // about 180 candela per square meter
-/** Doors that hit each other when both are open: only one of the two opens at a time. What to close first is the second word. */
-const CLASH: Record<string, [string, string]> = {
-  'front-door-0': ['closet-foyer-left-door', 'closet'],
-  'front-door-1': ['closet-foyer-right-door', 'closet'],
-  'closet-foyer-left-door': ['front-door-0', 'front door'],
-  'closet-foyer-right-door': ['front-door-1', 'front door'],
-};
 const swims = /^fish-/;
 const slides = (o: Opening) => !!o.cfg.door && o.parts.every(p => p.slides); // two sliding panels share the space, so one closes as the other opens
 function fence(beds: number[][][]) {
@@ -325,6 +320,7 @@ export class Arrival {
     if (role === 'glass' && !swing) this.panes.push(mesh);
     if ((role !== 'glass' || swing) && !flies) (moves || bends ? this.moving : this.still).push(mesh);
     if (role === 'mirror') mesh.layers.set(MIRROR_LAYER);
+    if ((mesh.material as THREE.Material).userData.over) this.flood(mesh, u);
     if (this.cfg.solid && !moves && c.zones.includes(world.plan.outside.name)) {
       mesh.geometry.computeBoundingBox();
       world.view.yard.push({ mesh, box: mesh.geometry.boundingBox!.clone().applyMatrix4(mesh.matrixWorld) });
@@ -397,6 +393,7 @@ export class Arrival {
       tag: u.tend ? (u.item ?? mesh.uuid) : undefined,
       dull: [...this.world.day.fans.values()].some(f => this.under(mesh, f.object)),
       cloth: veil,
+      pool: role === 'glass' && this.pooled(mesh, name, known),
       own: role === 'mirror' || dial || swims.test(u.part ?? '') ? mesh.uuid : '',
       picture: screen ? screen.tv.picture(across(mesh)) : undefined,
       pane: role === 'glass' && /-pane-/.test(mesh.name),
@@ -404,6 +401,25 @@ export class Arrival {
       beside: atlas && known ? this.world.plan.onward((mesh.material as THREE.Material).name, known.name) : undefined,
       wind: mesh.geometry.getAttribute('_sway') && !known?.indoor ? this.world.wind : undefined,
     });
+  }
+
+  /** Whether this is the water of a pool, and not of a glass. */
+  private pooled(mesh: THREE.Mesh, name: string, room?: Room) {
+    if (!/water/.test(name)) return false;
+    const size = new THREE.Box3().setFromObject(mesh).getSize(new THREE.Vector3());
+    return isPool(name, (room ?? this.indoors).indoor, size);
+  }
+  /** The surface of the pool, with what it mirrors: a second copy of the water, right after the first. Both come before other glass, which can only be in front of them. A wall nobody sees keeps visitors out of it. */
+  private flood(mesh: THREE.Mesh, u: any) {
+    const top = new THREE.Mesh(mesh.geometry, (mesh.material as THREE.Material).userData.over);
+    top.name = 'pool-surface';
+    mesh.add(top);
+    top.updateMatrixWorld(true);
+    mesh.renderOrder = -0.6;
+    top.renderOrder = -0.5;
+    this.world.view.locate(top, this.c, u, [], 0);
+    this.world.solids.push(plain(shore(mesh)));
+    reshape();
   }
 
   /** A display that shows the time. */
@@ -829,7 +845,7 @@ export class Arrival {
         );
       }
       for (const t of seats[0].parts) this.world.uses.set(this.find(t), sit);
-      if (!bed && /^bedroom-.-bed$/.test(seats[0].item)) {
+      if (!bed && /-bed$/.test(seats[0].item)) {
         const box = new THREE.Box3();
         for (const s of all)
           for (const [far, side] of [
@@ -969,24 +985,29 @@ export class Arrival {
 
   /** What rooms have of their own, and then the visitor may look at all of it. */
   private finish() {
-    this.world.desks.furnish(
-      this.c.id,
-      this.c.group,
-      this.meshes.map(m => m.mesh),
-      (m, zone) => this.world.view.locate(m, this.c, { zone }, [], 0),
-      this.world.shared,
-    );
-    if (this.c.id === 'living' && this.cfg.placed?.['chess-set'])
-      this.world.chess = new ChessTable(this.world, this.cfg.placed['chess-set']);
-    if (this.c.id === 'living')
+    if (on.pcs)
+      this.world.desks.furnish(
+        this.c.id,
+        this.c.group,
+        this.meshes.map(m => m.mesh),
+        (m, zone) => this.world.view.locate(m, this.c, { zone }, [], 0),
+        this.world.shared,
+      );
+    const set = on.chess && this.stands('chess-set');
+    if (set) this.world.chess = new ChessTable(this.world, set, this.c.id);
+    if (on.headset && this.stands('vr-headset'))
       this.world.headset.furnish(this.own, this.world.uses, this.cfg.placed?.['tv-console']?.[2] ?? 0);
-    if (this.c.id === 'hall') this.slate(this.c);
+    if (on.boards && this.stands('foyer-wall-organizer')) this.slate(this.c);
     this.world.picker.add(this.c.group, this.still, this.moving, this.found);
     if (this.panes.length) this.world.glazing.add(this.c.group, [], this.panes);
     this.world.view.hide();
     for (const d of this.mine(this.cfg.darts)) this.world.dartroom.playable(d, this.find);
   }
 
+  /** Where an item of this part of the house stands. */
+  private stands(item: string) {
+    return [...this.own.keys()].some(n => n.startsWith(`${item}/`)) ? this.cfg.placed?.[item] : undefined;
+  }
   private snap(part: string) {
     const o = this.world.objects.get(part);
     if (o) this.world.sounds.play('click', o.getWorldPosition(new THREE.Vector3()));
@@ -1161,7 +1182,7 @@ export class Arrival {
     });
     c.group.add(mesh);
     mesh.updateMatrixWorld(true);
-    this.world.view.locate(mesh, c, { zone: 'foyer' }, [], 0);
+    this.world.view.locate(mesh, c, { zone: this.world.plan.zoneAt(at) }, [], 0);
     reshape();
   }
 }

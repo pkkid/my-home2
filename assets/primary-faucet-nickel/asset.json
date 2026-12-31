@@ -1,0 +1,54 @@
+{
+ "id": "primary-faucet-nickel",
+ "name": "Basin faucet, brushed nickel, one hole, lever on top",
+ "size": [
+  0.052,
+  0.17,
+  0.19
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 7000
+ },
+ "status": "done",
+ "origin": "custom",
+ "seen": [
+  "video-upstairs 182.5",
+  "video-upstairs 204"
+ ],
+ "estimated": [
+  "sizes, +/- 0.02"
+ ],
+ "moving": [
+  {
+   "object": "lever",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "travel": -22,
+   "default": 0
+  }
+ ],
+ "water": [
+  {
+   "say": "faucet",
+   "lever": "lever",
+   "from": [
+    0,
+    -0.117,
+    0.088
+   ],
+   "way": [
+    0,
+    -0.12,
+    -0.99
+   ],
+   "radius": 0.006,
+   "kind": "stream"
+  }
+ ]
+}

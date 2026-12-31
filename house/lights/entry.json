@@ -1,0 +1,144 @@
+{
+ "lights": [
+  {
+   "id": "entry-light",
+   "asset": "light-dome-white-small",
+   "mount": [
+    -5.5,
+    4.6,
+    2.467
+   ],
+   "rotation": 0,
+   "room": "entry",
+   "kind": "ceiling",
+   "position": [
+    -5.5,
+    4.6,
+    2.42
+   ],
+   "bulbs": 1,
+   "lumens": 900,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Small flush dome, only a corner of it shows in the video",
+   "basis": "guess"
+  },
+  {
+   "id": "laundry-light",
+   "asset": "light-dome-white-small",
+   "mount": [
+    -6.6,
+    6.75,
+    2.467
+   ],
+   "rotation": 0,
+   "room": "laundry",
+   "kind": "ceiling",
+   "position": [
+    -6.6,
+    6.75,
+    2.42
+   ],
+   "bulbs": 1,
+   "lumens": 1100,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Small flush dome, never seen",
+   "basis": "guess"
+  },
+  {
+   "id": "half-bath-vanity-light",
+   "asset": "entry-vanity-light-nickel",
+   "mount": [
+    -7.438,
+    3.691,
+    2.06
+   ],
+   "rotation": 180,
+   "room": "half-bath",
+   "kind": "sconce",
+   "position": [
+    -7.438,
+    3.816,
+    1.97
+   ],
+   "bulbs": 3,
+   "lumens": 1500,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Brushed nickel bar with three clear glass bells",
+   "basis": "measured +/- 0.1"
+  }
+ ],
+ "switches": [
+  {
+   "id": "entry-switch",
+   "asset": "switch-plate-toggle-single",
+   "room": "entry",
+   "wall": "kitchen wall, beside the passage",
+   "position": [
+    -4.326,
+    4.27,
+    1.12
+   ],
+   "levers": [
+    {
+     "runs": [
+      "entry-light"
+     ]
+    }
+   ],
+   "style": "white single plate",
+   "lights": [
+    "entry-light"
+   ]
+  },
+  {
+   "id": "laundry-switch",
+   "asset": "switch-plate-toggle-single",
+   "room": "laundry",
+   "wall": "front wall, left of the door",
+   "position": [
+    -6.86,
+    5.779,
+    1.2
+   ],
+   "levers": [
+    {
+     "runs": [
+      "laundry-light"
+     ]
+    }
+   ],
+   "style": "white single plate",
+   "lights": [
+    "laundry-light"
+   ]
+  },
+  {
+   "id": "half-bath-switch",
+   "asset": "switch-plate-toggle-single",
+   "room": "half-bath",
+   "wall": "right wall, behind the door opening",
+   "position": [
+    -6.85,
+    5.13,
+    1.2
+   ],
+   "levers": [
+    {
+     "runs": [
+      "half-bath-vanity-light"
+     ]
+    }
+   ],
+   "style": "white single plate",
+   "lights": [
+    "half-bath-vanity-light"
+   ]
+  }
+ ]
+}

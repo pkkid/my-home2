@@ -58,7 +58,7 @@ export async function launch({
     );
     process.exit(3);
   }
-  const display = `my-home-${process.pid}-${screens++}`;
+  const display = `house2-${process.pid}-${screens++}`;
   const socket = `${process.env.XDG_RUNTIME_DIR}/${display}`;
   const screen = spawn(
     'dbus-run-session',

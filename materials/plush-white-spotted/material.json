@@ -1,0 +1,19 @@
+{
+  "id": "plush-white-spotted",
+  "about": "White plush with black spots",
+  "source": "drawn by assets/bedrooms-kit/fabrics.py",
+  "license": "made for this project",
+  "size_m": [
+    0.22,
+    0.22
+  ],
+  "roughness": 0.95,
+  "sheen": 0.4,
+  "sheen_color": "#f3efe8",
+  "sheen_roughness": 0.45,
+  "normal_strength": 0.7,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

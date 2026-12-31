@@ -1,1 +1,320 @@
-{"garden": [], "street": []}
+{
+ "garden": [
+  {
+   "id": "shrub-fountain-1",
+   "plant": "shrub-fountain",
+   "position": [3.5, 23.2, -2.866],
+   "rotation": 0,
+   "scale": 1.18
+  },
+  {
+   "id": "shrub-fountain-2",
+   "plant": "shrub-fountain",
+   "position": [-7.4, 19.8, -2.772],
+   "rotation": 83,
+   "scale": 0.83
+  },
+  {
+   "id": "shrub-fountain-3",
+   "plant": "shrub-fountain",
+   "position": [-7.6, 17.3, -2.721],
+   "rotation": 166,
+   "scale": 0.74
+  },
+  {
+   "id": "maple-weeping-1",
+   "plant": "maple-weeping",
+   "position": [-6.4, 14.9, -2.716],
+   "rotation": 249,
+   "scale": 0.87
+  },
+  {
+   "id": "holly-japanese-1",
+   "plant": "holly-japanese",
+   "position": [-2.9, 22.2, -2.79],
+   "rotation": 332,
+   "scale": 0.51
+  },
+  {
+   "id": "holly-japanese-2",
+   "plant": "holly-japanese",
+   "position": [-1.5, 22.7, -2.8],
+   "rotation": 55,
+   "scale": 0.51
+  },
+  {
+   "id": "holly-japanese-3",
+   "plant": "holly-japanese",
+   "position": [0, 22.9, -2.803],
+   "rotation": 138,
+   "scale": 0.51
+  },
+  {
+   "id": "juniper-low-1",
+   "plant": "juniper-low",
+   "position": [2.4, 20.9, -2.763],
+   "rotation": 221,
+   "scale": 0.62
+  },
+  {
+   "id": "juniper-low-2",
+   "plant": "juniper-low",
+   "position": [3.5, 20.6, -2.77],
+   "rotation": 304,
+   "scale": 0.62
+  },
+  {
+   "id": "spirea-mound-1",
+   "plant": "spirea-mound",
+   "position": [7.2, 20.2, -2.749],
+   "rotation": 27,
+   "scale": 0.77
+  },
+  {
+   "id": "spirea-mound-2",
+   "plant": "spirea-mound",
+   "position": [8.3, 18.9, -2.751],
+   "rotation": 110,
+   "scale": 0.69
+  },
+  {
+   "id": "spirea-mound-3",
+   "plant": "spirea-mound",
+   "position": [6.1, 10.6, -2.686],
+   "rotation": 193,
+   "scale": 0.69
+  },
+  {
+   "id": "spirea-mound-4",
+   "plant": "spirea-mound",
+   "position": [7.6, 10.7, -2.682],
+   "rotation": 276,
+   "scale": 0.77
+  },
+  {
+   "id": "spirea-mound-5",
+   "plant": "spirea-mound",
+   "position": [7.4, 7.6, -2.593],
+   "rotation": 359,
+   "scale": 0.46
+  },
+  {
+   "id": "barberry-red-1",
+   "plant": "barberry-red",
+   "position": [8.8, 17.2, -2.719],
+   "rotation": 82,
+   "scale": 0.71
+  },
+  {
+   "id": "barberry-red-2",
+   "plant": "barberry-red",
+   "position": [8.9, 15.8, -2.723],
+   "rotation": 165,
+   "scale": 0.71
+  },
+  {
+   "id": "barberry-red-3",
+   "plant": "barberry-red",
+   "position": [8.6, 14.4, -2.717],
+   "rotation": 248,
+   "scale": 0.71
+  },
+  {
+   "id": "spruce-alberta-1",
+   "plant": "spruce-alberta",
+   "position": [-1.9, -2.9, -0.467],
+   "rotation": 331,
+   "scale": 0.95
+  },
+  {
+   "id": "spruce-alberta-2",
+   "plant": "spruce-alberta",
+   "position": [1.9, -2.9, -0.549],
+   "rotation": 54,
+   "scale": 0.95
+  },
+  {
+   "id": "juniper-low-3",
+   "plant": "juniper-low",
+   "position": [3.6, -4.0, -0.536],
+   "rotation": 137,
+   "scale": 1.1
+  },
+  {
+   "id": "azalea-pink-1",
+   "plant": "azalea-pink",
+   "position": [-3.6, -3.4, -0.432],
+   "rotation": 220,
+   "scale": 1.2
+  },
+  {
+   "id": "shrub-round-1",
+   "plant": "shrub-round",
+   "position": [-2.7, -4.6, -0.449],
+   "rotation": 303,
+   "scale": 0.72
+  },
+  {
+   "id": "juniper-gold-1",
+   "plant": "juniper-gold",
+   "position": [7.5, -0.6, -0.917],
+   "rotation": 26,
+   "scale": 0.36
+  },
+  {
+   "id": "juniper-gold-2",
+   "plant": "juniper-gold",
+   "position": [7.4, 0.9, -1.137],
+   "rotation": 109,
+   "scale": 0.32
+  },
+  {
+   "id": "juniper-gold-3",
+   "plant": "juniper-gold",
+   "position": [7.4, 2.6, -1.507],
+   "rotation": 192,
+   "scale": 0.33
+  },
+  {
+   "id": "south-shrub-1",
+   "plant": "witch-hazel",
+   "position": [7.45, 0.1, -1.003],
+   "rotation": 275,
+   "scale": 0.82
+  },
+  {
+   "id": "south-shrub-2",
+   "plant": "althea-open",
+   "position": [8.5, 4.1, -1.894],
+   "rotation": 358,
+   "scale": 0.95
+  },
+  {
+   "id": "front-shrub-1",
+   "plant": "althea-open",
+   "position": [6.6, -4.4, -0.613],
+   "rotation": 81,
+   "scale": 1.1
+  },
+  {
+   "id": "front-shrub-2",
+   "plant": "viburnum-b",
+   "position": [2.6, -4.6, -0.506],
+   "rotation": 164,
+   "scale": 0.72
+  },
+  {
+   "id": "front-shrub-3",
+   "plant": "azalea-pink",
+   "position": [4.9, -2.3, -0.596],
+   "rotation": 247,
+   "scale": 1.15
+  },
+  {
+   "id": "front-shrub-4",
+   "plant": "spirea-low",
+   "position": [-5.1, -1.85, -0.584],
+   "rotation": 330,
+   "scale": 1.2
+  },
+  {
+   "id": "north-shrub-1",
+   "plant": "viburnum-a",
+   "position": [-8.8, 5.6, -1.897],
+   "rotation": 53,
+   "scale": 0.8
+  },
+  {
+   "id": "north-shrub-2",
+   "plant": "hydrangea-a",
+   "position": [-13.0, 0.6, -0.99],
+   "rotation": 136,
+   "scale": 0.8
+  },
+  {
+   "id": "north-shrub-3",
+   "plant": "hydrangea-a",
+   "position": [-12.5, 2.2, -1.199],
+   "rotation": 219,
+   "scale": 0.7
+  },
+  {
+   "id": "pool-rock-spirea-1",
+   "plant": "spirea-low",
+   "position": [-3.9, 21.7, -2.782],
+   "rotation": 302,
+   "scale": 1.1
+  },
+  {
+   "id": "pool-rock-spirea-2",
+   "plant": "spirea-low",
+   "position": [-0.45, 22.45, -2.8],
+   "rotation": 25,
+   "scale": 0.9
+  },
+  {
+   "id": "terrace-yucca-1",
+   "plant": "yucca",
+   "position": [-6.6, 10.3, -2.682],
+   "rotation": 108,
+   "scale": 0.7
+  },
+  {
+   "id": "grass-1",
+   "plant": "grass-clump",
+   "position": [8.75, 13.25, -2.743],
+   "rotation": 191,
+   "scale": 0.9
+  },
+  {
+   "id": "grass-2",
+   "plant": "grass-clump",
+   "position": [7.0, 21.2, -2.8],
+   "rotation": 274,
+   "scale": 1
+  },
+  {
+   "id": "bed-yard-front-left",
+   "plant": "bed-yard-front-left",
+   "position": [-3.05, -2.99, 0],
+   "rotation": 0,
+   "scale": 1
+  },
+  {
+   "id": "bed-yard-front-right",
+   "plant": "bed-yard-front-right",
+   "position": [4.59, -3.67, 0],
+   "rotation": 0,
+   "scale": 1
+  },
+  {
+   "id": "bed-yard-south",
+   "plant": "bed-yard-south",
+   "position": [7.58, 3.13, 0],
+   "rotation": 0,
+   "scale": 1
+  },
+  {
+   "id": "bed-yard-terrace-north",
+   "plant": "bed-yard-terrace-north",
+   "position": [-7.1, 10.0, 0],
+   "rotation": 0,
+   "scale": 1
+  },
+  {
+   "id": "bed-yard-terrace-south",
+   "plant": "bed-yard-terrace-south",
+   "position": [6.89, 9.77, 0],
+   "rotation": 0,
+   "scale": 1
+  },
+  {
+   "id": "bed-yard-pool",
+   "plant": "bed-yard-pool",
+   "position": [-0.08, 18.74, 0],
+   "rotation": 0,
+   "scale": 1
+  }
+ ],
+ "street": []
+}

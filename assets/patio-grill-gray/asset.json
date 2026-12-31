@@ -1,0 +1,80 @@
+{
+ "id": "patio-grill-gray",
+ "name": "Gas grill with a gray lid that opens",
+ "size": [
+  1.12,
+  0.65,
+  1.18
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 30000
+ },
+ "origin": "floor",
+ "status": "draft",
+ "seen": [
+  "video-outside 1:52",
+  "video-outside 1:54"
+ ],
+ "estimated": [
+  "Details follow grill-gas-black"
+ ],
+ "moving": [
+  {
+   "object": "lid",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "travel": -76,
+   "default": 0
+  },
+  {
+   "object": "gauge-glass",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "travel": -76,
+   "default": 0
+  }
+ ],
+ "opens": [
+  {
+   "say": "grill",
+   "parts": [
+    "lid",
+    "gauge-glass"
+   ],
+   "unlit": true
+  }
+ ],
+ "points": {
+  "patty": [
+   0.06,
+   -0.03,
+   0.8875
+  ],
+  "smoke": [
+   0.06,
+   -0.03,
+   0.905
+  ],
+  "side": [
+   0.44,
+   -0.02,
+   0.8906
+  ],
+  "rest": [
+   -0.44,
+   -0.03,
+   0.8906
+  ]
+ },
+ "about": "points: where the patty lies, where a finished burger goes, and where the turner rests"
+}

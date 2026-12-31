@@ -1,0 +1,27 @@
+{
+ "id": "outside-table-mesh-black",
+ "name": "Round black metal table with an umbrella foot",
+ "size": [
+  1.22,
+  1.22,
+  0.74
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 15000
+ },
+ "origin": "floor",
+ "status": "done",
+ "seen": [
+  "video-main 144",
+  "video-outside 59"
+ ],
+ "estimated": [
+  "Pattern of the top",
+  "Foot of the umbrella"
+ ],
+ "moving": [],
+ "opens": [],
+ "seats": []
+}

@@ -15,7 +15,7 @@ for c in chunks: cfg["lamps"].update(json.loads((ROOT / "build/house" / c / "roo
 gather(chunks); s = bpy.context.scene; s.render.engine = "CYCLES"; use_gpu(); time = opt.get("time", "day")
 for o in bpy.data.objects:
     if o.get("unseen"): o.hide_render = True
-L = Lights(cfg); s.cycles.samples = int(opt.get("samples", 160)); s.cycles.use_denoising = True; s.cycles.denoiser = "OPENIMAGEDENOISE"; s.cycles.denoising_use_gpu = True; s.cycles.max_bounces = 10
+L = Lights(cfg); s.cycles.samples = int(opt.get("samples", 160)); s.cycles.use_denoising = True; s.cycles.denoiser = "OPENIMAGEDENOISE"; s.cycles.denoising_use_gpu = True; s.cycles.max_bounces = 10; s.cycles.transparent_max_bounces = 96      # many flat trees stand behind each other
 s.render.resolution_x, s.render.resolution_y = 1120, 630; s.view_settings.view_transform = "AgX"; s.view_settings.look = "AgX - Medium High Contrast"
 cam = bpy.data.objects.new("cam", bpy.data.cameras.new("cam")); s.collection.objects.link(cam); s.camera = cam; at = {**corners(), **top["cameras"]}; out = pathlib.Path(opt.get("out", str(ROOT / "build/look" / "+".join(chunks)))).resolve(); out.mkdir(parents=True, exist_ok=True)
 L.off(); L.sky(time); L.sunlight(time); lamps = opt.get("lamps", "off"); on = list(cfg["lamps"]) if lamps == "all" else [n for n in lamps.split("+") if n in cfg["lamps"]]

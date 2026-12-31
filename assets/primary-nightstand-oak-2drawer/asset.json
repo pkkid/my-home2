@@ -1,0 +1,38 @@
+{
+ "id": "primary-nightstand-oak-2drawer",
+ "name": "Oak nightstand, two lapped drawers",
+ "size": [
+  0.55,
+  0.42,
+  0.56
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 8000
+ },
+ "status": "done",
+ "seen": [
+  "video-upstairs 134",
+  "video-upstairs 162"
+ ],
+ "estimated": [
+  "size, from known sizes in the same frame"
+ ],
+ "moving": [],
+ "shelves": [
+  {
+   "name": "top",
+   "z": 0.56,
+   "min": [
+    -0.255,
+    -0.19
+   ],
+   "max": [
+    0.255,
+    0.19
+   ],
+   "clear": 1.0
+  }
+ ]
+}

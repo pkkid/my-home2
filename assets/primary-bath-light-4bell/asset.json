@@ -1,0 +1,23 @@
+{
+ "id": "primary-bath-light-4bell",
+ "name": "Bath light, chrome bar with four frosted bells that hang down",
+ "size": [
+  0.95,
+  0.18,
+  0.225
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 15000
+ },
+ "status": "done",
+ "origin": "custom",
+ "seen": [
+  "video-upstairs 185"
+ ],
+ "estimated": [
+  "distance from the wall"
+ ],
+ "moving": []
+}

@@ -1,0 +1,58 @@
+{
+ "id": "rec-room-clock",
+ "name": "Round pewter wall clock",
+ "size": [
+  0.281,
+  0.032,
+  0.281
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 12000
+ },
+ "origin": "wall",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 175 to 275"
+ ],
+ "estimated": [
+  "back, underside, exact size"
+ ],
+ "moving": [
+  {
+   "object": "hand-hour",
+   "type": "spin",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "travel": 360,
+   "default": 0
+  },
+  {
+   "object": "hand-minute",
+   "type": "spin",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "travel": 360,
+   "default": 0
+  },
+  {
+   "object": "hand-second",
+   "type": "spin",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "travel": 360,
+   "default": 0
+  }
+ ]
+}

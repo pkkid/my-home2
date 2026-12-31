@@ -1,0 +1,22 @@
+{
+  "id": "great-room-lamp-brass",
+  "name": "Slim brass table lamp, square tan shade",
+  "size": [
+    0.23,
+    0.23,
+    0.622
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "status": "done",
+  "seen": [
+    "video-main 95-133"
+  ],
+  "estimated": [
+    "harp and socket"
+  ],
+  "moving": []
+}

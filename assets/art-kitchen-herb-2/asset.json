@@ -1,0 +1,23 @@
+{
+ "id": "art-kitchen-herb-2",
+ "name": "Small plaque, plant in a white pail 2",
+ "size": [
+  0.13,
+  0.014,
+  0.14
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 1500
+ },
+ "origin": "wall",
+ "status": "done",
+ "seen": [
+  "video-main 184"
+ ],
+ "estimated": [
+  "picture"
+ ],
+ "moving": []
+}

@@ -1,0 +1,24 @@
+{
+  "id": "hall-heron-bronze",
+  "name": "Bronze heron",
+  "size": [
+    0.255,
+    0.1,
+    0.434
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 62"
+  ],
+  "estimated": [
+    "everything but its outline"
+  ],
+  "moving": [],
+  "size_tolerance": 0.03
+}

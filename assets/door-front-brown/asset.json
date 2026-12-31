@@ -1,0 +1,51 @@
+{
+  "id": "door-front-brown",
+  "name": "Front door: brown six-panel leaf with arched tops, white storm door, posts, and trim",
+  "size": [
+    1.7990000247955322,
+    0.2529999911785126,
+    2.4739999771118164
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 24000
+  },
+  "origin": "custom",
+  "seen": "video-main 47, 58 to 61, video-outside 9 to 24",
+  "estimated": "storm door hinges, bottom rail",
+  "moving": [
+    {
+      "object": "door",
+      "type": "hinge",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "travel": 90,
+      "default": 0
+    },
+    {
+      "object": "storm",
+      "type": "hinge",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "travel": -90,
+      "default": 0
+    }
+  ],
+  "opens": [
+    {
+      "say": "front door",
+      "parts": [
+        "door",
+        "storm"
+      ]
+    }
+  ],
+  "status": "done"
+}

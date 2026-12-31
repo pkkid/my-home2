@@ -1,0 +1,19 @@
+{
+  "id": "window-block-pine",
+  "name": "Glass block window of the rec room, lined with pine",
+  "size": [
+    0.9909999966621399,
+    0.3109999895095825,
+    0.5759999752044678
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 12000
+  },
+  "origin": "custom",
+  "seen": "video-basement 240, video-outside 58",
+  "estimated": "lining thickness",
+  "moving": [],
+  "status": "done"
+}

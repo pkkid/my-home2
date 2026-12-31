@@ -1,0 +1,24 @@
+{
+  "id": "dining-globe-antique",
+  "name": "Antique floor globe on a dark wooden stand",
+  "size": [
+    0.36,
+    0.36,
+    0.96
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 12000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 12 to 30"
+  ],
+  "estimated": [
+    "stand"
+  ],
+  "moving": [],
+  "size_tolerance": 0.05
+}

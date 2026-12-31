@@ -1,0 +1,15 @@
+{
+  "id": "entry-rug-laundry",
+  "color": "#ffffff",
+  "roughness": 0.95,
+  "size_m": [
+    1.2,
+    0.5
+  ],
+  "texels_per_m": 1000,
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "made for this project (drawn)",
+  "license": "made for this project"
+}

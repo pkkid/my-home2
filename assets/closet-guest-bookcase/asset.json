@@ -1,0 +1,23 @@
+{
+  "id": "closet-guest-bookcase",
+  "name": "Low oak bookcase, three open shelves",
+  "size": [
+    0.95,
+    0.28,
+    1.12
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-basement 68, 72"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": []
+}

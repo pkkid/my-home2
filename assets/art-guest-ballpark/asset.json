@@ -1,0 +1,23 @@
+{
+  "id": "art-guest-ballpark",
+  "name": "Old photo of a ball field and a skyline, black frame",
+  "size": [
+    0.56,
+    0.02,
+    0.42
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, cropped from the video",
+  "budget": {
+    "triangles": 2500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-basement 142"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": []
+}

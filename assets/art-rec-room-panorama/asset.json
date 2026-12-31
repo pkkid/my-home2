@@ -1,0 +1,24 @@
+{
+ "id": "art-rec-room-panorama",
+ "name": "Bird's eye view of a battlefield in a gold frame",
+ "size": [
+  1.08,
+  0.034,
+  0.76
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 1500
+ },
+ "origin": "wall",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 178 to 270"
+ ],
+ "estimated": [
+  "size, depth of the frame"
+ ],
+ "moving": []
+}

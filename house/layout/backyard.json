@@ -1,0 +1,29 @@
+{
+ "room": "backyard",
+ "items": [
+  {
+   "id": "garden-shed",
+   "asset": "garden-shed-tan",
+   "position": [
+    -13.4,
+    27.5,
+    -0.02
+   ],
+   "rotation": 38,
+   "size": [
+    3.24,
+    2.75,
+    2.48
+   ],
+   "look": "Tan resin shed with dark doors, closed",
+   "seen": "O 1:32, 1:58, 2:00",
+   "basis": "place read from the video +/- 1.5",
+   "mount": [
+    -13.4,
+    27.5,
+    -2.924
+   ]
+  }
+ ],
+ "art": []
+}

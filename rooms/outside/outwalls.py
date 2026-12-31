@@ -1,30 +1,39 @@
-"""The walls of the house from outside: vinyl siding, brick below at the front, corner boards, casings, shutters, foundation, and the chimney."""
+"""The walls of the house from outside: tan vinyl siding, field stone at the garage and the entry, painted block below, white boards, the paneled dining bay, shutters, and the brick porch."""
 from outkit import *
-from bl.house import HOUSE, OPENINGS, Z, faces
+from bl.house import HOUSE, OPENINGS, Z, faces, mesh_of
 
-SIDING, BRICKS, BRICK2, TRIM, CONCRETE, SHUTTER = "siding-vinyl-white", "brick-red-mixed", "brick-fireplace", "vinyl-trim-white", "concrete-slab-gray", "paint-black-wood"
-LAP = dict(pitch=0.102, bottom=-0.216, deep=0.014); BOARD = 0.026      # how far trim stands out of the measured wall
-LOW, CAP = -0.012, 1.17                                                  # where siding starts, and the top of the brick
-OUT = dict(atlas="outside")
+SIDING, STONE, MORTAR, BLOCK, TRIM, BRICKS, SOFFIT = "outside-siding-tan", "outside-fieldstone", "outside-mortar-brown", "outside-block-cream", "vinyl-trim-white", "brick-red-mixed", "soffit-vinyl-vented"
+BROWN, TAUPE = "paint-43342d", "paint-6f5d50"                             # shutters, bay panels, ends of the columns, and lower keystones; upper keystones
+LAP = dict(pitch=0.102, bottom=-0.3, deep=0.014); BOARD = 0.026         # how far trim stands out of the measured wall
+LOW = -0.3                                                               # where the siding starts
+OUT = dict(atlas="outside"); S = (0.512, 0.512); UP = Vector((0, 0, 1))
 
 
-def board(s, F, a0, a1, u0, u1, out=BOARD, base=0.0, c=0.003, skip="z", size=(0.512, 0.512)):
+def facing(n, at): return Frame(at, UP.cross(Vector(n)), UP)               # the frame of an upright wall that looks toward n
+
+
+def board(s, F, a0, a1, u0, u1, out=BOARD, base=0.0, c=0.003, skip="z", size=S):
     """A flat trim board on a wall."""
     s.block((a0, u0, base), (a1, u1, out), lambda p: F(p.x, p.y, p.z), chamfer=c, skip=skip, size=size)
 
 
-def casing(s, F, a0, a1, u0, u1, w=0.09, sill=True, head=0.0, foot=True):
-    """Flat boards around an opening, the bottom one a sloped sill that stands out a little."""
-    board(s, F, a0 - w, a0, u0, u1); board(s, F, a1, a1 + w, u0, u1); board(s, F, a0 - w, a1 + w, u1, u1 + w)
-    if head: board(s, F, a0 - w - 0.02, a1 + w + 0.02, u1 + w, u1 + w + head, out=0.045)      # a small crown over it that throws the rain off
-    if foot: board(s, F, a0 - w, a1 + w, u0 - w * 0.8, u0, out=BOARD if not sill else 0.030)
-    if sill: board(s, F, a0 - w, a1 + w, u0 - 0.024, u0 + 0.002, out=0.052, c=0.005)
+def casing(s, F, a0, a1, u0, u1, w=0.06, sill=True, out=BOARD, foot=True):
+    """Flat boards around an opening, the bottom one with a nose that stands out a little."""
+    board(s, F, a0 - w, a0, u0, u1, out); board(s, F, a1, a1 + w, u0, u1, out); board(s, F, a0 - w, a1 + w, u1, u1 + w, out)
+    if foot: board(s, F, a0 - w, a1 + w, u0 - w, u0, out)
+    if sill: board(s, F, a0 - w, a1 + w, u0 - 0.022, u0 + 0.002, out + 0.024, c=0.005)
 
 
-def corner(s, x, y, sx, sy, z0, z1, w=0.09):
+def corner(s, x, y, sx, sy, z0, z1, w=0.085, sides="xy"):
     """Two boards that meet on an outside corner of the house. sx, sy: the way out."""
-    t = BOARD; q = lambda a, b: (min(a, b), max(a, b)); X, Y = q(x - sx * w, x + sx * t), q(y, y + sy * t); s.block((X[0], Y[0], z0), (X[1], Y[1], z1), chamfer=0.004, size=(0.512, 0.512))
-    X, Y = q(x, x + sx * t), q(y - sy * w, y); s.block((X[0], Y[0], z0), (X[1], Y[1], z1), chamfer=0.004, skip="Y" if sy > 0 else "y", size=(0.512, 0.512))
+    t = BOARD; q = lambda a, b: (min(a, b), max(a, b))
+    if "y" in sides: X, Y = q(x - sx * w, x + sx * t), q(y, y + sy * t); s.block((X[0], Y[0], z0), (X[1], Y[1], z1), chamfer=0.005, size=(2.048, 1.024), turn=True)
+    if "x" in sides: X, Y = q(x, x + sx * t), q(y - sy * w, y if "y" in sides else y + sy * 0.05); s.block((X[0], Y[0], z0), (X[1], Y[1], z1), chamfer=0.005, size=(2.048, 1.024), turn=True)
+
+
+def keystone(s, F, a, u0, u1, w=0.15, out=0.05):
+    """A wedge over an opening, wider at the top."""
+    s.block((-1, u0, 0.0), (1, u1, out), lambda p: F(a + p.x * w / 2 * (0.62 + 0.38 * (p.y - u0) / (u1 - u0)), p.y, p.z), chamfer=0.004, skip="z", size=(0.5, 0.5))
 
 
 def shutter(s, F, a, u0, u1, w):
@@ -45,111 +54,182 @@ def shutter(s, F, a, u0, u1, w):
         for u in (u0 + 0.045, u1 - 0.045): s.block((x - 0.006, u - 0.006, top), (x + 0.006, u + 0.006, top + 0.003), lambda p: F(*p), chamfer=0.0025, skip="z", size=size)
 
 
-def rowlock(s, mortar, F, a0, a1, top, rnd, ends="", deep=0.018, proud=0.052, size=(2.04, 2.01)):
-    """The course of bricks on edge that closes the brick at the top. They lean a little, so water runs off."""
-    n = max(1, round((a1 - a0) / 0.067)); step = (a1 - a0) / n; W, H = BRICK
-    mortar.block((a0 + 0.002, top - 0.094, 0.0), (a1 - 0.002, top - 0.007, proud - 0.007), lambda p: F(p.x, p.y, p.z), size=(2, 2), skip="z")
+def cells(rects, rnd, w=0.27, h=0.19):
+    """An uneven field of stones over a wall, as polygons in its plane, each cut to the rectangles."""
+    x0, x1, y0, y1 = min(r[0] for r in rects) - 0.5, max(r[1] for r in rects) + 0.5, min(r[2] for r in rects) - 0.5, max(r[3] for r in rects) + 0.5; seeds = []
+    for j in range(math.ceil((y1 - y0) / h)):
+        for i in range(math.ceil((x1 - x0) / w)):
+            if rnd.random() < 0.10: continue                       # a gap in the grid makes the stones around it larger
+            seeds.append((x0 + (i + 0.5 * (j % 2) + rnd.uniform(-0.05, 1.05)) * w, y0 + (j + rnd.uniform(-0.05, 1.05)) * h))
+    P = np.array(seeds); K = np.array([1.0, w / h * 0.92]); Q = P * K                      # stones lie flat, so the distance up counts more
+    for r in rects:
+        near = np.nonzero((P[:, 0] > r[0] - 0.4) & (P[:, 0] < r[1] + 0.4) & (P[:, 1] > r[2] - 0.4) & (P[:, 1] < r[3] + 0.4))[0]
+        for i in near:
+            poly = [(r[0], r[2]), (r[1], r[2]), (r[1], r[3]), (r[0], r[3])]
+            for j in np.argsort(((Q - Q[i]) ** 2).sum(1))[1:26]:
+                n = (Q[j] - Q[i]) * K; c = ((Q[j] ** 2).sum() - (Q[i] ** 2).sum()) / 2; out = []; side = lambda p: p[0] * n[0] + p[1] * n[1] - c
+                for p, q in zip(poly, poly[1:] + poly[:1]):
+                    a, b = side(p), side(q)
+                    if a <= 0: out.append(p)
+                    if (a < 0 < b) or (b < 0 < a): t = a / (a - b); out.append((p[0] + (q[0] - p[0]) * t, p[1] + (q[1] - p[1]) * t))
+                poly = out
+                if len(poly) < 3: break
+            if len(poly) > 2: yield poly
+
+
+def stones(s, mortar, F, rects, rnd, proud=0.05):
+    """Field stones in deep joints: every stone is its own shape, a little rounded and a little tilted."""
+    for a0, a1, u0, u1 in rects: mortar.face([F(a0, u0, 0.018), F(a1, u0, 0.018), F(a1, u1, 0.018), F(a0, u1, 0.018)], [(a0 * 2, u0 * 2), (a1 * 2, u0 * 2), (a1 * 2, u1 * 2), (a0 * 2, u1 * 2)])
+    for poly in cells(rects, rnd):
+        area = abs(sum(p[0] * q[1] - q[0] * p[1] for p, q in zip(poly, poly[1:] + poly[:1]))) / 2
+        if area < 0.0012: continue
+        c = Vector((sum(p[0] for p in poly) / len(poly), sum(p[1] for p in poly) / len(poly))); joint = 0.008; pts = [Vector(p) for p in poly]
+        def inset(P, d): return [p + (c - p) * min(0.45, d / max((c - p).length, 1e-6)) for p in P]
+        ring = inset(pts, joint); soft = []
+        for i in range(len(ring)):                                   # corners cut off, uneven sides
+            p, q = ring[i], ring[(i + 1) % len(ring)]
+            if (q - p).length < 0.03: soft.append((p + q) / 2); continue
+            soft += [p.lerp(q, 0.18), p.lerp(q, 0.82)] if (q - p).length < 0.13 else [p.lerp(q, 0.14), p.lerp(q, 0.5) + (c - p.lerp(q, 0.5)).normalized() * rnd.uniform(-0.003, 0.007), p.lerp(q, 0.86)]
+        top, tx, ty = proud - rnd.uniform(0, 0.012), rnd.uniform(-0.05, 0.05), rnd.uniform(-0.05, 0.05); k = rnd.randrange(16); r = 0.17; ju, jv = (k % 4) * 0.5 + 0.25 + rnd.uniform(-0.07, 0.07), (k // 4) * 0.5 + 0.25 + rnd.uniform(-0.07, 0.07); turn = rnd.uniform(-0.4, 0.4); ct, st = math.cos(turn), math.sin(turn); wide = max((p - c).length for p in soft); g = min(1.0, r / wide)
+        uv = lambda p: ((ju + ((p.x - c.x) * ct - (p.y - c.y) * st) * g) / 2, (jv + ((p.x - c.x) * st + (p.y - c.y) * ct) * g) / 2); out = lambda p, e: F(p.x, p.y, e + (p.x - c.x) * tx + (p.y - c.y) * ty)
+        A, B = inset(soft, 0.006), inset(soft, 0.020); levels = [(soft, lambda p: F(p.x, p.y, 0.012)), (soft, lambda p: out(p, top - 0.014)), (A, lambda p: out(p, top - 0.005)), (B, lambda p: out(p, top))]; n = len(soft)
+        for (P, f), (Q, h) in zip(levels, levels[1:]):
+            for i in range(n):
+                j = (i + 1) % n; low = P is Q; a, b = (inset(soft, -0.004), soft) if low else (P, Q); s.face([f(P[i]), f(P[j]), h(Q[j]), h(Q[i])], [uv(P[i]), uv(P[j]), uv(Q[j]), uv(Q[i])], [F(*a[i]), F(*a[j]), F(*b[j]), F(*b[i])])
+        s.face([out(p, top) for p in B], [uv(p) for p in B], [F(*p) for p in B])
+
+
+def nose(s, a, b, z, rnd, deep=0.20, thick=0.057, over=0.025):
+    """Bricks side by side on the edge of a step, their front rounded. a, b: the edge as seen from in front, from left to right."""
+    a, b = Vector(a), Vector(b); L = (b - a).length; d = (b - a) / L; m = Vector((d.y, -d.x)); n = round(L / 0.102); w = L / n; r = thick / 2 - 0.002; bs = material_spec(BRICKS)["size_m"]
+    prof = [(-deep, 0.0), (over - r, 0.0), *[(over - r + r * math.sin(t), -r + r * math.cos(t)) for t in (math.pi / 6 * k for k in range(1, 7))], (0.0, -2 * r)]; run = [0.0]
+    for p, q in zip(prof, prof[1:]): run.append(run[-1] + math.dist(p, q))
     for i in range(n):
-        x0, x1 = a0 + i * step + 0.0045, a0 + (i + 1) * step - 0.0045; r = rnd.randrange(30); c = rnd.randrange(10); u, v = (c + (0 if r % 2 else 0.5)) * W + rnd.uniform(0.022, 0.05), r * H + 0.0115; j = rnd.uniform(-0.0012, 0.0012)
-        s.block((x0, 0, -0.03), (x1, 0.092, proud + j), lambda p, j=j: F(p.x, top - 0.092 + p.y - max(p.z, 0) * 0.12 + 0.002, p.z), chamfer=0.0035, skip="z", size=(size[0], size[1] * 1.3), turn=True, at=(u + 0.018, v * 1.3 - x0))
+        x0, x1, j = i * w + 0.004, (i + 1) * w - 0.004, rnd.uniform(-0.001, 0.001); row, col = rnd.randrange(30), rnd.randrange(10); u0, v0 = (col + (0 if row % 2 else 0.5)) * BRICK[0] + 0.012, row * BRICK[1] + 0.012
+        at = lambda x, p: (*(a + d * x + m * p[0]), z + p[1] + j); uv = lambda x, l: ((u0 + min(l * 0.68, 0.178)) / bs[0], (v0 + (x - x0) * 0.45) / bs[1]); flat = lambda x, l: (*(a + d * x), z - l)
+        for (p, l0), (q, l1) in zip(zip(prof, run), [*zip(prof, run)][1:]): s.face([at(x0, q), at(x1, q), at(x1, p), at(x0, p)], [uv(x0, l1), uv(x1, l1), uv(x1, l0), uv(x0, l0)], [flat(x0, l1), flat(x1, l1), flat(x1, l0), flat(x0, l0)])
+        for x, f in ((x0, 1), (x1, -1)): q = [at(x, p) for p in prof]; s.face(q[::f] if f < 0 else q, [(u0 / bs[0], v0 / bs[1])] * len(q), [flat(x + (-0.001 if f > 0 else 0.001) * (k > 0), l) for k, l in enumerate(run)][::1 if f > 0 else -1])
 
 
-def brick_part(s, F, tris, a0, a1, u0, u1, proud, size, move, bond=0.0, more=()):
-    if u1 - u0 < 0.02 or a1 - a0 < 0.02: return
-    far = 9; bricks(s, Region(tris, F, more=more, without=[[(-30, -far), (a0, -far), (a0, far), (-30, far)], [(a1, -far), (30, -far), (30, far), (a1, far)]]), u0, u1, proud, size, move, bond)
+def porch(red, joint, brown, trim, soft, rnd):
+    size = material_spec(BRICKS)["size_m"]; box = lambda a0, a1, u0, u1: [(a0, u0), (a1, u0), (a1, u1), (a0, u1)]; none = np.zeros((0, 3, 3)); slab, step = HOUSE["porch"]["slab"], HOUSE["porch"]["step"]
+    for p, back, mv in ((slab, -0.107, (1, 2)), (step, -1.326, (5, 7))):
+        xs, ys = zip(*p["outline"]); x0, x1, y0, z = min(xs), max(xs), min(ys), p["top_z"]; top = z - 0.057
+        for F, a, b, k in ((wall("y", y0, -1), x0, x1, 0), (wall("x", x0, -1), -back, -y0, 3), (wall("x", x1, 1), y0, back, 6)): bricks(red, Region(none, F, more=[box(a, b, -0.75, top)]), -0.75, top, 0.0, size, (mv[0] + k, mv[1]), bond=-a)
+        flat = Frame((0, 0, z - 0.002), (1, 0, 0), (0, 1, 0)); bricks(red, Region(none, flat, more=[box(x0 + 0.21, x1 - 0.21, y0 + 0.205, back)]), y0 + 0.205, back, 0.0, size, (mv[0] + 2, mv[1] + 3), bond=0.05)
+        nose(red, (x0, y0), (x1, y0), z, rnd); nose(red, (x0, back), (x0, y0 + 0.202), z, rnd); nose(red, (x1, y0 + 0.202), (x1, back), z, rnd)
+        joint.block((x0 + 0.01, y0 + 0.01, -0.75), (x1 - 0.01, back, z - 0.012), skip="zY", size=(0.5, 0.5))
+    for q in HOUSE["porch"]["columns"]:                               # white square posts with brown boards around both ends
+        (x, y), h = q["xy"], q["size"] / 2; z0, z1 = q["z"]; trim.block((x - h, y - h, z0), (x + h, y + h, z1), chamfer=0.006, skip="zZ", size=S)
+        for a, b in ((z0 + 0.002, z0 + 0.135), (z1 - 0.115, z1 - 0.001)): brown.block((x - h - 0.018, y - h - 0.018, a), (x + h + 0.018, y + h + 0.018, b), chamfer=0.004, size=(0.5, 0.5))
+    x0, x1, z = -1.80, 1.862, 2.455                                      # the beam over them, and the ceiling behind it
+    trim.block((x0, -1.285, 2.36), (2.80, -1.035, 2.56), chamfer=0.004, size=S, skip="Z"); trim.block((x0 - 0.012, -1.30, 2.505), (2.80, -1.285, 2.56), chamfer=0.003, size=S)
+    n = 0.3048; soft.face([(x0, -0.11, z), (x1, -0.11, z), (x1, -1.04, z), (x0, -1.04, z)], [(p[0] / n, p[1] / n) for p in ((x0, -0.11), (x1, -0.11), (x1, -1.04), (x0, -1.04))]); trim.block((x0, -0.875, 2.36), (x0 + 0.024, -0.11, 2.46), chamfer=0.003, size=S)
+    low = lambda y: slope("great-front", y, DEEP); trim.face([(x0, -0.86, 2.36), (x0, -1.29, 2.36), (x0, -1.29, low(-1.29) + 0.01), (x0, -0.86, low(-0.86) + 0.01)], [(0, 0), (0.8, 0), (0.8, 0.3), (0, 0.8)])      # the end of the porch under its roof
 
 
-def build():
-    W = faces("outside", ""); rnd = random.Random(7); side, trim, dark, red, conc = Sheet(), Sheet(), Sheet(), Sheet(), Sheet(); caps, tin = Sheet(), Sheet()
-    N = {"x": (1, 0, 0), "y": (0, 1, 0)}
-    def region(axis, value, sgn, **kw): F = wall(axis, value, sgn); return Region(coplanar(W, tuple(sgn * v for v in N[axis]), sgn * value), F, **kw)
-    def lap(r, u0=LOW, u1=9, **kw): siding(side, r, u0, u1, LAP["pitch"], LAP["bottom"], LAP["deep"], rnd, **kw)
-    def base(r, u0, u1):                                         # concrete between the ground and the siding
-        for a, b, spans in r.rows(u0, u1):
-            for l0, l1, r0, r1 in spans: conc.face([r.F(l0, a, 0.002), r.F(r0, a, 0.002), r.F(r1, b, 0.002), r.F(l1, b, 0.002)], [((q + 0.7) / 2, v / 2) for q, v in ((l0, a), (r0, a), (r1, b), (l1, b))])
+def bay(trim, brown):
+    """The dining bay: white boards around the windows, dark panels above and below them."""
+    b = HOUSE["dining_bay"]; P = [Vector(p) for p in b["plan"]]; u0, u1 = b["bottom"], b["top"]; names = ("dining-window-left", "dining-window", "dining-window-right")
+    for (p, q), id in zip(((P[1], P[2]), (P[2], P[3]), (P[3], P[4])), names):
+        L = (q - p).length; d = (q - p) / L; F = Frame((*p, 0), (*d, 0), UP); o = OPENINGS[id]; c = (Vector(o["center"]) - p).dot(d); h = o["width"] / 2; w0, w1 = c - h, c + h; z0, z1 = o["bottom"], o["top"]; e = 0.012; g = 0.03 if o["width"] < 0.8 else 0.08
+        for r in ((0, w0, u0, u1), (w1, L, u0, u1), (w0, w1, u0, z0), (w0, w1, z1, u1)): board(trim, F, *r, out=e, c=0.0, skip="zxXyY")
+        for a0, a1 in ((-0.004, w0 - 0.045), (w1 + 0.045, L + 0.004)): board(trim, F, a0, a1, u0, u1, out=0.034, skip="z", base=0.004)      # the wide upright boards
+        casing(trim, F, w0, w1, z0, z1, 0.045, out=0.030)
+        for a, b_ in ((-0.255, 0.215), (2.175, 2.305)): board(brown, F, w0 - g + 0.03, w1 + g - 0.03, a, b_, out=0.018, size=(0.5, 0.5))
+        for a, b_ in ((u0, -0.27), (0.23, z0 - 0.045), (z1 + 0.045, 2.16), (2.32, u1)): board(trim, F, w0 - 0.05, w1 + 0.05, a, b_, out=0.028)
+    under = [(*p, u0) for p in P[1:5]]; trim.face(under[::-1], [(p[0] / S[0], p[1] / S[1]) for p in under[::-1]])
 
-    # ------------------------------------------------ front
-    up = region("y", -0.665, -1); lap(up); Fu = up.F; low = region("y", -0.085, -1); Ff = low.F; lowT = coplanar(W, (0, -1, 0), 0.085)
-    door, dine = OPENINGS["front-doors"], OPENINGS["dining-window"]; d0, d1 = -0.915 - 0.09, 0.915 + 0.09; w0, w1 = 4.28 - 1.53 - 0.09, 4.28 + 1.53 + 0.09; sill = 0.73
-    left, right = -8.102 - 0.02, 6.756 + 0.02; G = [(-7.66 - 0.09, -5.22 + 0.09), (-4.94 - 0.09, -2.5 + 0.09)]                    # garage doors with their boards
-    HEAD = Z["garage"] + OPENINGS["garage-overhead-left"]["top"]
-    box = lambda a0, a1, u0, u1: [(a0, u0), (a1, u0), (a1, u1), (a0, u1)]
-    lap(Region(lowT, Ff, without=[box(-9, d0, -1, CAP - 0.004), box(d1, w0, -1, CAP - 0.004), box(w0, w1, -1, 0.76), box(w1, 9, -1, CAP - 0.004), box(G[0][0], G[1][1], -1, HEAD), box(d0, d1, -1, 2.0)]), LOW)
-    P, S = 0.020, material_spec(BRICKS)["size_m"]; bottom, crown = -0.54, CAP - 0.092
-    ends = lambda a, b: [box(a, b, bottom - 0.1, CAP)]              # the brick reaches a little past the corner of the house
-    brick_part(red, Ff, lowT, left, G[0][0], bottom, crown, P, S, (2, 1), bond=-left, more=ends(left, -8.0)); brick_part(red, Ff, lowT, G[1][1], d0, bottom, crown, P, S, (1, 5)); brick_part(red, Ff, lowT, d0, d1, bottom, -0.066, P, S, (4, 9))
-    brick_part(red, Ff, lowT, d1, w0, bottom, crown, P, S, (5, 3)); brick_part(red, Ff, lowT, w0, w1, bottom, sill - 0.092, P, S, (9, 3)); brick_part(red, Ff, lowT, w1, right, bottom, crown, P, S, (13, 3), bond=-right, more=ends(6.7, right))
-    for a0, a1, top in ((left - 0.02, G[0][0], CAP), (G[1][1], d0, CAP), (d1, w0, CAP), (w0, w1, sill), (w1, right + 0.02, CAP)): rowlock(caps, conc, Ff, a0, a1, top, rnd)
-    for x, s_ in ((right, 1), (left, -1)):                         # and turns it by half a brick
-        F = wall("x", x, s_); y = (-0.105, 0.0) if s_ > 0 else (0.0, 0.105); q = box(*y, bottom - 0.1, CAP); bricks(red, Region(np.zeros((0, 3, 3)), F, more=[q]), bottom, crown, 0.0, S, (3, 4), bond=0.207 if s_ > 0 else -0.003)
-        rowlock(caps, conc, F, *((-0.085, 0.0) if s_ > 0 else (0.0, 0.085)), CAP, rnd, proud=0.018)
-    for x in (w0, w1):                                             # where the brick steps down under the dining window
-        s_ = 1 if x == w0 else -1; F = wall("x", x, s_); y = (-0.105, -0.085) if s_ > 0 else (0.085, 0.105); red.face([F(y[0], sill - 0.1), F(y[1], sill - 0.1), F(y[1], crown), F(y[0], crown)], [(0.05 + i * 0.01, 0.0065 + 0.0 * j + (k * 0.2)) for i, j, k in ((0, 0, 0), (1, 0, 0), (1, 1, 1), (0, 1, 1))])
 
-    # ------------------------------------------------ the other walls
-    gl = region("x", -8.102, -1); lap(Region(coplanar(W, (-1, 0, 0), 8.102), gl.F, without=[box(0.0, 0.2, -1, CAP - 0.004)])); base(gl, -0.8, LOW + 0.004); back = region("y", 6.345, 1); lap(back); base(back, -0.8, LOW + 0.004)
-    ll = region("x", -5.575, -1); lap(ll, 0.192); base(ll, -0.8, 0.196)
-    lb = region("y", 11.249, 1); lap(lb, 0.6); lo = region("y", 10.93, 1); cellar = [(2.72 - 0.28, 0.12), (2.72 + 0.28, 0.12), (2.72 + 0.28, 0.6), (2.72 - 0.28, 0.6)]; lo2 = region("y", 10.93, 1, without=[cellar]); lap(lo2, 0.09); base(lo, -0.8, 0.094)
-    lap(region("x", 0.275, 1)); fam = region("y", 10.548, 1); lap(fam); base(fam, -0.8, LOW + 0.004)
-    rg = region("x", 6.756, 1); lap(Region(coplanar(W, (1, 0, 0), 6.756), rg.F, without=[box(-0.2, 0.0, -1, CAP - 0.004)])); base(rg, -0.8, LOW + 0.004)
-    nf = region("y", 3.255, -1); lap(nf); base(nf, -0.8, LOW + 0.004); nb = region("y", 7.215, 1); lap(nb); base(nb, -0.8, LOW + 0.004); nr = region("x", 9.41, 1); lap(nr); base(nr, -0.8, LOW + 0.004)
-    lap(region("x", 5.355, -1), seams=False); lap(region("y", 7.268, 1), seams=False)
+def vent(trim, brown):
+    """The arched louver in the garage gable."""
+    F = wall("y", -3.158, -1); a, r, z0, z1, w = -8.736, 0.26, 3.02, 3.66, 0.085; R = r + w; n = 24; out = 0.045
+    arc = lambda R_, e: [F(a - R_ * math.cos(math.pi * i / n), z1 + R_ * math.sin(math.pi * i / n), e) for i in range(n + 1)]
+    for r0, e0, r1, e1 in ((R, 0.0, R, out), (R, out, r, out), (r, out, r, 0.0)):
+        A, B = arc(r0, e0), arc(r1, e1)
+        for i in range(n): t0, t1 = i * R * math.pi / n / 0.5, (i + 1) * R * math.pi / n / 0.5; trim.face([A[i], B[i], B[i + 1], A[i + 1]][::-1], [(t0, 0), (t0, 0.17), (t1, 0.17), (t1, 0)][::-1], [F(a + (i + q) * 0.05, z1 + 1 + k, 5) for q, k in ((0, 0), (0, 0.09), (1, 0.09), (1, 0))][::-1])
+    for x in (a - R, a + r): board(trim, F, x, x + w, z0, z1, out=out, c=0.002)
+    board(trim, F, a - R - 0.02, a + R + 0.02, z0 - 0.075, z0, out=out + 0.012)
+    k = 0; u = z0
+    while u < z1 + r - 0.03:                                          # slats that throw the rain off
+        half = r if u + 0.04 < z1 else math.sqrt(max(r * r - (u + 0.04 - z1) ** 2, 0)); half = max(half, 0.03); trim.block((a - half, 0, 0), (a + half, 0.052, 0.008), lambda p, u=u: F(p.x, u + p.y * 0.86, 0.030 - p.y * 0.46 + p.z * 0.8), size=S); u += 0.046
+    brown.face([F(a - r, z0, 0.004), F(a + r, z0, 0.004), F(a + r, z1, 0.004), *[F(a + r * math.cos(math.pi * i / 12), z1 + r * math.sin(math.pi * i / 12), 0.004) for i in range(1, 12)], F(a - r, z1, 0.004)], [(0, 0)] * 15)
+
+
+def build(C):
+    W = faces("outside", ""); B = faces("block", ""); rnd = random.Random(7); side, trim, brown, taupe, stone, mortar, red, soft, base, posts = (Sheet() for _ in range(10)); box = lambda a0, a1, u0, u1: [(a0, u0), (a1, u0), (a1, u1), (a0, u1)]
+    N = {"x": Vector((1, 0, 0)), "y": Vector((0, 1, 0))}
+    bad = lambda c: c[0] > 6.65 or (c[0] > 6.5 and 4.3 < c[1] < 5.91)                # in the plain house a thin shell stands around the chimney, taller than it is
+    back = np.array([t for t in W if not bad(t.mean(0))], np.float32); mesh_of("back-outside", back, SIDING, role="dynamic")      # the measured house just behind everything, so no light gets in
+    def lap(axis, value, sgn, u0=LOW, **kw): r = Region(coplanar(W, tuple(sgn * N[axis]), sgn * value), wall(axis, value, sgn), **kw); siding(side, r, u0, 9, LAP["pitch"], LAP["bottom"], LAP["deep"], rnd)
+    for axis, v, s_, u0 in (("x", -7.959, -1, LOW), ("x", -12.123, -1, LOW), ("x", -5.97, -1, 4), ("x", -5.521, -1, 3), ("x", -0.845, -1, 3), ("x", 2.864, -1, LOW), ("y", 0.0, -1, 3), ("y", -0.719, -1, 5.0), ("y", -0.872, -1, 2.6), ("y", -1.329, -1, LOW), ("y", 0.6, -1, 4), ("y", -3.158, -1, 2.3), ("y", 3.635, 1, LOW),
+                             ("y", 7.882, 1, LOW), ("x", -5.364, 1, LOW), ("x", -1.748, 1, 2.6), ("x", 0.846, 1, 3), ("x", 1.862, 1, 2.6), ("x", 1.529, 1, LOW), ("x", -1.001, -1, LOW)): lap(axis, v, s_, u0)
+    lap("x", 6.638, 1, more=[[(4.30, LOW), (5.91, LOW), (5.91, slope("great-back", 5.91, DEEP)), (4.30, slope("great-back", 4.30, DEEP))]])      # behind the chimney
+    H = HOUSE["chase"]; xs, ys = zip(*H["plan"]); cx, c0, c1, top = max(xs), min(ys), max(ys), H["top"]; none = np.zeros((0, 3, 3))
+    for F, a, b, hi in ((wall("x", cx, 1), c0, c1, top + 0.05), (wall("y", c0, -1), 6.638, cx, top + 0.3), (wall("y", c1, 1), -cx, -6.638, top + 0.3)): siding(side, Region(none, F, more=[box(a, b, LOW, hi)]), LOW, 9, LAP["pitch"], LAP["bottom"], LAP["deep"], rnd, seams=False)
+    soft.face([(6.63, c1, LOW), (cx, c1, LOW), (cx, c0, LOW), (6.63, c0, LOW)], [(0, 0), (2, 0), (2, 5), (0, 5)])                          # it hangs over the block wall
+    p = [Vector(q) for q in HOUSE["nook"]["plan"]]; nz = HOUSE["nook"]["bottom"]
+    for a, b in zip(p[1:4], p[2:5]):                                   # the small bay at the back
+        d = (a - b).normalized(); n = Vector((-d.y, d.x, 0)); n = -n if n.y < 0 else n; r = Region(coplanar(W, tuple(n), n.dot(Vector((*a, 0)))), facing(n, (*a, 0))); siding(side, r, LOW, 9, LAP["pitch"], LAP["bottom"], LAP["deep"], rnd, seams=False)
+    q = [(*v, nz) for v in p[1:5]]; q += [(p[4].x, 7.87, nz), (p[1].x, 7.87, nz)]; q = q if (Vector(q[1]) - Vector(q[0])).cross(Vector(q[2]) - Vector(q[1])).z < 0 else q[::-1]; soft.face(q, [(v[0] / 0.3048, v[1] / 0.3048) for v in q])
+
+    # ------------------------------------------------ painted block
+    def gaps(level_wall):
+        """Openings of the basement on one wall, in plane coordinates. The plain house does not cut them all the way through."""
+        out = []
+        for o in OPENINGS.values():
+            if o["level"] != "basement" or "outside" not in o["rooms"] or o["wall"] != level_wall: continue
+            f = {"back": lambda c: -c[0], "right": lambda c: c[1], "left": lambda c: -c[1]}[level_wall](o["center"]); h = o["width"] / 2; z = Z["basement"]; out.append(box(f - h, f + h, z + o["bottom"], z + o["top"]))
+        return out
+    def blocks(axis, v, sgn, low, out=0.0, **kw):
+        r = Region(coplanar(B, tuple(sgn * N[axis]), sgn * v), wall(axis, v + sgn * out, sgn), **kw); uv = lambda a, u: (a / 1.624, (u - LOW) / 0.812)
+        for a, b, spans in r.rows(low, LOW):
+            for l0, l1, r0, r1 in spans: base.face([r.F(l0, a), r.F(r0, a), r.F(r1, b), r.F(l1, b)], [uv(l0, a), uv(r0, a), uv(r1, b), uv(l1, b)])
+    blocks("x", -7.956, -1, -3.0, without=gaps("left")); blocks("x", -12.103, -1, -2.0, out=0.016, more=[box(-3.631, -3.60, -2.0, LOW)]); blocks("y", 3.615, 1, -2.4, out=0.016, more=[box(12.09, 12.119, -2.4, LOW)]); blocks("y", 7.879, 1, -3.0, without=gaps("back")); blocks("x", -5.384, 1, -1.0, out=0.036); blocks("y", -0.92, -1, -1.1); blocks("x", 6.634, 1, -3.0, more=[box(4.343, 5.867, -3.0, LOW)], without=gaps("right"))
+    F = wall("y", -0.105, -1); q = box(-5.384, -1.70, -1.2, LOW - 0.02); base.face([F(*v) for v in q], [(v[0] / 1.624, (v[1] - LOW) / 0.812) for v in q])      # under the dining bay, which hangs a hand above the ground
+    r = Region(none, wall("y", -1.309, -1), more=[box(2.88, 6.634, -1.2, LOW)]); u = lambda a, z: (a / 1.624, (z - LOW) / 0.812); base.face([r.F(a, z) for a, z in box(2.88, 6.634, -1.2, LOW)], [u(a, z) for a, z in box(2.88, 6.634, -1.2, LOW)])      # the study stands on a wall of its own
+    for x, s_ in ((6.634, 1), (2.88, -1)): F = wall("x", x, s_); a = sorted((s_ * -1.309, s_ * -0.9)); base.face([F(*q) for q in box(*a, -1.2, LOW)], [u(*q) for q in box(*a, -1.2, LOW)])
+
+    # ------------------------------------------------ field stone
+    door = OPENINGS["garage-overhead"]; g0, g1 = door["center"][0] - door["width"] / 2, door["center"][0] + door["width"] / 2; G = Z["garage"] + door["top"]; w = 0.10
+    stones(stone, mortar, wall("y", -3.158, -1), [(-12.123, g0 - w, -0.62, G + w), (g1 + w, -5.364, -0.62, G + w)], rnd)
+    stones(stone, mortar, wall("y", -0.11, -1), [(-5.35, -5.035, -0.7, 2.42), (-2.19, -1.77, -0.7, 2.42), (-1.77, -0.915, -0.19, 2.45), (0.915, 1.862, -0.19, 2.45)], rnd); stones(stone, mortar, wall("y", -0.82, -1), [(1.862, 2.864, -0.75, 2.30)], rnd); stones(stone, mortar, wall("x", 1.862, -1), [(0.11, 0.82, -0.7, 2.45)], rnd)
 
     # ------------------------------------------------ boards
-    for x, y, sx, sy, z0, z1 in ((-5.575, -0.665, -1, -1, 2.36, 4.92), (6.756, -0.665, 1, -1, 2.36, 4.92), (6.756, -0.085, 1, -1, CAP - 0.02, 2.39), (-8.102, -0.085, -1, -1, CAP - 0.02, 2.36), (-8.102, 6.345, -1, 1, LOW - 0.01, 2.36), (-5.575, 11.249, -1, 1, 0.585, 3.24), (0.275, 11.249, 1, 1, 0.585, 3.24),
-                                (-5.575, 10.93, -1, 1, 0.08, 0.60), (6.756, 10.548, 1, 1, LOW - 0.01, 2.34), (9.41, 3.255, 1, -1, LOW - 0.01, 2.30), (9.41, 7.215, 1, 1, LOW - 0.01, 2.30), (5.355, 7.268, -1, 1, 3.70, 4.64), (6.756, 7.268, 1, 1, 3.62, 4.64), (6.756, 6.345, 1, 1, 4.8, 4.9)): corner(trim, x, y, sx, sy, z0, z1)
-    board(trim, Fu, -5.575 - 0.0, 6.756, 2.352, 2.455, base=-0.012)                       # the edge of the overhang
-    for F, a0, a1, z in ((lb.F, -0.275, 5.575, 0.585),): board(trim, F, a0, a1, z, z + 0.022, out=0.020)
-    # the soft corner where two walls meet
-    for x, y, sx, sy, z0, z1 in ((6.756, 3.255, 1, -1, LOW, 2.3), (6.756, 7.215, 1, 1, LOW, 2.3), (-5.575, 6.345, -1, 1, LOW, 2.36), (5.355, 6.345, -1, 1, 3.95, 4.9), (0.275, 10.548, 1, 1, LOW, 2.3)): trim.block((min(x, x + sx * 0.024), min(y, y + sy * 0.024), z0), (max(x, x + sx * 0.024), max(y, y + sy * 0.024), z1), chamfer=0.004, size=(0.512, 0.512))
+    Fg, Fu, Fs, Fd = wall("y", -3.158, -1), wall("y", -0.872, -1), wall("y", -1.329, -1), wall("y", -0.719, -1)
+    board(trim, Fg, -12.123 - 0.02, -5.364 + 0.02, G + w, 2.275, out=0.062); board(trim, Fg, -12.123 - 0.03, -5.364 + 0.03, 2.20, 2.275, out=0.075)
+    casing(trim, Fg, g0, g1, Z["garage"] - 0.01, G, w, sill=False, out=0.066, foot=False); [board(trim, wall("x", x, s_), *sorted((s_ * -3.20, s_ * -2.95)), Z["garage"], G, out=0.018, skip="z") for x, s_ in ((g0, 1), (g1, -1))]; trim.block((g0, -3.20, G - 0.018), (g1, -2.95, G), size=S, skip="Z"); keystone(brown, Fg, (g0 + g1) / 2, G + 0.015, G + 0.245, 0.24, 0.092)
+    board(trim, Fu, -5.521 - 0.02, -1.748 + 0.02, 2.42, 2.645, base=-0.01); board(trim, Fu, -5.521 - 0.02, -1.748 + 0.02, 2.62, 2.65, out=0.040)      # between the floors
+    for x, s_ in ((-5.521, -1), (-1.748, 1)): F = wall("x", x, s_); a = sorted((s_ * -0.872, s_ * -0.11)); board(trim, F, *a, 2.42, 2.645)
+    for F, a0, a1, z, h in ((Fu, -5.521, -1.748, 4.93, 0.14), (Fs, 2.864, 6.638, 2.30, 0.16), (wall("y", -0.82, -1), 1.862, 2.864, 2.30, 0.13), (wall("y", 0.0, -1), -1.748, -0.845, 4.98, 0.16), (wall("y", 0.0, -1), 0.846, 1.862, 4.98, 0.16)): board(trim, F, a0, a1, z - h, z)      # friezes under the eaves
+    for x, y, sx, sy, z0, z1, sides in ((-12.123, -3.158, -1, -1, LOW, 2.27, "x"), (-12.123, 3.635, -1, 1, LOW, 2.27, "xy"), (-7.959, 7.882, -1, 1, LOW, 4.97, "xy"), (6.638, 7.882, 1, 1, LOW, slope("great-back", 8.169, DEEP) + 0.01, "xy"), (6.638, -1.329, 1, -1, LOW, 2.15, "xy"), (2.864, -1.329, -1, -1, LOW, 2.15, "xy"), (-5.521, -0.872, -1, -1, 2.64, 4.80, "xy"), (-1.748, -0.872, 1, -1, 2.64, 4.80, "xy"),
+                                       (1.862, 0.0, 1, -1, 3.2, 4.83, "xy"), (1.862, 7.882, 1, 1, slope("great-back", 7.9), 4.97, "xy"), (cx, c0, 1, -1, LOW, 3.3, "xy"), (cx, c1, 1, 1, LOW, 3.3, "xy"), (-5.364, -3.158, 1, -1, LOW, 2.27, "x")): corner(posts, x, y, sx, sy, z0 - 0.008, z1, sides=sides)
+    for x, y, sx, sy, z0, z1 in ((-7.959, 3.635, -1, 1, LOW, 2.6), (2.864, -0.82, -1, -1, LOW, 2.2), (6.638, c0, 1, -1, LOW, 3.6), (6.638, c1, 1, 1, LOW, 3.6)): posts.block((min(x, x + sx * 0.024), min(y, y + sy * 0.024), z0), (max(x, x + sx * 0.024), max(y, y + sy * 0.024), z1), chamfer=0.004, size=(2.048, 1.024))      # inner corners
+    for a, b in zip(p[1:4], p[2:5]):                                   # slim posts on the bent corners of the small bay
+        d = (a - b).normalized(); n = Vector((-d.y, d.x, 0)); n = -n if n.y < 0 else n; F = facing(n, (*a, 0)); x = sorted(F.back((*q, 0))[0] for q in (a, b)); [board(posts, F, *r, LOW - 0.008, 2.62, out=0.022, size=(2.048, 1.024)) for r in ((x[0] - 0.008, x[0] + 0.05), (x[1] - 0.05, x[1] + 0.008))]
+        board(trim, F, x[0] - 0.01, x[1] + 0.01, 2.50, 2.625, out=0.030)
 
     # ------------------------------------------------ openings
-    def span(o, s_=None): z = Z[o["level"]]; return o["center"], o["width"] / 2, z + o["bottom"], z + o["top"]
-    for id in ("bedroom-b-window", "office-window", "primary-window"): c, h, z0, z1 = span(OPENINGS[id]); casing(trim, Fu, c[0] - h, c[0] + h, z0, z1)
-    c, h, z0, z1 = span(dine); casing(trim, Ff, c[0] - h, c[0] + h, z0, z1, foot=False); board(trim, Ff, c[0] - h - 0.10, c[0] + h + 0.10, sill - 0.004, z0 - 0.02, out=0.034)
-    for id, w, head, F in (("living-window-left", 0.08, 0, lb.F), ("living-window-right", 0.08, 0, lb.F), ("half-bath-window", 0.06, 0, fam.F), ("hall-bath-window", 0.06, 0, back.F), ("family-slider", 0.10, 0.032, fam.F), ("nook-deck-door", 0.05, 0.02, nb.F)):
-        c, h, z0, z1 = span(OPENINGS[id]); door_ = "door" in OPENINGS[id]["kind"]; casing(trim, F, -c[0] - h, -c[0] + h, z0, z1, w, sill=not door_, head=head, foot=not door_)
-    c, h, z0, z1 = span(OPENINGS["bedroom-a-window"]); casing(trim, ll.F, -c[1] - h, -c[1] + h, z0, z1, 0.065)
-    c, h, z0, z1 = span(OPENINGS["nook-casements"]); casing(trim, nr.F, c[1] - h, c[1] + h, z0, z1, 0.09); r = OPENINGS["nook-half-round"]; cy, R, base_ = r["center"][1], r["width"] / 2, r["bottom"]
-    def arc(F, ca, cu, R0, R1, a0, a1, n, out=BOARD, c=0.003):      # a flat ring of trim, for the arch and the octagon
-        P = lambda R, t, e: F(ca + R * math.cos(t), cu + R * math.sin(t), e); prof = [(R0, -0.002), (R0, out - c), (R0 + c, out), (R1 - c, out), (R1, out - c), (R1, -0.002)]; L = [0]
-        for (a, b), (d, e) in zip(prof, prof[1:]): L.append(L[-1] + math.hypot(d - a, e - b))
-        for i in range(n):
-            t0, t1 = a0 + (a1 - a0) * i / n, a0 + (a1 - a0) * (i + 1) / n
-            for (q, l0), (w, l1) in zip(zip(prof, L), list(zip(prof, L))[1:]): trim.face([P(q[0], t0, q[1]), P(w[0], t0, w[1]), P(w[0], t1, w[1]), P(q[0], t1, q[1])], [(R1 * t0 * 2, l0 * 2), (R1 * t0 * 2, l1 * 2), (R1 * t1 * 2, l1 * 2), (R1 * t1 * 2, l0 * 2)])
-    arc(nr.F, cy, base_, R - 0.002, R + 0.10, 0, math.pi, 40); board(trim, nr.F, cy - h - 0.09, cy + h + 0.09, z1 + 0.09, base_ + 0.004, out=0.034)
-    o = OPENINGS["loft-octagon"]; k = 1 / math.cos(math.pi / 8); zc = Z["upper"] + (o["bottom"] + o["top"]) / 2; arc(back.F, -o["center"][0], zc, 0.25 * k - 0.002, 0.34 * k, math.pi / 8, math.pi / 8 + 2 * math.pi, 8)
-    # garage doors: boards on both sides and above, one wide one between them
-    for a0, a1 in ((G[0][0], -7.66), (-5.22, -4.94), (-2.5, G[1][1])): board(trim, Ff, a0, a1, -0.21, HEAD)
-    board(trim, Ff, G[0][0], G[1][1], HEAD, HEAD + 0.10); board(trim, Ff, G[0][0] - 0.015, G[1][1] + 0.015, HEAD + 0.10, HEAD + 0.125, out=0.042)
-    for a0, a1 in ((-7.66, -5.22), (-4.94, -2.5)): conc.block((a0, -0.098, -0.34), (a1, 0.02, -0.179), chamfer=0.004, skip="z", size=(2, 2))      # the edge of the garage floor
-    # front doors: boards, the linings of the opening, slim housings of the pull-out screens, and the sill on its row of brick
-    for sx in (-1, 1):
-        board(trim, Ff, min(sx * 0.915, sx * 1.005), max(sx * 0.915, sx * 1.005), 0.0, 2.04, out=0.03); q = sorted((sx * 0.896, sx * 0.9155)); trim.block((q[0], -0.085, 0), (q[1], -0.004, 2.04), chamfer=0.002, size=(0.512, 0.512)); q = sorted((sx * 0.905, sx * 0.957)); trim.block((q[0], -0.158, 0.004), (q[1], -0.110, 2.05), chamfer=0.010, size=(0.512, 0.512))
-    board(trim, Ff, -1.005, 1.005, 2.04, 2.13, out=0.03); trim.block((-0.915, -0.085, 2.021), (0.915, -0.004, 2.0405), chamfer=0.002, size=(0.512, 0.512)); trim.block((-1.005, -0.125, -0.058), (1.005, 0.012, -0.012), chamfer=0.004, size=(0.512, 0.512))
-    # shutters
-    for x in (-4.08, -1.94, -0.43, 1.66, 3.23, 5.36): shutter(dark, Fu, x, 3.34, 4.72, 0.42)
-    for x in (2.46, 6.13): shutter(dark, Ff, x, 1.2, 2.09, 0.38)
-    for x in (-0.785, -4.435): shutter(dark, lb.F, -x, 1.67, 2.81, 0.37)
-    # trim around the low window in the wall under the living room. The window itself belongs to the basement
-    F = lo.F; a0, a1, u0, u1 = 2.44, 3.0, 0.12, 0.60; casing(trim, F, a0, a1, u0, u1 - 0.02, 0.035, sill=False); board(trim, F, (a0 + a1) / 2 - 0.018, (a0 + a1) / 2 + 0.018, u0, u1 - 0.02, out=0.016)
-    # under the living room and at the overhang above the front door
-    under = Sheet(); T = 0.512
-    for x0, x1, y0, y1, z in ((-5.60, 0.30, 10.93, 11.249, 0.586),): under.face([(x0, y1, z), (x1, y1, z), (x1, y0, z), (x0, y0, z)], [(x0 / T, y1 / T), (x1 / T, y1 / T), (x1 / T, y0 / T), (x0 / T, y0 / T)])
+    SKIN = {"back": 7.879, "right": 6.634, "left": -7.956}
+    for o in OPENINGS.values():
+        id = o["id"]
+        if "outside" not in o["rooms"] or id.startswith(("dining-", "front-", "garage-over")) or o.get("glass_block"): continue
+        ang = math.radians(o.get("angle", 0)); f = {"front": (0, -1), "back": (0, 1), "left": (-1, 0), "right": (1, 0)}[o["wall"]]; n = Vector((f[0] * math.cos(ang) - f[1] * math.sin(ang), f[0] * math.sin(ang) + f[1] * math.cos(ang), 0)); c = Vector((*o["center"], 0)) + n * (o["depth"] / 2)
+        if o["level"] == "basement": c[0 if f[0] else 1] = SKIN[o["wall"]]
+        F = facing(n, c); h = o["width"] / 2; z = Z[o["level"]]; z0, z1 = z + o["bottom"], z + o["top"]; door_ = "door" in o["kind"]; low = o["level"] == "basement"
+        casing(trim, F, -h, h, z0, z1, 0.10 if low else 0.06, sill=not door_, foot=not door_, out=0.030 if low else BOARD)
+        if id.startswith("bedroom-3"): keystone(taupe, F, 0, z1 + 0.012, 4.925, 0.15, 0.045)
+        if id == "study-window": keystone(brown, F, 0, z1 + 0.012, 2.292, 0.17, 0.045)
+    F = wall("y", -0.11, -1); casing(trim, F, -0.8255, 0.8255, 0.0, 2.37, 0.09, sill=False, out=0.066, foot=False); trim.block((-0.92, -0.20, -0.075), (0.92, -0.04, -0.004), chamfer=0.006, skip="z", size=S)
+    # the dormer over the door: a white panel around its window
+    o = OPENINGS["foyer-dormer-window"]; h = o["width"] / 2; z0, z1 = Z["upper"] + o["bottom"], Z["upper"] + o["top"]; e = 0.853
+    for r in ((-e, -h, 3.05, 5.07), (h, e, 3.05, 5.07), (-h, h, 3.05, z0), (-h, h, z1, 5.07)): board(trim, Fd, *r, out=0.020, skip="z" + ("xX" if r[0] == -h else ""))
+    for x, s_ in ((-0.845, -1), (0.846, 1)): F = wall("x", x, s_); a = sorted((s_ * -0.745, s_ * -0.66)); board(trim, F, *a, 3.05, 4.90, out=0.022)
+    keystone(taupe, Fd, 0, z1 + 0.012, 5.06, 0.15, 0.05)
+    o = OPENINGS["study-window"]; h = o["width"] / 2 + 0.06 + 0.012 + 0.19
+    for x in (o["center"][0] - h, o["center"][0] + h): shutter(brown, Fs, x, o["bottom"] - 0.05, o["top"] + 0.05, 0.38)
+    bay(trim, brown); vent(trim, brown); porch(red, mortar, brown, trim, soft, rnd)
+    n = 0.3048; soft.face([(x, y, 2.419) for x, y in ((-5.521, -0.1), (-1.75, -0.1), (-1.75, -0.872), (-5.521, -0.872))], [(x / n, y / n) for x, y in ((-5.521, -0.1), (-1.75, -0.1), (-1.75, -0.872), (-5.521, -0.872))])      # under the bedroom that reaches out over the bay
 
-    # ------------------------------------------------ chimney
-    C = HOUSE["chimney"]; stack = Sheet(); size = material_spec(BRICK2)["size_m"]; B = faces("brick", ""); (x0, x1), (y0, y1), top = C["x"], (C["y"][0] - 0.1, C["y"][1]), C["top"]; e = 0.02
-    for axis, v, s_, b, mv in (("y", y1, 1, 0.0, (1, 2)), ("x", x1, 1, 0.102, (4, 6)), ("x", x0, -1, 0.102, (7, 1)), ("y", y0, -1, 0.0, (2, 8))):
-        F = wall(axis, v, s_); t = coplanar(B, tuple(s_ * q for q in N[axis]), s_ * v); lo_, hi_ = ((x0 - e, x1 + e) if axis == "y" else (y0 - e, y1 + e)); lo_, hi_ = (lo_, hi_) if (s_ > 0) == (axis == "x") else (-hi_, -lo_)
-        k = [[F.back(p) for p in q] for q in t]; z0 = min(p[1] for q in k for p in q); r = Region(t, F, more=[box(lo_, lo_ + 0.05, z0, top), box(hi_ - 0.05, hi_, z0, top)]); bricks(stack, r, max(z0, -0.6), top - 0.134, e, size, mv, bond=b - lo_)
-        P0, P1 = lo_ - 0.018, hi_ + 0.018; bricks(stack, Region(np.zeros((0, 3, 3)), F, more=[box(P0, P1, top - 0.134, top)]), top - 0.134, top, e + 0.018, size, mv, bond=b - P0); stack.face([F(P0, top - 0.134, 0), F(P1, top - 0.134, 0), F(P1, top - 0.134, e + 0.018), F(P0, top - 0.134, e + 0.018)], [(0, 0.001), (0.1, 0.001), (0.1, 0.002), (0, 0.002)])
-    w = [(x0 - 0.045, y0 - 0.045), (x1 + 0.045, y0 - 0.045), (x1 + 0.045, y1 + 0.045), (x0 - 0.045, y1 + 0.045)]; i_ = [(x0 + 0.13, y0 + 0.17), (x1 - 0.13, y0 + 0.17), (x1 - 0.13, y1 - 0.17), (x0 + 0.13, y1 - 0.17)]; uv = lambda *p: [(a / 2, b / 2) for a, b in p]
-    for a in range(4): b = (a + 1) % 4; conc.face([(*w[a], top), (*w[b], top), (*w[b], top + 0.045), (*w[a], top + 0.045)], uv((0, 0), (0.6, 0), (0.6, 0.045), (0, 0.045))); conc.face([(*w[a], top + 0.045), (*w[b], top + 0.045), (*i_[b], top + 0.10), (*i_[a], top + 0.10)], uv(w[a], w[b], i_[b], i_[a]))
-    conc.face([(*p, top) for p in w[::-1]], uv(*w[::-1]))
-    flue = Sheet(); f0, f1 = (x0 + 0.12, y0 + 0.16), (x1 - 0.12, y1 - 0.16)
-    for a, b in (((f0[0], f0[1]), (f1[0], f0[1] + 0.022)), ((f0[0], f1[1] - 0.022), (f1[0], f1[1])), ((f0[0], f0[1] + 0.022), (f0[0] + 0.022, f1[1] - 0.022)), ((f1[0] - 0.022, f0[1] + 0.022), (f1[0], f1[1] - 0.022))): flue.block((*a, top + 0.02), (*b, top + 0.24), chamfer=0.004, skip="z", size=(2, 2))
-    flue.face([(f0[0], f0[1], top + 0.12), (f1[0], f0[1], top + 0.12), (f1[0], f1[1], top + 0.12), (f0[0], f1[1], top + 0.12)], [(0, 0)] * 4)
-    conc.block((x0 - 0.10, y0, -0.8), (x1 + 0.10, y1 + 0.12, -0.10), chamfer=0.012, skip="zy", size=(2, 2))        # the footing it stands on
-
-    side.make("siding", SIDING, flat=True, **OUT); red.make("brick", BRICKS, flat=True, **OUT); tin.block((-0.913, -0.112, -0.012), (0.913, -0.003, 0.0045), chamfer=0.003, size=(0.12, 0.12)); tin.block((-0.913, -0.060, 0.0045), (0.913, -0.046, 0.0055), size=(0.12, 0.12)); tin.make("front-sill", "metal-aluminum-satin", role="dynamic"); stack.make("chimney", BRICK2, flat=True, density=0.7, **OUT); caps.make("brick-cap", BRICK2, **OUT); trim.make("trim-walls", TRIM, **OUT)
-    dark.make("shutters", SHUTTER, **OUT); conc.make("foundation", CONCRETE, density=0.8, **OUT); under.make("under-living", TRIM, density=0.6, **OUT); flue.make("flue", "terracotta-brown", role="dynamic")
+    side.make("siding", SIDING, **OUT); posts.make("corner-posts", SIDING, **OUT); stone.make("stones", STONE, density=1.2, **OUT); mortar.make("mortar", MORTAR, density=0.6, **OUT); base.make("foundation", BLOCK, density=0.7, **OUT); trim.make("trim-walls", TRIM, **OUT)
+    brown.make("trim-brown", BROWN, **OUT); taupe.make("keystones", TAUPE, role="dynamic"); red.make("porch-brick", BRICKS, density=1.2, **OUT); soft.make("soffits-low", SOFFIT, density=0.8, **OUT)

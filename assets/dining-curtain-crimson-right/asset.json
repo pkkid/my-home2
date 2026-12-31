@@ -1,0 +1,36 @@
+{
+  "id": "dining-curtain-crimson-right",
+  "name": "Crimson curtain on rings, right bay window",
+  "size": [
+    0.40,
+    0.08,
+    2.1
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 12000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 12 to 30"
+  ],
+  "estimated": [
+    "depth and hidden sides"
+  ],
+  "moving": [],
+  "size_tolerance": 0.03,
+  "covers": {
+    "say": "curtain",
+    "kind": "slide",
+    "parts": [
+      "cloth",
+      "rings"
+    ],
+    "area": [
+      0.533,
+      1.676
+    ]
+  }
+}

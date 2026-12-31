@@ -1,0 +1,24 @@
+{
+ "id": "kitchen-sink-steel",
+ "name": "Undermount steel sink, wide single bowl with a wire grid",
+ "size": [
+  0.796,
+  0.466,
+  0.225
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 9000
+ },
+ "origin": "floor",
+ "status": "done",
+ "seen": [
+  "video-main 160 to 164"
+ ],
+ "estimated": [
+  "depth"
+ ],
+ "moving": [],
+ "about": "The rim, 0.225, sits right under the counter"
+}

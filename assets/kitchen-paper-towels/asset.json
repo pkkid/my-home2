@@ -1,0 +1,23 @@
+{
+ "id": "kitchen-paper-towels",
+ "name": "Paper towels on a black stand",
+ "size": [
+  0.164,
+  0.164,
+  0.334
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 5000
+ },
+ "origin": "floor",
+ "status": "done",
+ "seen": [
+  "video-main 176"
+ ],
+ "estimated": [
+  "details"
+ ],
+ "moving": []
+}

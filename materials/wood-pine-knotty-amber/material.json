@@ -1,0 +1,20 @@
+{
+  "id": "wood-pine-knotty-amber",
+  "source": "https://polyhaven.com/a/coated_pine_02, recolored and cut into boards by materials/floor-plank-pine-knotty/make.py",
+  "license": "CC0-1.0",
+  "about": "Varnished knotty pine, grain along u, boards about 0.1 m wide along v. Paneling and trim of the basement",
+  "size_m": [
+    1.05,
+    1.05
+  ],
+  "roughness_range": [
+    0.36,
+    0.58
+  ],
+  "normal_strength": 0.45,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

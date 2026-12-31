@@ -1,0 +1,25 @@
+{
+  "id": "art-bedroom-2-hoop",
+  "name": "A leap to the basket, thin black frame",
+  "size": [
+    0.91,
+    0.02,
+    0.61
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-upstairs 48",
+    "video-upstairs 50",
+    "video-upstairs 52"
+  ],
+  "estimated": [
+    "our own design in place of the real picture"
+  ],
+  "moving": []
+}

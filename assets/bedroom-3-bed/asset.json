@@ -1,0 +1,55 @@
+{
+  "id": "bedroom-3-bed",
+  "name": "White bed with an arched headboard of slats",
+  "size": [
+    1.41,
+    2.02,
+    1.12
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 8000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 78",
+    "video-upstairs 97",
+    "video-upstairs 104"
+  ],
+  "estimated": [
+    "frame, hidden by the quilt"
+  ],
+  "moving": [],
+  "seats": [
+    {
+      "position": [
+        -0.32,
+        0.4,
+        0.6
+      ],
+      "facing": 0,
+      "kind": "lie",
+      "eye": 1.02,
+      "stand": [
+        1.1,
+        0
+      ]
+    },
+    {
+      "position": [
+        0.32,
+        0.4,
+        0.6
+      ],
+      "facing": 0,
+      "kind": "lie",
+      "eye": 1.02,
+      "stand": [
+        1.1,
+        0
+      ]
+    }
+  ]
+}

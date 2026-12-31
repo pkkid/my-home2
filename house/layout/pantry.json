@@ -1,0 +1,351 @@
+{
+ "room": "pantry",
+ "items": [
+  {
+   "id": "pantry-shelves",
+   "asset": "kitchen-pantry-shelves",
+   "position": [
+    0.9975,
+    3.861,
+    0.36
+   ],
+   "rotation": 180,
+   "size": [
+    1.153,
+    0.34,
+    1.42
+   ],
+   "look": "Five white shelves, wall to wall",
+   "seen": "never seen open",
+   "basis": "everything guessed",
+   "mount": [
+    0.9975,
+    3.691,
+    0
+   ]
+  },
+  {
+   "id": "pantry-cereal-loops",
+   "asset": "cereal-loops",
+   "position": [
+    0.56,
+    3.8743,
+    1.45
+   ],
+   "rotation": 180,
+   "size": [
+    0.19,
+    0.079,
+    0.304
+   ],
+   "look": "Cereal box, made-up design",
+   "seen": "never seen open",
+   "basis": "staging, chosen to fit",
+   "mount": [
+    0.56,
+    3.87,
+    1.45
+   ],
+   "on": "pantry-shelves",
+   "touches": [
+    "pantry-shelves"
+   ],
+   "solid": false
+  },
+  {
+   "id": "pantry-cereal-flakes",
+   "asset": "cereal-flakes",
+   "position": [
+    0.77,
+    3.8743,
+    1.45
+   ],
+   "rotation": 180,
+   "size": [
+    0.19,
+    0.079,
+    0.304
+   ],
+   "look": "Cereal box, made-up design",
+   "seen": "never seen open",
+   "basis": "staging, chosen to fit",
+   "mount": [
+    0.77,
+    3.87,
+    1.45
+   ],
+   "on": "pantry-shelves",
+   "touches": [
+    "pantry-shelves"
+   ],
+   "solid": false
+  },
+  {
+   "id": "pantry-cereal-clusters",
+   "asset": "cereal-clusters",
+   "position": [
+    0.98,
+    3.8743,
+    1.45
+   ],
+   "rotation": 180,
+   "size": [
+    0.19,
+    0.079,
+    0.304
+   ],
+   "look": "Cereal box, made-up design",
+   "seen": "never seen open",
+   "basis": "staging, chosen to fit",
+   "mount": [
+    0.98,
+    3.87,
+    1.45
+   ],
+   "on": "pantry-shelves",
+   "touches": [
+    "pantry-shelves"
+   ],
+   "solid": false
+  },
+  {
+   "id": "pantry-cereal-moons",
+   "asset": "cereal-moons",
+   "position": [
+    1.1903,
+    3.8743,
+    1.45
+   ],
+   "rotation": 176,
+   "size": [
+    0.19,
+    0.079,
+    0.304
+   ],
+   "look": "Cereal box, made-up design",
+   "seen": "never seen open",
+   "basis": "staging, chosen to fit",
+   "mount": [
+    1.19,
+    3.87,
+    1.45
+   ],
+   "on": "pantry-shelves",
+   "touches": [
+    "pantry-shelves"
+   ],
+   "solid": false
+  },
+  {
+   "id": "pantry-jars",
+   "asset": "jars-glass",
+   "position": [
+    0.76,
+    3.87,
+    1.12
+   ],
+   "rotation": 180,
+   "size": [
+    0.469,
+    0.11,
+    0.222
+   ],
+   "look": "Glass jars with pasta, rice, and beans",
+   "seen": "never seen open",
+   "basis": "staging, chosen to fit",
+   "mount": [
+    0.76,
+    3.87,
+    1.12
+   ],
+   "on": "pantry-shelves",
+   "touches": [
+    "pantry-shelves"
+   ],
+   "solid": false
+  },
+  {
+   "id": "pantry-pasta",
+   "asset": "pasta-bags",
+   "position": [
+    1.28,
+    3.87,
+    1.12
+   ],
+   "rotation": 180,
+   "size": [
+    0.416,
+    0.087,
+    0.28
+   ],
+   "look": "Bags of pasta, made-up labels",
+   "seen": "never seen open",
+   "basis": "staging, chosen to fit",
+   "mount": [
+    1.28,
+    3.87,
+    1.12
+   ],
+   "on": "pantry-shelves",
+   "touches": [
+    "pantry-shelves"
+   ],
+   "solid": false
+  },
+  {
+   "id": "pantry-basket",
+   "asset": "basket-woven",
+   "position": [
+    0.72,
+    3.87,
+    1.78
+   ],
+   "rotation": 180,
+   "size": [
+    0.367,
+    0.27,
+    0.238
+   ],
+   "look": "Woven basket",
+   "seen": "never seen open",
+   "basis": "staging, chosen to fit",
+   "mount": [
+    0.72,
+    3.87,
+    1.78
+   ],
+   "on": "pantry-shelves",
+   "touches": [
+    "pantry-shelves"
+   ],
+   "solid": false
+  },
+  {
+   "id": "pantry-wire",
+   "asset": "basket-wire",
+   "position": [
+    1.27,
+    3.87,
+    1.78
+   ],
+   "rotation": 180,
+   "size": [
+    0.374,
+    0.256,
+    0.196
+   ],
+   "look": "Wire basket with kitchen towels",
+   "seen": "never seen open",
+   "basis": "staging, chosen to fit",
+   "mount": [
+    1.27,
+    3.87,
+    1.78
+   ],
+   "on": "pantry-shelves",
+   "touches": [
+    "pantry-shelves"
+   ],
+   "solid": false
+  },
+  {
+   "id": "pantry-oil",
+   "asset": "bottles-oil-vinegar",
+   "position": [
+    0.65,
+    3.87,
+    0.78
+   ],
+   "rotation": 180,
+   "size": [
+    0.236,
+    0.072,
+    0.285
+   ],
+   "look": "Oil and vinegar",
+   "seen": "never seen open",
+   "basis": "staging, chosen to fit",
+   "mount": [
+    0.65,
+    3.87,
+    0.78
+   ],
+   "on": "pantry-shelves",
+   "touches": [
+    "pantry-shelves"
+   ],
+   "solid": false
+  },
+  {
+   "id": "pantry-stockpot",
+   "asset": "pot-stock-steel",
+   "position": [
+    1.2,
+    3.87,
+    0.78
+   ],
+   "rotation": 180,
+   "size": [
+    0.291,
+    0.231,
+    0.192
+   ],
+   "look": "Stock pot",
+   "seen": "never seen open",
+   "basis": "staging, chosen to fit",
+   "mount": [
+    1.2,
+    3.87,
+    0.78
+   ],
+   "on": "pantry-shelves",
+   "touches": [
+    "pantry-shelves"
+   ],
+   "solid": false
+  },
+  {
+   "id": "pantry-roots",
+   "asset": "basket-woven-roots",
+   "position": [
+    0.98,
+    3.87,
+    0.42
+   ],
+   "rotation": 180,
+   "size": [
+    0.367,
+    0.27,
+    0.238
+   ],
+   "look": "Basket of potatoes and onions",
+   "seen": "never seen open",
+   "basis": "staging, chosen to fit",
+   "mount": [
+    0.98,
+    3.87,
+    0.42
+   ],
+   "on": "pantry-shelves",
+   "touches": [
+    "pantry-shelves"
+   ],
+   "solid": false
+  }
+ ],
+ "art": [],
+ "inside": [],
+ "finishes": {
+  "walls": {
+   "front": "#a49d95",
+   "back": "#a49d95",
+   "left": "#a49d95",
+   "right": "#a49d95"
+  },
+  "ceiling": "#efede8",
+  "floor_material": "tile-floor-slate-plank"
+ },
+ "trim": {
+  "baseboard": 0.13
+ }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "bedroom-2-bed",
+  "name": "Queen bed in dark gray cloth with a shelf in the headboard",
+  "size": [
+    1.63,
+    2.2,
+    1.16
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 40000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 30",
+    "video-upstairs 32",
+    "video-upstairs 33",
+    "video-upstairs 58"
+  ],
+  "estimated": [
+    "foot end",
+    "depth of the shelf"
+  ],
+  "moving": [],
+  "seats": [
+    {
+      "position": [
+        -0.38,
+        0.4,
+        0.6
+      ],
+      "facing": 0,
+      "kind": "lie",
+      "eye": 1.02,
+      "stand": [
+        -1.15,
+        0
+      ]
+    },
+    {
+      "position": [
+        0.38,
+        0.4,
+        0.6
+      ],
+      "facing": 0,
+      "kind": "lie",
+      "eye": 1.02,
+      "stand": [
+        -1.15,
+        0
+      ]
+    }
+  ],
+  "shelves": [
+    {
+      "name": "headboard",
+      "z": 0.952,
+      "min": [
+        -0.74,
+        0.95
+      ],
+      "max": [
+        0.74,
+        1.06
+      ],
+      "clear": 0.125
+    }
+  ]
+}

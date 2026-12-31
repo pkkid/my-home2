@@ -1,0 +1,37 @@
+{
+  "id": "bedroom-3-shade",
+  "name": "Gray cellular shade",
+  "size": [
+    0.788,
+    0.04,
+    0.15
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 97",
+    "video-upstairs 100",
+    "video-upstairs 102"
+  ],
+  "estimated": [
+    "stack height"
+  ],
+  "moving": [],
+  "covers": {
+    "say": "shade",
+    "kind": "drop",
+    "parts": [
+      "cloth",
+      "rail"
+    ],
+    "area": [
+      0.788,
+      1.5739999999999998
+    ]
+  }
+}

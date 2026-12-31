@@ -1,0 +1,154 @@
+{
+ "room": "basement-hall",
+ "items": [
+  {
+   "id": "basement-hall-chest",
+   "asset": "basement-chest-fretwork",
+   "position": [
+    0.045,
+    2.088,
+    -2.638
+   ],
+   "rotation": 0,
+   "size": [
+    0.95,
+    0.45,
+    0.74
+   ],
+   "look": "Dark chest with fretwork doors",
+   "seen": "B 16, 20",
+   "basis": "estimate +/- 0.1"
+  },
+  {
+   "id": "basement-hall-frame",
+   "asset": "picture-frame-tabletop-black",
+   "position": [
+    -0.175,
+    2.218,
+    -1.898
+   ],
+   "rotation": 12,
+   "size": [
+    0.27,
+    0.07,
+    0.22
+   ],
+   "look": "Black frame, plain landscape instead of the historic photo",
+   "seen": "B 20",
+   "basis": "estimate +/- 0.1",
+   "on": "basement-hall-chest",
+   "touches": [
+    "basement-hall-chest"
+   ]
+  },
+  {
+   "id": "basement-hall-book",
+   "asset": "books-two-flat",
+   "position": [
+    0.245,
+    2.068,
+    -1.898
+   ],
+   "rotation": -8,
+   "size": [
+    0.225,
+    0.153,
+    0.05
+   ],
+   "look": "Two books",
+   "seen": "B 20",
+   "basis": "estimate +/- 0.1",
+   "on": "basement-hall-chest",
+   "touches": [
+    "basement-hall-chest"
+   ]
+  },
+  {
+   "id": "basement-hall-outlet",
+   "asset": "outlet-white",
+   "position": [
+    -0.6,
+    2.3125,
+    -2.3752
+   ],
+   "rotation": 0,
+   "size": [
+    0.07,
+    0.0069,
+    0.1144
+   ],
+   "look": "Outlet",
+   "seen": "",
+   "basis": "guess",
+   "mount": [
+    -0.6,
+    2.316,
+    -2.318
+   ]
+  }
+ ],
+ "art": [
+  {
+   "id": "basement-town",
+   "wall": "front",
+   "center": [
+    0.25,
+    0.198,
+    -1.138
+   ],
+   "size": [
+    0.75,
+    0.62
+   ],
+   "picture": "Naive painting of a small town, bronze frame, tan mat",
+   "look": "Naive painting of a small town, bronze frame, tan mat",
+   "source": "video-basement 4, 8"
+  },
+  {
+   "id": "basement-newspaper",
+   "wall": "back",
+   "center": [
+    0.0,
+    2.316,
+    -1.088
+   ],
+   "size": [
+    0.76,
+    0.62
+   ],
+   "picture": "Old newspaper page behind a red mat, black frame. Made up paper and moon landing headline",
+   "look": "Old newspaper page behind a red mat, black frame. Made up paper and moon landing headline",
+   "source": "stand-in, video-basement 24"
+  },
+  {
+   "id": "basement-falls",
+   "wall": "left",
+   "center": [
+    -2.57,
+    3.16,
+    -1.138
+   ],
+   "size": [
+    0.29,
+    0.25
+   ],
+   "picture": "Small picture of a waterfall, white frame",
+   "look": "Small picture of a waterfall, white frame",
+   "source": "stand-in, video-basement 12, 24"
+  }
+ ],
+ "inside": [],
+ "finishes": {
+  "walls": {
+   "front": "#8f9f88",
+   "back": "#8f9f88",
+   "left": "#8f9f88",
+   "right": "#8f9f88"
+  },
+  "ceiling": "#efede8",
+  "floor_material": "floor-plank-dark"
+ },
+ "trim": {
+  "baseboard": 0.09
+ }
+}

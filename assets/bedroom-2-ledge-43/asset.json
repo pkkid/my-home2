@@ -1,0 +1,26 @@
+{
+  "id": "bedroom-2-ledge-43",
+  "name": "Dark walnut ledge with a low lip, 43 cm",
+  "size": [
+    0.43,
+    0.12,
+    0.052
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 900
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-upstairs 44.5",
+    "video-upstairs 46",
+    "video-upstairs 50"
+  ],
+  "estimated": [
+    "depth"
+  ],
+  "moving": [],
+  "about": "Origin: middle of the back on the wall, at the top of the board"
+}

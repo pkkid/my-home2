@@ -1,0 +1,23 @@
+{
+  "id": "great-room-birds",
+  "name": "Three slim white birds on wire legs",
+  "size": [
+    0.42,
+    0.09,
+    0.41
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6500
+  },
+  "status": "done",
+  "seen": [
+    "video-main 95-133"
+  ],
+  "estimated": [
+    "depth"
+  ],
+  "moving": [],
+  "size_tolerance": 0.2
+}

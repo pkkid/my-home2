@@ -1,0 +1,23 @@
+{
+  "id": "dining-curtain-rod-iron",
+  "name": "Short black iron curtain rod with ball ends",
+  "size": [
+    0.82,
+    0.08,
+    0.066
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4000
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-main 12 to 30"
+  ],
+  "estimated": [
+    "depth and hidden sides"
+  ],
+  "moving": []
+}

@@ -2,8 +2,10 @@
 import { chores } from './chores';
 import { touch, type Controls } from './engine/controls';
 import { PEOPLE } from './engine/people';
+import type { SceneConfig } from './engine/scene';
 import type { World } from './engine/world';
 import type { Entrance } from './entrance';
+import { FLOORS, on } from './house';
 import { talk } from './lines';
 import type { Panel } from './panel';
 import type { VoiceChat } from './voice';
@@ -19,11 +21,11 @@ const KEYS: Key[] = [
   ['Shift', 'Hurry'],
   ['Space', 'Jump'],
   ['C', 'Duck, hold: lower, lie'],
-  ['X', 'Hiding poses'],
-  ['V', 'Wave'],
-  ['Tab', 'Needs, hold: pointer'],
-  ['T', 'To do'],
+  ...(on.games ? [['X', 'Hiding poses'] as Key] : []),
+  ...(on.needs ? [['Tab', 'Needs, hold: pointer'] as Key] : []),
+  ...(on.chores ? [['T', 'To do'] as Key] : []),
 ];
+const WAVE: Key = ['V', 'Wave'];
 const FINGERS: Key[] = [
   ['Drag', 'Look around'],
   ['Stick', 'Walk'],
@@ -60,7 +62,12 @@ function list(all: Key[]) {
 
 /** Before the house is there. guests: others may be in it. */
 export function firstKeys(guests: boolean) {
-  const more: Key[] = [...(guests ? [['H', 'Hide and seek'] as Key] : []), ['N', 'Time of day'], ['M', 'Sound']];
+  const more: Key[] = [
+    ...(guests ? [WAVE] : []),
+    ...(guests && on.games ? [['H', 'Hide and seek'] as Key] : []),
+    ['N', 'Time of day'],
+    ['M', 'Sound'],
+  ];
   list(touch ? FINGERS : [...KEYS, ...more]);
 }
 
@@ -81,6 +88,8 @@ interface Parts {
     quiet: () => boolean;
     /** Moving the furniture, in development only. */
     furniture: () => { on: boolean; toggle: () => void } | null;
+    /** Jumps to one of the places, and settles once everything there is loaded. */
+    visit: (camera: string) => Promise<void>;
   };
 }
 
@@ -102,6 +111,7 @@ export class Pause {
     controls.freed = () => {
       if (!parts.reads()) this.begin();
     };
+    this.places(parts.world.cfg.places ?? []);
     addEventListener('keydown', e => this.key(e));
     const go = () => (this.on ? this.end() : controls.enter());
     $('enter').onclick = () => (voice && !chores.tour ? voice.before(go) : go());
@@ -118,6 +128,7 @@ export class Pause {
     if (this.on) {
       if (!again()) return;
       if (!esc) this.acts().find(a => a[2] === e.code)?.[3]!();
+      else if (!$('places').hidden) this.look(false);
       else if (performance.now() - this.since > 250) this.end(false); // the browser gives no mouse for Esc, so the first step or click takes it
     } else if (esc && !shut()) {
       if (panel.shut()) $('view').focus();
@@ -128,6 +139,7 @@ export class Pause {
   begin() {
     if (this.on) return;
     this.on = true;
+    this.look(false);
     this.parts.controls.hold(true);
     this.since = performance.now();
     document.exitPointerLock?.();
@@ -135,7 +147,7 @@ export class Pause {
     this.face();
     this.parts.door?.rest();
     $<HTMLButtonElement>('esc').disabled = false;
-    $('enter').textContent = 'Back to it';
+    $('enter').textContent = 'Walk on';
     this.rows();
     $('start').classList.add('again');
     $('start').classList.remove('gone');
@@ -146,10 +158,60 @@ export class Pause {
   end(grab = true) {
     if (!this.on) return;
     this.on = false;
+    this.look(false);
     const { controls } = this.parts;
     controls.hold(false);
     if (grab) controls.enter();
     else controls.resume();
+  }
+
+  /** All places of the house by floor. A click on one jumps there. */
+  private places(all: NonNullable<SceneConfig['places']>) {
+    const { world, acts } = this.parts;
+    const there = all.filter(p => world.cfg.cameras[p.camera]);
+    const floor = (p: (typeof all)[number]) => p.floor ?? '';
+    const floors = [...new Set([...FLOORS, ...there.map(floor)])].filter(f => there.some(p => floor(p) === f));
+    $('where').hidden = !there.length;
+    $('where').onclick = () => {
+      if (again()) this.look(!!$('places').hidden);
+    };
+    let busy = false;
+    $('places').replaceChildren(
+      ...floors.map(f => {
+        const group = document.createElement('section');
+        const head = document.createElement('h2');
+        head.textContent = f;
+        group.append(
+          head,
+          ...there
+            .filter(p => floor(p) === f)
+            .map(p => {
+              const b = document.createElement('button');
+              b.textContent = p.name;
+              b.dataset.camera = p.camera;
+              b.onclick = async () => {
+                if (busy || !again()) return;
+                busy = true;
+                b.classList.add('going');
+                await acts.visit(p.camera).finally(() => {
+                  busy = false;
+                  b.classList.remove('going');
+                });
+                this.end();
+              };
+              return b;
+            }),
+        );
+        return group;
+      }),
+    );
+  }
+  /** Shows the places instead of the keys, or the keys again. */
+  private look(on: boolean) {
+    $('places').hidden = !on;
+    $('start').classList.toggle('places', on);
+    $('where').textContent = on ? 'Back' : 'Places';
+    if (on) $('places').querySelector('button')?.focus();
   }
 
   /** The picture of the visitor's character. */
@@ -191,6 +253,7 @@ export class Pause {
     else
       list([
         ...KEYS.filter(k => k[0] !== 'T' || !tour),
+        ...(this.parts.door ? [WAVE] : []),
         ...(voice && !tour ? voice.keys : []),
         ...this.acts(),
         ...(import.meta.env.DEV ? [['F1', 'Note to the developers'] as Key] : []),

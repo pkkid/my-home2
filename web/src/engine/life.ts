@@ -6,6 +6,7 @@ import { Clouds } from './clouds';
 import { touch } from './controls';
 import { Fireflies } from './fireflies';
 import type { Room } from './materials';
+import { on } from '../house';
 import type { World } from './world';
 
 export class Life {
@@ -69,6 +70,7 @@ export class Life {
       for (const [n, o] of objects) if (n.startsWith('passing-car/')) o.visible = false;
       return;
     }
+    if (!on.car || !objects.has('passing-car/car-body')) return;
     this.car = new Car({
       scene: world.scene,
       objects,

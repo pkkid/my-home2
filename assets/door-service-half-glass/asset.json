@@ -1,0 +1,19 @@
+{
+  "id": "door-service-half-glass",
+  "name": "White steel back door of the garage, 3 x 3 panes above two panels. It stays shut",
+  "size": [
+    0.9430000185966492,
+    0.2280000001192093,
+    2.117000102996826
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "origin": "custom",
+  "seen": "video-outside 106 to 109, 145 to 148",
+  "estimated": "panels, inside",
+  "moving": [],
+  "status": "done"
+}

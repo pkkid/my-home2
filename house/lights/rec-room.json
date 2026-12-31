@@ -1,0 +1,162 @@
+{
+ "lights": [
+  {
+   "id": "rec-room-pendant",
+   "asset": "rec-room-pendant",
+   "mount": [
+    -0.2,
+    5.4,
+    -0.323
+   ],
+   "rotation": 0,
+   "room": "rec-room",
+   "kind": "pendant",
+   "position": [
+    -0.2,
+    5.4,
+    -0.683
+   ],
+   "bulbs": 1,
+   "lumens": 1100,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Zinc lantern on a chain under the joists",
+   "basis": "read from the video +/- 0.15"
+  },
+  {
+   "id": "rec-room-lamp-barrel",
+   "asset": "rec-room-student-lamp",
+   "mount": [
+    1.62,
+    4.1,
+    -1.778
+   ],
+   "rotation": 0,
+   "room": "rec-room",
+   "kind": "table",
+   "position": [
+    1.62,
+    4.1,
+    -1.358
+   ],
+   "bulbs": 2,
+   "lumens": 800,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [],
+   "look": "Brass lamp with two arms and an oval tan shade",
+   "basis": "read from the video +/- 0.15"
+  },
+  {
+   "id": "rec-room-lamp-pedestal",
+   "asset": "rec-room-brass-lamp",
+   "mount": [
+    1.46,
+    7.14,
+    -1.938
+   ],
+   "rotation": 0,
+   "room": "rec-room",
+   "kind": "table",
+   "position": [
+    1.46,
+    7.14,
+    -1.378
+   ],
+   "bulbs": 1,
+   "lumens": 800,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [],
+   "look": "Turned brass table lamp with a white shade",
+   "basis": "read from the video +/- 0.15"
+  },
+  {
+   "id": "rec-room-lamp-sofa",
+   "asset": "rec-room-brass-lamp",
+   "mount": [
+    5.9,
+    3.637,
+    -2.038
+   ],
+   "rotation": 0,
+   "room": "rec-room",
+   "kind": "table",
+   "position": [
+    5.9,
+    3.637,
+    -1.478
+   ],
+   "bulbs": 1,
+   "lumens": 800,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [],
+   "look": "Turned brass table lamp with a white shade",
+   "basis": "read from the video +/- 0.15"
+  }
+ ],
+ "switches": [
+  {
+   "id": "rec-room-switch",
+   "asset": "switch-plate-toggle-single",
+   "room": "rec-room",
+   "wall": "front wall, beside the hall door",
+   "position": [
+    -1.96,
+    3.691,
+    -1.438
+   ],
+   "levers": [
+    {
+     "runs": [
+      "rec-room-pendant",
+      "rec-room-lamp-barrel",
+      "rec-room-lamp-pedestal",
+      "rec-room-lamp-sofa"
+     ]
+    }
+   ],
+   "style": "white single plate",
+   "lights": [
+    "rec-room-pendant",
+    "rec-room-lamp-barrel",
+    "rec-room-lamp-pedestal",
+    "rec-room-lamp-sofa"
+   ]
+  },
+  {
+   "id": "rec-room-switch-outside",
+   "asset": "switch-plate-toggle-double",
+   "room": "rec-room",
+   "wall": "back wall, left of the sliding door",
+   "position": [
+    -1.69,
+    7.544,
+    -1.438
+   ],
+   "levers": [
+    {
+     "runs": [
+      "ext-patio-lantern"
+     ]
+    },
+    {
+     "runs": [
+      "deck-string-1",
+      "deck-string-2",
+      "deck-string-3"
+     ]
+    }
+   ],
+   "style": "white double plate",
+   "lights": [
+    "ext-patio-lantern",
+    "deck-string-1",
+    "deck-string-2",
+    "deck-string-3"
+   ]
+  }
+ ]
+}

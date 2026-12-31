@@ -1,0 +1,28 @@
+{
+ "id": "garden-shed-tan",
+ "name": "Tan resin garden shed, closed",
+ "size": [
+  3.24,
+  2.75,
+  2.48
+ ],
+ "size_tolerance": 0.1,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 12000
+ },
+ "origin": "floor",
+ "status": "draft",
+ "seen": [
+  "video-outside 1:32",
+  "video-outside 1:58",
+  "video-outside 2:00"
+ ],
+ "estimated": [
+  "Back and sides, size within 30 cm"
+ ],
+ "moving": [],
+ "opens": [],
+ "seats": []
+}

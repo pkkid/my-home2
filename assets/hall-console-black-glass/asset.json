@@ -1,0 +1,23 @@
+{
+  "id": "hall-console-black-glass",
+  "name": "Black console table with a glass top",
+  "size": [
+    1.1,
+    0.4,
+    0.76
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-basement 1"
+  ],
+  "estimated": [
+    "lower shelf"
+  ],
+  "moving": []
+}

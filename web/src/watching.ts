@@ -31,7 +31,7 @@ export class Watching {
     const center = toThree(screen.cfg.center);
     const eye = camera.position;
     for (const [k, v] of streams) if (k !== screen) v.stop();
-    const stream = streams.get(screen) ?? new Stream(screen.mesh, this.videos ? (screen.cfg.room ?? 'living') : null);
+    const stream = streams.get(screen) ?? new Stream(screen.mesh, this.videos ? (screen.cfg.room ?? '') : null);
     streams.set(screen, stream);
     screen.next = stream.failed ? undefined : () => stream.next();
     const mute = quiet || world.headset.on;

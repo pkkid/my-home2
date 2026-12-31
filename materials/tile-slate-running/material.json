@@ -1,0 +1,16 @@
+{
+  "id": "tile-slate-running",
+  "note": "Split slate wall tile, 0.1545 x 0.07725 pitch, running bond along u, a joint at v 0. Kitchen back splash. Made by materials/tile-slate-running/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    1.545,
+    1.545
+  ],
+  "texels_per_m": 1300,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

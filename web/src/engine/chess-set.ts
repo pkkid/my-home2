@@ -128,9 +128,10 @@ export class ChessSet {
   constructor(
     private world: World,
     at: number[],
+    private chunk: string,
   ) {
     const { root } = this;
-    const kept = world.kept.get('living')!;
+    const kept = world.kept.get(chunk)!;
     const room = world.plan.roomAt(new THREE.Vector3(at[0], at[2] + 0.3, -at[1])) ?? world.plan.outside;
     root.position.set(at[0], at[2], -at[1]);
     root.rotation.y = THREE.MathUtils.degToRad(at[3]);
@@ -189,7 +190,7 @@ export class ChessSet {
   }
   private adopt(m: THREE.Mesh) {
     m.updateMatrixWorld(true);
-    this.world.view.include('living', m);
+    this.world.view.include(this.chunk, m);
   }
 
   /** Cuts the two joined shapes into 32 pieces, by the square every triangle stands on, and takes them out of the joined shadows of the room, too. */

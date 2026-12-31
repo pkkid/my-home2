@@ -1,0 +1,37 @@
+{
+  "id": "great-room-fan",
+  "name": "Ceiling fan: brushed nickel, long rod, five espresso blades, four frosted bells",
+  "size": [
+    1.27,
+    1.22,
+    0.879
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 27000
+  },
+  "status": "done",
+  "seen": [
+    "video-main 95-133"
+  ],
+  "estimated": [
+    "rod length +/- 5 cm"
+  ],
+  "moving": [
+    {
+      "object": "spin",
+      "type": "spin",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "travel": 360,
+      "default": 0
+    }
+  ],
+  "origin": "ceiling",
+  "size_tolerance": 0.06,
+  "span": 1.32
+}

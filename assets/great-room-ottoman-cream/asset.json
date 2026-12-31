@@ -1,0 +1,23 @@
+{
+  "id": "great-room-ottoman-cream",
+  "name": "Cream ottoman",
+  "size": [
+    0.76,
+    0.56,
+    0.45
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "status": "done",
+  "seen": [
+    "video-main 95-133"
+  ],
+  "estimated": [
+    "exact size"
+  ],
+  "moving": [],
+  "size_tolerance": 0.03
+}

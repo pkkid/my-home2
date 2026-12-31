@@ -1,0 +1,19 @@
+{
+  "id": "window-dining-center",
+  "name": "Middle window of the dining bay, 4 x 2 panes in each sash",
+  "size": [
+    1.2619999647140503,
+    0.17100000381469727,
+    1.8200000524520874
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "origin": "custom",
+  "seen": "video-main 14 to 18, video-outside 10 to 24",
+  "estimated": "depth in the wall, locks",
+  "moving": [],
+  "status": "done"
+}

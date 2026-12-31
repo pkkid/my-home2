@@ -1,5 +1,6 @@
 // The small sounds of living in a house: steps on whatever is under the feet, doors that catch, chairs that slide, and machines that hum close by.
 import * as THREE from 'three/webgpu';
+import { ROOMS } from '../house';
 import { WOES } from '../needs';
 import type { Hearing } from './hearing';
 import { Cover } from './covers';
@@ -10,12 +11,12 @@ import type { Floor, SoundName, Sounds, Veil } from './sound';
 /** What a floor sounds like, by its material. The first line that fits counts. */
 const FLOORS: [RegExp, Floor][] = [
   [/^(rug-|mat-|carpet-|print-cat-runner|fabric-|plush-|cloth-|fleece-|knit-|leather-|velvet-)/, 'rug'],
-  [/^(floor-garage|concrete|metal-|enamel-|iron-)/, 'concrete'],
-  [/^(tile-|granite-|marble-|quartz-|porcelain-|ceramic-)/, 'tile'],
+  [/^(floor-garage|floor-concrete|floor-epoxy|concrete|metal-|enamel-|iron-)/, 'concrete'],
+  [/^(tile-|floor-tile|floor-slate|granite-|marble-|quartz-|porcelain-|ceramic-)/, 'tile'],
   [/^(shingle-|roof-)/, 'roof'],
   [/^gravel-/, 'gravel'],
   [/^asphalt-/, 'asphalt'],
-  [/^(paver|brick-|stone-|mosaic-)/, 'paver'],
+  [/^(paver|brick-|stone-|river-stone|fieldstone|coping-|mosaic-)/, 'paver'],
   [/^(decking-|paint-deck|poly-lumber|lumber-|timber-)/, 'deck'],
   [/^plywood-/, 'hollow'],
   [/^(ground-|soil-|wood-chips|leaf-|leaves-|petal-)/, 'grass'],
@@ -51,12 +52,17 @@ export class Foley {
     const id: string =
       ((s?.object as THREE.Mesh | undefined)?.material as THREE.Material | undefined)?.userData?.id ?? '';
     const zone = this.world.zone(new THREE.Vector3(p.x, p.y + 1, p.z));
-    const kind = FLOORS.find(([fits]) => fits.test(id))?.[1] ?? (zone ? 'wood' : 'grass');
-    if (zone && /grass|gravel|paver|asphalt/.test(kind)) return zone === 'garage' ? 'concrete' : 'wood'; // the edge of a room, where the ground under the house shows
+    const kind = FLOORS.find(([fits]) => fits.test(id.replace(/^outside-/, '')))?.[1] ?? this.bare(zone);
+    if (zone && /grass|gravel|paver|asphalt/.test(kind)) return this.bare(zone); // the edge of a room, where the ground under the house shows
     if (zone === 'shed' && (kind === 'wood' || kind === 'deck')) return 'hollow';
     return zone && Math.abs(rose) > 0.1 && Math.abs(rose) < 0.95 && (kind === 'wood' || /^mat-tread/.test(id))
       ? 'stairs'
       : kind; // indoors, a few treads at a time
+  }
+  /** What the floor of a room is made of, where nothing else says it. */
+  private bare(zone: string): Floor {
+    if (!zone) return 'grass';
+    return ROOMS.tile.includes(zone) ? 'tile' : ROOMS.concrete.includes(zone) ? 'concrete' : 'wood';
   }
   private veil(p: THREE.Vector3): Veil | undefined {
     const v = this.world.hearing?.of(this.world.zone(new THREE.Vector3(p.x, p.y + 1, p.z)));
@@ -220,7 +226,7 @@ export class Foley {
   /** A chair starts to slide. Office chairs roll. */
   chair(item: string, at: THREE.Vector3, out: boolean) {
     const p = at.clone();
-    const rolls = /gaming|office-chair-(front|back)$|^family-office/.test(item);
+    const rolls = /gaming|office-chair|desk-chair/.test(item);
     const floor = this.under(p);
     const soft = floor === 'rug' ? 0.45 : 1;
     this.world.sounds.play(

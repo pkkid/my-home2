@@ -1,0 +1,22 @@
+{
+  "id": "study-yucca-tall",
+  "name": "Tall yucca in a green pot",
+  "size": [
+    0.84,
+    0.81,
+    1.56
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 14000
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-main 83, 87"
+  ],
+  "estimated": [],
+  "moving": [],
+  "size_tolerance": 0.12
+}

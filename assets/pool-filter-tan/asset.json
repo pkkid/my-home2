@@ -1,0 +1,26 @@
+{
+ "id": "pool-filter-tan",
+ "name": "Sand filter of the pool",
+ "size": [
+  0.64,
+  0.64,
+  0.96
+ ],
+ "size_tolerance": 0.1,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 12000
+ },
+ "origin": "floor",
+ "status": "draft",
+ "seen": [
+  "video-outside 0:50"
+ ],
+ "estimated": [
+  "Valve"
+ ],
+ "moving": [],
+ "opens": [],
+ "seats": []
+}

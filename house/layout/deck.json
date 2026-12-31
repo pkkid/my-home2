@@ -1,0 +1,137 @@
+{
+ "room": "deck",
+ "items": [
+  {
+   "id": "deck-table",
+   "asset": "outside-table-mesh-black",
+   "position": [
+    2.0,
+    10.05,
+    -0.12
+   ],
+   "rotation": 0,
+   "size": [
+    1.22,
+    1.22,
+    0.74
+   ],
+   "look": "Round table of black metal, light falls through its top. An umbrella foot under it",
+   "seen": "video-main 144, video-outside 59",
+   "basis": "measured +/- 0.25"
+  },
+  {
+   "id": "deck-chair-1",
+   "asset": "patio-chair-black-cast",
+   "position": [
+    2.0,
+    9.25,
+    -0.12
+   ],
+   "rotation": 180,
+   "size": [
+    0.62,
+    0.8,
+    0.91
+   ],
+   "look": "Black cast metal, pushed in",
+   "seen": "video-main 144 shows the table alone, for the winter",
+   "basis": "guess"
+  },
+  {
+   "id": "deck-chair-2",
+   "asset": "patio-chair-black-cast",
+   "position": [
+    2.8,
+    10.05,
+    -0.12
+   ],
+   "rotation": 270,
+   "size": [
+    0.62,
+    0.8,
+    0.91
+   ],
+   "look": "Black cast metal, pushed in",
+   "seen": "video-main 144 shows the table alone, for the winter",
+   "basis": "guess"
+  },
+  {
+   "id": "deck-chair-3",
+   "asset": "patio-chair-black-cast",
+   "position": [
+    2.0,
+    10.850000000000001,
+    -0.12
+   ],
+   "rotation": 0,
+   "size": [
+    0.62,
+    0.8,
+    0.91
+   ],
+   "look": "Black cast metal, pushed in",
+   "seen": "video-main 144 shows the table alone, for the winter",
+   "basis": "guess"
+  },
+  {
+   "id": "deck-chair-4",
+   "asset": "patio-chair-black-cast",
+   "position": [
+    1.2,
+    10.05,
+    -0.12
+   ],
+   "rotation": 90,
+   "size": [
+    0.62,
+    0.8,
+    0.91
+   ],
+   "look": "Black cast metal, pushed in",
+   "seen": "video-main 144 shows the table alone, for the winter",
+   "basis": "guess"
+  },
+  {
+   "id": "deck-grill",
+   "asset": "grill-gas-black",
+   "position": [
+    2.95,
+    8.36,
+    -0.12
+   ],
+   "rotation": 180,
+   "size": [
+    1.12,
+    0.65,
+    1.18
+   ],
+   "look": "Gas grill with its lid closed. In the video it stands under a dark cover",
+   "seen": "video-outside 59",
+   "basis": "guess for what is under the cover"
+  },
+  {
+   "id": "outlet-deck",
+   "asset": "outside-outlet-cover-gray",
+   "position": [
+    1.85,
+    7.931,
+    0.258
+   ],
+   "rotation": 180,
+   "size": [
+    0.08,
+    0.062,
+    0.125
+   ],
+   "look": "Outdoor outlet",
+   "seen": "",
+   "basis": "guess",
+   "mount": [
+    1.85,
+    7.9,
+    0.32
+   ],
+   "solid": false
+  }
+ ]
+}

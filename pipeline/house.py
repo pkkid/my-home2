@@ -121,7 +121,7 @@ def check():
             for g in solid[i + 1:]:
                 if min(top(f), top(g)) - max(low(f), low(g)) > 0.02 and piece(f).buffer(-0.02).intersection(piece(g).buffer(-0.02)).area > 0.005 and g["id"] not in f.get("touches", []) and f["id"] not in g.get("touches", []): bad.append(f"{r}: {f['id']} and {g['id']} overlap")
             for o in OPENINGS:
-                if r not in o["rooms"]: continue
+                if r not in o["rooms"] or o.get("opens") == "no": continue
                 for s in swept(o):
                     if low(f) - H["levels"][ROOMS[r]["level"]]["z"] < 2 and s.buffer(-0.03).intersection(piece(f)).area > 0.01: bad.append(f"{r}: {o['id']} swings into {f['id']}")
     return bad, notes

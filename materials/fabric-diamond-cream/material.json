@@ -1,0 +1,16 @@
+{
+  "id": "fabric-diamond-cream",
+  "source": "drawn by materials/fabric-suede-cream/make.py",
+  "license": "made for this project",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  },
+  "size_m": [
+    0.24,
+    0.24
+  ],
+  "roughness": 0.9,
+  "normal_strength": 1.0,
+  "texels_per_m": 4267
+}

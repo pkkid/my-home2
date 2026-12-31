@@ -162,9 +162,9 @@ def cam_lock(P, x, y, z, mat=VINYL):
     P.put("lock", box("l", (x + 0.004, y + 0.003, z + 0.0105), (x + 0.036, y + 0.0115, z + 0.0165), mat, bevel=0.0025, role="dynamic"))
 
 
-def double_hung(P, x0, z0, x1, z1, bars, width=0.034, bottom=0.062, locks=1):
+def double_hung(P, x0, z0, x1, z1, bars, width=0.034, bottom=0.062, locks=1, back=WALL + 0.012):
     """Lower sash on the room side, upper one behind it, passing at the middle."""
-    frame(P, rect(x0, z0, x1, z1), width); a, b, lo, hi = x0 + width, x1 - width, z0 + width, z1 - width; mid = (lo + hi) / 2 + 0.006; r = 0.042
+    frame(P, rect(x0, z0, x1, z1), width, back=back); a, b, lo, hi = x0 + width, x1 - width, z0 + width, z1 - width; mid = (lo + hi) / 2 + 0.006; r = 0.042
     sash(P, uneven(a, mid - 0.017, b, hi, r, bottom=0.034), r, 0.034, bars=bars); sash(P, uneven(a, lo, b, mid + 0.017, r, bottom=bottom, top=0.034), r, 0.0, bars=bars)
     P.put("frame-in", ledge("lift", a + 0.05, b - 0.05, P.y + 0.0005, soft([(0, lo + 0.028), (0.007, lo + 0.034), (0.010, lo + 0.040), (0.010, lo + 0.043), (0, lo + 0.043)], 0.001), VINYL, caps=False))
     for k in range(locks): cam_lock(P, a + (b - a) * (k + 0.5) / locks, 0.0, mid + 0.017)

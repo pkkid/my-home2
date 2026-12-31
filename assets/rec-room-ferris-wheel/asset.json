@@ -1,0 +1,25 @@
+{
+ "id": "rec-room-ferris-wheel",
+ "name": "Ferris wheel model of thin plywood",
+ "size": [
+  0.162,
+  0.036,
+  0.193
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 7000
+ },
+ "origin": "floor",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 175 to 275"
+ ],
+ "estimated": [
+  "back, underside, exact size"
+ ],
+ "moving": [],
+ "loose": true
+}

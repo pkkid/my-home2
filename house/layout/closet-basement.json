@@ -1,0 +1,56 @@
+{
+ "room": "closet-basement",
+ "items": [
+  {
+   "id": "closet-basement-shelves",
+   "asset": "shelf-pine-open",
+   "position": [
+    -3.55,
+    0.927,
+    -2.638
+   ],
+   "rotation": 0,
+   "size": [
+    0.58,
+    0.3,
+    1.65
+   ],
+   "look": "Open pine shelf. Inside never filmed",
+   "seen": "",
+   "basis": "ours"
+  },
+  {
+   "id": "closet-basement-box",
+   "asset": "storage-box-lid-gray",
+   "position": [
+    -2.75,
+    0.9,
+    -2.638
+   ],
+   "rotation": 0,
+   "size": [
+    0.38,
+    0.28,
+    0.2
+   ],
+   "look": "One box",
+   "seen": "",
+   "basis": "ours"
+  }
+ ],
+ "art": [],
+ "inside": [],
+ "finishes": {
+  "walls": {
+   "front": "#8f9f88",
+   "back": "#8f9f88",
+   "left": "#8f9f88",
+   "right": "#8f9f88"
+  },
+  "ceiling": "#efede8",
+  "floor_material": "floor-plank-dark"
+ },
+ "trim": {
+  "baseboard": 0.09
+ }
+}

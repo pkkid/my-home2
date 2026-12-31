@@ -72,7 +72,7 @@ export class Headset {
             : {
                 label: () => 'Put on the VR headset',
                 use: () => {
-                  if (this.world.power.try('living')) this.wear();
+                  if (this.world.power.try(this.world.where)) this.wear();
                 },
               },
         );

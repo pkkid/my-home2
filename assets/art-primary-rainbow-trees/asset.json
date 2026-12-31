@@ -1,0 +1,23 @@
+{
+ "id": "art-primary-rainbow-trees",
+ "name": "Canvas, trees in all colors by the water",
+ "size": [
+  1.22,
+  0.035,
+  0.61
+ ],
+ "source": "build.py",
+ "license": "frame made for this project. picture: cut from the owner's video, see docs/wall-art.md",
+ "budget": {
+  "triangles": 9000
+ },
+ "status": "done",
+ "origin": "wall",
+ "seen": [
+  "video-upstairs 130"
+ ],
+ "estimated": [
+  "sizes, +/- 0.02"
+ ],
+ "moving": []
+}

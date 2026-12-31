@@ -1,0 +1,16 @@
+{
+  "id": "stone-hearth-tan",
+  "source": "made for this project (stone-field-umber/make.py)",
+  "license": "made for this project",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  },
+  "size_m": [
+    1.6,
+    1.6
+  ],
+  "roughness": 0.8,
+  "normal_strength": 0.45,
+  "texels_per_m": 1280
+}

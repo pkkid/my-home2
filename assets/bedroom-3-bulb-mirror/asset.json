@@ -1,0 +1,23 @@
+{
+  "id": "bedroom-3-bulb-mirror",
+  "name": "Makeup mirror with round bulbs, unlit",
+  "size": [
+    0.334,
+    0.134,
+    0.45
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 7000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 108",
+    "video-upstairs 110"
+  ],
+  "estimated": [],
+  "moving": [],
+  "size_tolerance": 0.02
+}

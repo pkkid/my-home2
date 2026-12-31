@@ -1,0 +1,264 @@
+{
+ "lights": [
+  {
+   "id": "ext-garage-lantern-left",
+   "asset": "outside-lantern-black",
+   "mount": [
+    -11.7,
+    -3.212,
+    1.5
+   ],
+   "rotation": 0,
+   "room": "exterior",
+   "kind": "exterior",
+   "position": [
+    -11.7,
+    -3.302,
+    1.5
+   ],
+   "bulbs": 1,
+   "lumens": 700,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [
+    "night"
+   ],
+   "look": "Slim black box lantern on the stone",
+   "basis": "measured +/- 0.1",
+   "layer": "ext-garage-lanterns"
+  },
+  {
+   "id": "ext-garage-lantern-right",
+   "asset": "outside-lantern-black",
+   "mount": [
+    -5.78,
+    -3.212,
+    1.5
+   ],
+   "rotation": 0,
+   "room": "exterior",
+   "kind": "exterior",
+   "position": [
+    -5.78,
+    -3.302,
+    1.5
+   ],
+   "bulbs": 1,
+   "lumens": 700,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [
+    "night"
+   ],
+   "look": "Slim black box lantern on the stone",
+   "basis": "measured +/- 0.1",
+   "layer": "ext-garage-lanterns"
+  },
+  {
+   "id": "ext-entry-lantern-left",
+   "asset": "outside-lantern-black",
+   "mount": [
+    -1.27,
+    -0.165,
+    1.65
+   ],
+   "rotation": 0,
+   "room": "exterior",
+   "kind": "exterior",
+   "position": [
+    -1.27,
+    -0.255,
+    1.65
+   ],
+   "bulbs": 1,
+   "lumens": 700,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [
+    "night"
+   ],
+   "look": "Slim black box lantern on the stone",
+   "basis": "measured +/- 0.1",
+   "layer": "ext-entry-lanterns"
+  },
+  {
+   "id": "ext-entry-lantern-right",
+   "asset": "outside-lantern-black",
+   "mount": [
+    1.27,
+    -0.165,
+    1.65
+   ],
+   "rotation": 0,
+   "room": "exterior",
+   "kind": "exterior",
+   "position": [
+    1.27,
+    -0.255,
+    1.65
+   ],
+   "bulbs": 1,
+   "lumens": 700,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [
+    "night"
+   ],
+   "look": "Slim black box lantern on the stone",
+   "basis": "measured +/- 0.1",
+   "layer": "ext-entry-lanterns"
+  },
+  {
+   "id": "ext-service-lantern",
+   "asset": "outside-lantern-bronze",
+   "mount": [
+    -9.4,
+    3.655,
+    1.5
+   ],
+   "rotation": 180,
+   "room": "exterior",
+   "kind": "exterior",
+   "position": [
+    -9.4,
+    3.78,
+    1.53
+   ],
+   "bulbs": 1,
+   "lumens": 600,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [],
+   "look": "Bronze lantern beside the back door of the garage",
+   "basis": "measured +/- 0.1",
+   "layer": "ext-service-lantern"
+  },
+  {
+   "id": "ext-deck-lantern",
+   "asset": "outside-lantern-bronze",
+   "mount": [
+    -1.32,
+    7.9,
+    1.7
+   ],
+   "rotation": 180,
+   "room": "deck",
+   "kind": "exterior",
+   "position": [
+    -1.32,
+    8.025,
+    1.73
+   ],
+   "bulbs": 1,
+   "lumens": 600,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [],
+   "look": "Bronze lantern between the small bay and the kitchen window",
+   "basis": "measured +/- 0.2",
+   "layer": "ext-deck-lantern"
+  },
+  {
+   "id": "ext-patio-lantern",
+   "asset": "outside-lantern-bronze",
+   "mount": [
+    -1.9,
+    7.882,
+    -0.9
+   ],
+   "rotation": 180,
+   "room": "patio",
+   "kind": "exterior",
+   "position": [
+    -1.9,
+    8.007,
+    -0.87
+   ],
+   "bulbs": 1,
+   "lumens": 600,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [],
+   "look": "Bronze lantern beside the glass door of the basement",
+   "basis": "measured +/- 0.15",
+   "layer": "ext-patio-lantern"
+  },
+  {
+   "id": "deck-string-1",
+   "asset": "string-lights-edison",
+   "mount": [
+    -0.76,
+    11.27,
+    -0.334
+   ],
+   "rotation": 0,
+   "room": "deck",
+   "kind": "exterior",
+   "position": [
+    -0.76,
+    11.27,
+    -0.44
+   ],
+   "bulbs": 4,
+   "lumens": 480,
+   "color": "#ffab5a",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "String of clear bulbs under the deck, along the beams",
+   "basis": "seen in video-outside 59 to 62, count estimated",
+   "layer": "ext-string-lights"
+  },
+  {
+   "id": "deck-string-2",
+   "asset": "string-lights-edison",
+   "mount": [
+    2.0,
+    11.27,
+    -0.334
+   ],
+   "rotation": 0,
+   "room": "deck",
+   "kind": "exterior",
+   "position": [
+    2.0,
+    11.27,
+    -0.44
+   ],
+   "bulbs": 4,
+   "lumens": 480,
+   "color": "#ffab5a",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "String of clear bulbs under the deck, along the beams",
+   "basis": "seen in video-outside 59 to 62, count estimated",
+   "layer": "ext-string-lights"
+  },
+  {
+   "id": "deck-string-3",
+   "asset": "string-lights-edison",
+   "mount": [
+    0.62,
+    9.48,
+    -0.334
+   ],
+   "rotation": 0,
+   "room": "deck",
+   "kind": "exterior",
+   "position": [
+    0.62,
+    9.48,
+    -0.44
+   ],
+   "bulbs": 4,
+   "lumens": 480,
+   "color": "#ffab5a",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "String of clear bulbs under the deck, along the beams",
+   "basis": "seen in video-outside 59 to 62, count estimated",
+   "layer": "ext-string-lights"
+  }
+ ],
+ "switches": [],
+ "automatic": []
+}

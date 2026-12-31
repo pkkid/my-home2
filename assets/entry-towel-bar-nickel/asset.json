@@ -1,0 +1,24 @@
+{
+  "id": "entry-towel-bar-nickel",
+  "name": "Nickel towel bar with a white towel",
+  "size": [
+    0.45,
+    0.07,
+    0.36
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-main 188 to 242"
+  ],
+  "estimated": [
+    "exact sizes, hidden sides"
+  ],
+  "moving": [],
+  "size_tolerance": 0.03
+}

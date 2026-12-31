@@ -1,0 +1,24 @@
+{
+ "id": "primary-chime-butterfly",
+ "name": "Metal wind chime of butterflies and tubes on a thread",
+ "size": [
+  0.119,
+  0.074,
+  0.763
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 7000
+ },
+ "status": "done",
+ "seen": [
+  "video-upstairs 165",
+  "video-upstairs 169"
+ ],
+ "estimated": [
+  "size, from known sizes in the same frame"
+ ],
+ "moving": [],
+ "size_tolerance": 0.06
+}

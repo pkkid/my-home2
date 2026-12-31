@@ -1,0 +1,24 @@
+{
+ "id": "primary-pillow-blossom",
+ "name": "King pillow, white with gray blossoms, leaning",
+ "size": [
+  0.93,
+  0.275,
+  0.471
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 7000
+ },
+ "status": "done",
+ "seen": [
+  "video-upstairs 126",
+  "video-upstairs 134"
+ ],
+ "estimated": [
+  "size, from known sizes in the same frame"
+ ],
+ "moving": [],
+ "size_tolerance": 0.08
+}

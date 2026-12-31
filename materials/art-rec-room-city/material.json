@@ -1,0 +1,14 @@
+{
+  "id": "art-rec-room-city",
+  "about": "Picture on a wall of the rec room",
+  "source": "Cut from the owner's wall art in the basement video and cleaned, caption left out",
+  "license": "Owner's artwork, only for this walkthrough",
+  "size_m": [
+    1.0,
+    0.3
+  ],
+  "roughness": 0.6,
+  "files": {
+    "color": "color.jpg"
+  }
+}

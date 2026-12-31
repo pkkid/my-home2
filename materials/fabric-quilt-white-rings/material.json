@@ -1,0 +1,17 @@
+{
+  "id": "fabric-quilt-white-rings",
+  "about": "White cotton quilt with stitched rings",
+  "source": "drawn by assets/bedrooms-kit/fabrics.py",
+  "license": "made for this project",
+  "size_m": [
+    0.46,
+    0.46
+  ],
+  "roughness": 0.88,
+  "sheen": 0.1,
+  "normal_strength": 0.8,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

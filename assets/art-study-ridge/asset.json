@@ -1,0 +1,23 @@
+{
+  "id": "art-study-ridge",
+  "name": "Canvas, brown mountain ridges",
+  "size": [
+    0.6,
+    0.035,
+    0.64
+  ],
+  "source": "build.py",
+  "license": "made for this project, picture included. It stands in for a picture that cannot be shown or read",
+  "budget": {
+    "triangles": 3000
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-main 71.5"
+  ],
+  "estimated": [
+    "size, within 3 cm"
+  ],
+  "moving": []
+}

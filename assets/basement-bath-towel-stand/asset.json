@@ -1,0 +1,24 @@
+{
+  "id": "basement-bath-towel-stand",
+  "name": "Low iron towel stand with an arched top and leaves, beige towel over it",
+  "size": [
+    0.42,
+    0.27,
+    0.96
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 14000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-basement 56, 60"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": [],
+  "size_tolerance": 0.03
+}

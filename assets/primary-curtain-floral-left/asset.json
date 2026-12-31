@@ -1,0 +1,25 @@
+{
+ "id": "primary-curtain-floral-left",
+ "name": "White curtain with bright flowers, tied back, left side",
+ "size": [
+  0.5,
+  0.12,
+  1.95
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 20000
+ },
+ "status": "done",
+ "seen": [
+  "video-upstairs 121 to 125",
+  "video-upstairs 161 to 164"
+ ],
+ "estimated": [
+  "size, from known sizes in the same frame"
+ ],
+ "moving": [],
+ "origin": "custom",
+ "size_tolerance": 0.04
+}

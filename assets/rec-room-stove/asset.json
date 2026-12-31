@@ -1,0 +1,24 @@
+{
+ "id": "rec-room-stove",
+ "name": "Little black electric stove",
+ "size": [
+  0.52,
+  0.346,
+  0.582
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 5000
+ },
+ "origin": "floor",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 175 to 275"
+ ],
+ "estimated": [
+  "back, underside, exact size"
+ ],
+ "moving": []
+}

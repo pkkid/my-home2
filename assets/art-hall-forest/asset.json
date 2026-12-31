@@ -1,0 +1,23 @@
+{
+  "id": "art-hall-forest",
+  "name": "Forest in the mist, white frame",
+  "size": [
+    0.76,
+    0.022,
+    0.61
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, cropped from one video frame. Only for this walkthrough",
+  "budget": {
+    "triangles": 3000
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-basement 10.5"
+  ],
+  "estimated": [
+    "size, within 3 cm"
+  ],
+  "moving": []
+}

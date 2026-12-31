@@ -1,0 +1,23 @@
+{
+  "id": "study-side-table-black",
+  "name": "Small black side table",
+  "size": [
+    0.5,
+    0.4,
+    0.55
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 83"
+  ],
+  "estimated": [
+    "everything below the top"
+  ],
+  "moving": []
+}

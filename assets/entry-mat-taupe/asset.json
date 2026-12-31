@@ -1,0 +1,24 @@
+{
+  "id": "entry-mat-taupe",
+  "name": "Flat brown gray mat",
+  "size": [
+    1.1,
+    0.7,
+    0.009
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 900
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 188 to 242"
+  ],
+  "estimated": [
+    "exact sizes, hidden sides"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02
+}

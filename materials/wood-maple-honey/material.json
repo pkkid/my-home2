@@ -1,0 +1,21 @@
+{
+  "id": "wood-maple-honey",
+  "source": "https://polyhaven.com/a/white_maple_veneer, tinted by materials/osb-board/make.py",
+  "size_m": [
+    0.4,
+    0.4
+  ],
+  "roughness_range": [
+    0.3,
+    0.55
+  ],
+  "normal_strength": 0.4,
+  "dyed": "#b8946a",
+  "license": "CC0-1.0",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  },
+  "color": "#ffdcb4"
+}

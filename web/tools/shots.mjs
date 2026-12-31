@@ -11,7 +11,7 @@ const plain = args.includes('--no-webgpu');
 // camera: a name, or any spot in house coordinates and what it looks at, as x,y,z/x,y,z.
 // lamps: names joined by +, off, or start for the ones that are on when a visitor arrives at that time.
 // --webgl asks the app for WebGL. --no-webgpu gives it a browser without WebGPU and lets it find out.
-// --scene living shows another scene than the house.
+// --scene calibration shows the lighting test room.
 // --js "code" runs in the page after each view is set up, for experiments.
 const sc = args.indexOf('--scene');
 const scene = sc < 0 ? 'house' : args.splice(sc, 2)[1];
@@ -46,7 +46,12 @@ try {
     if (cam.includes('/'))
       await page.evaluate(c => {
         const [eye, target] = c.split('/').map(q => q.split(',').map(Number));
-        lab.world.cfg.cameras[c] = { eye, target, fov: 65, out: eye[1] < -0.5 || eye[1] > 11 };
+        lab.world.cfg.cameras[c] = {
+          eye,
+          target,
+          fov: 65,
+          out: !lab.world.plan.zoneAt(new lab.THREE.Vector3(eye[0], eye[2], -eye[1])),
+        };
       }, cam);
     await page.evaluate(
       ([c, t, l, o, e]) =>

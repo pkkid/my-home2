@@ -1,0 +1,14 @@
+{
+  "id": "art-rec-room-rail-map",
+  "about": "Picture on a wall of the rec room",
+  "source": "Cut from the owner's wall art in the basement video and cleaned. Title and emblem replaced",
+  "license": "Owner's artwork, only for this walkthrough",
+  "size_m": [
+    1.42,
+    0.98
+  ],
+  "roughness": 0.6,
+  "files": {
+    "color": "color.jpg"
+  }
+}

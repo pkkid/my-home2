@@ -1,0 +1,23 @@
+{
+  "id": "closet-guest-cart",
+  "name": "Narrow shelf, four dark boards on round black posts",
+  "size": [
+    0.36,
+    0.3,
+    1.15
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-basement 68, 76"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": []
+}

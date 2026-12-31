@@ -1,0 +1,17 @@
+{
+ "id": "fabric-shade-embroidered",
+ "about": "Cream shade cloth with small embroidered red brown blossoms on twigs",
+ "color": "#ffffff",
+ "size_m": [
+  0.26,
+  0.26
+ ],
+ "texels_per_m": 3938,
+ "files": {
+  "color": "color.jpg"
+ },
+ "source": "made for this project (code)",
+ "license": "Original work",
+ "roughness": 0.92,
+ "translucency": 0.45
+}

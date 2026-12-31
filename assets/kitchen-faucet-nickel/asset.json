@@ -1,0 +1,54 @@
+{
+ "id": "kitchen-faucet-nickel",
+ "name": "Pull-down kitchen faucet, brushed nickel, high arc",
+ "size": [
+  0.112,
+  0.271,
+  0.419
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 9000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-main 157 to 164"
+ ],
+ "estimated": [
+  "size, +/- 0.02"
+ ],
+ "moving": [
+  {
+   "object": "lever",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "travel": 32,
+   "default": 0
+  }
+ ],
+ "about": "Origin: the foot on the counter. The arc reaches straight to the front",
+ "water": [
+  {
+   "say": "faucet",
+   "lever": "lever",
+   "from": [
+    0,
+    -0.2206,
+    0.175
+   ],
+   "way": [
+    0,
+    0,
+    -1
+   ],
+   "radius": 0.0065,
+   "kind": "stream"
+  }
+ ]
+}

@@ -1,4 +1,5 @@
 // Keyboard, mouse, and touch. Says where the visitor wants to walk and look, and what they press.
+import { on as uses } from '../house';
 import * as THREE from 'three/webgpu';
 import type { Player } from './player';
 
@@ -131,7 +132,7 @@ export class Controls {
         if (e.code === 'KeyE') use(false);
         else if (e.code === 'Space') player.jump();
         else if (e.code === 'KeyC') this.down();
-        else if (e.code === 'KeyX') player.hide();
+        else if (e.code === 'KeyX' && uses.games) player.hide();
         else press(e.code, e);
       } else if (!this.arrows && e.code.startsWith('Arrow')) press(e.code, e);
       if (document.activeElement === canvas && (e.code.startsWith('Arrow') || e.code === 'Space')) e.preventDefault();
@@ -245,6 +246,7 @@ export class Controls {
         ['duck', 'Duck', () => this.down()],
         ['pose', 'Hide', () => player.hide()],
       ] as const) {
+        if (id === 'pose' && !uses.games) continue;
         const b = document.createElement('button');
         b.id = id;
         b.textContent = text;

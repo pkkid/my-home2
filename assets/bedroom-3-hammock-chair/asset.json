@@ -1,0 +1,44 @@
+{
+  "id": "bedroom-3-hammock-chair",
+  "name": "Natural cotton hammock chair on a wooden bar, hung from the ceiling",
+  "size": [
+    1.02,
+    0.8,
+    2.05
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 38000
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-upstairs 78",
+    "video-upstairs 82",
+    "video-upstairs 85",
+    "video-upstairs 86",
+    "video-upstairs 88"
+  ],
+  "estimated": [
+    "length of the ropes"
+  ],
+  "moving": [],
+  "size_tolerance": 0.12,
+  "about": "Origin: on the floor under the hook. The ceiling is at 2.467",
+  "seats": [
+    {
+      "position": [
+        0,
+        -0.06,
+        0.46
+      ],
+      "facing": 0,
+      "eye": 1.12,
+      "stand": [
+        0,
+        -0.75
+      ]
+    }
+  ]
+}

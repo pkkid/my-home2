@@ -1,0 +1,24 @@
+{
+ "id": "primary-vanity-maple-double",
+ "name": "Double vanity, warm brown maple: a pair of doors, three drawers, a pair of doors",
+ "size": [
+  1.535,
+  0.572,
+  0.84
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 14000
+ },
+ "status": "done",
+ "origin": "custom",
+ "seen": [
+  "video-upstairs 180",
+  "video-upstairs 183"
+ ],
+ "estimated": [
+  "inside, not visible: the doors stay shut"
+ ],
+ "moving": []
+}

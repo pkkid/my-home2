@@ -1,0 +1,17 @@
+{
+  "id": "art-bedroom-2-star",
+  "about": "A small print with a gold star",
+  "source": "drawn by assets/bedrooms-kit/pictures.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "roughness": 0.5,
+  "metallic": 0,
+  "size_m": [
+    0.118,
+    0.168
+  ],
+  "texels_per_m": 2000,
+  "files": {
+    "color": "color.jpg"
+  }
+}

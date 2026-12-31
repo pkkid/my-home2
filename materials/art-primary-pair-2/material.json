@@ -1,0 +1,16 @@
+{
+ "id": "art-primary-pair-2",
+ "color": "#ffffff",
+ "roughness": 0.5,
+ "metallic": 0,
+ "size_m": [
+  0.155,
+  0.203
+ ],
+ "texels_per_m": 3355,
+ "files": {
+  "color": "color.jpg"
+ },
+ "source": "made for this project, a neutral landscape in place of a family photo",
+ "license": "Original work"
+}

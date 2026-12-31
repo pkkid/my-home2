@@ -1,0 +1,56 @@
+{
+  "id": "basement-bath-shower",
+  "name": "Corner shower: white pan, chrome frame, frosted glass, and a door on the slanted side",
+  "size": [
+    0.928,
+    0.59,
+    1.98
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 12000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-basement 56, 60, 64"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": [
+    {
+      "object": "door",
+      "type": "hinge",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "travel": 78,
+      "default": 0
+    },
+    {
+      "object": "door-glass",
+      "type": "hinge",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "travel": 78,
+      "default": 0
+    }
+  ],
+  "size_tolerance": 0.02,
+  "opens": [
+    {
+      "say": "shower door",
+      "parts": [
+        "door",
+        "door-glass"
+      ]
+    }
+  ]
+}

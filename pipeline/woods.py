@@ -1,4 +1,4 @@
-"""Plants the woods behind the house from the outline `woods_edge` in house/layout/backyard.json.
+"""Plants the woods behind the house from the outline `woods_edge` in house/yard.json, sets out the measured trees of the yard, and hides the horizon behind flat trees.
 
     uv run --with numpy --with scipy --with shapely pipeline/woods.py      writes plants/woods-<n>.json, build/plants/woods.json, and a plan
 
@@ -9,7 +9,7 @@ Three belts, from the lawn inward:
   cards    everything behind: photographs of the same trees and thickets, up to 45 m deep, so no end shows between the trunks
 
 build/plants/woods.json:
-  trees    [{id, plant, position, rotation, scale}]   the single big trees of the layout files
+  trees    [{id, plant, position, rotation, scale}]   the single trees of house/yard.json
   plants   [{plant, position, rotation, scale}]   for `plants` in a scene: edge and groves
   cards    [{set, trees: [[x, y, z, size, card, tone], ...]}]   nearest first
 Same seed, same woods.
@@ -18,25 +18,23 @@ import json, math, pathlib, sys
 import numpy as np
 from scipy.spatial import cKDTree
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent; YARD = ROOT / "house/layout/backyard.json"
+ROOT = pathlib.Path(__file__).resolve().parent.parent; YARD = json.loads((ROOT / "house/yard.json").read_text())
 DEEP = 10.5                                                                            # meters from the edge to where the cards begin
 TALL = ["woods-maple-a", "woods-maple-b", "woods-oak-a", "woods-maple-a", "woods-maple-b", "woods-pine-a"]; PINES = ["woods-pine-a", "woods-pine-b"]; YOUNG = ["woods-young-a", "woods-young-b"]; SHRUBS = ["woods-shrub-a", "woods-shrub-b", "woods-shrub-c"]; FERNS = ["fern-a", "fern-b"]
 
 
-# The single trees of the yard: layout id -> [plant, rotation, offset x, offset y, scale] each. Leaning plants lean toward +x at rotation 0.
-YARD_TREES = {
-    "street-maple": [["maple-street", 40, 0, 0, 1.0]], "spruce-left-1": [["spruce-norway-a", 0, 0, 0, 1.0]], "spruce-left-2": [["spruce-norway-b", 130, 0, 0, 1.03]], "multi-stem-left": [["crabapple", 60, 0, 0, 1.0]], "three-trunk": [["hemlock-three", 20, 0, 0, 1.0]], "shed-tree": [["maple-leaning-b", 200, 0, 0, .94]],
-    "peeling-bark-tree": [["stewartia", 0, 0, 0, 1.0]], "dark-v-tree": [["dogwood", 80, 0, 0, 1.0]], "hemlock-1": [["hemlock-a", 0, 0, 0, 1.0]], "hemlock-2": [["hemlock-b", 100, 0, 0, 1.04]], "hemlock-3": [["hemlock-c", 220, 0, 0, .96]], "hemlock-4": [["hemlock-a", 150, 0, 0, 1.05]], "hemlock-5": [["hemlock-b", 310, 0, 0, 1.0]], "hemlock-6": [["hemlock-c", 40, 0, 0, .93]],
-    "lawn-edge-maple": [["maple-lawn-a", 0, 0, 0, 1.0]], "lawn-edge-maple-2": [["maple-lawn-ivy", 120, 0, 0, 1.0]], "twin-trunk": [["oak-twin", 30, 0, 0, 1.0]], "twin-maple": [["maple-twin", 10, 0, 0, 1.0]], "leaning-maples": [["maple-leaning-a", 178, 0, 0, 1.0], ["maple-leaning-b", 196, 1.1, .9, 1.06], ["maple-leaning-a", 158, -.5, 2.0, .90]],
-    "swing-tree-left": [["maple-leaning-b", 20, 0, 0, .92]], "swing-tree-right": [["maple-slim", 250, 0, 0, 1.0]]}
+# The kinds of house/yard.json -> grown plants, taken in turn. Every tree is sized to its measured crown.
+KINDS = {"tall maple or oak, bare trunk to 5 m": ["maple-lawn-a", "oak-twin", "maple-slim", "maple-lawn-ivy", "woods-oak-a", "maple-twin", "woods-maple-a", "maple-street"], "tall spruce": ["spruce-norway-a"], "blue spruce": ["spruce-blue"],
+         "yellow green maple": ["maple-gold"], "pine, open below": ["pine-yard"], "neighbor's round tree": ["maple-street", "maple-lawn-a"]}
+SIZES = {"tall maple or oak, bare trunk to 5 m": (.82, 1.10), "tall spruce": (.6, .8), "blue spruce": (.55, 1.3), "yellow green maple": (.75, 1.05), "pine, open below": (.62, 1.05), "neighbor's round tree": (.36, .60)}
 
 
 def yard_trees():
-    """The big trees of the layout files as placements, on the ground the blockout measured."""
-    z = ground(); out = []
-    for f in ("front", "side-yard", "backyard", "swing-set", "shed"):
-        for t in json.loads((ROOT / f"house/layout/{f}.json").read_text()).get("plants", []):
-            for i, (plant, turn, x, y, size) in enumerate(YARD_TREES.get(t["id"], [])): p = t["position"]; out.append(dict(id=t["id"] + (f"-{i + 1}" if len(YARD_TREES[t["id"]]) > 1 else ""), plant=plant, position=[round(p[0] + x, 2), round(p[1] + y, 2), round(z(p[0] + x, p[1] + y) - .03, 3)], rotation=turn, scale=size))
+    """The big trees of house/yard.json as placements, on the ground the blockout measured."""
+    z = ground(); out = []; count = {}
+    for t in YARD["trees"]:
+        k = t["kind"]; i = count[k] = count.get(k, -1) + 1; plant = KINDS[k][i % len(KINDS[k])]; f = ROOT / f"build/plants/{plant}/plant.json"; wide = json.loads(f.read_text())["radius"]; x, y = t["at"]
+        out.append(dict(id=f"tree-{len(out) + 1}", plant=plant, position=[x, y, round(z(x, y) - .03, 3)], rotation=(i * 137 + 40) % 360, scale=round(min(max(t["r"] / wide, SIZES[k][0]), SIZES[k][1]), 2)))
     return out
 
 
@@ -44,16 +42,13 @@ def edge_line():
     """The edge of the woods as it is drawn on the ground (pipeline/blockout.py softens it), or as measured."""
     drawn = ROOT / "build/blockout/yard.json"
     if drawn.exists(): ring = np.array(json.loads(drawn.read_text())["woods"][0][0]); back = ring[:, 1].max(); line = ring[ring[:, 1] < back - .01]; return line[np.argsort(line[:, 0])]
-    return np.array([[-30, 25], *json.loads(YARD.read_text())["plan"]["woods_edge"], [30, 19]], float)
+    return np.array(YARD["woods_edge"], float)
 
 
 def ground():
-    """Height of the ground at x, y: from the ground the blockout built, and beyond it from the measured slope."""
-    s = json.loads(YARD.read_text())["plan"]["slope"]; ys, zs = [v["y"] for v in s], [v["z"] for v in s]; slope = lambda x, y: float(np.interp(y, ys, zs)); src = ROOT / "build/blockout"
-    if not (src / "shell.bin").exists(): return slope
-    from scipy.interpolate import LinearNDInterpolator
-    points = np.fromfile(src / "shell.bin", "<f4").reshape(-1, 3); p = np.concatenate([points[m["first"]:m["first"] + m["count"]] for m in json.loads((src / "blockout.json").read_text())["meshes"] if m["room"] == "outside" and m["kind"] in ("lawn", "woods", "mulch")]); p = p[np.unique(np.round(p[:, :2], 2), axis=0, return_index=True)[1]]; at = LinearNDInterpolator(p[:, :2], p[:, 2])
-    def z(x, y): v = float(at(x, y)); return slope(x, y) if math.isnan(v) else v
+    """Height of the ground at x, y, as pipeline/blockout.py drew it. Past the edge of the site it goes on level."""
+    g = json.loads((ROOT / "build/blockout/yard.json").read_text())["grid"]; Z = np.load(ROOT / "build/blockout/yard.npz")["ground"][:, 2].reshape(g["ny"], g["nx"])
+    def z(x, y): i, j = np.clip((x - g["x0"]) / g["cell"], 0, g["nx"] - 1.001), np.clip((y - g["y0"]) / g["cell"], 0, g["ny"] - 1.001); a, b = int(i), int(j); u, v = i - a, j - b; return float((Z[b, a] * (1 - u) + Z[b, a + 1] * u) * (1 - v) + (Z[b + 1, a] * (1 - u) + Z[b + 1, a + 1] * u) * v)
     return z
 
 
@@ -62,10 +57,10 @@ def layout(seed=7):
     rng = np.random.default_rng(seed); E = edge_line(); d = np.r_[0, np.cumsum(np.linalg.norm(np.diff(E, axis=0), axis=1))]; fine = np.arange(0, d[-1], .15); E = np.stack([np.interp(fine, d, E[:, k]) for k in (0, 1)], 1); tree = cKDTree(E); z = ground(); out = []
     def depth(p):                                                                      # how far inside the woods, negative on the lawn
         r, i = tree.query(p); return r if p[1] > np.interp(p[0], E[:, 0], E[:, 1]) else -r
-    taken = [t["position"][:2] for f in ("backyard", "side-yard", "swing-set", "shed") for t in json.loads((ROOT / f"house/layout/{f}.json").read_text()).get("plants", []) if "position" in t]; taken = [(p, 1.3) for p in taken]
-    def scatter(kinds, near, far, gap, belt, size, keep=lambda p, r: True, x=(-29.5, 29.5), tries=26000):
+    taken = [(t["at"], 1.3) for t in YARD["trees"]] + [(YARD["shed"]["at"], 2.6)]
+    def scatter(kinds, near, far, gap, belt, size, keep=lambda p, r: True, x=(-33, 33), tries=26000):
         spots = [];
-        for p in np.column_stack([rng.uniform(*x, tries), rng.uniform(16, 60, tries)]):
+        for p in np.column_stack([rng.uniform(*x, tries), rng.uniform(27, 60, tries)]):
             r = depth(p)
             if not near < r < far or not keep(p, r) or any(np.hypot(*(p - q)) < gap * (.75 + .5 * abs(math.sin(q[0] * 3.1))) for q in spots) or any(np.hypot(*(p - np.array(q))) < w + min(gap, 1.6) * .3 for q, w in taken): continue
             spots.append(p); k = kinds(p, r) if callable(kinds) else kinds[rng.integers(len(kinds))]; out.append(dict(plant=k, x=round(float(p[0]), 2), y=round(float(p[1]), 2), z=round(z(p[0], p[1]) - .03, 3), turn=round(float(rng.uniform(0, 360))), size=round(float(rng.uniform(*size)), 2), belt=belt, depth=round(float(r), 1)))
@@ -73,7 +68,7 @@ def layout(seed=7):
     # The brush opens here and there, so one can look into the woods.
     thick = lambda p: math.sin(p[0] * .55 + 1.1) + .7 * math.sin(p[0] * 1.27 + p[1] * .9)
     tall = scatter(lambda p, r: PINES[rng.integers(2)] if rng.random() < (.10 if r < 4 else .30) else TALL[rng.integers(5)], .9, DEEP, 4.3, "grove", (.86, 1.12)); taken += [(p, .25) for p in tall]
-    front = scatter(SHRUBS, .7, 1.9, 2.9, "edge", (.75, 1.1), lambda p, r: thick(p) > -.75, x=(-19, 19)); young = scatter(YOUNG, .9, 2.4, 6.5, "edge", (.8, 1.1), x=(-19, 19)); taken += [(p, .7) for p in front + young]
+    front = scatter(SHRUBS, .7, 1.9, 2.9, "edge", (.75, 1.1), lambda p, r: thick(p) > -.75, x=(-23, 21)); young = scatter(YOUNG, .9, 2.4, 6.5, "edge", (.8, 1.1), x=(-23, 21)); taken += [(p, .7) for p in front + young]
     scatter(SHRUBS, 1.9, DEEP, 1.75, "grove", (.75, 1.2), lambda p, r: thick(p) > -1.1 or r > 5); scatter(YOUNG, 2.4, DEEP, 3.6, "grove", (.75, 1.25)); scatter(FERNS, .25, 6, .95, "grove", (.75, 1.2), lambda p, r: r < 1.4 or thick(p) < .6)
     return out
 
@@ -82,31 +77,23 @@ def chunks(members, wide=12.0):
     """Groves: stretches along the edge. Each gets its origin on the ground in its middle."""
     g = {}
     for m in members:
-        if m["belt"] == "grove": g.setdefault(int((m["x"] + 30) // wide), []).append(m)
+        if m["belt"] == "grove": g.setdefault(int((m["x"] + 33) // wide), []).append(m)
     return [v for _, v in sorted(g.items())]
 
 
-LIKE = {"white pine": ("woods-pine-a", "woods-pine-b"), "hemlock": ("woods-pine-b",), "oak": ("woods-oak-a",), "birch": ("woods-maple-b",), "maple": ("woods-maple-a", "woods-maple-b")}      # young trees and shrubs are thickets
-
-
 def far_cards(seed=11):
-    """Flat trees and thickets behind the groves, nearest first so that the graphics card can skip what they hide. Thickets get taller
-    with the distance, like young trees, and close the gap below the crowns."""
-    rng = np.random.default_rng(seed); E = edge_line(); tree = cKDTree(E); z = ground(); sets = []; limit = np.array(json.loads((ROOT / "house/layout/street.json").read_text())["plan"]["beside"]["limit"]); reach = [*limit.min(0), *limit.max(0)]
-    for name, gap, far, size, taller in (("cards-forest", 3.3, 50, (.84, 1.14), 0), ("cards-brush", 2.6, 50, (.85, 1.25), .030)):
-        info = json.loads((ROOT / f"plants/{name}.json").read_text()); tops = [c["top"] for c in json.loads((ROOT / f"build/plants/{name}/cards.json").read_text())["cards"]]; n = len(info["trees"]) * len(info["turns"]); rows = []; spots = np.zeros((0, 2))
-        for p in np.column_stack([rng.uniform(-46, 46, 30000), rng.uniform(18, 78, 30000)]):
-            r = tree.query(p)[0]; inside = p[1] > np.interp(p[0], E[:, 0], E[:, 1])
-            if not inside or not DEEP - .5 < r < far or abs(p[0]) > 30 + (p[1] - 19) * .6 or len(spots) and np.hypot(*(spots - p).T).min() < gap * (1 + .012 * r + taller * .5 * max(0, r - DEEP)): continue
-            spots = np.vstack([spots, p]); rows.append([round(float(p[0]), 2), round(float(p[1]), 2), round(z(p[0], p[1]) - .05, 2), round(float(rng.uniform(*size)) * (1 + taller * max(0, r - DEEP)), 2), int(rng.integers(n)), round(float(rng.random()), 2)])
-        # Trees and thickets behind the houses across the road and on both sides. assets/street-kit/trees.py says where, and they hide the ends of the road.
-        for t in json.loads((ROOT / "assets/street-kit/trees.json").read_text())["far"]:
-            kind = t["kind"]; like = None if "young" in kind else next((v for k, v in LIKE.items() if k in kind), None); x, y, low = t["at"]
-            if (like is None) != bool(taller) or y > 18 and abs(x) < 30: continue
-            if reach[0] - 3.6 < x < reach[2] + 3.6 and reach[1] < y < (28.3 if x < 0 else 22.5): x = reach[0] - 3.6 if x < 0 else reach[2] + 3.6      # flat ones stay a few steps behind the fences
-            if taller: k, big = int(rng.integers(n)), t["height"] / 4.4
-            else: pick = [i for i, w in enumerate(info["trees"]) if w in like]; w = len(info["turns"]); k = int(rng.choice(pick)) * w + int(rng.integers(w)); big = t["height"] / tops[k]
-            rows.append([round(x, 2), round(y, 2), round(low - .05, 2), round(float(np.clip(big, .35, 2.2)), 2), k, round(float(rng.random()) * .5, 2)])
+    """Flat trees and thickets, nearest first so that the graphics card can skip what they hide: behind the groves, and in a belt around the
+    whole site, behind the neighbors' houses, where they hide the horizon and the ends of the road. Thickets get taller with the distance, like
+    young trees, and close the gap below the crowns."""
+    rng = np.random.default_rng(seed); E = edge_line(); tree = cKDTree(E); z = ground(); sets = []; homes = [(n[0], n[1], max(n[2:4]) / 2 + 2.5) for n in YARD["neighbors"]]
+    for name, gap, far, size, taller in (("cards-forest", 4.0, 30, (.84, 1.14), 0), ("cards-brush", 3.0, 26, (.85, 1.25), .030)):
+        info = json.loads((ROOT / f"plants/{name}.json").read_text()); n = len(info["trees"]) * len(info["turns"]); rows = []; spots = np.zeros((0, 2))
+        for p in np.column_stack([rng.uniform(-80, 80, 60000), rng.uniform(-112, 72, 60000)]):
+            r = tree.query(p)[0]; x, y = p
+            if y > 27: behind = y > np.interp(x, E[:, 0], E[:, 1]) and (DEEP - .5 < r < far if abs(x) < 33 else .5 < r < far); wide = gap * (1 + .012 * r + taller * .5 * max(0, r - DEEP)); more = max(0, r - DEEP)
+            else: q = max(abs(x) - 59, -96 - y); behind = 0 < q < 14; wide = gap * 1.0; more = 4 + q                       # the belt on both sides and across the road
+            if not behind or any(math.hypot(x - a, y - b) < c for a, b, c in homes) or len(spots) and np.hypot(*(spots - p).T).min() < wide: continue
+            spots = np.vstack([spots, p]); rows.append([round(float(x), 2), round(float(y), 2), round(z(x, y) - .05, 2), round(float(rng.uniform(*size)) * (1 + taller * more) * (.72 if y < 27 and not taller else 1), 2), int(rng.integers(n)), round(float(rng.random()), 2)])
         rows.sort(key=lambda t: math.hypot(t[0], t[1] - 12)); sets.append(dict(set=name, trees=rows))
     return sets
 

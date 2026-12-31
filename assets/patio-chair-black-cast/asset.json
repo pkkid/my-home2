@@ -1,0 +1,41 @@
+{
+ "id": "patio-chair-black-cast",
+ "name": "Black cast metal patio chair",
+ "size": [
+  0.62,
+  0.8,
+  0.91
+ ],
+ "size_tolerance": 0.2,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 15000
+ },
+ "origin": "floor",
+ "status": "draft",
+ "seen": [
+  "video-outside 1:01"
+ ],
+ "estimated": [
+  "Pattern of the arms"
+ ],
+ "moving": [],
+ "opens": [],
+ "seats": [
+  {
+   "position": [
+    0,
+    -0.02,
+    0.42
+   ],
+   "facing": 0,
+   "eye": 1.12,
+   "stand": [
+    0,
+    -0.62
+   ]
+  }
+ ],
+ "loose": true
+}

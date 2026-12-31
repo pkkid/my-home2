@@ -2,7 +2,7 @@
 
 A Sheet collects flat faces with their texture places and their place in the light map. A Region is a part of a wall or roof as the measured house has it,
 openings already cut out. It answers which stretches of a course are wall. Units: meters."""
-import json, math, random
+import json, math, pathlib, random
 import bpy, numpy as np
 from mathutils import Matrix, Vector
 from bl.common import add, material_spec, unroll
@@ -214,3 +214,18 @@ def bricks(sheet, region, u0, u1, proud, size, move=(0, 0), bond=0.0, joint=0.00
                             pts = [(*q[i], q[4]), (*q[j], q[4]), (*w[j], w[4]), (*w[i], w[4])]; sheet.face([P(*p) for p in pts], [uv(p[0], p[1]) for p in pts], [P(p[0], p[1], 0) for p in pts])
                     q = rings[2]; sheet.face([P(*p, proud) for p in q[:4]], [uv(*p) for p in q[:4]], [P(*p, 0) for p in q[:4]])
     sheet.F = None
+
+
+# ------------------------------------------------ the measured roofs, as pipeline/shell.py builds them
+ROOFS = {r["id"]: r for r in json.loads((pathlib.Path(__file__).resolve().parents[2] / "house/house.json").read_text())["roofs"]}
+OVER_EAVE, OVER_RAKE, SKY, DEEP = 0.32, 0.22, 0.05, -0.10      # how far a roof reaches past its wall, and where its top and underside lie beside the measured line
+
+
+def slope(name, v, lift=0.0):
+    """The height of a roof at a place along its axis. lift: SKY for the top of the boards, DEEP for the underside."""
+    r = ROOFS[name]; a = r["axis"]; return r["eave"]["z"] + (r["ridge"]["z"] - r["eave"]["z"]) / (r["ridge"][a] - r["eave"][a]) * (v - r["eave"][a]) + lift
+
+
+def reaches(name, z, lift=0.0):
+    """Where along its axis a roof has a height."""
+    r = ROOFS[name]; a = r["axis"]; return r["eave"][a] + (z - lift - r["eave"]["z"]) * (r["ridge"][a] - r["eave"][a]) / (r["ridge"]["z"] - r["eave"]["z"])

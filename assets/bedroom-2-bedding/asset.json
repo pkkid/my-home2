@@ -1,0 +1,27 @@
+{
+  "id": "bedroom-2-bedding",
+  "name": "White comforter, blue plush blanket, two white pillows and a small spotted one",
+  "size": [
+    1.95,
+    2.1,
+    0.7
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 30000
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-upstairs 32",
+    "video-upstairs 33",
+    "video-upstairs 66"
+  ],
+  "estimated": [
+    "comforter, the real bed was unmade"
+  ],
+  "moving": [],
+  "size_tolerance": 0.2,
+  "about": "Same origin as the bed"
+}

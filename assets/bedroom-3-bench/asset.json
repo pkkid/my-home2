@@ -1,0 +1,39 @@
+{
+  "id": "bedroom-3-bench",
+  "name": "Dusty rose velvet storage bench with a tufted lid",
+  "size": [
+    0.76,
+    0.38,
+    0.38
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 11000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 80",
+    "video-upstairs 85",
+    "video-upstairs 92"
+  ],
+  "estimated": [],
+  "moving": [],
+  "seats": [
+    {
+      "position": [
+        -0.2,
+        -0.02,
+        0.38
+      ],
+      "facing": 0,
+      "eye": 1.14,
+      "stand": [
+        -0.2,
+        -0.5
+      ]
+    }
+  ],
+  "size_tolerance": 0.02
+}

@@ -1,0 +1,24 @@
+{
+ "id": "primary-vase-green-ribbed",
+ "name": "Tall green glazed vase, ribbed below a narrow shoulder",
+ "size": [
+  0.15,
+  0.15,
+  0.36
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 7000
+ },
+ "status": "done",
+ "seen": [
+  "video-upstairs 134",
+  "video-upstairs 137"
+ ],
+ "estimated": [
+  "size, from known sizes in the same frame"
+ ],
+ "moving": [],
+ "size_tolerance": 0.04
+}

@@ -1,0 +1,19 @@
+{
+  "id": "plush-brown",
+  "about": "Brown teddy plush",
+  "source": "drawn by assets/bedrooms-kit/fabrics.py",
+  "license": "made for this project",
+  "size_m": [
+    0.14,
+    0.14
+  ],
+  "roughness": 0.95,
+  "sheen": 0.45,
+  "sheen_color": "#c79a73",
+  "sheen_roughness": 0.45,
+  "normal_strength": 0.7,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

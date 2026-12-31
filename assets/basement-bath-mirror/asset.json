@@ -1,0 +1,24 @@
+{
+  "id": "basement-bath-mirror",
+  "name": "Mirror in a red mahogany frame with an arched top",
+  "size": [
+    0.56,
+    0.06,
+    0.8
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-basement 36, 40, 48"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": [],
+  "size_tolerance": 0.03
+}

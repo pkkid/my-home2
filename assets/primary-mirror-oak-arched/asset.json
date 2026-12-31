@@ -1,0 +1,23 @@
+{
+ "id": "primary-mirror-oak-arched",
+ "name": "Tall oak dresser mirror with an arched opening under a broad crown",
+ "size": [
+  1.16,
+  0.075,
+  1.24
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 8000
+ },
+ "status": "done",
+ "seen": [
+  "video-upstairs 122",
+  "video-upstairs 149 to 157"
+ ],
+ "estimated": [
+  "lower edge and back"
+ ],
+ "moving": []
+}

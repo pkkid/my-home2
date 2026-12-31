@@ -1,0 +1,486 @@
+{
+ "room": "basement-bath",
+ "items": [
+  {
+   "id": "basement-bath-sink",
+   "asset": "basement-bath-sink",
+   "position": [
+    -3.87,
+    1.456,
+    -2.638
+   ],
+   "rotation": 180,
+   "size": [
+    0.64,
+    0.5,
+    0.845
+   ],
+   "look": "White bowed ceramic sink on a dark wood cabinet",
+   "seen": "B 40",
+   "basis": "estimate +/- 0.1"
+  },
+  {
+   "id": "basement-bath-faucet",
+   "asset": "faucet-widespread-bronze",
+   "position": [
+    -3.87,
+    1.3028,
+    -1.796
+   ],
+   "rotation": 180,
+   "size": [
+    0.27,
+    0.15,
+    0.15
+   ],
+   "look": "Dark bronze faucet with two levers",
+   "seen": "B 36-64",
+   "basis": "estimate +/- 0.1",
+   "mount": [
+    -3.87,
+    1.264,
+    -1.7959999999999998
+   ],
+   "on": "basement-bath-sink",
+   "touches": [
+    "basement-bath-sink"
+   ]
+  },
+  {
+   "id": "basement-bath-soap",
+   "asset": "soap-pump-amber",
+   "position": [
+    -4.1,
+    1.279,
+    -1.796
+   ],
+   "rotation": 170,
+   "size": [
+    0.066,
+    0.055,
+    0.188
+   ],
+   "look": "Hand soap",
+   "seen": "B 40",
+   "basis": "estimate +/- 0.1",
+   "on": "basement-bath-sink",
+   "solid": false,
+   "touches": [
+    "basement-bath-sink"
+   ]
+  },
+  {
+   "id": "basement-bath-mirror",
+   "asset": "basement-bath-mirror",
+   "position": [
+    -3.87,
+    1.232,
+    -1.558
+   ],
+   "rotation": 180,
+   "size": [
+    0.56,
+    0.06,
+    0.8
+   ],
+   "look": "Arched mirror in a red mahogany frame",
+   "seen": "B 36-64",
+   "basis": "estimate +/- 0.1",
+   "mount": [
+    -3.87,
+    1.204,
+    -1.158
+   ]
+  },
+  {
+   "id": "basement-bath-toilet",
+   "asset": "toilet-white-elongated-lever",
+   "position": [
+    -3.11,
+    1.609,
+    -2.638
+   ],
+   "rotation": 180,
+   "size": [
+    0.45,
+    0.8,
+    0.745
+   ],
+   "look": "White toilet, chrome lever",
+   "seen": "B 40, 44",
+   "basis": "estimate +/- 0.1"
+  },
+  {
+   "id": "basement-bath-etagere",
+   "asset": "basement-bath-etagere",
+   "position": [
+    -3.11,
+    1.349,
+    -2.638
+   ],
+   "rotation": 180,
+   "size": [
+    0.64,
+    0.27,
+    1.78
+   ],
+   "look": "Black iron shelf over the toilet",
+   "seen": "B 40, 44",
+   "basis": "estimate +/- 0.1",
+   "touches": [
+    "basement-bath-toilet"
+   ]
+  },
+  {
+   "id": "basement-bath-lavender",
+   "asset": "basement-bath-lavender",
+   "position": [
+    -3.11,
+    1.354,
+    -1.1835
+   ],
+   "rotation": 180,
+   "size": [
+    0.5,
+    0.34,
+    0.44
+   ],
+   "look": "Tall lavender in a slate tub on the top shelf",
+   "seen": "B 40",
+   "basis": "estimate +/- 0.1",
+   "touches": [
+    "basement-bath-etagere"
+   ],
+   "solid": false
+  },
+  {
+   "id": "basement-bath-shelf-plant",
+   "asset": "plant-small-pot",
+   "position": [
+    -3.02,
+    1.349,
+    -1.4535
+   ],
+   "rotation": 20,
+   "size": [
+    0.16,
+    0.16,
+    0.22
+   ],
+   "look": "Small green plant",
+   "seen": "B 40",
+   "basis": "estimate +/- 0.1",
+   "on": "basement-bath-etagere",
+   "solid": false,
+   "touches": [
+    "basement-bath-etagere"
+   ]
+  },
+  {
+   "id": "basement-bath-shelf-towels",
+   "asset": "towels-folded-stack-slate",
+   "position": [
+    -3.25,
+    1.349,
+    -1.4535
+   ],
+   "rotation": 90,
+   "size": [
+    0.206,
+    0.259,
+    0.16
+   ],
+   "look": "Folded towels, in place of toiletries",
+   "seen": "",
+   "basis": "estimate +/- 0.1",
+   "on": "basement-bath-etagere",
+   "solid": false,
+   "touches": [
+    "basement-bath-etagere"
+   ]
+  },
+  {
+   "id": "basement-bath-shelf-basket",
+   "asset": "basket-plaited-charcoal",
+   "position": [
+    -3.11,
+    1.349,
+    -1.7335
+   ],
+   "rotation": 90,
+   "size": [
+    0.27,
+    0.3,
+    0.118
+   ],
+   "look": "Flat basket",
+   "seen": "",
+   "basis": "estimate +/- 0.1",
+   "on": "basement-bath-etagere",
+   "solid": false,
+   "touches": [
+    "basement-bath-etagere"
+   ]
+  },
+  {
+   "id": "basement-bath-towel-ring",
+   "asset": "basement-bath-towel-ring",
+   "position": [
+    -4.3015,
+    1.4203,
+    -1.6896
+   ],
+   "rotation": 90,
+   "size": [
+    0.2,
+    0.09,
+    0.42
+   ],
+   "look": "Towel ring with a teal hand towel",
+   "seen": "B 36-64",
+   "basis": "estimate +/- 0.1",
+   "mount": [
+    -4.338,
+    1.42,
+    -1.2779999999999998
+   ]
+  },
+  {
+   "id": "basement-bath-outlet",
+   "asset": "outlet-gfci-white",
+   "position": [
+    -4.3342,
+    1.585,
+    -1.5752
+   ],
+   "rotation": 90,
+   "size": [
+    0.07,
+    0.0078,
+    0.1144
+   ],
+   "look": "Outlet",
+   "seen": "B 36-64",
+   "basis": "estimate +/- 0.1",
+   "mount": [
+    -4.338,
+    1.585,
+    -1.5179999999999998
+   ]
+  },
+  {
+   "id": "basement-bath-towel-bar",
+   "asset": "basement-bath-towel-bar",
+   "position": [
+    -4.2949,
+    1.735,
+    -1.9494
+   ],
+   "rotation": 90,
+   "size": [
+    0.5,
+    0.08,
+    0.34
+   ],
+   "look": "Towel bar with a beige towel",
+   "seen": "B 36-64",
+   "basis": "estimate +/- 0.1",
+   "mount": [
+    -4.338,
+    1.735,
+    -1.638
+   ]
+  },
+  {
+   "id": "basement-bath-cabinet",
+   "asset": "basement-bath-cabinet",
+   "position": [
+    -4.186,
+    1.845,
+    -2.638
+   ],
+   "rotation": 90,
+   "size": [
+    0.36,
+    0.3,
+    0.64
+   ],
+   "look": "Small black cabinet with a white top",
+   "seen": "B 36, 52",
+   "basis": "estimate +/- 0.1"
+  },
+  {
+   "id": "basement-bath-cabinet-plant",
+   "asset": "plant-small-pot",
+   "position": [
+    -4.218,
+    1.9,
+    -1.998
+   ],
+   "rotation": 100,
+   "size": [
+    0.16,
+    0.16,
+    0.22
+   ],
+   "look": "Small plant, in place of toiletries",
+   "seen": "",
+   "basis": "estimate +/- 0.1",
+   "on": "basement-bath-cabinet",
+   "solid": false,
+   "touches": [
+    "basement-bath-cabinet"
+   ]
+  },
+  {
+   "id": "basement-bath-towel-stand",
+   "asset": "basement-bath-towel-stand",
+   "position": [
+    -4.08,
+    3.41,
+    -2.638
+   ],
+   "rotation": 0,
+   "size": [
+    0.42,
+    0.27,
+    0.96
+   ],
+   "look": "Low iron towel stand with leaves and a beige towel",
+   "seen": "B 56-64",
+   "basis": "estimate +/- 0.1"
+  },
+  {
+   "id": "basement-bath-shower",
+   "asset": "basement-bath-shower",
+   "position": [
+    -3.156,
+    3.28,
+    -2.638
+   ],
+   "rotation": 0,
+   "size": [
+    0.928,
+    0.59,
+    1.98
+   ],
+   "look": "Corner shower with frosted glass and chrome frame",
+   "seen": "B 56-64",
+   "basis": "estimate +/- 0.1"
+  },
+  {
+   "id": "basement-bath-shower-set",
+   "asset": "hand-shower-bronze",
+   "position": [
+    -2.802,
+    3.33,
+    -1.658
+   ],
+   "rotation": 270,
+   "size": [
+    0.12,
+    0.2,
+    1.104
+   ],
+   "look": "Dark hand shower on the right wall",
+   "seen": "B 60",
+   "basis": "estimate +/- 0.1",
+   "touches": [
+    "basement-bath-shower",
+    "basement-bath-shower-valve"
+   ]
+  },
+  {
+   "id": "basement-bath-shower-valve",
+   "asset": "shower-valve-round-bronze",
+   "position": [
+    -2.722,
+    3.33,
+    -1.763
+   ],
+   "rotation": 270,
+   "size": [
+    0.15,
+    0.066,
+    0.15
+   ],
+   "look": "Shower handle",
+   "seen": "",
+   "basis": "guess",
+   "touches": [
+    "basement-bath-shower",
+    "basement-bath-shower-set"
+   ]
+  },
+  {
+   "id": "basement-bath-mat",
+   "asset": "bath-mat-charcoal",
+   "position": [
+    -3.78,
+    1.98,
+    -2.638
+   ],
+   "rotation": 0,
+   "size": [
+    0.93,
+    0.61,
+    0.017
+   ],
+   "look": "Dark slate bath mat in front of the sink",
+   "seen": "B 44",
+   "basis": "estimate +/- 0.1",
+   "solid": false
+  },
+  {
+   "id": "basement-bath-mat-shower",
+   "asset": "bath-mat-charcoal",
+   "position": [
+    -3.7,
+    2.72,
+    -2.638
+   ],
+   "rotation": 42,
+   "size": [
+    0.93,
+    0.61,
+    0.017
+   ],
+   "look": "Second mat in front of the shower door",
+   "seen": "B 56",
+   "basis": "estimate +/- 0.1",
+   "solid": false
+  }
+ ],
+ "art": [
+  {
+   "id": "bath-castle",
+   "wall": "left",
+   "center": [
+    -4.338,
+    1.735,
+    -1.038
+   ],
+   "size": [
+    0.53,
+    0.42
+   ],
+   "picture": "Drawing of a castle above gardens and small houses, white mat, thin wooden frame",
+   "look": "Drawing of a castle above gardens and small houses, white mat, thin wooden frame",
+   "source": "video-basement 48, writing left out"
+  }
+ ],
+ "inside": [],
+ "finishes": {
+  "walls": {
+   "front": "#a3926f",
+   "back": "#a3926f",
+   "left": "#a3926f",
+   "right": "#a3926f"
+  },
+  "ceiling": "#efede8",
+  "floor_material": "tile-floor-tan"
+ },
+ "trim": {
+  "baseboard": 0.09
+ }
+}

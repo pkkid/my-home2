@@ -1,0 +1,311 @@
+{
+ "room": "foyer",
+ "items": [
+  {
+   "id": "foyer-console",
+   "asset": "hall-console-black-glass",
+   "position": [
+    -0.13,
+    2.14,
+    0
+   ],
+   "rotation": 0,
+   "size": [
+    1.1,
+    0.4,
+    0.76
+   ],
+   "look": "Black console table with a glass top along the railing over the basement stairs",
+   "seen": "B 0:00, 0:06; U 0:00",
+   "basis": "measured +/- 0.08"
+  },
+  {
+   "id": "foyer-bench",
+   "asset": "hall-bench-dark",
+   "position": [
+    -0.18,
+    1.76,
+    0
+   ],
+   "rotation": 0,
+   "size": [
+    0.95,
+    0.25,
+    0.43
+   ],
+   "look": "Low dark bench in front of the console, squared up",
+   "seen": "U 0:00",
+   "basis": "estimated +/- 0.15"
+  },
+  {
+   "id": "foyer-console-plant",
+   "asset": "plant-pothos",
+   "position": [
+    -0.42,
+    2.14,
+    0.76
+   ],
+   "rotation": 0,
+   "size": [
+    0.334,
+    0.33,
+    0.339
+   ],
+   "look": "One plant",
+   "seen": "",
+   "basis": "staged: seasonal decorations stood here",
+   "solid": false
+  },
+  {
+   "id": "foyer-console-book",
+   "asset": "book-cloth-sage",
+   "position": [
+    0.12,
+    2.1,
+    0.76
+   ],
+   "rotation": 8,
+   "size": [
+    0.215,
+    0.145,
+    0.026
+   ],
+   "look": "One closed book",
+   "seen": "",
+   "basis": "staged",
+   "solid": false
+  },
+  {
+   "id": "foyer-boot-mat",
+   "asset": "doormat-rubber-black",
+   "position": [
+    1.3,
+    0.33,
+    0
+   ],
+   "rotation": 0,
+   "size": [
+    0.76,
+    0.46,
+    0.01
+   ],
+   "look": "Black mat for shoes, empty",
+   "seen": "B 0:06",
+   "basis": "estimated +/- 0.1",
+   "solid": false
+  },
+  {
+   "id": "foyer-rug",
+   "asset": "rug-taupe-quatrefoil",
+   "position": [
+    0,
+    1.32,
+    0
+   ],
+   "rotation": 0,
+   "size": [
+    1.12,
+    0.68,
+    0.01
+   ],
+   "look": "Pale small rug inside the front door",
+   "seen": "M 0:54",
+   "basis": "design estimated",
+   "solid": false
+  },
+  {
+   "id": "foyer-plates",
+   "asset": "hall-plates-string",
+   "position": [
+    1.12,
+    0.042,
+    1.36
+   ],
+   "rotation": 180,
+   "size": [
+    0.188,
+    0.024,
+    0.75
+   ],
+   "look": "Seven small glazed plates down a wire",
+   "seen": "U 1:10",
+   "basis": "measured +/- 0.06",
+   "solid": false
+  },
+  {
+   "id": "foyer-chime",
+   "asset": "hall-chime-cream",
+   "position": [
+    1.12,
+    0.055,
+    2.22
+   ],
+   "rotation": 180,
+   "size": [
+    0.131,
+    0.05,
+    0.2
+   ],
+   "look": "Cream cover of the door chime",
+   "seen": "M 1:02, U 1:10",
+   "basis": "measured +/- 0.06",
+   "solid": false
+  },
+  {
+   "id": "foyer-outlet",
+   "asset": "outlet-duplex-white",
+   "position": [
+    1.45,
+    0.034,
+    0.3
+   ],
+   "rotation": 180,
+   "size": [
+    0.07,
+    0.0069,
+    0.114
+   ],
+   "look": "White outlet",
+   "seen": "B 0:08",
+   "basis": "estimated +/- 0.1",
+   "solid": false
+  },
+  {
+   "id": "foyer-heron",
+   "asset": "hall-heron-bronze",
+   "position": [
+    0.44,
+    -0.22,
+    3.518
+   ],
+   "rotation": 180,
+   "size": [
+    0.255,
+    0.1,
+    0.434
+   ],
+   "look": "Dark heron on the shelf in front of the dormer window",
+   "seen": "M 1:02, U 1:10",
+   "basis": "estimated +/- 0.05",
+   "solid": false
+  },
+  {
+   "id": "foyer-dormer-plant",
+   "asset": "plant-pothos",
+   "position": [
+    0.12,
+    -0.2,
+    3.518
+   ],
+   "rotation": 30,
+   "size": [
+    0.334,
+    0.33,
+    0.339
+   ],
+   "look": "Small bushy plant",
+   "seen": "U 1:10",
+   "basis": "estimated +/- 0.05",
+   "solid": false
+  },
+  {
+   "id": "foyer-trunks",
+   "asset": "hall-trunks-wood",
+   "position": [
+    -0.23,
+    -0.24,
+    3.518
+   ],
+   "rotation": 180,
+   "size": [
+    0.37,
+    0.275,
+    0.28
+   ],
+   "look": "Two decorated wooden boxes on each other",
+   "seen": "U 1:10",
+   "basis": "estimated +/- 0.05",
+   "solid": false
+  },
+  {
+   "id": "foyer-vase",
+   "asset": "hall-vase-dried-grass",
+   "position": [
+    -0.53,
+    -0.24,
+    3.518
+   ],
+   "rotation": 0,
+   "size": [
+    0.28,
+    0.28,
+    0.6
+   ],
+   "look": "Faceted white vase with dried grasses",
+   "seen": "U 1:10",
+   "basis": "estimated +/- 0.05",
+   "solid": false
+  }
+ ],
+ "art": [
+  {
+   "id": "hall-birch",
+   "wall": "front",
+   "center": [
+    -1.37,
+    0.03,
+    1.62
+   ],
+   "size": [
+    0.51,
+    0.76
+   ],
+   "look": "Birch trunks and red leaves",
+   "source": "stand-in, drawn for this project, the real one is too blurred"
+  },
+  {
+   "id": "hall-lake-tree",
+   "wall": "left",
+   "center": [
+    -1.772,
+    2.52,
+    1.66
+   ],
+   "size": [
+    0.225,
+    0.31
+   ],
+   "look": "Tree and its reflection in a blue lake",
+   "source": "video frame, cropped"
+  },
+  {
+   "id": "hall-winter-path",
+   "wall": "left",
+   "center": [
+    -1.772,
+    3.04,
+    1.66
+   ],
+   "size": [
+    0.68,
+    0.45
+   ],
+   "look": "Snowy path beside a canal at sunset",
+   "source": "video frame, cropped"
+  }
+ ],
+ "inside": [],
+ "finishes": {
+  "walls": {
+   "front": "#537a85",
+   "back": "#a99c91",
+   "left": "#a99c91",
+   "right": "#537a85"
+  },
+  "ceiling": "#efede8",
+  "floor_material": "floor-oak-umber-wide"
+ },
+ "trim": {
+  "baseboard": 0.13
+ }
+}

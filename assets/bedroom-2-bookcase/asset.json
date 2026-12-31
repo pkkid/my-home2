@@ -1,0 +1,79 @@
+{
+  "id": "bedroom-2-bookcase",
+  "name": "Low black bookcase with three shelves",
+  "size": [
+    0.46,
+    0.28,
+    1.0
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 26",
+    "video-upstairs 28",
+    "video-upstairs 30"
+  ],
+  "estimated": [
+    "width"
+  ],
+  "moving": [],
+  "shelves": [
+    {
+      "name": "low",
+      "z": 0.05,
+      "min": [
+        -0.2,
+        -0.12
+      ],
+      "max": [
+        0.2,
+        0.12
+      ],
+      "clear": 0.29
+    },
+    {
+      "name": "middle",
+      "z": 0.3613,
+      "min": [
+        -0.2,
+        -0.12
+      ],
+      "max": [
+        0.2,
+        0.12
+      ],
+      "clear": 0.29
+    },
+    {
+      "name": "upper",
+      "z": 0.6727,
+      "min": [
+        -0.2,
+        -0.12
+      ],
+      "max": [
+        0.2,
+        0.12
+      ],
+      "clear": 0.29
+    },
+    {
+      "name": "top",
+      "z": 1.0,
+      "min": [
+        -0.2,
+        -0.12
+      ],
+      "max": [
+        0.2,
+        0.12
+      ],
+      "clear": 0.5
+    }
+  ]
+}

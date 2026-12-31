@@ -1,0 +1,19 @@
+{
+  "id": "great-room-shade-cloth",
+  "source": "drawn by materials/leaf-snake-gold/make.py",
+  "license": "made for this project",
+  "color": "#fffaf0",
+  "about": "White cloth of the tall shades, lets much light through",
+  "size_m": [
+    0.1,
+    0.1
+  ],
+  "roughness": 0.85,
+  "normal_strength": 0.4,
+  "translucency": 0.42,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  },
+  "sheet": true
+}

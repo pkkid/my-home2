@@ -1,0 +1,24 @@
+{
+  "id": "basement-bath-cabinet",
+  "name": "Small black cabinet with a white top, an open shelf and a door",
+  "size": [
+    0.36,
+    0.3,
+    0.64
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-basement 52"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02
+}

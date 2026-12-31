@@ -1,0 +1,19 @@
+{
+  "id": "basement-cloth-burgundy",
+  "about": "Burgundy duck cloth, cloth-duck-red in a darker tint",
+  "source": "made for this project (materials/cloth-duck-red/make.py)",
+  "license": "Original work",
+  "color": "#8f6470",
+  "size_m": [
+    0.055,
+    0.055
+  ],
+  "texels_per_m": 9309,
+  "roughness": 0.92,
+  "normal_strength": 0.7,
+  "sheen": 0.12,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

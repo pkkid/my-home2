@@ -1,6 +1,7 @@
 // Puts the walkthrough online at Cloudflare. Always the last commit, never half-finished edits.
-//   node web/tools/publish.mjs                 builds and checks build/online, sends nothing
-//   node web/tools/publish.mjs <host name>     the same, then publishes it there
+//   node web/tools/publish.mjs                          builds and checks build/online, sends nothing
+//   node web/tools/publish.mjs house2.pkarma.com        the same, then publishes it there
+// Both work only with OWNER_SAID_PUBLISH=yes in the environment, and only the owner says that. The other house has an address and a worker of its own, which this never touches.
 // The private word list goes in through stdin for the privacy check: `<print the words> | node web/tools/publish.mjs`.
 import { execFileSync } from 'node:child_process';
 import {
@@ -18,13 +19,17 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '../..');
+if (process.env.OWNER_SAID_PUBLISH !== 'yes')
+  throw new Error('Nothing is published before the owner says so. Then: OWNER_SAID_PUBLISH=yes.');
+const HOST = 'house2.pkarma.com';
+const WORKER = 'house2-walkthrough';
 const host = process.argv[2];
 const WRANGLER = 'wrangler@4.177.0';
 const work = join(ROOT, 'build/publish');
 const site = join(ROOT, 'build/online');
 const pack = join(ROOT, 'build/pack');
 const run = (cmd, args, o = {}) => execFileSync(cmd, args, { cwd: ROOT, stdio: 'inherit', ...o });
-if (host && !/^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(host)) throw new Error('The host name looks wrong.');
+if (host && host !== HOST) throw new Error(`This house goes to ${HOST} and nowhere else.`);
 let words = '';
 if (!process.stdin.isTTY) for await (const part of process.stdin) words += part;
 if (!words.trim()) throw new Error('No private words came in, so the privacy check cannot run.');
@@ -58,7 +63,7 @@ run('npx', ['tsc', '--noEmit'], { cwd: join(work, 'web') });
 run('npx', ['vite', 'build', '--logLevel', 'warn'], { cwd: join(work, 'web') });
 cpSync(join(work, 'web/dist'), site, { recursive: true });
 
-// 2. Only the data visitors need: no test room, no old living room, no plain-shape house, no material that nothing uses
+// 2. Only the data visitors need: no test room, no plain-shape house, no material that nothing uses
 const scene = JSON.parse(readFileSync(join(pack, 'house/scene.json'), 'utf8'));
 const data = join(site, 'data');
 const used = new Set(scene.materials);
@@ -97,7 +102,7 @@ writeFileSync(
   JSON.stringify(
     {
       ...service,
-      name: 'my-home-walkthrough',
+      name: WORKER,
       main: `./service/${main}`,
       assets: { directory: './online', binding: 'ASSETS' },
       workers_dev: false,

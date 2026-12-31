@@ -1,0 +1,23 @@
+{
+ "id": "art-primary-pair",
+ "name": "Two landscapes in one mat, wide black frame, in the place of family photos",
+ "size": [
+  0.62,
+  0.035,
+  0.47
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 9000
+ },
+ "status": "done",
+ "origin": "wall",
+ "seen": [
+  "video-upstairs 143"
+ ],
+ "estimated": [
+  "sizes, +/- 0.02"
+ ],
+ "moving": []
+}

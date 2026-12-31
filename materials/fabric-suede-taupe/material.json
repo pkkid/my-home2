@@ -1,0 +1,18 @@
+{
+  "id": "fabric-suede-taupe",
+  "about": "Taupe brown suede cloth of the recliner",
+  "source": "made for this project (assets/rec-room-kit/materials.py)",
+  "license": "Original work",
+  "size_m": [
+    0.4,
+    0.4
+  ],
+  "sheen_color": "#9c8a7c",
+  "sheen": 0.25,
+  "sheen_roughness": 0.5,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

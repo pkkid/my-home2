@@ -1,0 +1,25 @@
+{
+  "id": "art-bedroom-2-star",
+  "name": "Small print in a black frame",
+  "size": [
+    0.15,
+    0.018,
+    0.2
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-upstairs 24",
+    "video-upstairs 36",
+    "video-upstairs 58"
+  ],
+  "estimated": [
+    "our own design in place of the real picture"
+  ],
+  "moving": []
+}

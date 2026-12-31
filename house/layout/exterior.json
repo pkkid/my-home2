@@ -1,0 +1,269 @@
+{
+ "room": "exterior",
+ "items": [
+  {
+   "id": "electric-meter",
+   "asset": "outside-meter-gray",
+   "position": [
+    6.748,
+    0.785,
+    -1.15
+   ],
+   "rotation": 90,
+   "size": [
+    0.69,
+    0.185,
+    1.41
+   ],
+   "look": "Gray box with a round meter, pipe into the ground, two small boxes beside it. No figures",
+   "seen": "video-outside 47",
+   "basis": "measured +/- 0.2",
+   "mount": [
+    6.655,
+    0.785,
+    -0.445
+   ],
+   "solid": false
+  },
+  {
+   "id": "pool-boxes",
+   "asset": "outside-pool-boxes-gray",
+   "position": [
+    6.701,
+    6.52,
+    -1.6
+   ],
+   "rotation": 90,
+   "size": [
+    1.134,
+    0.126,
+    1.02
+   ],
+   "look": "Three gray switch boxes above the pool heater",
+   "seen": "video-outside 56, 57",
+   "basis": "measured +/- 0.1",
+   "mount": [
+    6.638,
+    6.52,
+    -1.09
+   ],
+   "solid": false
+  },
+  {
+   "id": "fireplace-vent",
+   "asset": "outside-direct-vent-beige",
+   "position": [
+    7.35,
+    5.0,
+    0.72
+   ],
+   "rotation": 90,
+   "size": [
+    0.36,
+    0.24,
+    0.36
+   ],
+   "look": "Beige outlet of the gas fireplace on the chimney wall",
+   "seen": "video-outside 47",
+   "basis": "measured +/- 0.15",
+   "mount": [
+    7.23,
+    5.0,
+    0.9
+   ],
+   "solid": false
+  },
+  {
+   "id": "furnace-pipes",
+   "asset": "outside-pvc-vents-white",
+   "position": [
+    5.8,
+    8.03,
+    -0.199
+   ],
+   "rotation": 180,
+   "size": [
+    0.784,
+    0.26,
+    0.238
+   ],
+   "look": "Two white plastic pipes at the back right corner, one down, one led to the left",
+   "seen": "video-outside 60",
+   "basis": "measured +/- 0.15",
+   "mount": [
+    5.8,
+    7.9,
+    -0.08
+   ],
+   "solid": false
+  },
+  {
+   "id": "dryer-vent",
+   "asset": "outside-vent-tan",
+   "position": [
+    -7.72,
+    7.928,
+    0.05
+   ],
+   "rotation": 180,
+   "size": [
+    0.2,
+    0.055,
+    0.2
+   ],
+   "look": "Tan vent with slats",
+   "seen": "video-outside 111",
+   "basis": "measured +/- 0.15",
+   "mount": [
+    -7.72,
+    7.9,
+    0.15
+   ],
+   "solid": false
+  },
+  {
+   "id": "bath-vent",
+   "asset": "outside-vent-tan",
+   "position": [
+    -7.4,
+    7.928,
+    2.64
+   ],
+   "rotation": 180,
+   "size": [
+    0.2,
+    0.055,
+    0.2
+   ],
+   "look": "Tan vent with slats",
+   "seen": "video-outside 111",
+   "basis": "measured +/- 0.15",
+   "mount": [
+    -7.4,
+    7.9,
+    2.74
+   ],
+   "solid": false
+  },
+  {
+   "id": "wall-star",
+   "asset": "outside-star-black",
+   "position": [
+    1.95,
+    7.909,
+    -1.56
+   ],
+   "rotation": 180,
+   "size": [
+    0.56,
+    0.055,
+    0.56
+   ],
+   "look": "Black star in a ring between the window and the glass door of the basement",
+   "seen": "video-outside 59, 78",
+   "basis": "measured +/- 0.2",
+   "mount": [
+    1.95,
+    7.882,
+    -1.28
+   ],
+   "solid": false
+  },
+  {
+   "id": "hose-bib-back",
+   "asset": "hose-bib",
+   "position": [
+    -2.55,
+    7.933,
+    -2.101
+   ],
+   "rotation": 180,
+   "size": [
+    0.063,
+    0.103,
+    0.102
+   ],
+   "look": "Brass tap",
+   "seen": "",
+   "basis": "guess: every house has one",
+   "mount": [
+    -2.55,
+    7.882,
+    -2.05
+   ],
+   "solid": false
+  },
+  {
+   "id": "hose-bib-right",
+   "asset": "hose-bib",
+   "position": [
+    6.689,
+    -0.35,
+    -0.531
+   ],
+   "rotation": 90,
+   "size": [
+    0.063,
+    0.103,
+    0.102
+   ],
+   "look": "Brass tap",
+   "seen": "",
+   "basis": "guess",
+   "mount": [
+    6.638,
+    -0.35,
+    -0.48
+   ],
+   "solid": false
+  },
+  {
+   "id": "outlet-patio",
+   "asset": "outside-outlet-cover-gray",
+   "position": [
+    2.75,
+    7.913,
+    -2.263
+   ],
+   "rotation": 180,
+   "size": [
+    0.08,
+    0.062,
+    0.125
+   ],
+   "look": "Outdoor outlet",
+   "seen": "",
+   "basis": "guess",
+   "mount": [
+    2.75,
+    7.882,
+    -2.2
+   ],
+   "solid": false
+  },
+  {
+   "id": "roof-vent",
+   "asset": "outside-roof-vent-gray",
+   "position": [
+    -3.0,
+    4.75,
+    7.095
+   ],
+   "rotation": 180,
+   "size": [
+    0.33,
+    0.39,
+    0.55
+   ],
+   "look": "Short metal pipe behind the ridge",
+   "seen": "video-outside 108",
+   "basis": "measured +/- 0.4",
+   "solid": false,
+   "mount": [
+    -3.0,
+    4.75,
+    7.095
+   ]
+  }
+ ]
+}

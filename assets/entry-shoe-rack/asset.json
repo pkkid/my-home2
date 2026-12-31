@@ -1,0 +1,24 @@
+{
+  "id": "entry-shoe-rack",
+  "name": "Steel shoe rack with eight tiers",
+  "size": [
+    1.063,
+    0.307,
+    1.529
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 188 to 242"
+  ],
+  "estimated": [
+    "exact sizes, hidden sides"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02
+}

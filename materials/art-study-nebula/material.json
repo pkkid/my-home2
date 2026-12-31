@@ -1,0 +1,16 @@
+{
+  "id": "art-study-nebula",
+  "color": "#ffffff",
+  "roughness": 0.6,
+  "metallic": 0,
+  "size_m": [
+    0.125,
+    0.165
+  ],
+  "texels_per_m": 4000,
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "made for this project (assets/foyer-kit/pictures.py)",
+  "license": "Original work"
+}

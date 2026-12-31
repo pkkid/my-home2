@@ -1,0 +1,23 @@
+{
+ "id": "kitchen-cutting-board",
+ "name": "Cutting board, maple",
+ "size": [
+  0.42,
+  0.3,
+  0.02
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 2500
+ },
+ "origin": "floor",
+ "status": "done",
+ "seen": [
+  "video-main 176"
+ ],
+ "estimated": [
+  "size"
+ ],
+ "moving": []
+}

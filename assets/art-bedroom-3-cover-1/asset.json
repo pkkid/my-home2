@@ -1,0 +1,24 @@
+{
+  "id": "art-bedroom-3-cover-1",
+  "name": "Record sleeve, own design 1",
+  "size": [
+    0.31,
+    0.004,
+    0.31
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-upstairs 100",
+    "video-upstairs 104"
+  ],
+  "estimated": [
+    "our own design in place of the real picture"
+  ],
+  "moving": []
+}

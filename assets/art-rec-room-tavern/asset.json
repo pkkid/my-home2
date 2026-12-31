@@ -1,0 +1,24 @@
+{
+ "id": "art-rec-room-tavern",
+ "name": "Print of men in red coats at a tavern table",
+ "size": [
+  0.56,
+  0.026,
+  0.46
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 1500
+ },
+ "origin": "wall",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 178 to 270"
+ ],
+ "estimated": [
+  "size, depth of the frame"
+ ],
+ "moving": []
+}

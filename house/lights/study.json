@@ -1,0 +1,76 @@
+{
+ "lights": [
+  {
+   "id": "study-torchiere",
+   "asset": "study-torchiere-led",
+   "mount": [
+    5.62,
+    -0.93,
+    0
+   ],
+   "rotation": 0,
+   "room": "study",
+   "kind": "floor-lamp",
+   "position": [
+    5.62,
+    -0.93,
+    1.8
+   ],
+   "bulbs": 1,
+   "lumens": 2200,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Black pole, flat LED head that shines at the ceiling",
+   "basis": "estimated +/- 0.1"
+  },
+  {
+   "id": "study-fan-light",
+   "in": "study-fan",
+   "room": "study",
+   "kind": "fan-light",
+   "position": [
+    4.75,
+    0.557,
+    2.28
+   ],
+   "bulbs": 1,
+   "lumens": 1,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "layer": "study-torchiere",
+   "look": "No light: only here so that the switch finds the fan",
+   "basis": "measured"
+  }
+ ],
+ "switches": [
+  {
+   "id": "study-switch",
+   "asset": "switch-plate-toggle-double",
+   "room": "study",
+   "wall": "back",
+   "position": [
+    3.735,
+    2.304,
+    1.2
+   ],
+   "levers": [
+    {
+     "runs": [
+      "study-torchiere",
+      "study-fan-light"
+     ]
+    },
+    {
+     "runs": "fan"
+    }
+   ],
+   "style": "White toggles, a plate with four in the video",
+   "lights": [
+    "study-torchiere",
+    "study-fan-light"
+   ]
+  }
+ ]
+}

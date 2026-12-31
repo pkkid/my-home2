@@ -1,0 +1,19 @@
+{
+  "id": "window-rec-pine",
+  "name": "Pair of double-hung windows of the rec room in a deep pine niche",
+  "size": [
+    1.8459999561309814,
+    0.34200000762939453,
+    1.3289999961853027
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "origin": "custom",
+  "seen": "video-basement 230 to 235, 270",
+  "estimated": "thickness of the boards",
+  "moving": [],
+  "status": "done"
+}

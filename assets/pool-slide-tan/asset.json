@@ -1,0 +1,28 @@
+{
+ "id": "pool-slide-tan",
+ "name": "Tan molded pool slide",
+ "size": [
+  2.7,
+  1.1,
+  2.35
+ ],
+ "size_tolerance": 0.4,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 14000
+ },
+ "origin": "floor",
+ "status": "draft",
+ "seen": [
+  "video-outside 1:30",
+  "video-outside 1:37",
+  "video-outside 1:56"
+ ],
+ "estimated": [
+  "Lengths scaled from the fence, about 10 cm either way"
+ ],
+ "moving": [],
+ "opens": [],
+ "seats": []
+}

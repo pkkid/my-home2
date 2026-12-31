@@ -1,0 +1,19 @@
+{
+  "id": "plush-navy",
+  "about": "Dark blue plush blanket",
+  "source": "drawn by assets/bedrooms-kit/fabrics.py",
+  "license": "made for this project",
+  "size_m": [
+    0.2,
+    0.2
+  ],
+  "roughness": 0.95,
+  "sheen": 0.45,
+  "sheen_color": "#4a628f",
+  "sheen_roughness": 0.45,
+  "normal_strength": 0.7,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

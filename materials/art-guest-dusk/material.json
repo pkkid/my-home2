@@ -1,0 +1,15 @@
+{
+  "id": "art-guest-dusk",
+  "color": "#ffffff",
+  "roughness": 0.7,
+  "metallic": 0,
+  "size_m": [
+    0.305,
+    0.244
+  ],
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "drawn by materials/osb-board/make.py",
+  "license": "made for this project"
+}

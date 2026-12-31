@@ -1,0 +1,763 @@
+{
+ "room": "dining",
+ "items": [
+  {
+   "id": "dining-curtain-left",
+   "asset": "dining-curtain-crimson-left",
+   "position": [
+    -4.758,
+    -0.088,
+    0.022
+   ],
+   "rotation": 132,
+   "size": [
+    0.4,
+    0.08,
+    2.1
+   ],
+   "look": "Crimson curtain on rings, left bay window",
+   "seen": "main 0:13 to 0:21",
+   "basis": "measured +/- 0.15",
+   "solid": false
+  },
+  {
+   "id": "dining-curtain-right",
+   "asset": "dining-curtain-crimson-right",
+   "position": [
+    -2.456,
+    -0.088,
+    0.022
+   ],
+   "rotation": 228,
+   "size": [
+    0.4,
+    0.08,
+    2.1
+   ],
+   "look": "Crimson curtain on rings, right bay window",
+   "seen": "main 0:13 to 0:21",
+   "basis": "measured +/- 0.15",
+   "solid": false
+  },
+  {
+   "id": "dining-rod-left",
+   "asset": "dining-curtain-rod-iron",
+   "position": [
+    -4.673,
+    -0.275,
+    2.1
+   ],
+   "rotation": 132,
+   "size": [
+    0.82,
+    0.08,
+    0.066
+   ],
+   "look": "Short black iron curtain rod with ball ends",
+   "seen": "main 0:13 to 0:21",
+   "basis": "measured +/- 0.15",
+   "mount": [
+    -4.6735,
+    -0.2745,
+    2.1
+   ],
+   "solid": false
+  },
+  {
+   "id": "dining-rod-right",
+   "asset": "dining-curtain-rod-iron",
+   "position": [
+    -2.541,
+    -0.275,
+    2.1
+   ],
+   "rotation": 228,
+   "size": [
+    0.82,
+    0.08,
+    0.066
+   ],
+   "look": "Short black iron curtain rod with ball ends",
+   "seen": "main 0:13 to 0:21",
+   "basis": "measured +/- 0.15",
+   "mount": [
+    -2.5405,
+    -0.2745,
+    2.1
+   ],
+   "solid": false
+  },
+  {
+   "id": "dining-shade",
+   "asset": "dining-shade-white",
+   "position": [
+    -3.607,
+    -0.605,
+    1.895
+   ],
+   "rotation": 180,
+   "size": [
+    1.096,
+    0.04,
+    0.15
+   ],
+   "look": "White shade of the wide bay window",
+   "seen": "main 0:13 to 0:21",
+   "basis": "measured +/- 0.15",
+   "solid": false
+  },
+  {
+   "id": "dining-armchair",
+   "asset": "dining-armchair-ivory",
+   "position": [
+    -4.08,
+    0.14,
+    0
+   ],
+   "rotation": 130,
+   "size": [
+    0.95,
+    0.88,
+    0.8
+   ],
+   "look": "Wide ivory linen armchair with sloping round arms and a loose back cushion",
+   "seen": "main 0:13 to 0:21",
+   "basis": "measured +/- 0.15"
+  },
+  {
+   "id": "dining-pillow-1",
+   "asset": "dining-pillow-ivory",
+   "position": [
+    -3.963,
+    0.055,
+    0.425
+   ],
+   "rotation": 138,
+   "size": [
+    0.42,
+    0.103,
+    0.408
+   ],
+   "look": "Square ivory linen throw pillow",
+   "seen": "main 0:13 to 0:21",
+   "basis": "measured +/- 0.15",
+   "tilt": 24,
+   "solid": false,
+   "on": "dining-armchair"
+  },
+  {
+   "id": "dining-pillow-2",
+   "asset": "dining-pillow-ivory",
+   "position": [
+    -4.082,
+    0.406,
+    0.425
+   ],
+   "rotation": 68,
+   "size": [
+    0.42,
+    0.103,
+    0.408
+   ],
+   "look": "Square ivory linen throw pillow",
+   "seen": "main 0:13 to 0:21",
+   "basis": "measured +/- 0.15",
+   "tilt": 20,
+   "solid": false,
+   "on": "dining-armchair"
+  },
+  {
+   "id": "dining-ottoman",
+   "asset": "dining-ottoman-ivory",
+   "position": [
+    -4.71,
+    0.95,
+    0
+   ],
+   "rotation": 90,
+   "size": [
+    0.62,
+    0.5,
+    0.43
+   ],
+   "look": "Ivory linen ottoman",
+   "seen": "main 0:13 to 0:21",
+   "basis": "measured +/- 0.15"
+  },
+  {
+   "id": "dining-photo-screen",
+   "asset": "dining-photo-screen",
+   "position": [
+    -5.165,
+    0.475,
+    0
+   ],
+   "rotation": 90,
+   "size": [
+    0.8,
+    0.25,
+    1.74
+   ],
+   "look": "Three birch panels with five pictures each. The real pictures show the family, so these are landscapes",
+   "seen": "main 0:13 to 0:21",
+   "basis": "measured +/- 0.15"
+  },
+  {
+   "id": "dining-coffee-table",
+   "asset": "dining-coffee-table-glass",
+   "position": [
+    -3.95,
+    1.8,
+    0
+   ],
+   "rotation": 90,
+   "size": [
+    1.2,
+    0.74,
+    0.45
+   ],
+   "look": "Black coffee table with a glass top",
+   "seen": "main 0:13 to 0:21",
+   "basis": "measured +/- 0.15"
+  },
+  {
+   "id": "dining-chess",
+   "asset": "dining-chess-black-white",
+   "position": [
+    -3.95,
+    1.47,
+    0.448
+   ],
+   "rotation": 90,
+   "size": [
+    0.42,
+    0.42,
+    0.104
+   ],
+   "look": "Black and white chess set",
+   "seen": "main 0:13 to 0:21",
+   "basis": "measured +/- 0.15",
+   "on": "dining-coffee-table",
+   "solid": false
+  },
+  {
+   "id": "dining-coffee-plant",
+   "asset": "plant-low-bowl",
+   "position": [
+    -3.97,
+    2.12,
+    0.448
+   ],
+   "rotation": 20,
+   "size": [
+    0.3,
+    0.25,
+    0.2
+   ],
+   "look": "Low green arrangement, stands in for the Christmas one",
+   "seen": "main 0:13 to 0:21",
+   "basis": "staging",
+   "on": "dining-coffee-table",
+   "solid": false
+  },
+  {
+   "id": "dining-sofa",
+   "asset": "dining-sofa-leather-cream",
+   "position": [
+    -3.72,
+    3.075,
+    0
+   ],
+   "rotation": 0,
+   "size": [
+    2.24,
+    0.92,
+    0.9
+   ],
+   "look": "Cream leather sofa, three cushions, rolled arms",
+   "seen": "main 0:13 to 0:21",
+   "basis": "measured +/- 0.15"
+  },
+  {
+   "id": "dining-corner-table",
+   "asset": "dining-corner-table-dark",
+   "position": [
+    -5.08,
+    3.31,
+    0
+   ],
+   "rotation": 0,
+   "size": [
+    0.45,
+    0.45,
+    0.66
+   ],
+   "look": "Small round dark table",
+   "seen": "main 0:13 to 0:21",
+   "basis": "measured +/- 0.15"
+  },
+  {
+   "id": "dining-sideboard",
+   "asset": "dining-sideboard-cherry",
+   "position": [
+    -5.13,
+    1.825,
+    0
+   ],
+   "rotation": 90,
+   "size": [
+    1.12,
+    0.36,
+    0.96
+   ],
+   "look": "Dark cherry, like a mantel. Stays closed",
+   "seen": "main 0:13 to 0:21",
+   "basis": "measured +/- 0.15"
+  },
+  {
+   "id": "dining-sideboard-plant",
+   "asset": "plant-green-vase",
+   "position": [
+    -5.15,
+    2.12,
+    0.96
+   ],
+   "rotation": 90,
+   "size": [
+    0.341,
+    0.242,
+    0.408
+   ],
+   "look": "Green stems, where the Christmas figures stood",
+   "seen": "main 0:13 to 0:21",
+   "basis": "staging",
+   "on": "dining-sideboard",
+   "solid": false
+  },
+  {
+   "id": "dining-sideboard-books",
+   "asset": "books-two-flat",
+   "position": [
+    -5.13,
+    1.52,
+    0.96
+   ],
+   "rotation": 80,
+   "size": [
+    0.225,
+    0.153,
+    0.05
+   ],
+   "look": "Two books lying on each other",
+   "seen": "main 0:13 to 0:21",
+   "basis": "staging",
+   "on": "dining-sideboard",
+   "solid": false
+  },
+  {
+   "id": "dining-candle-1",
+   "asset": "dining-sconce-candle-iron",
+   "position": [
+    -5.314,
+    1.36,
+    1.681
+   ],
+   "rotation": 90,
+   "size": [
+    0.1,
+    0.12,
+    0.41
+   ],
+   "look": "Black iron wall sconce with a pillar candle",
+   "seen": "main 0:13 to 0:21",
+   "basis": "measured +/- 0.1",
+   "mount": [
+    -5.314,
+    1.36,
+    1.681
+   ],
+   "solid": false
+  },
+  {
+   "id": "dining-candle-2",
+   "asset": "dining-sconce-candle-iron",
+   "position": [
+    -5.314,
+    1.65,
+    1.481
+   ],
+   "rotation": 90,
+   "size": [
+    0.1,
+    0.12,
+    0.41
+   ],
+   "look": "Black iron wall sconce with a pillar candle",
+   "seen": "main 0:13 to 0:21",
+   "basis": "measured +/- 0.1",
+   "mount": [
+    -5.314,
+    1.65,
+    1.481
+   ],
+   "solid": false
+  },
+  {
+   "id": "dining-mirror",
+   "asset": "dining-mirror-silver",
+   "position": [
+    -3.9,
+    3.557,
+    1.45
+   ],
+   "rotation": 0,
+   "size": [
+    1.06,
+    0.032,
+    0.84
+   ],
+   "look": "Wall mirror in a wide antique silver frame",
+   "seen": "main 0:13 to 0:21",
+   "basis": "measured +/- 0.1",
+   "mount": [
+    -3.9,
+    3.557,
+    1.45
+   ],
+   "solid": false
+  },
+  {
+   "id": "dining-grille",
+   "asset": "dining-return-grille",
+   "position": [
+    -2.175,
+    3.557,
+    2.205
+   ],
+   "rotation": 0,
+   "size": [
+    0.5,
+    0.0104,
+    0.205
+   ],
+   "look": "White return grille, two fields",
+   "seen": "main 0:13 to 0:21",
+   "basis": "measured +/- 0.1",
+   "mount": [
+    -2.175,
+    3.557,
+    2.205
+   ],
+   "solid": false
+  },
+  {
+   "id": "dining-curio",
+   "asset": "dining-curio-cabinet",
+   "position": [
+    -2.125,
+    2.945,
+    0
+   ],
+   "rotation": 270,
+   "size": [
+    1.024,
+    0.482,
+    1.58
+   ],
+   "look": "Honey cherry, glass doors, leaded sides. Stays closed",
+   "seen": "main 0:13 to 0:21",
+   "basis": "measured +/- 0.15"
+  },
+  {
+   "id": "dining-glasses-1",
+   "asset": "dining-stemware",
+   "position": [
+    -2.115,
+    2.945,
+    0.56
+   ],
+   "rotation": 90,
+   "size": [
+    0.73,
+    0.22,
+    0.205
+   ],
+   "look": "Twelve stemmed glasses in two rows",
+   "seen": "main 0:13 to 0:21",
+   "basis": "shapes seen through the glass only",
+   "on": "dining-curio",
+   "solid": false
+  },
+  {
+   "id": "dining-glasses-2",
+   "asset": "dining-stemware",
+   "position": [
+    -2.115,
+    2.945,
+    0.86
+   ],
+   "rotation": 270,
+   "size": [
+    0.73,
+    0.22,
+    0.205
+   ],
+   "look": "Twelve stemmed glasses in two rows",
+   "seen": "main 0:13 to 0:21",
+   "basis": "shapes seen through the glass only",
+   "on": "dining-curio",
+   "solid": false
+  },
+  {
+   "id": "dining-glasses-3",
+   "asset": "dining-stemware",
+   "position": [
+    -2.115,
+    2.945,
+    1.15
+   ],
+   "rotation": 90,
+   "size": [
+    0.73,
+    0.22,
+    0.205
+   ],
+   "look": "Twelve stemmed glasses in two rows",
+   "seen": "main 0:13 to 0:21",
+   "basis": "shapes seen through the glass only",
+   "on": "dining-curio",
+   "solid": false
+  },
+  {
+   "id": "dining-bowl",
+   "asset": "dining-bowl-mosaic",
+   "position": [
+    -2.135,
+    2.7,
+    1.58
+   ],
+   "rotation": 0,
+   "size": [
+    0.455,
+    0.455,
+    0.155
+   ],
+   "look": "Green mosaic bowl with pine cones",
+   "seen": "main 0:13 to 0:21",
+   "basis": "measured +/- 0.15",
+   "on": "dining-curio",
+   "solid": false
+  },
+  {
+   "id": "dining-clock",
+   "asset": "dining-clock-carved",
+   "position": [
+    -2.06,
+    3.225,
+    1.58
+   ],
+   "rotation": 285,
+   "size": [
+    0.33,
+    0.12,
+    0.498
+   ],
+   "look": "Carved walnut mantel clock",
+   "seen": "main 0:13 to 0:21",
+   "basis": "measured +/- 0.15",
+   "on": "dining-curio",
+   "solid": false
+  },
+  {
+   "id": "dining-sewing-table",
+   "asset": "dining-sewing-table",
+   "position": [
+    -3.12,
+    -0.335,
+    0
+   ],
+   "rotation": 180,
+   "size": [
+    0.696,
+    0.376,
+    0.73
+   ],
+   "look": "Small old sewing table with three drawers",
+   "seen": "main 0:13 to 0:21",
+   "basis": "measured +/- 0.15"
+  },
+  {
+   "id": "dining-sewing-plant",
+   "asset": "plant-dracaena-cream-pot",
+   "position": [
+    -3.02,
+    -0.33,
+    0.73
+   ],
+   "rotation": 0,
+   "size": [
+    0.381,
+    0.376,
+    0.592
+   ],
+   "look": "Dragon tree in a small cream pot",
+   "seen": "main 0:13 to 0:21",
+   "basis": "measured +/- 0.15",
+   "on": "dining-sewing-table",
+   "solid": false
+  },
+  {
+   "id": "dining-sewing-book",
+   "asset": "book-single",
+   "position": [
+    -3.32,
+    -0.33,
+    0.73
+   ],
+   "rotation": 200,
+   "size": [
+    0.24,
+    0.17,
+    0.029
+   ],
+   "look": "Novel, lying flat",
+   "seen": "main 0:13 to 0:21",
+   "basis": "staging",
+   "on": "dining-sewing-table",
+   "solid": false
+  },
+  {
+   "id": "dining-floor-plant",
+   "asset": "plant-floor-white-pot",
+   "position": [
+    -2.7,
+    0.2,
+    0
+   ],
+   "rotation": 40,
+   "size": [
+    0.582,
+    0.595,
+    0.616
+   ],
+   "look": "Large leafy plant beside the bay",
+   "seen": "main 0:13 to 0:21",
+   "basis": "kind of plant is a guess"
+  },
+  {
+   "id": "dining-globe",
+   "asset": "dining-globe-antique",
+   "position": [
+    -2.12,
+    0.29,
+    0
+   ],
+   "rotation": 0,
+   "size": [
+    0.36,
+    0.36,
+    0.96
+   ],
+   "look": "Antique floor globe on a dark wooden stand",
+   "seen": "main 0:13 to 0:21",
+   "basis": "measured +/- 0.15"
+  },
+  {
+   "id": "dining-outlet-back",
+   "asset": "outlet-white",
+   "position": [
+    -2.52,
+    3.557,
+    0.33
+   ],
+   "rotation": 0,
+   "size": [
+    0.07,
+    0.0069,
+    0.1144
+   ],
+   "look": "Wall outlet, two sockets, white",
+   "seen": "main 0:13 to 0:21",
+   "basis": "guess",
+   "mount": [
+    -2.52,
+    3.557,
+    0.33
+   ],
+   "solid": false
+  },
+  {
+   "id": "dining-outlet-left",
+   "asset": "outlet-white",
+   "position": [
+    -5.314,
+    1.06,
+    0.33
+   ],
+   "rotation": 90,
+   "size": [
+    0.07,
+    0.0069,
+    0.1144
+   ],
+   "look": "Wall outlet, two sockets, white",
+   "seen": "main 0:13 to 0:21",
+   "basis": "guess",
+   "mount": [
+    -5.314,
+    1.06,
+    0.33
+   ],
+   "solid": false
+  }
+ ],
+ "art": [
+  {
+   "id": "dining-sign",
+   "wall": "front",
+   "center": [
+    -2.077,
+    0.03,
+    1.42
+   ],
+   "size": [
+    0.35,
+    0.235
+   ],
+   "picture": "White board sign with a green wreath, a landscape under the clip",
+   "source": "drawn for this project"
+  }
+ ],
+ "inside": [],
+ "surfaces": {
+  "dining-coffee-table": [
+   "chess set",
+   "low green plant"
+  ],
+  "dining-sideboard": [
+   "green stems in a vase",
+   "two books"
+  ],
+  "dining-curio top": [
+   "mosaic bowl with pine cones",
+   "carved clock"
+  ],
+  "dining-sewing-table": [
+   "plant",
+   "book"
+  ]
+ },
+ "finishes": {
+  "walls": {
+   "front": "#b1a69c",
+   "back": "#b1a69c",
+   "left": "#b1a69c",
+   "right": "#b1a69c"
+  },
+  "ceiling": "#efede8",
+  "floor_material": "floor-oak-umber-wide"
+ },
+ "trim": {
+  "baseboard": 0.13
+ }
+}

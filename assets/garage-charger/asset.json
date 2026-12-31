@@ -1,0 +1,24 @@
+{
+  "id": "garage-charger",
+  "name": "Black car charger on the wall with its cable in loops on a holster",
+  "size": [
+    0.62,
+    0.2,
+    1.1
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 14000
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-outside 166, 168"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": [],
+  "size_tolerance": 0.08
+}

@@ -85,8 +85,8 @@ def oval_leaf(name, w, h, t, latch="right", handle=True):
     return leaf
 
 
-def panel_door(name, w, h, t=0.035, mat="paint-door-white", columns=2, handle="metal-black", latch="right"):
-    """A white molded interior door, hinge edge at x=0, seen from its front face at y=0. Six panels, or three in a narrow one."""
+def panel_door(name, w, h, t=0.035, mat="paint-door-white", columns=2, handle="metal-nickel", latch="right", pins=-1):
+    """A white molded interior door, hinge edge at x=0, seen from its front face at y=0. Six panels, or three in a narrow one. pins: the side the hinges are on, -1 the front."""
     leaf = None; rail, stile = 0.115 * min(1, w / 0.6), 0.112 * min(1, w / 0.6); xs = [(stile, w - stile)] if columns == 1 else [(stile, w / 2 - stile * 0.45), (w / 2 + stile * 0.45, w - stile)]
     zs = [(0.235, 0.235 + 0.30 * h), (0.235 + 0.30 * h + 0.20, 0.235 + 0.60 * h + 0.12), (0.235 + 0.60 * h + 0.12 + rail * 0.9, h - rail)]
     for part, y, out in ((name, 0.0, -1), (f"{name}-inside", t, 1)):
@@ -108,16 +108,41 @@ def panel_door(name, w, h, t=0.035, mat="paint-door-white", columns=2, handle="m
     bm = bmesh.new(); a, b = ([bm.verts.new((x, y, z)) for x, z in rect(0, 0, w, h)(0)] for y in (0.002, t - 0.002))
     for k in range(4): bm.faces.new((a[k], a[k - 1], b[k - 1], b[k]))
     me = bpy.data.meshes.new(f"{name}-edge"); bm.to_mesh(me); bm.free(); add(me.name, me, mat, role="dynamic", parent=leaf)
-    x, s = (w - 0.06, -1) if latch == "right" else (0.06, 1)
-    for y, out in ((0, -1), (t, 1)):
-        parts = [turned([(0, 0.010), (0.024, 0.010), (0.031, 0.006), (0.032, 0)], x, y, 0.93, out), turned([(0, 0.050), (0.008, 0.050), (0.010, 0.046), (0.010, 0.008)], x, y, 0.93, out),
-                 tube("lever", [Vector((x + s * u, y + out * (0.045 + b), 0.93 + v)) for u, v, b in ((-0.006, 0, 0), (0.02, 0, 0.001), (0.05, 0.001, 0.002), (0.085, 0, 0), (0.108, -0.002, -0.004))], [0.009, 0.009, 0.0078, 0.007, 0.006], handle, role="dynamic")]
-        join(f"handle-{'in' if out > 0 else 'out'}-{name}", parts).parent = leaf
+    x = w - 0.06 if latch == "right" else 0.06
+    for y, out in ((0, -1), (t, 1)): q = turned(KNOB, x, y, 0.93, out, handle); q.name = f"handle-{'in' if out > 0 else 'out'}-{name}"; q.parent = leaf
+    side = 0 if pins < 0 else t; out = -1 if pins < 0 else 1; parts = []      # hinges: a barrel at the side it opens to, and one leaf let into the edge
+    for z in (0.22, h / 2, h - 0.20):
+        for a, b in ((-0.0445, -0.0150), (-0.0146, 0.0146), (0.0150, 0.0445)): c = lathe("k", [(0, a), (0.0052, a), (0.0056, a + 0.0004), (0.0056, b - 0.0004), (0.0052, b), (0, b)], "metal-nickel-brushed", segments=14, role="dynamic"); c.location = (-0.0015, side + out * 0.0050, z); parts.append(c)
+        parts.append(box("k", (-0.0026, min(side, side - out * 0.028), z - 0.0445), (0.0004, max(side, side - out * 0.028), z + 0.0445), "metal-nickel-brushed", bevel=0.0005, role="dynamic"))
+    join(f"hinges-{name}", parts).parent = leaf
     return leaf
 
 
-def turned(profile, x, y, z, out):
-    o = lathe("turned", profile, "metal-black", segments=40, role="dynamic")
+KNOB = [(0, 0.058), (0.010, 0.058), (0.019, 0.055), (0.0255, 0.048), (0.0268, 0.041), (0.0245, 0.034), (0.018, 0.0285), (0.0125, 0.025), (0.0115, 0.018), (0.013, 0.012), (0.025, 0.009), (0.031, 0.005), (0.0325, 0.0015), (0.0325, 0)]
+CASE = [(0, 0), (0.0095, 0), (0.0115, 0.003), (0.0125, 0.026), (0.0150, 0.031), (0.0150, 0.036), (0.0185, 0.044), (0.0185, 0.060), (0.0165, 0.0635), (0, 0.065)]      # trim of this house, thin at the opening and thick outside. The same as in assets/kit/winkit.py
+
+
+def stops(name, o, s, z, thick, mat, **kw):
+    """The strips on the jambs and the head that a closed leaf rests on. s: one swing of the opening, so a pair of doors gets half of the head from each."""
+    a = math.radians(s["from"]); way = 1 if s["to"] > s["from"] else -1; d, n = Vector((math.cos(a), math.sin(a), 0)), Vector((math.sin(a), -math.cos(a), 0)) * way; at = Vector((*s["hinge"], z)); w, top = s["width"], o["top"]; pair = len(o["swing"]) > 1; parts = []
+    for u0, u1, v0, v1 in ((0, 0.010, 0, top), (0.010, w if pair else w - 0.010, top - 0.010, top), *([] if pair else [(w - 0.010, w, 0, top)])):      # n points from the hinge side into the opening
+        p = [at + d * u + n * (thick + 0.002 + e) + Vector((0, 0, v)) for u, e, v in ((u0, 0, v0), (u1, 0.030, v1))]; parts.append(box("stop", tuple(min(q[i] for q in p) for i in range(3)), tuple(max(q[i] for q in p) for i in range(3)), mat, bevel=0.0015, **kw))
+    return join(name, parts)
+
+
+def boards_around(name, o, room_side, z, mat, width=0.098, thick=0.019, **kw):
+    """Flat boards of wood around a doorway, the top one lying on the legs. room_side: 1 or -1, the side of the wall along its axis."""
+    k = 1 if o["wall"] in ("front", "back") else 0; c = o["center"]; w, top = o["width"] / 2, o["top"]; face = c[k] + room_side * o["depth"] / 2; parts = []
+    for i, (u0, u1, v0, v1, e) in enumerate(((-w - width, -w, 0, top, 0), (w, w + width, 0, top, 0), (-w - width - 0.004, w + width + 0.004, top, top + width, 0.002))):
+        a, b = [0, 0, z + v0], [0, 0, z + v1]; a[1 - k], b[1 - k], a[k], b[k] = c[1 - k] + u0, c[1 - k] + u1, face, face + room_side * (thick + e); q = box("board", a, b, mat, bevel=0.0025, **kw); up = v0 == 0; uv = q.data.uv_layers.new(name="UVMap")
+        for p in q.data.polygons:
+            for l in p.loop_indices: x = q.data.vertices[q.data.loops[l].vertex_index].co; g, r = (x.z, x[1 - k] if abs(p.normal[k]) > 0.5 else x[k]) if up else (x[1 - k], x.z if abs(p.normal[k]) > 0.5 else x[k]); uv.data[l].uv = (g / 1.05 + i * 0.377 + c[k] * 0.21, r / 1.05 + i * 0.619)
+        parts.append(q)
+    return join(name, parts)
+
+
+def turned(profile, x, y, z, out, mat="metal-black"):
+    o = lathe("turned", profile, mat, segments=40, role="dynamic")
     o.rotation_euler = (math.radians(-90 * out), 0, 0); o.location = (x, y, z); return o
 
 

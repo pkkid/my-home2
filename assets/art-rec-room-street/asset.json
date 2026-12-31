@@ -1,0 +1,24 @@
+{
+ "id": "art-rec-room-street",
+ "name": "Old photograph of a street, dark mat, gold frame",
+ "size": [
+  0.66,
+  0.034,
+  0.54
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 1500
+ },
+ "origin": "wall",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 178 to 270"
+ ],
+ "estimated": [
+  "size, depth of the frame"
+ ],
+ "moving": []
+}

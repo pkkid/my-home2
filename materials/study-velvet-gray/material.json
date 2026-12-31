@@ -1,0 +1,28 @@
+{
+  "id": "study-velvet-gray",
+  "about": "Gray velvet of the study's sofa",
+  "source": "https://polyhaven.com/a/velour_velvet, recolored by materials/study-velvet-gray/make.py",
+  "license": "CC0-1.0",
+  "authors": [
+    "Rico Cilliers",
+    "colormass"
+  ],
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  },
+  "size_m": [
+    0.284,
+    0.273
+  ],
+  "resolution": "2k",
+  "sheen": 0.22,
+  "sheen_color": "#b4afa8",
+  "sheen_roughness": 0.35,
+  "roughness_range": [
+    0.7,
+    1.0
+  ],
+  "normal_strength": 0.45
+}

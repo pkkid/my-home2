@@ -1,0 +1,19 @@
+{
+  "id": "window-block-plain",
+  "name": "Glass block window of the storage room",
+  "size": [
+    0.8130000233650208,
+    0.07900000363588333,
+    0.4059999883174896
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "custom",
+  "seen": "video-outside 58",
+  "estimated": "not visible from inside",
+  "moving": [],
+  "status": "done"
+}

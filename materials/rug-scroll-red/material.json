@@ -1,0 +1,17 @@
+{
+  "id": "rug-scroll-red",
+  "about": "Red wool rug with an original cream scroll pattern and border",
+  "source": "made for this project (assets/rec-room-kit/materials.py)",
+  "license": "Original work",
+  "size_m": [
+    2.3,
+    1.6
+  ],
+  "roughness": 0.95,
+  "sheen": 0.2,
+  "sheen_color": "#b98a80",
+  "sheen_roughness": 0.6,
+  "files": {
+    "color": "color.jpg"
+  }
+}

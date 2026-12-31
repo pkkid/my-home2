@@ -1,0 +1,24 @@
+{
+ "id": "primary-curtain-rod-silver",
+ "name": "Slim silver curtain rod with small ball ends",
+ "size": [
+  2.16,
+  0.09,
+  0.06
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 5000
+ },
+ "status": "done",
+ "origin": "custom",
+ "seen": [
+  "video-upstairs 125",
+  "video-upstairs 171"
+ ],
+ "estimated": [
+  "brackets"
+ ],
+ "moving": []
+}

@@ -1,0 +1,23 @@
+{
+  "id": "great-room-birdcage",
+  "name": "Cream wire bird cage with an onion top",
+  "size": [
+    0.385,
+    0.385,
+    0.645
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 14000
+  },
+  "status": "done",
+  "seen": [
+    "video-main 95-133"
+  ],
+  "estimated": [
+    "depth, taken as square"
+  ],
+  "moving": [],
+  "size_tolerance": 0.12
+}

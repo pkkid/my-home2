@@ -1,0 +1,19 @@
+{
+  "id": "fabric-chenille-sage",
+  "source": "drawn by materials/fabric-suede-cream/make.py",
+  "license": "made for this project",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  },
+  "size_m": [
+    0.2,
+    0.2
+  ],
+  "roughness": 0.95,
+  "normal_strength": 0.8,
+  "texels_per_m": 5120,
+  "sheen": 0.35,
+  "sheen_color": "#c2ccae",
+  "sheen_roughness": 0.5
+}

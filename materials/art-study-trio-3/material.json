@@ -1,0 +1,16 @@
+{
+  "id": "art-study-trio-3",
+  "color": "#ffffff",
+  "roughness": 0.6,
+  "metallic": 0,
+  "size_m": [
+    0.18,
+    0.12
+  ],
+  "texels_per_m": 3000,
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "made for this project (assets/foyer-kit/pictures.py)",
+  "license": "Original work"
+}

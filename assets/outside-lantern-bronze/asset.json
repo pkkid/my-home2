@@ -1,0 +1,26 @@
+{
+ "id": "outside-lantern-bronze",
+ "name": "Old style wall lantern in dark bronze",
+ "size": [
+  0.168,
+  0.209,
+  0.316
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 7000
+ },
+ "origin": "wall",
+ "status": "done",
+ "seen": [
+  "video-outside 59",
+  "video-outside 111"
+ ],
+ "estimated": [
+  "Shape of the arm, too far away to see"
+ ],
+ "moving": [],
+ "opens": [],
+ "seats": []
+}

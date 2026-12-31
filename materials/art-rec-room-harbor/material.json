@@ -1,0 +1,14 @@
+{
+  "id": "art-rec-room-harbor",
+  "about": "Picture on a wall of the rec room",
+  "source": "Cut from the owner's wall art in the basement video and cleaned",
+  "license": "Owner's artwork, only for this walkthrough",
+  "size_m": [
+    0.5,
+    0.32
+  ],
+  "roughness": 0.6,
+  "files": {
+    "color": "color.jpg"
+  }
+}

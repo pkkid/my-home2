@@ -1,0 +1,23 @@
+{
+  "id": "great-room-vases",
+  "name": "Two tall dark slatted vases, one with dry twigs",
+  "size": [
+    0.47,
+    0.26,
+    1.053
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 7000
+  },
+  "status": "done",
+  "seen": [
+    "video-main 95-133"
+  ],
+  "estimated": [
+    "depth"
+  ],
+  "moving": [],
+  "size_tolerance": 0.15
+}

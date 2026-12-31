@@ -12,7 +12,7 @@ import type { Woes } from './woes';
 interface Parts {
   world: World;
   player: Player;
-  signs: Signs;
+  signs: Signs | null;
   link: Together | null;
   share: Share | null;
   voice: VoiceChat | null;
@@ -54,7 +54,7 @@ export class Company {
     const others = this.others();
     const own = {
       ...state(world, me, way && Math.atan2(-way.x, -way.z)),
-      sign: link ? signs.sign(link.who) : null,
+      sign: (link && signs?.sign(link.who)) ?? null,
       work: world.carry.pose,
       vr: world.headset.on,
       uke: world.recital.ukulele?.pose(world.who),
@@ -83,7 +83,7 @@ export class Company {
     const { world, signs, share } = this.parts;
     return {
       ...state(world, p),
-      sign: signs.sign(who),
+      sign: signs?.sign(who) ?? null,
       uke: world.recital.ukulele?.pose(who),
       vr: share?.seatOf(who) === 'vr-headset',
     };

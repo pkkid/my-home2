@@ -1,0 +1,17 @@
+{
+  "id": "tile-floor-slate-plank",
+  "note": "Slate look floor tile, 0.61 x 0.305, long side along u, rows offset by a third, dark grout. Kitchen, dinette, entry. Made by materials/tile-floor-slate-plank/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    3.66,
+    3.66
+  ],
+  "texels_per_m": 560,
+  "screen_reflections": true,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

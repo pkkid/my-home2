@@ -1,0 +1,17 @@
+{
+  "id": "art-bedroom-2-cover-2",
+  "about": "Album sleeve: a dark street with a yellow lamp",
+  "source": "drawn by assets/bedrooms-kit/pictures.py",
+  "license": "made for this project",
+  "color": "#ffffff",
+  "roughness": 0.4,
+  "metallic": 0,
+  "size_m": [
+    0.305,
+    0.305
+  ],
+  "texels_per_m": 1900,
+  "files": {
+    "color": "color.jpg"
+  }
+}

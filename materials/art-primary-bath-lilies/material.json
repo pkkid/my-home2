@@ -1,0 +1,16 @@
+{
+ "id": "art-primary-bath-lilies",
+ "color": "#ffffff",
+ "roughness": 0.5,
+ "metallic": 0,
+ "size_m": [
+  0.2,
+  0.16
+ ],
+ "texels_per_m": 5000,
+ "files": {
+  "color": "color.jpg"
+ },
+ "source": "the owner's wall art, from video frames, cropped to the picture",
+ "license": "owner's artwork, only for this walkthrough"
+}

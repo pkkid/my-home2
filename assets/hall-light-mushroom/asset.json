@@ -1,0 +1,23 @@
+{
+  "id": "hall-light-mushroom",
+  "name": "Frosted ceiling light like a mushroom",
+  "size": [
+    0.278,
+    0.278,
+    0.172
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 12000
+  },
+  "origin": "ceiling",
+  "status": "done",
+  "seen": [
+    "video-upstairs 14"
+  ],
+  "estimated": [
+    "height"
+  ],
+  "moving": []
+}

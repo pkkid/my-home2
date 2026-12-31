@@ -1,0 +1,76 @@
+{
+ "note": "A stretch of the woods, written by pipeline/woods.py. Do not edit",
+ "form": "grove",
+ "seed": 105,
+ "origin": [
+  30.1,
+  38.8,
+  -3.321
+ ],
+ "steps": {
+  "lod": [
+   7,
+   26
+  ],
+  "thin": [
+   2,
+   50,
+   0.3
+  ]
+ },
+ "under": [
+  1.25,
+  1.2,
+  1.6
+ ],
+ "gloss": 0.6,
+ "sway": {
+  "trunk": 0.01,
+  "limb": 0.03,
+  "side": 0.034,
+  "leaf": 0.7,
+  "speed": 0.36
+ },
+ "members": [
+  {"plant": "woods-oak-a", "x": 32.7, "y": 40.08, "z": -3.438, "turn": 335, "size": 0.96, "depth": 5.1},
+  {"plant": "woods-pine-b", "x": 27.01, "y": 34.67, "z": -3.164, "turn": 1, "size": 1.12, "depth": 1.6},
+  {"plant": "woods-maple-b", "x": 27.43, "y": 42.89, "z": -3.434, "turn": 226, "size": 0.9, "depth": 9.1},
+  {"plant": "woods-maple-a", "x": 31.92, "y": 45.31, "z": -3.573, "turn": 355, "size": 1.1, "depth": 10.2},
+  {"plant": "woods-shrub-a", "x": 28.78, "y": 39.12, "z": -3.339, "turn": 82, "size": 0.9, "depth": 5.1},
+  {"plant": "woods-shrub-c", "x": 30.9, "y": 41.94, "z": -3.468, "turn": 142, "size": 0.81, "depth": 7.5},
+  {"plant": "woods-shrub-c", "x": 30.57, "y": 45.01, "z": -3.543, "turn": 352, "size": 0.84, "depth": 10.5},
+  {"plant": "woods-shrub-b", "x": 27.96, "y": 43.9, "z": -3.471, "turn": 262, "size": 1.15, "depth": 9.9},
+  {"plant": "woods-shrub-a", "x": 27.99, "y": 41.36, "z": -3.397, "turn": 242, "size": 1.02, "depth": 7.4},
+  {"plant": "woods-shrub-a", "x": 32.24, "y": 37.35, "z": -3.331, "turn": 123, "size": 1.2, "depth": 2.7},
+  {"plant": "woods-shrub-c", "x": 27.18, "y": 36.98, "z": -3.24, "turn": 11, "size": 1.03, "depth": 3.8},
+  {"plant": "woods-shrub-b", "x": 32.75, "y": 43.39, "z": -3.546, "turn": 166, "size": 1.11, "depth": 8.1},
+  {"plant": "woods-shrub-b", "x": 29.54, "y": 36.88, "z": -3.276, "turn": 140, "size": 0.88, "depth": 2.7},
+  {"plant": "woods-shrub-a", "x": 32.07, "y": 39.31, "z": -3.4, "turn": 17, "size": 0.94, "depth": 4.7},
+  {"plant": "woods-young-a", "x": 28.62, "y": 41.69, "z": -3.419, "turn": 140, "size": 0.93, "depth": 7.6},
+  {"plant": "woods-young-a", "x": 28.12, "y": 37.34, "z": -3.268, "turn": 27, "size": 0.8, "depth": 3.7},
+  {"plant": "woods-young-b", "x": 31.17, "y": 44.75, "z": -3.548, "turn": 347, "size": 0.92, "depth": 10.0},
+  {"plant": "woods-young-b", "x": 32.61, "y": 40.95, "z": -3.467, "turn": 7, "size": 0.92, "depth": 5.9},
+  {"plant": "fern-b", "x": 30.44, "y": 38.7, "z": -3.353, "turn": 180, "size": 0.81, "depth": 4.4},
+  {"plant": "fern-b", "x": 27.75, "y": 33.98, "z": -3.154, "turn": 237, "size": 1.11, "depth": 0.7},
+  {"plant": "fern-b", "x": 31.23, "y": 39.75, "z": -3.402, "turn": 108, "size": 0.78, "depth": 5.3},
+  {"plant": "fern-a", "x": 30.5, "y": 36.69, "z": -3.283, "turn": 329, "size": 1.0, "depth": 2.4},
+  {"plant": "fern-b", "x": 27.93, "y": 37.73, "z": -3.278, "turn": 147, "size": 1.03, "depth": 4.1},
+  {"plant": "fern-b", "x": 31.24, "y": 37.2, "z": -3.312, "turn": 42, "size": 0.88, "depth": 2.9},
+  {"plant": "fern-b", "x": 29.49, "y": 35.89, "z": -3.241, "turn": 349, "size": 1.14, "depth": 1.8},
+  {"plant": "fern-b", "x": 29.49, "y": 34.27, "z": -3.187, "turn": 326, "size": 0.96, "depth": 0.3},
+  {"plant": "fern-a", "x": 31.67, "y": 35.4, "z": -3.253, "turn": 3, "size": 1.2, "depth": 1.1},
+  {"plant": "fern-a", "x": 32.46, "y": 37.94, "z": -3.356, "turn": 124, "size": 0.88, "depth": 3.2},
+  {"plant": "fern-b", "x": 32.87, "y": 36.2, "z": -3.297, "turn": 25, "size": 0.87, "depth": 1.5},
+  {"plant": "fern-b", "x": 29.2, "y": 37.8, "z": -3.301, "turn": 52, "size": 0.81, "depth": 3.7},
+  {"plant": "fern-a", "x": 27.85, "y": 35.45, "z": -3.202, "turn": 83, "size": 1.17, "depth": 2.1},
+  {"plant": "fern-b", "x": 29.53, "y": 39.89, "z": -3.378, "turn": 315, "size": 1.12, "depth": 5.7},
+  {"plant": "fern-b", "x": 27.88, "y": 39.19, "z": -3.326, "turn": 253, "size": 1.16, "depth": 5.5},
+  {"plant": "fern-a", "x": 29.05, "y": 36.67, "z": -3.261, "turn": 146, "size": 1.14, "depth": 2.7},
+  {"plant": "fern-b", "x": 29.04, "y": 38.77, "z": -3.332, "turn": 27, "size": 1.07, "depth": 4.7},
+  {"plant": "fern-b", "x": 31.71, "y": 38.58, "z": -3.368, "turn": 46, "size": 0.82, "depth": 4.1},
+  {"plant": "fern-a", "x": 30.34, "y": 37.77, "z": -3.319, "turn": 163, "size": 1.04, "depth": 3.5},
+  {"plant": "fern-b", "x": 32.57, "y": 40.61, "z": -3.454, "turn": 6, "size": 1.02, "depth": 5.7},
+  {"plant": "fern-a", "x": 30.5, "y": 35.71, "z": -3.249, "turn": 158, "size": 1.13, "depth": 1.4},
+  {"plant": "fern-a", "x": 30.36, "y": 34.78, "z": -3.215, "turn": 314, "size": 1.14, "depth": 0.5}
+ ]
+}

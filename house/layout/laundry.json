@@ -1,0 +1,215 @@
+{
+ "room": "laundry",
+ "items": [
+  {
+   "id": "laundry-washer",
+   "asset": "washer-top-load-white",
+   "position": [
+    -7.431,
+    6.165,
+    0
+   ],
+   "rotation": 90,
+   "size": [
+    0.69,
+    0.756,
+    1.1
+   ],
+   "look": "Washer, white top loader, smoked glass lid, silver console, opens",
+   "seen": "main 3:08 to 4:02",
+   "basis": "measured +/- 0.15"
+  },
+  {
+   "id": "laundry-dryer",
+   "asset": "entry-dryer-white",
+   "position": [
+    -7.419,
+    6.863,
+    0
+   ],
+   "rotation": 90,
+   "size": [
+    0.69,
+    0.78,
+    1.1
+   ],
+   "look": "White dryer with a plain white door, opens",
+   "seen": "main 3:08 to 4:02",
+   "basis": "measured +/- 0.15"
+  },
+  {
+   "id": "laundry-cabinet",
+   "asset": "entry-cabinet-butcher",
+   "position": [
+    -7.524,
+    7.462,
+    0
+   ],
+   "rotation": 90,
+   "size": [
+    0.47,
+    0.57,
+    0.913
+   ],
+   "look": "Small white cabinet with a butcher block top",
+   "seen": "main 3:08 to 4:02",
+   "basis": "measured +/- 0.15"
+  },
+  {
+   "id": "laundry-towels",
+   "asset": "towels-folded-stack-white",
+   "position": [
+    -7.6,
+    7.46,
+    0.913
+   ],
+   "rotation": 92,
+   "size": [
+    0.344,
+    0.284,
+    0.174
+   ],
+   "look": "Four folded white bath towels",
+   "seen": "main 3:08 to 4:02",
+   "basis": "staging",
+   "on": "laundry-cabinet",
+   "solid": false
+  },
+  {
+   "id": "laundry-tub",
+   "asset": "entry-utility-tub",
+   "position": [
+    -6.035,
+    7.471,
+    0
+   ],
+   "rotation": 0,
+   "size": [
+    0.56,
+    0.54,
+    1.03
+   ],
+   "look": "Cream laundry tub on steel legs",
+   "seen": "main 3:08 to 4:02",
+   "basis": "measured +/- 0.15"
+  },
+  {
+   "id": "laundry-rug",
+   "asset": "entry-rug-laundry",
+   "position": [
+    -6.4,
+    6.7,
+    0
+   ],
+   "rotation": 90,
+   "size": [
+    1.2,
+    0.5,
+    0.008
+   ],
+   "look": "Dark runner that says LAUNDRY",
+   "seen": "main 3:08 to 4:02",
+   "basis": "measured +/- 0.15",
+   "solid": false
+  },
+  {
+   "id": "laundry-register",
+   "asset": "wall-register-white",
+   "position": [
+    -6.55,
+    7.737,
+    0.16
+   ],
+   "rotation": 0,
+   "size": [
+    0.33,
+    0.01,
+    0.2
+   ],
+   "look": "White wall register with upright slots",
+   "seen": "main 3:08 to 4:02",
+   "basis": "measured +/- 0.15",
+   "mount": [
+    -6.55,
+    7.742,
+    0.26
+   ],
+   "solid": false
+  },
+  {
+   "id": "laundry-outlet",
+   "asset": "outlet-white",
+   "position": [
+    -6.92,
+    7.7386,
+    0.3928
+   ],
+   "rotation": 0,
+   "size": [
+    0.07,
+    0.0069,
+    0.1144
+   ],
+   "look": "Wall outlet, two sockets, white",
+   "seen": "main 3:08 to 4:02",
+   "basis": "measured +/- 0.15",
+   "mount": [
+    -6.92,
+    7.742,
+    0.45
+   ],
+   "solid": false
+  }
+ ],
+ "art": [
+  {
+   "id": "entry-laundry-1",
+   "wall": "left",
+   "center": [
+    -7.819,
+    6.8,
+    1.66
+   ],
+   "size": [
+    0.42,
+    0.52
+   ],
+   "picture": "Black and white landscape in a white frame",
+   "source": "stand-in, the video is too dark or shows glare"
+  },
+  {
+   "id": "entry-laundry-2",
+   "wall": "back",
+   "center": [
+    -7.43,
+    7.742,
+    1.66
+   ],
+   "size": [
+    0.29,
+    0.37
+   ],
+   "picture": "Black and white landscape in a black frame",
+   "source": "stand-in, the video is too dark or shows glare"
+  }
+ ],
+ "inside": [],
+ "surfaces": {
+  "laundry-cabinet": [
+   "folded towels"
+  ]
+ },
+ "finishes": {
+  "walls": {
+   "front": "#b4685d",
+   "back": "#b4685d",
+   "left": "#b4685d",
+   "right": "#b4685d"
+  },
+  "ceiling": "#efede8",
+  "floor_material": "tile-floor-slate-plank"
+ },
+ "trim": {
+  "baseboard": 0.13
+ }
+}

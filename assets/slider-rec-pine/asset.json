@@ -1,0 +1,39 @@
+{
+  "id": "slider-rec-pine",
+  "name": "Glass sliding door of the rec room in a pine lined opening",
+  "size": [
+    2.061000108718872,
+    0.34700000286102295,
+    2.1640000343322754
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "origin": "custom",
+  "seen": "video-basement 175 to 185, 275 to 280, video-outside 112",
+  "estimated": "track, outside handle",
+  "moving": [
+    {
+      "object": "panel",
+      "type": "slide",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "travel": 0.83,
+      "default": 0
+    }
+  ],
+  "opens": [
+    {
+      "say": "sliding door",
+      "parts": [
+        "panel"
+      ]
+    }
+  ],
+  "status": "done"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "art-study-lily",
+  "name": "Water lily, dark cherry frame",
+  "size": [
+    0.3,
+    0.02,
+    0.25
+  ],
+  "source": "build.py",
+  "license": "made for this project, picture included. It stands in for a picture that cannot be shown or read",
+  "budget": {
+    "triangles": 3000
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-main 87.5"
+  ],
+  "estimated": [
+    "size, within 3 cm"
+  ],
+  "moving": []
+}

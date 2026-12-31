@@ -1,0 +1,39 @@
+{
+  "id": "door-deck-blinds",
+  "name": "White door to the deck, one tall pane with blinds inside the glass",
+  "size": [
+    0.8130000233650208,
+    0.2280000001192093,
+    2.052000045776367
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "origin": "custom",
+  "seen": "video-main 134 to 149",
+  "estimated": "blinds are raised here, outside knob",
+  "moving": [
+    {
+      "object": "door",
+      "type": "hinge",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "travel": 90,
+      "default": 0
+    }
+  ],
+  "opens": [
+    {
+      "say": "deck door",
+      "parts": [
+        "door"
+      ]
+    }
+  ],
+  "status": "done"
+}

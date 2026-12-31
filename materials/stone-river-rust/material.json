@@ -1,0 +1,21 @@
+{
+ "id": "stone-river-rust",
+ "source": "https://polyhaven.com/a/ganges_river_pebbles",
+ "license": "CC0-1.0",
+ "authors": [
+  "Amal Kumar"
+ ],
+ "files": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "roughness": "roughness.jpg"
+ },
+ "size_m": [
+  1.05,
+  1.05
+ ],
+ "resolution": "2k",
+ "untile": 1.3,
+ "note": "River stone of 2 to 4 cm, rust, tan, and gray, scanned stones shown at half their size",
+ "edited": "Colors changed by materials/concrete-brushed-warm/make.py"
+}

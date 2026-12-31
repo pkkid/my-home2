@@ -1,0 +1,41 @@
+{
+  "id": "bedroom-2-gaming-chair",
+  "name": "High back gaming chair, black with a gray mesh middle and loop arms",
+  "size": [
+    0.67,
+    0.6,
+    1.17
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 26000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 32",
+    "video-upstairs 33.5",
+    "video-upstairs 58"
+  ],
+  "estimated": [
+    "back side"
+  ],
+  "moving": [],
+  "size_tolerance": 0.05,
+  "seats": [
+    {
+      "position": [
+        0,
+        -0.07,
+        0.46
+      ],
+      "facing": 0,
+      "eye": 1.19,
+      "stand": [
+        0.62,
+        0
+      ]
+    }
+  ]
+}

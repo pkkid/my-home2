@@ -1,0 +1,24 @@
+{
+  "id": "bedroom-2-record-player",
+  "name": "Black record player under a smoked lid",
+  "size": [
+    0.43,
+    0.343,
+    0.193
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 40",
+    "video-upstairs 42"
+  ],
+  "estimated": [
+    "inside"
+  ],
+  "moving": []
+}

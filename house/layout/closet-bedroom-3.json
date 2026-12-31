@@ -1,0 +1,172 @@
+{
+ "room": "closet-bedroom-3",
+ "items": [
+  {
+   "id": "closet-bedroom-3-shelf",
+   "asset": "closet-rod-shelf-153",
+   "position": [
+    -5.668,
+    1.637,
+    4.317
+   ],
+   "rotation": 90,
+   "size": [
+    1.53,
+    0.34,
+    0.146
+   ],
+   "look": "White closet shelf with a chrome rod, 1.53 m wide",
+   "seen": [],
+   "basis": "never seen open, standard",
+   "mount": [
+    -5.838,
+    1.637,
+    2.718
+   ],
+   "solid": false
+  },
+  {
+   "id": "closet-bedroom-3-clothes-1",
+   "asset": "clothes-row-bedroom-b",
+   "position": [
+    -5.5543,
+    1.2336,
+    3.725
+   ],
+   "rotation": 0,
+   "size": [
+    0.3996,
+    0.4823,
+    0.6434
+   ],
+   "look": "Children's hoodie, T-shirt, and two sweaters on hangers",
+   "seen": [],
+   "basis": "never seen open",
+   "mount": [
+    -5.553,
+    1.24,
+    4.363
+   ],
+   "solid": false,
+   "touches": [
+    "closet-bedroom-3-shelf"
+   ]
+  },
+  {
+   "id": "closet-bedroom-3-clothes-2",
+   "asset": "clothes-row-bedroom-a",
+   "position": [
+    -5.5528,
+    1.9531,
+    3.726
+   ],
+   "rotation": 0,
+   "size": [
+    0.4099,
+    0.6299,
+    0.6424
+   ],
+   "look": "Children's T-shirts, sweater, and hoodie on hangers",
+   "seen": [],
+   "basis": "never seen open",
+   "mount": [
+    -5.553,
+    1.95,
+    4.363
+   ],
+   "solid": false,
+   "touches": [
+    "closet-bedroom-3-shelf"
+   ]
+  },
+  {
+   "id": "closet-bedroom-3-box-1",
+   "asset": "storage-box-lid-gray",
+   "position": [
+    -5.686,
+    1.25,
+    4.463
+   ],
+   "rotation": 90,
+   "size": [
+    0.38,
+    0.28,
+    0.2
+   ],
+   "look": "Gray cloth box",
+   "seen": [],
+   "basis": "staging",
+   "solid": false,
+   "on": "closet-bedroom-3-shelf"
+  },
+  {
+   "id": "closet-bedroom-3-box-2",
+   "asset": "storage-box-lid-gray",
+   "position": [
+    -5.686,
+    2.02,
+    4.463
+   ],
+   "rotation": 90,
+   "size": [
+    0.38,
+    0.28,
+    0.2
+   ],
+   "look": "Gray cloth box",
+   "seen": [],
+   "basis": "staging",
+   "solid": false,
+   "on": "closet-bedroom-3-shelf"
+  },
+  {
+   "id": "closet-bedroom-3-basket",
+   "asset": "laundry-basket-white",
+   "position": [
+    -5.538,
+    1.25,
+    2.718
+   ],
+   "rotation": 90,
+   "size": [
+    0.3462,
+    0.3042,
+    0.225
+   ],
+   "look": "White basket",
+   "seen": [],
+   "basis": "staging"
+  },
+  {
+   "id": "closet-bedroom-3-sneakers",
+   "asset": "sneakers-kids-pair",
+   "position": [
+    -5.538,
+    1.95,
+    2.718
+   ],
+   "rotation": 85,
+   "size": [
+    0.1953,
+    0.2331,
+    0.0855
+   ],
+   "look": "Pair of clean sneakers",
+   "seen": [],
+   "basis": "staging"
+  }
+ ],
+ "finishes": {
+  "walls": {
+   "front": "#b9c1c6",
+   "back": "#b9c1c6",
+   "left": "#b9c1c6",
+   "right": "#b9c1c6"
+  },
+  "ceiling": "#f1efeb",
+  "floor_material": "floor-oak-umber-wide"
+ },
+ "trim": {
+  "baseboard": 0.13
+ }
+}

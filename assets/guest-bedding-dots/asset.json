@@ -1,0 +1,24 @@
+{
+  "id": "guest-bedding-dots",
+  "name": "Mattress, white bedspread with scribbled ovals in charcoal, pink, aqua, and lilac, and three pillows",
+  "size": [
+    2.0,
+    2.12,
+    0.55
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 26000
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-basement 138 to 148"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": [],
+  "size_tolerance": 0.25
+}

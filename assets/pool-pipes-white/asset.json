@@ -1,0 +1,27 @@
+{
+ "id": "pool-pipes-white",
+ "name": "White pipes and pump of the pool",
+ "size": [
+  1.3,
+  0.5,
+  1
+ ],
+ "size_tolerance": 0.4,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 16000
+ },
+ "origin": "custom",
+ "status": "draft",
+ "seen": [
+  "video-outside 0:50"
+ ],
+ "estimated": [
+  "Course of the pipes, the pump"
+ ],
+ "moving": [],
+ "opens": [],
+ "seats": [],
+ "place": "On the pad, middle between filter and heater"
+}

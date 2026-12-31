@@ -1,0 +1,22 @@
+{
+  "id": "great-room-table-c",
+  "name": "Round walnut table over a slanted post",
+  "size": [
+    0.49,
+    0.49,
+    0.6
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4000
+  },
+  "status": "done",
+  "seen": [
+    "video-main 95-133"
+  ],
+  "estimated": [
+    "exact size"
+  ],
+  "moving": []
+}

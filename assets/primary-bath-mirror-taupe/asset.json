@@ -1,0 +1,24 @@
+{
+ "id": "primary-bath-mirror-taupe",
+ "name": "Wide bath mirror in a flat taupe frame",
+ "size": [
+  1.45,
+  0.03,
+  0.92
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 2000
+ },
+ "status": "done",
+ "origin": "wall",
+ "seen": [
+  "video-upstairs 184.5",
+  "video-upstairs 213"
+ ],
+ "estimated": [
+  "sizes, +/- 0.02"
+ ],
+ "moving": []
+}

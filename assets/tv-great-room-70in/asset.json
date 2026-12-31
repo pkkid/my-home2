@@ -1,0 +1,30 @@
+{
+  "id": "tv-great-room-70in",
+  "name": "Wall-mounted TV, 70 inch class, screen off",
+  "size": [
+    1.56,
+    0.07,
+    0.8785
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2500
+  },
+  "status": "done",
+  "seen": [
+    "video-main 95-133"
+  ],
+  "estimated": [
+    "back and bracket, never seen",
+    "depth"
+  ],
+  "moving": [],
+  "picture": {
+    "object": "screen",
+    "size": [
+      1.53,
+      0.8606
+    ]
+  }
+}

@@ -1,0 +1,186 @@
+{
+ "id": "rec-room-bar-cabinet",
+ "name": "Rustic pine bar cabinet with a steel sink and a black gooseneck tap",
+ "size": [
+  1.06,
+  0.504,
+  1.217
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 26000
+ },
+ "origin": "floor",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 175 to 275"
+ ],
+ "estimated": [
+  "back, underside, exact size"
+ ],
+ "moving": [
+  {
+   "object": "door-1",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": -100,
+   "default": 0
+  },
+  {
+   "object": "door-2",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": 100,
+   "default": 0
+  },
+  {
+   "object": "door-3",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": 100,
+   "default": 0
+  },
+  {
+   "object": "lever-left",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": 60,
+   "default": 0
+  },
+  {
+   "object": "lever-right",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": -60,
+   "default": 0
+  }
+ ],
+ "opens": [
+  {
+   "say": "cabinet",
+   "parts": [
+    "door-1"
+   ]
+  },
+  {
+   "say": "cabinet",
+   "parts": [
+    "door-2"
+   ]
+  },
+  {
+   "say": "cabinet",
+   "parts": [
+    "door-3"
+   ]
+  }
+ ],
+ "shelves": [
+  {
+   "name": "left-low",
+   "z": 0.088,
+   "min": [
+    -0.44,
+    -0.16
+   ],
+   "max": [
+    -0.18,
+    0.2
+   ],
+   "clear": 0.25,
+   "behind": "cabinet"
+  },
+  {
+   "name": "mid-low",
+   "z": 0.088,
+   "min": [
+    -0.14,
+    -0.16
+   ],
+   "max": [
+    0.14,
+    0.2
+   ],
+   "clear": 0.25,
+   "behind": "cabinet"
+  },
+  {
+   "name": "right-low",
+   "z": 0.088,
+   "min": [
+    0.18,
+    -0.16
+   ],
+   "max": [
+    0.46,
+    0.2
+   ],
+   "clear": 0.25,
+   "behind": "cabinet"
+  },
+  {
+   "name": "left",
+   "z": 0.373,
+   "min": [
+    -0.44,
+    -0.13
+   ],
+   "max": [
+    -0.18,
+    0.2
+   ],
+   "clear": 0.25,
+   "behind": "cabinet"
+  },
+  {
+   "name": "mid",
+   "z": 0.373,
+   "min": [
+    -0.14,
+    -0.13
+   ],
+   "max": [
+    0.14,
+    0.2
+   ],
+   "clear": 0.25,
+   "behind": "cabinet"
+  },
+  {
+   "name": "right",
+   "z": 0.373,
+   "min": [
+    0.18,
+    -0.13
+   ],
+   "max": [
+    0.46,
+    0.2
+   ],
+   "clear": 0.25,
+   "behind": "cabinet"
+  }
+ ]
+}

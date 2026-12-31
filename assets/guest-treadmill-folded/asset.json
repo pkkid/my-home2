@@ -1,0 +1,24 @@
+{
+  "id": "guest-treadmill-folded",
+  "name": "Black folding treadmill, folded up",
+  "size": [
+    0.76,
+    0.941,
+    1.36
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 14000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-basement 146, 160, 162"
+  ],
+  "estimated": [
+    "far side, thickness of the deck"
+  ],
+  "moving": [],
+  "size_tolerance": 0.03
+}

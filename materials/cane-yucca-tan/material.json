@@ -1,0 +1,13 @@
+{
+  "id": "cane-yucca-tan",
+  "source": "drawn by materials/wood-walnut-mahogany/make.py",
+  "license": "made for this project",
+  "files": {
+    "color": "color.jpg"
+  },
+  "size_m": [
+    0.18,
+    0.18
+  ],
+  "roughness": 0.8
+}

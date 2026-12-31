@@ -1,0 +1,101 @@
+{
+ "id": "kitchen-upper-corner",
+ "name": "White corner wall cabinet with a glass door",
+ "size": [
+  0.863,
+  0.7,
+  0.824
+ ],
+ "size_tolerance": 0.03,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 9000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-main 164",
+  "video-main 176"
+ ],
+ "estimated": [
+  "inside"
+ ],
+ "seats": [],
+ "about": "Origin: the middle of the door, at the underside. The corner of the room is 0.647 behind it, so it stands turned by 45 degrees",
+ "moving": [
+  {
+   "object": "door-1",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": -95,
+   "default": 0
+  },
+  {
+   "object": "door-1-glass",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": -95,
+   "default": 0
+  }
+ ],
+ "opens": [
+  {
+   "say": "glass cupboard",
+   "parts": [
+    "door-1",
+    "door-1-glass"
+   ],
+   "free": true
+  }
+ ],
+ "shelves": [
+  {
+   "name": "low",
+   "z": 0.019,
+   "min": [
+    -0.2,
+    0.05
+   ],
+   "max": [
+    0.2,
+    0.33
+   ],
+   "clear": 0.23
+  },
+  {
+   "name": "middle",
+   "z": 0.27,
+   "min": [
+    -0.2,
+    0.05
+   ],
+   "max": [
+    0.2,
+    0.33
+   ],
+   "clear": 0.23
+  },
+  {
+   "name": "top",
+   "z": 0.518,
+   "min": [
+    -0.2,
+    0.05
+   ],
+   "max": [
+    0.2,
+    0.33
+   ],
+   "clear": 0.21
+  }
+ ]
+}

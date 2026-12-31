@@ -1,0 +1,22 @@
+{
+  "id": "bedroom-3-dresser-mirror",
+  "name": "White dresser mirror with a soft arch",
+  "size": [
+    0.86,
+    0.05,
+    1.06
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3500
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 102",
+    "video-upstairs 104"
+  ],
+  "estimated": [],
+  "moving": []
+}

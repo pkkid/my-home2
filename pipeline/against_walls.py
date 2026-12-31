@@ -42,7 +42,7 @@ def press(folder, places, walls, gap=0.2, tall=6.0, eaves=2.6, upper=(), seats=(
 
 if __name__ == "__main__":
     ROOT = pathlib.Path(__file__).resolve().parent.parent; walls = Polygon(json.loads((ROOT / "house/house.json").read_text())["levels"]["main"]["outline"][0]); scene = json.loads((ROOT / "build/house/scene.json").read_text()); plants = scene.get("plants", [])
-    floors = [f for z in scene["zones"].values() if z.get("indoor") and not z.get("airy") for f in z.get("floors", ())]; plan = lambda z: unary_union([Polygon(f["plan"]).buffer(0.17, join_style=2) for f in floors if f["low"] < z < f["high"]]); upper = [(2.6, 3.4, plan(3.0)), (3.4, 4.3, plan(3.9)), (4.3, 5.2, plan(4.6))]      # the gable of the nook and the rooms upstairs
-    bench = next(i for i in json.loads((ROOT / "house/layout/deck.json").read_text())["items"] if i["id"] == "deck-settee"); (x, y), (w, d) = bench["position"][:2], bench["size"][:2]; seats = [(-0.1, 1.1, box(x - w / 2, y - d / 2, x + w / 2, y + d / 2))]      # it stands along the railing, with the viburnums behind it
+    floors = [f for z in scene["zones"].values() if z.get("indoor") and not z.get("airy") for f in z.get("floors", ())]; plan = lambda z: unary_union([Polygon(f["plan"]).buffer(0.17, join_style=2) for f in floors if f["low"] < z < f["high"]]); upper = [(-3.2, -0.3, plan(-1.5)), (2.6, 3.4, plan(3.0)), (3.4, 4.3, plan(3.9)), (4.3, 5.2, plan(4.6))]      # the basement and the rooms upstairs
+    seats = []      # furniture close to a shrub: (from, to, outline)
     for pid in sorted({p["plant"] for p in plants}):
         if n := press(ROOT / "build/plants" / pid, [p for p in plants if p["plant"] == pid], walls, upper=upper, seats=seats): print(f"  {pid}: {n} points kept out of the house and the bench")

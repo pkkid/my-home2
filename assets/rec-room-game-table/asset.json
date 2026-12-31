@@ -1,0 +1,24 @@
+{
+ "id": "rec-room-game-table",
+ "name": "Game table under a brown vinyl cover, balls in their racks",
+ "size": [
+  2.188,
+  1.152,
+  0.819
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 24000
+ },
+ "origin": "floor",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 175 to 275"
+ ],
+ "estimated": [
+  "everything under the cover except the ends"
+ ],
+ "moving": []
+}

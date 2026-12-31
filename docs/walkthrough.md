@@ -2,6 +2,9 @@
 
 How visitors move and what they can open and switch. `docs/features.md` has everything else they can do.
 
+**Parts of this page are switched off for now** (`web/src/house.ts`, see `docs/code.md`): needs, chores, games, hiding poses, breakers, closets with outfits, the shed lock, the mower, and the car.
+Where the text names a room or thing that is not in `docs/house.md`, it describes the sister house.
+
 - First-person walking at the character's own eye height (1.71, 1.47, 1.67, and 1.39 m, `stature.ts`). Cameras and places are given for 1.65 m. Walking is 2.4 m/s and hurrying (Shift) 4.3 m/s:
   faster than life, because the owner found a natural pace slow. A subtle head bob follows the
   steps and is off with reduced motion.
@@ -25,13 +28,15 @@ How visitors move and what they can open and switch. `docs/features.md` has ever
   directions. They step up at most 26 cm, so low tables and bed frames stop them. The deck is higher
   than that, so it has invisible steps along every edge without a railing.
 - **Space jumps** (owner), about half a meter high; phones get a button. That gets over garden beds, borders, and low furniture, but
-  not over the 0.81 m loft railing. Heads stay under ceilings, and nobody can land in a gap too narrow for a body. `LEAP` and
+  not over a railing. Heads stay under ceilings, and nobody can land in a gap too narrow for a body. `LEAP` and
   `REACH` in `engine/player.ts` set the height. After changing them, run the test `walk`: it tries to jump out of every room.
 - Ducking has two heights, `CROUCH` and `LOW` in `engine/player.ts`. Others see it through the eye height that is sent anyway, and `fold()` in `people.ts` makes
   the pose. After changing it, run the tests `walk` and `poses`.
-- Start on the front walkway facing the house.
-- There is no list of rooms: visitors walk (owner). Tests jump with `lab.world.loading.visit` and `lab.player.place`. Show loading progress and basic controls.
+- Start on the front walkway facing the house (`start` in the scene config).
+- The menu after Esc has a list of places by floor, behind the button Places. A click jumps there once the room is loaded. The list is `places` in the scene config, the floors are `FLOORS` in
+  `house.ts`. The bar in the upper right corner never shows rooms. Tests jump with `lab.world.loading.visit` and `lab.player.place`. Show loading progress and basic controls.
 - **Visitors open things themselves.** See the next heading.
+- Nobody walks into the pool: an invisible wall runs along the edge of the water, high enough that a jump does not help.
 - The yard, deck, driveway, and front lawn are walkable. Invisible boundaries stop
   visitors at the property line and in the woods. `stops` in the scene config holds them, with the tree trunks and the steps to the deck. They come from the blockout.
 - The yards of both neighbors can be walked too, up to the fences and hedges on their far sides, and so can the road and the front yards across it, up to the fronts of the houses (owner). Their houses, sheds, and garages stay
@@ -68,7 +73,7 @@ How visitors move and what they can open and switch. `docs/features.md` has ever
 
 - Within about 1.5 m and looking at something that opens, show a small prompt. Press E,
   click, or tap to open, and again to close. Nothing opens on its own.
-- Two doors that would swing into each other never stand open together: the front doors and the foyer closets (`CLASH` in `arrival.ts`).
+- Two doors that would swing into each other never stand open together: the front doors and the foyer closets (`CLASH` in `house.ts`).
 - The visitor starts outside, so the front door is the first thing they open. It must
   work perfectly and the foyer must already be loaded.
 - Motion takes about 0.6 to 1 second, eases in and out, and follows the real hinge or

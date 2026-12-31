@@ -1,0 +1,23 @@
+{
+  "id": "art-hall-chapel",
+  "name": "Small chapel print, dark frame",
+  "size": [
+    0.34,
+    0.02,
+    0.3
+  ],
+  "source": "build.py",
+  "license": "made for this project, picture included. It stands in for a picture that cannot be shown or read",
+  "budget": {
+    "triangles": 3000
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-basement 9"
+  ],
+  "estimated": [
+    "size, within 3 cm"
+  ],
+  "moving": []
+}

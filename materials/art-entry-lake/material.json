@@ -1,0 +1,16 @@
+{
+  "id": "art-entry-lake",
+  "color": "#ffffff",
+  "roughness": 0.7,
+  "metallic": 0,
+  "size_m": [
+    0.19,
+    0.13
+  ],
+  "texels_per_m": 2947,
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "cropped from media/tv-slides, Poly Haven, see slides.json there",
+  "license": "CC0-1.0"
+}

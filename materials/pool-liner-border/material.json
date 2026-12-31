@@ -1,0 +1,16 @@
+{
+  "id": "pool-liner-border",
+  "note": "Border at the top of the pool liner: soft blue waves. v counts in meters from the bottom of the band. Made by materials/pool-liner-border/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    1.0,
+    0.23
+  ],
+  "texels_per_m": 1024,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

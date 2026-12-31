@@ -1,0 +1,26 @@
+{
+ "id": "ac-condenser-gray",
+ "name": "Outdoor unit of the air conditioner",
+ "size": [
+  0.74,
+  0.74,
+  0.87
+ ],
+ "size_tolerance": 0.05,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 15000
+ },
+ "origin": "floor",
+ "status": "draft",
+ "seen": [
+  "video-outside 0:47"
+ ],
+ "estimated": [
+  "Size within 5 cm"
+ ],
+ "moving": [],
+ "opens": [],
+ "seats": []
+}

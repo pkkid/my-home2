@@ -1,0 +1,22 @@
+{
+  "id": "bedroom-2-desk-mat",
+  "name": "Yellow gaming mat with a little submarine, own design",
+  "size": [
+    0.8,
+    0.34,
+    0.0037
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 60",
+    "video-upstairs 64"
+  ],
+  "estimated": [],
+  "moving": []
+}

@@ -1,0 +1,24 @@
+{
+  "id": "basement-shelves-back",
+  "name": "Home made storage shelves of 2x4 lumber and plywood",
+  "size": [
+    2.7,
+    0.5880000000000001,
+    2.25
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-basement 92-116"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": [],
+  "size_tolerance": 0.05
+}

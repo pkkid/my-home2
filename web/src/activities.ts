@@ -19,10 +19,10 @@ export type Event = 'book' | 'become' | 'woes' | 'signs' | 'throw';
 interface Parts {
   world: World;
   player: Player;
-  hide: Hide;
-  signs: Signs;
-  race: Race;
-  book: LogBook;
+  hide: Hide | null;
+  signs: Signs | null;
+  race: Race | null;
+  book: LogBook | null;
   mover: () => Furniture | null;
 }
 
@@ -40,19 +40,19 @@ export function activities({ world, player, hide, signs, race, book, mover }: Pa
     [() => world.boards.busy, ALL],
     [() => world.closeup?.busy, ALL],
     [() => world.lock.busy, ALL],
-    [() => book.busy, ['become', 'signs', 'throw']],
+    [() => book?.busy, ['become', 'signs', 'throw']],
 
     // Games. A place that somebody keeps at the dining table does not count: they are up and about
-    [() => !hide.out, ['book', 'become']],
-    [() => !hide.idle, ['woes', 'signs']],
-    [() => hide.blind, ['throw']],
-    [() => !signs.out, PLAY],
+    [() => hide && !hide.out, ['book', 'become']],
+    [() => hide && !hide.idle, ['woes', 'signs']],
+    [() => hide?.blind, ['throw']],
+    [() => signs && !signs.out, PLAY],
     [() => world.chess?.playing, PLAY],
     [() => world.corn?.playing, PLAY],
     [() => world.corn?.game?.holding, ['signs', 'throw']],
     [() => world.dartroom.darts?.state === 'out', ALL],
     [() => world.dartroom.darts?.contest?.busy, PLAY],
-    [() => race.on, ['woes']],
+    [() => race?.on, ['woes']],
 
     // Rides and climbs
     [() => world.mower?.riding, ['become', 'woes', 'signs', 'throw']],

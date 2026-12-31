@@ -1,0 +1,22 @@
+{
+  "id": "hall-books-law",
+  "name": "Five old tan and red books",
+  "size": [
+    0.245,
+    0.165,
+    0.226
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-basement 9"
+  ],
+  "estimated": [],
+  "moving": [],
+  "size_tolerance": 0.02
+}

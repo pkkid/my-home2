@@ -2,6 +2,7 @@
 import type { Job } from '../server/floors';
 import type { Round } from '../server/game';
 import type { Mown } from '../server/lawn';
+import { on } from './house';
 import type { Controls } from './engine/controls';
 import type { House, Listener } from './engine/together';
 import { talk } from './lines';
@@ -67,7 +68,7 @@ export class Entrance implements Listener {
   private cards = make('div', 'people');
   private note = make('p', 'line');
   private still = make('div', 'still');
-  private pickme = make('p', 'pick', 'Pick one. They all mow the same.');
+  private pickme = make('p', 'pick', 'Pick one. They all walk the same.');
   private buttons: HTMLButtonElement[] = [];
   constructor(private controls: () => Controls | null) {
     $('who').prepend(this.note, this.cards);
@@ -191,7 +192,7 @@ export class Entrance implements Listener {
     $('enter').hidden = waiting || !this.loaded || this.who < 0;
     $('keys').hidden = waiting;
     $('progress').hidden = this.loaded;
-    $('tour').hidden = !this.loaded;
+    $('tour').hidden = !this.loaded || (!on.chores && !waiting); // without chores, everybody is just looking. It still lets somebody in while the house is full
     $('start').classList.toggle('full', waiting);
     this.pickme.hidden = waiting || !this.loaded || this.who >= 0;
     this.note.textContent = waiting
@@ -199,10 +200,10 @@ export class Entrance implements Listener {
         ? `Four people in the house is plenty. You're number\u00a0${this.place} in line, and you'll get in by yourself. No cutting. Can't wait? Look around on your own.`
         : "Four people in the house is plenty. You're next, and you'll get in by yourself. Can't wait? Look around on your own."
       : this.lone
-        ? "Who's home? Just you today."
+        ? 'Who are you today?'
         : this.nodded
-          ? "You nodded off, so we freed up your spot. Who's home?"
-          : "Who's home?";
+          ? 'You nodded off, so your place went back in line. Who are you?'
+          : 'Who are you today?';
     this.buttons.forEach((b, i) => {
       const t = this.taken.has(i);
       b.disabled = t;
@@ -281,7 +282,7 @@ export class Entrance implements Listener {
     const { classList } = $('start');
     classList.remove('choose');
     if (!this.loaded || (!classList.contains('gone') && !classList.contains('again'))) return;
-    $('enter').textContent = 'Hop to it';
+    $('enter').textContent = 'Come in';
     ($('esc') as HTMLButtonElement).disabled = true;
     talk('in');
     document.exitPointerLock?.();

@@ -1,0 +1,25 @@
+{
+  "id": "art-bedroom-3-dancers",
+  "name": "Dancers in a wide tan mat and a carved antique frame",
+  "size": [
+    0.4,
+    0.026,
+    0.27
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: public domain painting, cut from the owner's video",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-upstairs 114",
+    "video-upstairs 114.5",
+    "video-upstairs 115"
+  ],
+  "estimated": [
+    "frame depth"
+  ],
+  "moving": []
+}

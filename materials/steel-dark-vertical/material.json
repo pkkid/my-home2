@@ -1,0 +1,16 @@
+{
+  "id": "steel-dark-vertical",
+  "note": "Dark stainless steel, brushed along v. Made by materials/steel-dark-vertical/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    0.5,
+    0.5
+  ],
+  "metallic": 0.9,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

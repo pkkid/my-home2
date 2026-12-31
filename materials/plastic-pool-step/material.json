@@ -1,0 +1,13 @@
+{
+ "id": "plastic-pool-step",
+ "note": "White pool steps under water",
+ "source": "made for this project",
+ "license": "Original work",
+ "color": "#eef1f0",
+ "roughness": 0.4,
+ "metallic": 0,
+ "size_m": [
+  1,
+  1
+ ]
+}

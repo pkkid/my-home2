@@ -1,0 +1,16 @@
+{
+  "id": "fabric-tropical-teal",
+  "color": "#ffffff",
+  "roughness": 0.9,
+  "metallic": 0,
+  "size_m": [
+    0.75,
+    0.75
+  ],
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  },
+  "source": "drawn by materials/osb-board/make.py",
+  "license": "made for this project"
+}

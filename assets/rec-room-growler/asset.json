@@ -1,0 +1,25 @@
+{
+ "id": "rec-room-growler",
+ "name": "Dark glass jug with a handle",
+ "size": [
+  0.124,
+  0.125,
+  0.247
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 5000
+ },
+ "origin": "floor",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 175 to 275"
+ ],
+ "estimated": [
+  "back, underside, exact size"
+ ],
+ "moving": [],
+ "loose": true
+}

@@ -1,0 +1,38 @@
+{
+  "id": "great-room-armchair-cream",
+  "name": "Cream lounge chair",
+  "size": [
+    1.0,
+    0.95,
+    0.88
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 14000
+  },
+  "status": "done",
+  "seen": [
+    "video-main 95-133"
+  ],
+  "estimated": [
+    "exact size"
+  ],
+  "moving": [],
+  "size_tolerance": 0.06,
+  "seats": [
+    {
+      "position": [
+        0,
+        -0.12,
+        0.45
+      ],
+      "facing": 0,
+      "eye": 1.14,
+      "stand": [
+        0,
+        -0.8
+      ]
+    }
+  ]
+}

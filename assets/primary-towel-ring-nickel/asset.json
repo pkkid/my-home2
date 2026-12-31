@@ -1,0 +1,23 @@
+{
+ "id": "primary-towel-ring-nickel",
+ "name": "Towel ring, brushed nickel",
+ "size": [
+  0.165,
+  0.055,
+  0.205
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 5000
+ },
+ "status": "done",
+ "origin": "custom",
+ "seen": [
+  "video-upstairs 210"
+ ],
+ "estimated": [
+  "sizes, +/- 0.02"
+ ],
+ "moving": []
+}

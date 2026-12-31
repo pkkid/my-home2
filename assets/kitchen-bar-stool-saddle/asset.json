@@ -1,0 +1,38 @@
+{
+ "id": "kitchen-bar-stool-saddle",
+ "name": "Saddle stool, dark brown",
+ "size": [
+  0.45,
+  0.29,
+  0.61
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 7000
+ },
+ "origin": "floor",
+ "status": "done",
+ "seen": [
+  "video-main 167 to 169"
+ ],
+ "estimated": [
+  "size, +/- 0.03"
+ ],
+ "moving": [],
+ "seats": [
+  {
+   "position": [
+    0,
+    0,
+    0.595
+   ],
+   "facing": 0,
+   "eye": 1.33,
+   "stand": [
+    0,
+    -0.45
+   ]
+  }
+ ]
+}

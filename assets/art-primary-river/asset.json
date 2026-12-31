@@ -1,0 +1,23 @@
+{
+ "id": "art-primary-river",
+ "name": "Black and white print of a river wall and a bridge, black frame, white mat",
+ "size": [
+  0.4,
+  0.022,
+  0.4
+ ],
+ "source": "build.py",
+ "license": "frame made for this project. picture: cut from the owner's video, see docs/wall-art.md",
+ "budget": {
+  "triangles": 9000
+ },
+ "status": "done",
+ "origin": "wall",
+ "seen": [
+  "video-upstairs 169.5"
+ ],
+ "estimated": [
+  "sizes, +/- 0.02"
+ ],
+ "moving": []
+}

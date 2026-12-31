@@ -1,0 +1,24 @@
+{
+ "id": "rec-room-weight-rack",
+ "name": "Black rack with three rows of dumbbells",
+ "size": [
+  0.76,
+  0.46,
+  0.86
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 15000
+ },
+ "origin": "floor",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 175 to 275"
+ ],
+ "estimated": [
+  "back, underside, exact size"
+ ],
+ "moving": []
+}

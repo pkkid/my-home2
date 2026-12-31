@@ -1,0 +1,536 @@
+{
+ "room": "guest-room",
+ "items": [
+  {
+   "id": "guest-bed",
+   "asset": "guest-headboard-bed",
+   "position": [
+    -6.425,
+    6.35,
+    -2.638
+   ],
+   "rotation": 90,
+   "size": [
+    1.62,
+    2.4,
+    1.1
+   ],
+   "look": "Queen platform bed, black, with a deep black case as headboard",
+   "seen": "B 138-148",
+   "basis": "estimate +/- 0.1"
+  },
+  {
+   "id": "guest-bedding",
+   "asset": "guest-bedding-dots",
+   "position": [
+    -6.2221,
+    6.3501,
+    -2.5615
+   ],
+   "rotation": 90,
+   "size": [
+    2.0,
+    2.12,
+    0.55
+   ],
+   "look": "White bedspread with scribbled ovals in charcoal, pink, aqua, lilac; three pillows",
+   "seen": "B 138-148",
+   "basis": "estimate +/- 0.1",
+   "mount": [
+    -6.425,
+    6.35,
+    -2.638
+   ],
+   "touches": [
+    "guest-bed",
+    "guest-headboard-books"
+   ],
+   "solid": false
+  },
+  {
+   "id": "guest-dresser-low",
+   "asset": "guest-dresser-low",
+   "position": [
+    -4.145,
+    7.3,
+    -2.638
+   ],
+   "rotation": 0,
+   "size": [
+    1.12,
+    0.475,
+    0.98
+   ],
+   "look": "Low maple dresser with a higher cabinet at the right",
+   "seen": "B 138",
+   "basis": "estimate +/- 0.1"
+  },
+  {
+   "id": "guest-dresser-tall",
+   "asset": "guest-dresser-tall",
+   "position": [
+    -3.8285,
+    4.765,
+    -2.638
+   ],
+   "rotation": 270,
+   "size": [
+    0.95,
+    0.495,
+    1.18
+   ],
+   "look": "Tall maple chest of drawers",
+   "seen": "B 160-164",
+   "basis": "estimate +/- 0.1"
+  },
+  {
+   "id": "guest-runner",
+   "asset": "guest-lace-runner",
+   "position": [
+    -3.826,
+    4.765,
+    -1.4575
+   ],
+   "rotation": 270,
+   "size": [
+    0.9,
+    0.344,
+    0.003
+   ],
+   "look": "Cream runner with a fringe",
+   "seen": "B 164",
+   "basis": "estimate +/- 0.1",
+   "mount": [
+    -3.826,
+    4.765,
+    -1.458
+   ],
+   "on": "guest-dresser-tall",
+   "solid": false,
+   "touches": [
+    "guest-dresser-tall"
+   ]
+  },
+  {
+   "id": "guest-tv",
+   "asset": "guest-tv-42",
+   "position": [
+    -3.8,
+    4.765,
+    -1.455
+   ],
+   "rotation": 270,
+   "size": [
+    1.02,
+    0.26,
+    0.69
+   ],
+   "look": "Flat TV on an oval foot, off",
+   "seen": "B 136, 164",
+   "basis": "estimate +/- 0.1",
+   "touches": [
+    "guest-dresser-tall"
+   ]
+  },
+  {
+   "id": "guest-tv-remote",
+   "asset": "tv-remote-black",
+   "position": [
+    -3.965,
+    5.06,
+    -1.455
+   ],
+   "rotation": 255,
+   "size": [
+    0.045,
+    0.17,
+    0.02
+   ],
+   "look": "TV remote",
+   "seen": "B 137",
+   "basis": "estimate +/- 0.1",
+   "on": "guest-dresser-tall",
+   "touches": [
+    "guest-dresser-tall"
+   ]
+  },
+  {
+   "id": "guest-mirror",
+   "asset": "guest-mirror-panels",
+   "position": [
+    -6.04,
+    4.288,
+    -2.1365
+   ],
+   "rotation": 180,
+   "size": [
+    1.524,
+    0.012,
+    1.067
+   ],
+   "look": "Two gym mirror panels side by side",
+   "seen": "B 146, 161",
+   "basis": "estimate +/- 0.1",
+   "mount": [
+    -6.04,
+    4.282,
+    -1.603
+   ]
+  },
+  {
+   "id": "guest-shelf",
+   "asset": "guest-shelf-dark",
+   "position": [
+    -6.12,
+    4.382,
+    -0.9605
+   ],
+   "rotation": 180,
+   "size": [
+    1.14,
+    0.2,
+    0.045
+   ],
+   "look": "Black floating shelf",
+   "seen": "B 145, 162",
+   "basis": "estimate +/- 0.1",
+   "mount": [
+    -6.12,
+    4.282,
+    -0.938
+   ]
+  },
+  {
+   "id": "guest-trophies",
+   "asset": "guest-trophies",
+   "position": [
+    -6.36,
+    4.385,
+    -0.915
+   ],
+   "rotation": 180,
+   "size": [
+    0.48,
+    0.075,
+    0.27
+   ],
+   "look": "Three small trophies without names",
+   "seen": "B 145, 162",
+   "basis": "estimate +/- 0.1",
+   "on": "guest-shelf",
+   "touches": [
+    "guest-shelf"
+   ]
+  },
+  {
+   "id": "guest-shelf-books",
+   "asset": "books-row-three",
+   "position": [
+    -5.8,
+    4.385,
+    -0.915
+   ],
+   "rotation": 180,
+   "size": [
+    0.125,
+    0.148,
+    0.205
+   ],
+   "look": "A few books",
+   "seen": "",
+   "basis": "estimate +/- 0.1",
+   "on": "guest-shelf",
+   "touches": [
+    "guest-shelf"
+   ]
+  },
+  {
+   "id": "guest-bench",
+   "asset": "guest-bench-flat",
+   "position": [
+    -5.93,
+    4.6,
+    -2.638
+   ],
+   "rotation": 0,
+   "size": [
+    1.1,
+    0.42,
+    0.45
+   ],
+   "look": "Black flat weight bench under the mirror",
+   "seen": "B 146, 161",
+   "basis": "estimate +/- 0.1"
+  },
+  {
+   "id": "guest-treadmill",
+   "asset": "guest-treadmill-folded",
+   "position": [
+    -6.9,
+    4.8,
+    -2.638
+   ],
+   "rotation": 180,
+   "size": [
+    0.76,
+    0.941,
+    1.36
+   ],
+   "look": "Folded black treadmill in the corner in front of the shallow closet, as filmed",
+   "seen": "B 145-162",
+   "basis": "estimate +/- 0.1"
+  },
+  {
+   "id": "guest-ball",
+   "asset": "guest-ball-blue",
+   "position": [
+    -4.965,
+    7.235,
+    -2.638
+   ],
+   "rotation": 20,
+   "size": [
+    0.52,
+    0.52,
+    0.495
+   ],
+   "look": "Turquoise exercise ball. Filmed on top of the treadmill, stands on the floor here",
+   "seen": "B 145-162",
+   "basis": "estimate +/- 0.1"
+  },
+  {
+   "id": "guest-torchiere-table",
+   "asset": "plant-small-pot",
+   "position": [
+    -3.8,
+    7.32,
+    -1.658
+   ],
+   "rotation": 0,
+   "size": [
+    0.16,
+    0.16,
+    0.22
+   ],
+   "look": "Small green plant on the cabinet, in place of gift bags",
+   "seen": "",
+   "basis": "estimate +/- 0.1",
+   "on": "guest-dresser-low",
+   "touches": [
+    "guest-dresser-low"
+   ]
+  },
+  {
+   "id": "guest-headboard-books",
+   "asset": "books-two-flat",
+   "position": [
+    -7.47,
+    5.95,
+    -1.538
+   ],
+   "rotation": 80,
+   "size": [
+    0.225,
+    0.153,
+    0.05
+   ],
+   "look": "Two books on the headboard",
+   "seen": "",
+   "basis": "estimate +/- 0.1",
+   "on": "guest-bed",
+   "touches": [
+    "guest-bed"
+   ]
+  },
+  {
+   "id": "guest-rug",
+   "asset": "guest-rug-slate",
+   "position": [
+    -5.7,
+    5.23,
+    -2.638
+   ],
+   "rotation": 0,
+   "size": [
+    1.7,
+    0.6,
+    0.016
+   ],
+   "look": "Slate runner beside the bed",
+   "seen": "B 146, 147",
+   "basis": "estimate +/- 0.1",
+   "solid": false
+  },
+  {
+   "id": "guest-blind",
+   "asset": "guest-blind-white",
+   "position": [
+    -5.375,
+    7.742,
+    -0.723
+   ],
+   "rotation": 0,
+   "size": [
+    1.6,
+    0.055,
+    0.125
+   ],
+   "look": "White wood blind, drawn up",
+   "seen": "B 138-149",
+   "basis": "estimate +/- 0.1",
+   "solid": false
+  },
+  {
+   "id": "guest-window-cushion",
+   "asset": "guest-window-cushion",
+   "position": [
+    -5.375,
+    7.632,
+    -1.817
+   ],
+   "rotation": 0,
+   "size": [
+    1.58,
+    0.19,
+    0.035
+   ],
+   "look": "Long cushion on the window sill, turquoise with leaves",
+   "seen": "B 138-149",
+   "basis": "estimate +/- 0.1",
+   "solid": false
+  },
+  {
+   "id": "guest-register",
+   "asset": "guest-register",
+   "position": [
+    -5.42,
+    4.6,
+    -0.463
+   ],
+   "rotation": 0,
+   "size": [
+    0.56,
+    0.13,
+    0.012
+   ],
+   "look": "White metal register",
+   "seen": "B 145, 163",
+   "basis": "estimate +/- 0.1",
+   "mount": [
+    -5.42,
+    4.6,
+    -0.4670000000000001
+   ]
+  },
+  {
+   "id": "guest-outlet-mirror",
+   "asset": "outlet-white",
+   "position": [
+    -6.05,
+    4.2855,
+    -2.3752
+   ],
+   "rotation": 180,
+   "size": [
+    0.07,
+    0.0069,
+    0.1144
+   ],
+   "look": "Outlet",
+   "seen": "B 146",
+   "basis": "estimate +/- 0.1",
+   "mount": [
+    -6.05,
+    4.282,
+    -2.318
+   ]
+  },
+  {
+   "id": "guest-outlet-window",
+   "asset": "outlet-white",
+   "position": [
+    -4.95,
+    7.5405,
+    -2.2752
+   ],
+   "rotation": 0,
+   "size": [
+    0.07,
+    0.0069,
+    0.1144
+   ],
+   "look": "Outlet",
+   "seen": "B 138",
+   "basis": "estimate +/- 0.1",
+   "mount": [
+    -4.95,
+    7.544,
+    -2.218
+   ]
+  }
+ ],
+ "art": [
+  {
+   "id": "guest-ballpark",
+   "wall": "left",
+   "center": [
+    -7.63,
+    5.95,
+    -1.108
+   ],
+   "size": [
+    0.56,
+    0.42
+   ],
+   "picture": "Black framed photo of a ball field, no people readable",
+   "look": "Black framed photo of a ball field, no people readable",
+   "source": "video-basement 141"
+  },
+  {
+   "id": "guest-heart",
+   "wall": "back",
+   "center": [
+    -3.93,
+    7.544,
+    -1.038
+   ],
+   "size": [
+    0.36,
+    0.46
+   ],
+   "picture": "Child's canvas, pink with a heart",
+   "look": "Child's canvas, pink with a heart",
+   "source": "video-basement 138"
+  },
+  {
+   "id": "guest-dusk",
+   "wall": "right",
+   "center": [
+    -3.576,
+    7.18,
+    -1.218
+   ],
+   "size": [
+    0.305,
+    0.244
+   ],
+   "picture": "Stand-in for a painted portrait of two children: hills at dusk in the same colors",
+   "look": "Stand-in for a painted portrait of two children: hills at dusk in the same colors",
+   "source": "made in code"
+  }
+ ],
+ "inside": [],
+ "finishes": {
+  "walls": {
+   "front": "#8f9f88",
+   "back": "#8f9f88",
+   "left": "#8f9f88",
+   "right": "#8f9f88"
+  },
+  "ceiling": "#efede8",
+  "floor_material": "floor-plank-pine-knotty"
+ },
+ "trim": {
+  "baseboard": 0.09
+ }
+}

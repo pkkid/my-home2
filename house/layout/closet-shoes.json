@@ -1,0 +1,394 @@
+{
+ "room": "closet-shoes",
+ "items": [
+  {
+   "id": "closet-shoes-rack",
+   "asset": "entry-shoe-rack",
+   "position": [
+    -4.486,
+    6.96,
+    0
+   ],
+   "rotation": 270,
+   "size": [
+    1.063,
+    0.307,
+    1.529
+   ],
+   "look": "Steel shoe rack with eight tiers",
+   "seen": "main 3:32 to 3:37",
+   "basis": "measured +/- 0.15"
+  },
+  {
+   "id": "closet-shoes-shelf",
+   "asset": "entry-wire-shelf",
+   "position": [
+    -4.482,
+    6.9695,
+    1.605
+   ],
+   "rotation": 270,
+   "size": [
+    1.526,
+    0.312,
+    0.33
+   ],
+   "look": "White wire shelf",
+   "seen": "main 3:32 to 3:37",
+   "basis": "measured +/- 0.15",
+   "mount": [
+    -4.326,
+    6.9695,
+    1.93
+   ],
+   "solid": false
+  },
+  {
+   "id": "closet-shoes-shoes-1",
+   "asset": "sneakers-pair",
+   "position": [
+    -4.486,
+    6.57,
+    0.1165
+   ],
+   "rotation": 270,
+   "size": [
+    0.231,
+    0.31,
+    0.109
+   ],
+   "look": "Pair of charcoal sneakers with white soles",
+   "seen": "main 3:32 to 3:37",
+   "basis": "staging",
+   "tilt": -7.3,
+   "on": "closet-shoes-rack",
+   "solid": false
+  },
+  {
+   "id": "closet-shoes-shoes-2",
+   "asset": "loafers-pair",
+   "position": [
+    -4.486,
+    6.83,
+    0.1165
+   ],
+   "rotation": 270,
+   "size": [
+    0.213,
+    0.304,
+    0.077
+   ],
+   "look": "Pair of black loafers",
+   "seen": "main 3:32 to 3:37",
+   "basis": "staging",
+   "tilt": -7.3,
+   "on": "closet-shoes-rack",
+   "solid": false
+  },
+  {
+   "id": "closet-shoes-shoes-3",
+   "asset": "sneakers-pair",
+   "position": [
+    -4.486,
+    7.35,
+    0.1165
+   ],
+   "rotation": 270,
+   "size": [
+    0.231,
+    0.31,
+    0.109
+   ],
+   "look": "Pair of charcoal sneakers with white soles",
+   "seen": "main 3:32 to 3:37",
+   "basis": "staging",
+   "tilt": -7.3,
+   "on": "closet-shoes-rack",
+   "solid": false
+  },
+  {
+   "id": "closet-shoes-shoes-4",
+   "asset": "flats-pair",
+   "position": [
+    -4.486,
+    6.83,
+    0.3045
+   ],
+   "rotation": 270,
+   "size": [
+    0.188,
+    0.262,
+    0.059
+   ],
+   "look": "Pair of beige suede flats with a bow",
+   "seen": "main 3:32 to 3:37",
+   "basis": "staging",
+   "tilt": -7.3,
+   "on": "closet-shoes-rack",
+   "solid": false
+  },
+  {
+   "id": "closet-shoes-shoes-5",
+   "asset": "sneakers-pair",
+   "position": [
+    -4.486,
+    7.09,
+    0.3045
+   ],
+   "rotation": 270,
+   "size": [
+    0.231,
+    0.31,
+    0.109
+   ],
+   "look": "Pair of charcoal sneakers with white soles",
+   "seen": "main 3:32 to 3:37",
+   "basis": "staging",
+   "tilt": -7.3,
+   "on": "closet-shoes-rack",
+   "solid": false
+  },
+  {
+   "id": "closet-shoes-shoes-6",
+   "asset": "loafers-pair",
+   "position": [
+    -4.486,
+    6.57,
+    0.4925
+   ],
+   "rotation": 270,
+   "size": [
+    0.213,
+    0.304,
+    0.077
+   ],
+   "look": "Pair of black loafers",
+   "seen": "main 3:32 to 3:37",
+   "basis": "staging",
+   "tilt": -7.3,
+   "on": "closet-shoes-rack",
+   "solid": false
+  },
+  {
+   "id": "closet-shoes-shoes-7",
+   "asset": "flats-pair",
+   "position": [
+    -4.486,
+    7.09,
+    0.4925
+   ],
+   "rotation": 270,
+   "size": [
+    0.188,
+    0.262,
+    0.059
+   ],
+   "look": "Pair of beige suede flats with a bow",
+   "seen": "main 3:32 to 3:37",
+   "basis": "staging",
+   "tilt": -7.3,
+   "on": "closet-shoes-rack",
+   "solid": false
+  },
+  {
+   "id": "closet-shoes-shoes-8",
+   "asset": "loafers-pair",
+   "position": [
+    -4.486,
+    7.35,
+    0.4925
+   ],
+   "rotation": 270,
+   "size": [
+    0.213,
+    0.304,
+    0.077
+   ],
+   "look": "Pair of black loafers",
+   "seen": "main 3:32 to 3:37",
+   "basis": "staging",
+   "tilt": -7.3,
+   "on": "closet-shoes-rack",
+   "solid": false
+  },
+  {
+   "id": "closet-shoes-shoes-9",
+   "asset": "sneakers-pair",
+   "position": [
+    -4.486,
+    6.57,
+    0.6805
+   ],
+   "rotation": 270,
+   "size": [
+    0.231,
+    0.31,
+    0.109
+   ],
+   "look": "Pair of charcoal sneakers with white soles",
+   "seen": "main 3:32 to 3:37",
+   "basis": "staging",
+   "tilt": -7.3,
+   "on": "closet-shoes-rack",
+   "solid": false
+  },
+  {
+   "id": "closet-shoes-shoes-10",
+   "asset": "loafers-pair",
+   "position": [
+    -4.486,
+    6.83,
+    0.8685
+   ],
+   "rotation": 270,
+   "size": [
+    0.213,
+    0.304,
+    0.077
+   ],
+   "look": "Pair of black loafers",
+   "seen": "main 3:32 to 3:37",
+   "basis": "staging",
+   "tilt": -7.3,
+   "on": "closet-shoes-rack",
+   "solid": false
+  },
+  {
+   "id": "closet-shoes-shoes-11",
+   "asset": "flats-pair",
+   "position": [
+    -4.486,
+    7.09,
+    0.8685
+   ],
+   "rotation": 270,
+   "size": [
+    0.188,
+    0.262,
+    0.059
+   ],
+   "look": "Pair of beige suede flats with a bow",
+   "seen": "main 3:32 to 3:37",
+   "basis": "staging",
+   "tilt": -7.3,
+   "on": "closet-shoes-rack",
+   "solid": false
+  },
+  {
+   "id": "closet-shoes-shoes-12",
+   "asset": "flats-pair",
+   "position": [
+    -4.486,
+    6.57,
+    1.0565
+   ],
+   "rotation": 270,
+   "size": [
+    0.188,
+    0.262,
+    0.059
+   ],
+   "look": "Pair of beige suede flats with a bow",
+   "seen": "main 3:32 to 3:37",
+   "basis": "staging",
+   "tilt": -7.3,
+   "on": "closet-shoes-rack",
+   "solid": false
+  },
+  {
+   "id": "closet-shoes-shoes-13",
+   "asset": "loafers-pair",
+   "position": [
+    -4.486,
+    7.09,
+    1.0565
+   ],
+   "rotation": 270,
+   "size": [
+    0.213,
+    0.304,
+    0.077
+   ],
+   "look": "Pair of black loafers",
+   "seen": "main 3:32 to 3:37",
+   "basis": "staging",
+   "tilt": -7.3,
+   "on": "closet-shoes-rack",
+   "solid": false
+  },
+  {
+   "id": "closet-shoes-box",
+   "asset": "shoe-boxes-stack",
+   "position": [
+    -4.5,
+    6.62,
+    1.936
+   ],
+   "rotation": 272,
+   "size": [
+    0.335,
+    0.209,
+    0.33
+   ],
+   "look": "Three shoe boxes on a pile",
+   "seen": "main 3:32 to 3:37",
+   "basis": "staging",
+   "on": "closet-shoes-shelf",
+   "solid": false
+  },
+  {
+   "id": "closet-shoes-basket",
+   "asset": "basket-woven",
+   "position": [
+    -4.5,
+    7.25,
+    1.936
+   ],
+   "rotation": 270,
+   "size": [
+    0.367,
+    0.27,
+    0.238
+   ],
+   "look": "Woven sea grass basket with two handles",
+   "seen": "main 3:32 to 3:37",
+   "basis": "staging",
+   "on": "closet-shoes-shelf",
+   "solid": false
+  },
+  {
+   "id": "closet-shoes-ironing-board",
+   "asset": "entry-ironing-board",
+   "position": [
+    -4.73,
+    6.291,
+    0
+   ],
+   "rotation": 180,
+   "size": [
+    0.34,
+    0.2,
+    1.32
+   ],
+   "look": "Folded ironing board leaning on the wall",
+   "seen": "main 3:32 to 3:37",
+   "basis": "measured +/- 0.15"
+  }
+ ],
+ "art": [],
+ "inside": [],
+ "surfaces": {},
+ "finishes": {
+  "walls": {
+   "front": "#e6e0d4",
+   "back": "#e6e0d4",
+   "left": "#e6e0d4",
+   "right": "#e6e0d4"
+  },
+  "ceiling": "#efede8",
+  "floor_material": "tile-floor-slate-plank"
+ },
+ "trim": {
+  "baseboard": 0.13
+ }
+}

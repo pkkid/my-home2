@@ -5,13 +5,9 @@ import { type Room, type Pane } from './materials';
 import { toThree } from './coords';
 import { type World } from './world';
 
-/** The one floor that runs through several rooms, and which room each part of it goes on into, with how much of that room's reflections there are on the line between them. */
+/** The one floor that runs through several rooms, and which room each part of it goes on into, with how much of that room's reflections there are on the line between them. Empty here: rooms in between, such as an open kitchen and its dinette, are one zone in this house. */
 const THROUGH = 'floor-plank-dark';
-const NEXT: Record<string, [string, number]> = {
-  kitchen: ['nook', 0.5],
-  nook: ['kitchen', 0.5],
-  laundry: ['kitchen', 1],
-};
+const NEXT: Record<string, [string, number]> = {};
 export const GROUND =
   /^(floor-|tile-floor|rug-|mat-(?!desk)|asphalt|ground-|paver|gravel|soil|wood-chips|decking|paint-deck|concrete|rubber-mat|stone-field|leaf-)/;
 const NEAR = [

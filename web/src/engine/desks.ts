@@ -18,30 +18,8 @@ interface DeskConfig {
   seat: string;
   games: string[];
 }
-const DESKS: DeskConfig[] = [
-  {
-    id: 'family-room',
-    chunk: 'family-room',
-    item: 'family-monitor',
-    seat: 'family-office-chair#0',
-    games: ['solitaire', 'snake'],
-  },
-  { id: 'office', chunk: 'office', item: 'office-monitor', seat: 'office-chair-front#0', games: ['mowing', 'gnomes'] },
-  {
-    id: 'bedroom-a',
-    chunk: 'bedroom-a',
-    item: 'bedroom-a-monitor',
-    seat: 'bedroom-a-gaming-chair#0',
-    games: ['minefield', 'epoch'],
-  },
-  {
-    id: 'bedroom-b',
-    chunk: 'bedroom-b',
-    item: 'bedroom-b-monitor',
-    seat: 'bedroom-b-gaming-chair#0',
-    games: ['orbital', 'snack', 'laps'],
-  },
-];
+/** The PCs of the house. None yet: each needs its chunk, the item of its monitor, the seat in front of it, and two or three games of web/src/pc. */
+const DESKS: DeskConfig[] = [];
 const GLASS = /^screen-black/;
 const NEAR = 0.5;
 const LIFT = 0.0012; // what a dark screen is made of, how far from the middle of its monitor it can be, and how far in front of it the picture lies, in meters

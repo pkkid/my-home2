@@ -1,0 +1,26 @@
+{
+ "id": "outside-star-black",
+ "name": "Black metal star in a ring",
+ "size": [
+  0.56,
+  0.055,
+  0.56
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 3000
+ },
+ "origin": "wall",
+ "status": "done",
+ "seen": [
+  "video-outside 59",
+  "video-outside 78"
+ ],
+ "estimated": [
+  "Depth"
+ ],
+ "moving": [],
+ "opens": [],
+ "seats": []
+}

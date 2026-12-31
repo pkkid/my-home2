@@ -64,7 +64,7 @@ await run(async () => {
   await page.evaluate(() => document.fonts.ready);
   let v = await state('loading', `hello line people progress keys quality${esc}`);
   check('says how far it is', /[A-Z][a-z ]+ \d+%/.test(v.text));
-  check('named Mild Suburbia', /^mild suburbia/i.test(v.text) && (await page.title()) === 'Mild Suburbia');
+  check('named House 2', /^house 2/i.test(v.text) && (await page.title()) === 'House 2');
   check(
     'its own fonts are used',
     await page.evaluate(() => [...document.fonts].filter(f => f.status === 'loaded').length === 2),
@@ -77,7 +77,7 @@ await run(async () => {
   await press('#people button:nth-child(2)');
   await until(() => page.evaluate(() => !document.getElementById('enter').hidden));
   v = await state('ready', `hello line people enter keys quality${esc}`);
-  check('the button', v.go === 'Hop to it', v.go);
+  check('the button', v.go === 'Come in', v.go);
   check('no key is a button yet', !Object.keys(v.keys).length);
   await page.evaluate(() => {
     HTMLCanvasElement.prototype.requestPointerLock = async () => {};
@@ -94,7 +94,7 @@ await run(async () => {
     await page.keyboard.press('Escape');
     await nap(700);
     v = await state('after Esc', 'hello mine enter keys quality esc');
-    check('another line and another button', v.go === 'Back to it' && /Taking five/.test(v.line), v.line);
+    check('another line and another button', v.go === 'Walk on' && /Taking five/.test(v.line), v.line);
     check(
       'shows who the visitor is',
       await page.evaluate(
@@ -102,8 +102,8 @@ await run(async () => {
       ),
     );
     check(
-      'H, N, and M are buttons',
-      ['KeyH', 'KeyN', 'KeyM'].every(k => v.keys[k]),
+      'N and M are buttons',
+      ['KeyN', 'KeyM'].every(k => v.keys[k]),
       JSON.stringify(v.keys),
     );
     const { KeyN: t, KeyM: m } = v.keys;
@@ -122,16 +122,24 @@ await run(async () => {
     {
       const s = await page.evaluate(() => +getComputedStyle(document.querySelector('#start > div')).opacity);
       await nap(700);
-      check('Back to it leads back', !(await see()).open, `half way ${s.toFixed(2)}`);
+      check('Walk on leads back', !(await see()).open, `half way ${s.toFixed(2)}`);
     }
     v = await rest();
     check('Esc brings a new line', v.open && !/Taking five/.test(v.line), v.line);
-    await page.click('[data-key=KeyH]');
+    await page.click('#where');
+    await nap(200);
+    v = await see();
     check(
-      'H asks for hide and seek',
-      await until(() => page.evaluate(() => /Waiting for players/.test(document.getElementById('game').innerText))),
-      await page.evaluate(() => document.getElementById('game').innerText),
+      'Places lists the rooms',
+      /Main floor/.test(v.text) && !v.off && v.over <= 0,
+      `${v.off} ${v.over} px to scroll`,
     );
+    await shot('places');
+    await page.keyboard.press('Escape');
+    check('Esc goes back to the keys', /Walk/.test((await see()).text));
+    await page.click('#where');
+    await page.click('#places button >> nth=2');
+    check('a click on a place leads there', await until(async () => !(await see()).open, 20));
     v = await rest();
     await page.click('#esc');
     await nap(600);
@@ -150,10 +158,10 @@ await run(async () => {
   await page.evaluate(() => lab.door.alone());
   await nap(200);
   v = await state('no connection', `hello line people pick keys quality${esc}`);
-  check('says that nobody else is here', /Just you today/.test(v.text));
+  check('asks again who it is', /Who are you today/.test(v.text));
   await press('#people button:nth-child(1)');
   await nap(200);
-  check('anybody can be chosen then', (await see()).go === 'Hop to it');
+  check('anybody can be chosen then', (await see()).go === 'Come in');
   await page.evaluate(() => lab.door.line(3));
   await nap(200);
   v = await state('in line', `hello line quality${esc}`);

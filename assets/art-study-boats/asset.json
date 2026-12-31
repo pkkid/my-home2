@@ -1,0 +1,23 @@
+{
+  "id": "art-study-boats",
+  "name": "River boats, silver frame",
+  "size": [
+    0.43,
+    0.016,
+    0.59
+  ],
+  "source": "build.py",
+  "license": "made for this project, picture included. It stands in for a picture that cannot be shown or read",
+  "budget": {
+    "triangles": 3000
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-main 81"
+  ],
+  "estimated": [
+    "size, within 3 cm"
+  ],
+  "moving": []
+}

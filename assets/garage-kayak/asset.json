@@ -1,0 +1,24 @@
+{
+  "id": "garage-kayak",
+  "name": "Kayak in a black cover, hanging in pink straps from pulleys at the ceiling",
+  "size": [
+    3.9,
+    0.66,
+    0.92
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 26000
+  },
+  "origin": "ceiling",
+  "status": "done",
+  "seen": [
+    "video-outside 146-150"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": [],
+  "size_tolerance": 0.08
+}

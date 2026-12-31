@@ -1,0 +1,17 @@
+{
+  "id": "vinyl-cover-brown",
+  "about": "Brown vinyl of the table cover",
+  "source": "made for this project (assets/rec-room-kit/materials.py)",
+  "license": "Original work",
+  "size_m": [
+    0.5,
+    0.5
+  ],
+  "roughness": 0.36,
+  "normal_strength": 0.35,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

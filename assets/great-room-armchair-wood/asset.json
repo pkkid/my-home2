@@ -1,0 +1,23 @@
+{
+  "id": "great-room-armchair-wood",
+  "name": "Open armchair, dark wood with cream diamond cloth",
+  "size": [
+    0.746,
+    0.8,
+    0.93
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 14000
+  },
+  "status": "done",
+  "seen": [
+    "video-main 95-133"
+  ],
+  "estimated": [
+    "the far side and the back"
+  ],
+  "moving": [],
+  "size_tolerance": 0.05
+}

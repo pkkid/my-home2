@@ -1,6 +1,2162 @@
 {
  "note": "Written by pipeline/merge_lights.py from house/lights/*.json. Edit those",
- "lights": [],
- "switches": [],
- "automatic": []
+ "lights": [
+  {
+   "id": "basement-bath-dome",
+   "asset": "light-dome-white-small",
+   "mount": [
+    -3.5,
+    2.1,
+    -0.35199999999999987
+   ],
+   "rotation": 0,
+   "room": "basement-bath",
+   "kind": "ceiling",
+   "position": [
+    -3.5,
+    2.1,
+    -0.402
+   ],
+   "bulbs": 1,
+   "lumens": 1500,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "White dome on the tiles",
+   "basis": "estimate +/- 0.15",
+   "layer": "basement-bath-ceiling"
+  },
+  {
+   "id": "basement-bath-sconce-left",
+   "asset": "basement-bath-sconce",
+   "mount": [
+    -4.225,
+    1.204,
+    -1.0179999999999998
+   ],
+   "rotation": 180,
+   "room": "basement-bath",
+   "kind": "sconce",
+   "position": [
+    -4.225,
+    1.299,
+    -0.938
+   ],
+   "bulbs": 1,
+   "lumens": 600,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Cream glass bell facing up on a dark arm",
+   "basis": "estimate +/- 0.15",
+   "layer": "basement-bath-sconces"
+  },
+  {
+   "id": "basement-bath-sconce-right",
+   "asset": "basement-bath-sconce",
+   "mount": [
+    -3.515,
+    1.204,
+    -1.0179999999999998
+   ],
+   "rotation": 180,
+   "room": "basement-bath",
+   "kind": "sconce",
+   "position": [
+    -3.515,
+    1.299,
+    -0.938
+   ],
+   "bulbs": 1,
+   "lumens": 600,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Cream glass bell facing up on a dark arm",
+   "basis": "estimate +/- 0.15",
+   "layer": "basement-bath-sconces"
+  },
+  {
+   "id": "closet-guest-light",
+   "asset": "light-dome-white-small",
+   "mount": [
+    -4.8,
+    2.3,
+    -0.34799999999999986
+   ],
+   "rotation": 0,
+   "room": "closet-guest",
+   "kind": "ceiling",
+   "position": [
+    -4.8,
+    2.3,
+    -0.3979999999999997
+   ],
+   "bulbs": 1,
+   "lumens": 900,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Small white dome, never in view",
+   "basis": "guess"
+  },
+  {
+   "id": "basement-hall-light-1",
+   "asset": "light-recessed-eyeball-white",
+   "mount": [
+    0.9144,
+    0.9144,
+    -0.35199999999999987
+   ],
+   "rotation": 0,
+   "room": "basement-hall",
+   "kind": "recessed",
+   "position": [
+    0.9144,
+    0.9144,
+    -0.382
+   ],
+   "bulbs": 1,
+   "lumens": 600,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "White recessed light in a ceiling tile",
+   "basis": "estimate +/- 0.15",
+   "layer": "basement-hall-lights"
+  },
+  {
+   "id": "basement-hall-light-2",
+   "asset": "light-recessed-eyeball-white",
+   "mount": [
+    -0.3048,
+    0.9144,
+    -0.35199999999999987
+   ],
+   "rotation": 0,
+   "room": "basement-hall",
+   "kind": "recessed",
+   "position": [
+    -0.3048,
+    0.9144,
+    -0.382
+   ],
+   "bulbs": 1,
+   "lumens": 600,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "White recessed light in a ceiling tile",
+   "basis": "estimate +/- 0.15",
+   "layer": "basement-hall-lights"
+  },
+  {
+   "id": "basement-hall-light-3",
+   "asset": "light-recessed-eyeball-white",
+   "mount": [
+    -1.524,
+    1.524,
+    -0.35199999999999987
+   ],
+   "rotation": 0,
+   "room": "basement-hall",
+   "kind": "recessed",
+   "position": [
+    -1.524,
+    1.524,
+    -0.382
+   ],
+   "bulbs": 1,
+   "lumens": 600,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "White recessed light in a ceiling tile",
+   "basis": "estimate +/- 0.15",
+   "layer": "basement-hall-lights"
+  },
+  {
+   "id": "basement-hall-light-4",
+   "asset": "light-recessed-eyeball-white",
+   "mount": [
+    -2.1336,
+    2.7432,
+    -0.35199999999999987
+   ],
+   "rotation": 0,
+   "room": "basement-hall",
+   "kind": "recessed",
+   "position": [
+    -2.1336,
+    2.7432,
+    -0.382
+   ],
+   "bulbs": 1,
+   "lumens": 600,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "White recessed light in a ceiling tile",
+   "basis": "estimate +/- 0.15",
+   "layer": "basement-hall-lights"
+  },
+  {
+   "id": "storage-bulb",
+   "asset": "light-bulb-porcelain",
+   "mount": [
+    3.39,
+    0.95,
+    -0.32300000000000006
+   ],
+   "rotation": 0,
+   "room": "storage",
+   "kind": "ceiling",
+   "position": [
+    3.39,
+    0.95,
+    -0.433
+   ],
+   "bulbs": 1,
+   "lumens": 1100,
+   "color": "#ffd0a0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Bare warm bulb in a porcelain base",
+   "basis": "estimate +/- 0.15",
+   "layer": "storage-bulbs"
+  },
+  {
+   "id": "storage-bulb-2",
+   "asset": "light-bulb-porcelain",
+   "mount": [
+    5.014,
+    1.5,
+    -0.32300000000000006
+   ],
+   "rotation": 0,
+   "room": "storage",
+   "kind": "ceiling",
+   "position": [
+    5.014,
+    1.5,
+    -0.433
+   ],
+   "bulbs": 1,
+   "lumens": 1100,
+   "color": "#ffd0a0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Second bulb of the same kind",
+   "basis": "guess",
+   "layer": "storage-bulbs"
+  },
+  {
+   "id": "bedroom-2-fan",
+   "asset": "fan-white-5blade-bowl",
+   "mount": [
+    0.18,
+    6.1,
+    5.1850000000000005
+   ],
+   "rotation": 0,
+   "room": "bedroom-2",
+   "kind": "fan-light",
+   "position": [
+    0.18,
+    6.1,
+    4.915
+   ],
+   "bulbs": 1,
+   "lumens": 1600,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "White fan with five blades and a frosted bowl",
+   "basis": "middle of the room +/- 0.15",
+   "layer": "bedroom-2-ceiling"
+  },
+  {
+   "id": "bedroom-3-fan",
+   "asset": "fan-white-5blade-bowl",
+   "mount": [
+    -3.36,
+    0.84,
+    5.1850000000000005
+   ],
+   "rotation": 0,
+   "room": "bedroom-3",
+   "kind": "fan-light",
+   "position": [
+    -3.36,
+    0.84,
+    4.915
+   ],
+   "bulbs": 1,
+   "lumens": 1600,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "White fan with five blades and a frosted bowl",
+   "basis": "middle of the room +/- 0.15",
+   "layer": "bedroom-3-ceiling"
+  },
+  {
+   "id": "dining-chandelier",
+   "asset": "dining-chandelier-nickel-bell",
+   "mount": [
+    -3.6,
+    1.75,
+    2.467
+   ],
+   "rotation": 0,
+   "room": "dining",
+   "kind": "chandelier",
+   "position": [
+    -3.6,
+    1.75,
+    1.98
+   ],
+   "bulbs": 5,
+   "lumens": 2400,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Brushed nickel, five arms, white glass bells facing up, short chain",
+   "basis": "measured +/- 0.1"
+  },
+  {
+   "id": "entry-light",
+   "asset": "light-dome-white-small",
+   "mount": [
+    -5.5,
+    4.6,
+    2.467
+   ],
+   "rotation": 0,
+   "room": "entry",
+   "kind": "ceiling",
+   "position": [
+    -5.5,
+    4.6,
+    2.42
+   ],
+   "bulbs": 1,
+   "lumens": 900,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Small flush dome, only a corner of it shows in the video",
+   "basis": "guess"
+  },
+  {
+   "id": "laundry-light",
+   "asset": "light-dome-white-small",
+   "mount": [
+    -6.6,
+    6.75,
+    2.467
+   ],
+   "rotation": 0,
+   "room": "laundry",
+   "kind": "ceiling",
+   "position": [
+    -6.6,
+    6.75,
+    2.42
+   ],
+   "bulbs": 1,
+   "lumens": 1100,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Small flush dome, never seen",
+   "basis": "guess"
+  },
+  {
+   "id": "half-bath-vanity-light",
+   "asset": "entry-vanity-light-nickel",
+   "mount": [
+    -7.438,
+    3.691,
+    2.06
+   ],
+   "rotation": 180,
+   "room": "half-bath",
+   "kind": "sconce",
+   "position": [
+    -7.438,
+    3.816,
+    1.97
+   ],
+   "bulbs": 3,
+   "lumens": 1500,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Brushed nickel bar with three clear glass bells",
+   "basis": "measured +/- 0.1"
+  },
+  {
+   "id": "garage-light-1",
+   "asset": "light-bulb-porcelain",
+   "mount": [
+    -7.0,
+    0.6,
+    2.467
+   ],
+   "rotation": 0,
+   "room": "garage",
+   "kind": "ceiling",
+   "position": [
+    -7.0,
+    0.6,
+    2.357
+   ],
+   "bulbs": 1,
+   "lumens": 1400,
+   "color": "#ffe2c0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Bulb in a white porcelain base",
+   "basis": "estimate +/- 0.15",
+   "layer": "garage-lights"
+  },
+  {
+   "id": "garage-light-2",
+   "asset": "light-bulb-porcelain",
+   "mount": [
+    -10.4,
+    0.6,
+    2.467
+   ],
+   "rotation": 0,
+   "room": "garage",
+   "kind": "ceiling",
+   "position": [
+    -10.4,
+    0.6,
+    2.357
+   ],
+   "bulbs": 1,
+   "lumens": 1400,
+   "color": "#ffe2c0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Bulb in a white porcelain base",
+   "basis": "estimate +/- 0.15",
+   "layer": "garage-lights"
+  },
+  {
+   "id": "garage-motor-light",
+   "in": "garage-opener",
+   "room": "garage",
+   "kind": "ceiling",
+   "position": [
+    -8.677,
+    -0.235,
+    2.147
+   ],
+   "bulbs": 1,
+   "lumens": 900,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "with": {
+    "door": "garage-overhead",
+    "seconds": 30
+   },
+   "look": "Light in the opener. Comes on when the door moves",
+   "basis": "like the sister house",
+   "layer": "garage-motor"
+  },
+  {
+   "id": "great-room-fan",
+   "asset": "great-room-fan",
+   "mount": [
+    4.2,
+    5.04,
+    4.409
+   ],
+   "rotation": 0,
+   "room": "great-room",
+   "kind": "fan-light",
+   "position": [
+    4.2,
+    5.04,
+    3.56
+   ],
+   "bulbs": 4,
+   "lumens": 2600,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Nickel fan on a long rod from the vault, five dark blades, four frosted bells",
+   "basis": "measured +/- 0.08"
+  },
+  {
+   "id": "great-room-lamp-brass",
+   "asset": "great-room-lamp-brass",
+   "mount": [
+    6.345,
+    6.46,
+    0.712
+   ],
+   "rotation": 0,
+   "room": "great-room",
+   "kind": "table",
+   "position": [
+    6.345,
+    6.46,
+    1.1219999999999999
+   ],
+   "bulbs": 1,
+   "lumens": 600,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [],
+   "look": "Slim brass lamp with a square tan shade",
+   "basis": "measured +/- 0.08"
+  },
+  {
+   "id": "great-room-lamp-urn",
+   "asset": "great-room-lamp-urn",
+   "mount": [
+    5.93,
+    3.1,
+    0.6
+   ],
+   "rotation": 0,
+   "room": "great-room",
+   "kind": "table",
+   "position": [
+    5.93,
+    3.1,
+    1.06
+   ],
+   "bulbs": 1,
+   "lumens": 700,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [],
+   "look": "Glass urn lamp with a white bell shade",
+   "basis": "measured +/- 0.08"
+  },
+  {
+   "id": "guest-recessed-1",
+   "asset": "light-recessed-eyeball-white",
+   "mount": [
+    -6.4008,
+    5.7912,
+    -0.35199999999999987
+   ],
+   "rotation": 0,
+   "room": "guest-room",
+   "kind": "recessed",
+   "position": [
+    -6.4008,
+    5.7912,
+    -0.382
+   ],
+   "bulbs": 1,
+   "lumens": 650,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "White recessed light in a ceiling tile",
+   "basis": "estimate +/- 0.15",
+   "layer": "guest-recessed"
+  },
+  {
+   "id": "guest-recessed-2",
+   "asset": "light-recessed-eyeball-white",
+   "mount": [
+    -4.572,
+    5.7912,
+    -0.35199999999999987
+   ],
+   "rotation": 0,
+   "room": "guest-room",
+   "kind": "recessed",
+   "position": [
+    -4.572,
+    5.7912,
+    -0.382
+   ],
+   "bulbs": 1,
+   "lumens": 650,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "White recessed light in a ceiling tile",
+   "basis": "estimate +/- 0.15",
+   "layer": "guest-recessed"
+  },
+  {
+   "id": "guest-recessed-3",
+   "asset": "light-recessed-eyeball-white",
+   "mount": [
+    -6.4008,
+    7.0104,
+    -0.35199999999999987
+   ],
+   "rotation": 0,
+   "room": "guest-room",
+   "kind": "recessed",
+   "position": [
+    -6.4008,
+    7.0104,
+    -0.382
+   ],
+   "bulbs": 1,
+   "lumens": 650,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "White recessed light in a ceiling tile",
+   "basis": "estimate +/- 0.15",
+   "layer": "guest-recessed"
+  },
+  {
+   "id": "guest-recessed-4",
+   "asset": "light-recessed-eyeball-white",
+   "mount": [
+    -4.572,
+    7.0104,
+    -0.35199999999999987
+   ],
+   "rotation": 0,
+   "room": "guest-room",
+   "kind": "recessed",
+   "position": [
+    -4.572,
+    7.0104,
+    -0.382
+   ],
+   "bulbs": 1,
+   "lumens": 650,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "White recessed light in a ceiling tile",
+   "basis": "estimate +/- 0.15",
+   "layer": "guest-recessed"
+  },
+  {
+   "id": "guest-torchiere",
+   "asset": "torchiere-black-bowl",
+   "mount": [
+    -7.385,
+    7.3,
+    -2.638
+   ],
+   "rotation": 0,
+   "room": "guest-room",
+   "kind": "floor",
+   "position": [
+    -7.385,
+    7.3,
+    -0.8379999999999999
+   ],
+   "bulbs": 1,
+   "lumens": 1500,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [],
+   "look": "Black torchiere with a white bowl beside the headboard",
+   "basis": "estimate +/- 0.15"
+  },
+  {
+   "id": "hall-bath-vanity-light",
+   "asset": "sconce-bath-3-bowl-chrome",
+   "mount": [
+    -1.872,
+    5.38,
+    4.838
+   ],
+   "rotation": 0,
+   "room": "hall-bath",
+   "kind": "sconce",
+   "position": [
+    -1.872,
+    5.241,
+    4.838
+   ],
+   "bulbs": 3,
+   "lumens": 1200,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Chrome bar with three frosted bowls",
+   "basis": "not filmed. Place from the plan, style of the primary bath"
+  },
+  {
+   "id": "hall-bath-fan-light",
+   "asset": "light-fan-square-white",
+   "mount": [
+    -2.75,
+    4.4,
+    5.1850000000000005
+   ],
+   "rotation": 0,
+   "room": "hall-bath",
+   "kind": "ceiling",
+   "position": [
+    -2.75,
+    4.4,
+    5.175
+   ],
+   "bulbs": 1,
+   "lumens": 1400,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "White square exhaust fan with a light",
+   "basis": "not filmed. Place from the plan, style of the primary bath"
+  },
+  {
+   "id": "foyer-chandelier",
+   "asset": "hall-chandelier-nickel-6arm",
+   "mount": [
+    0.03,
+    1.25,
+    5.185
+   ],
+   "rotation": 0,
+   "room": "foyer",
+   "kind": "chandelier",
+   "position": [
+    0.03,
+    1.25,
+    3.86
+   ],
+   "bulbs": 6,
+   "lumens": 2600,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Nickel, six frosted bells",
+   "basis": "measured +/- 0.05"
+  },
+  {
+   "id": "foyer-dormer-light",
+   "asset": "light-recessed-eyeball-white",
+   "mount": [
+    0,
+    -0.26,
+    4.968
+   ],
+   "rotation": 0,
+   "room": "foyer",
+   "kind": "ceiling",
+   "position": [
+    0,
+    -0.26,
+    4.93
+   ],
+   "bulbs": 1,
+   "lumens": 500,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Small recessed light over the dormer shelf",
+   "basis": "measured +/- 0.05"
+  },
+  {
+   "id": "hall-light",
+   "asset": "hall-light-mushroom",
+   "mount": [
+    -2.9,
+    3.0,
+    5.185
+   ],
+   "rotation": 0,
+   "room": "hall",
+   "kind": "ceiling",
+   "position": [
+    -2.9,
+    3.0,
+    5.1
+   ],
+   "bulbs": 2,
+   "lumens": 1100,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Frosted flush light",
+   "basis": "place +/- 0.2"
+  },
+  {
+   "id": "stairs-landing-light",
+   "asset": "hall-light-mushroom",
+   "mount": [
+    1.24,
+    3.0,
+    1.014
+   ],
+   "rotation": 0,
+   "room": "stairs",
+   "kind": "ceiling",
+   "position": [
+    1.24,
+    3.0,
+    0.93
+   ],
+   "bulbs": 2,
+   "lumens": 900,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Warm light over the lower landing. Its fixture is never seen",
+   "basis": "fixture estimated"
+  },
+  {
+   "id": "stairs-library-lamp",
+   "in": "stairs-lamp",
+   "room": "stairs",
+   "kind": "table-lamp",
+   "position": [
+    1.64,
+    3.12,
+    -0.4204000000000001
+   ],
+   "bulbs": 1,
+   "lumens": 300,
+   "color": "#ffc98a",
+   "at_lamp": true,
+   "on_at": [],
+   "look": "Brass reading lamp",
+   "basis": "estimated"
+  },
+  {
+   "id": "kitchen-pendant-1",
+   "asset": "kitchen-pendant-island",
+   "mount": [
+    -2.12,
+    5.62,
+    2.467
+   ],
+   "rotation": 0,
+   "room": "kitchen",
+   "kind": "pendant",
+   "position": [
+    -2.12,
+    5.62,
+    1.817
+   ],
+   "bulbs": 1,
+   "lumens": 500,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Clear glass cylinder on a black cord",
+   "basis": "measured +/- 0.08",
+   "layer": "kitchen-island"
+  },
+  {
+   "id": "kitchen-pendant-2",
+   "asset": "kitchen-pendant-island",
+   "mount": [
+    -1.62,
+    5.62,
+    2.467
+   ],
+   "rotation": 0,
+   "room": "kitchen",
+   "kind": "pendant",
+   "position": [
+    -1.62,
+    5.62,
+    1.817
+   ],
+   "bulbs": 1,
+   "lumens": 500,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Clear glass cylinder on a black cord",
+   "basis": "measured +/- 0.08",
+   "layer": "kitchen-island"
+  },
+  {
+   "id": "kitchen-pendant-3",
+   "asset": "kitchen-pendant-island",
+   "mount": [
+    -1.12,
+    5.62,
+    2.467
+   ],
+   "rotation": 0,
+   "room": "kitchen",
+   "kind": "pendant",
+   "position": [
+    -1.12,
+    5.62,
+    1.817
+   ],
+   "bulbs": 1,
+   "lumens": 500,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Clear glass cylinder on a black cord",
+   "basis": "measured +/- 0.08",
+   "layer": "kitchen-island"
+  },
+  {
+   "id": "kitchen-pendant-sink",
+   "asset": "kitchen-pendant-sink",
+   "mount": [
+    -2.229,
+    7.4,
+    2.467
+   ],
+   "rotation": 0,
+   "room": "kitchen",
+   "kind": "pendant",
+   "position": [
+    -2.229,
+    7.4,
+    2.037
+   ],
+   "bulbs": 1,
+   "lumens": 500,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Clear glass cylinder, shorter cord",
+   "basis": "measured +/- 0.08",
+   "layer": "kitchen-sink"
+  },
+  {
+   "id": "dinette-chandelier",
+   "asset": "kitchen-chandelier-hoop",
+   "mount": [
+    0.45,
+    6.32,
+    2.467
+   ],
+   "rotation": 0,
+   "room": "kitchen",
+   "kind": "chandelier",
+   "position": [
+    0.45,
+    6.32,
+    1.877
+   ],
+   "bulbs": 6,
+   "lumens": 2100,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Black hoop with six glass cylinders on a chain",
+   "basis": "measured +/- 0.08",
+   "layer": "kitchen-dinette"
+  },
+  {
+   "id": "ext-garage-lantern-left",
+   "asset": "outside-lantern-black",
+   "mount": [
+    -11.7,
+    -3.212,
+    1.5
+   ],
+   "rotation": 0,
+   "room": "exterior",
+   "kind": "exterior",
+   "position": [
+    -11.7,
+    -3.302,
+    1.5
+   ],
+   "bulbs": 1,
+   "lumens": 700,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [
+    "night"
+   ],
+   "look": "Slim black box lantern on the stone",
+   "basis": "measured +/- 0.1",
+   "layer": "ext-garage-lanterns"
+  },
+  {
+   "id": "ext-garage-lantern-right",
+   "asset": "outside-lantern-black",
+   "mount": [
+    -5.78,
+    -3.212,
+    1.5
+   ],
+   "rotation": 0,
+   "room": "exterior",
+   "kind": "exterior",
+   "position": [
+    -5.78,
+    -3.302,
+    1.5
+   ],
+   "bulbs": 1,
+   "lumens": 700,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [
+    "night"
+   ],
+   "look": "Slim black box lantern on the stone",
+   "basis": "measured +/- 0.1",
+   "layer": "ext-garage-lanterns"
+  },
+  {
+   "id": "ext-entry-lantern-left",
+   "asset": "outside-lantern-black",
+   "mount": [
+    -1.27,
+    -0.165,
+    1.65
+   ],
+   "rotation": 0,
+   "room": "exterior",
+   "kind": "exterior",
+   "position": [
+    -1.27,
+    -0.255,
+    1.65
+   ],
+   "bulbs": 1,
+   "lumens": 700,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [
+    "night"
+   ],
+   "look": "Slim black box lantern on the stone",
+   "basis": "measured +/- 0.1",
+   "layer": "ext-entry-lanterns"
+  },
+  {
+   "id": "ext-entry-lantern-right",
+   "asset": "outside-lantern-black",
+   "mount": [
+    1.27,
+    -0.165,
+    1.65
+   ],
+   "rotation": 0,
+   "room": "exterior",
+   "kind": "exterior",
+   "position": [
+    1.27,
+    -0.255,
+    1.65
+   ],
+   "bulbs": 1,
+   "lumens": 700,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [
+    "night"
+   ],
+   "look": "Slim black box lantern on the stone",
+   "basis": "measured +/- 0.1",
+   "layer": "ext-entry-lanterns"
+  },
+  {
+   "id": "ext-service-lantern",
+   "asset": "outside-lantern-bronze",
+   "mount": [
+    -9.4,
+    3.655,
+    1.5
+   ],
+   "rotation": 180,
+   "room": "exterior",
+   "kind": "exterior",
+   "position": [
+    -9.4,
+    3.78,
+    1.53
+   ],
+   "bulbs": 1,
+   "lumens": 600,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [],
+   "look": "Bronze lantern beside the back door of the garage",
+   "basis": "measured +/- 0.1",
+   "layer": "ext-service-lantern"
+  },
+  {
+   "id": "ext-deck-lantern",
+   "asset": "outside-lantern-bronze",
+   "mount": [
+    -1.32,
+    7.9,
+    1.7
+   ],
+   "rotation": 180,
+   "room": "deck",
+   "kind": "exterior",
+   "position": [
+    -1.32,
+    8.025,
+    1.73
+   ],
+   "bulbs": 1,
+   "lumens": 600,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [],
+   "look": "Bronze lantern between the small bay and the kitchen window",
+   "basis": "measured +/- 0.2",
+   "layer": "ext-deck-lantern"
+  },
+  {
+   "id": "ext-patio-lantern",
+   "asset": "outside-lantern-bronze",
+   "mount": [
+    -1.9,
+    7.882,
+    -0.9
+   ],
+   "rotation": 180,
+   "room": "patio",
+   "kind": "exterior",
+   "position": [
+    -1.9,
+    8.007,
+    -0.87
+   ],
+   "bulbs": 1,
+   "lumens": 600,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [],
+   "look": "Bronze lantern beside the glass door of the basement",
+   "basis": "measured +/- 0.15",
+   "layer": "ext-patio-lantern"
+  },
+  {
+   "id": "deck-string-1",
+   "asset": "string-lights-edison",
+   "mount": [
+    -0.76,
+    11.27,
+    -0.334
+   ],
+   "rotation": 0,
+   "room": "deck",
+   "kind": "exterior",
+   "position": [
+    -0.76,
+    11.27,
+    -0.44
+   ],
+   "bulbs": 4,
+   "lumens": 480,
+   "color": "#ffab5a",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "String of clear bulbs under the deck, along the beams",
+   "basis": "seen in video-outside 59 to 62, count estimated",
+   "layer": "ext-string-lights"
+  },
+  {
+   "id": "deck-string-2",
+   "asset": "string-lights-edison",
+   "mount": [
+    2.0,
+    11.27,
+    -0.334
+   ],
+   "rotation": 0,
+   "room": "deck",
+   "kind": "exterior",
+   "position": [
+    2.0,
+    11.27,
+    -0.44
+   ],
+   "bulbs": 4,
+   "lumens": 480,
+   "color": "#ffab5a",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "String of clear bulbs under the deck, along the beams",
+   "basis": "seen in video-outside 59 to 62, count estimated",
+   "layer": "ext-string-lights"
+  },
+  {
+   "id": "deck-string-3",
+   "asset": "string-lights-edison",
+   "mount": [
+    0.62,
+    9.48,
+    -0.334
+   ],
+   "rotation": 0,
+   "room": "deck",
+   "kind": "exterior",
+   "position": [
+    0.62,
+    9.48,
+    -0.44
+   ],
+   "bulbs": 4,
+   "lumens": 480,
+   "color": "#ffab5a",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "String of clear bulbs under the deck, along the beams",
+   "basis": "seen in video-outside 59 to 62, count estimated",
+   "layer": "ext-string-lights"
+  },
+  {
+   "id": "primary-bath-vanity-light",
+   "asset": "primary-bath-light-4bell",
+   "mount": [
+    -3.245,
+    7.742,
+    4.948
+   ],
+   "rotation": 0,
+   "room": "primary-bath",
+   "kind": "sconce",
+   "position": [
+    -3.245,
+    7.637,
+    4.838
+   ],
+   "bulbs": 4,
+   "lumens": 1600,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Chrome bar, four frosted bells",
+   "basis": "measured +/- 0.05"
+  },
+  {
+   "id": "primary-lamp-closet-side",
+   "asset": "primary-lamp-bronze-bell",
+   "mount": [
+    -7.609,
+    3.9,
+    3.278
+   ],
+   "rotation": 90,
+   "room": "primary-bedroom",
+   "kind": "table",
+   "position": [
+    -7.609,
+    3.9,
+    3.778
+   ],
+   "bulbs": 1,
+   "lumens": 700,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [],
+   "look": "Dark bronze, bell shade with small twigs",
+   "basis": "measured +/- 0.05"
+  },
+  {
+   "id": "primary-lamp-window-side",
+   "asset": "primary-lamp-bronze-bell",
+   "mount": [
+    -7.609,
+    6.5,
+    3.278
+   ],
+   "rotation": 90,
+   "room": "primary-bedroom",
+   "kind": "table",
+   "position": [
+    -7.609,
+    6.5,
+    3.778
+   ],
+   "bulbs": 1,
+   "lumens": 700,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [],
+   "look": "Dark bronze, bell shade with small twigs",
+   "basis": "measured +/- 0.05"
+  },
+  {
+   "id": "primary-fan",
+   "asset": "primary-fan-washed",
+   "mount": [
+    -5.97,
+    5.157,
+    6.056
+   ],
+   "rotation": 0,
+   "room": "primary-bedroom",
+   "kind": "fan-light",
+   "position": [
+    -5.97,
+    5.157,
+    5.318
+   ],
+   "bulbs": 0,
+   "lumens": 0,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Pewter, five gray washed blades, no lamp",
+   "basis": "measured +/- 0.05"
+  },
+  {
+   "id": "rec-room-pendant",
+   "asset": "rec-room-pendant",
+   "mount": [
+    -0.2,
+    5.4,
+    -0.323
+   ],
+   "rotation": 0,
+   "room": "rec-room",
+   "kind": "pendant",
+   "position": [
+    -0.2,
+    5.4,
+    -0.683
+   ],
+   "bulbs": 1,
+   "lumens": 1100,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Zinc lantern on a chain under the joists",
+   "basis": "read from the video +/- 0.15"
+  },
+  {
+   "id": "rec-room-lamp-barrel",
+   "asset": "rec-room-student-lamp",
+   "mount": [
+    1.62,
+    4.1,
+    -1.778
+   ],
+   "rotation": 0,
+   "room": "rec-room",
+   "kind": "table",
+   "position": [
+    1.62,
+    4.1,
+    -1.358
+   ],
+   "bulbs": 2,
+   "lumens": 800,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [],
+   "look": "Brass lamp with two arms and an oval tan shade",
+   "basis": "read from the video +/- 0.15"
+  },
+  {
+   "id": "rec-room-lamp-pedestal",
+   "asset": "rec-room-brass-lamp",
+   "mount": [
+    1.46,
+    7.14,
+    -1.938
+   ],
+   "rotation": 0,
+   "room": "rec-room",
+   "kind": "table",
+   "position": [
+    1.46,
+    7.14,
+    -1.378
+   ],
+   "bulbs": 1,
+   "lumens": 800,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [],
+   "look": "Turned brass table lamp with a white shade",
+   "basis": "read from the video +/- 0.15"
+  },
+  {
+   "id": "rec-room-lamp-sofa",
+   "asset": "rec-room-brass-lamp",
+   "mount": [
+    5.9,
+    3.637,
+    -2.038
+   ],
+   "rotation": 0,
+   "room": "rec-room",
+   "kind": "table",
+   "position": [
+    5.9,
+    3.637,
+    -1.478
+   ],
+   "bulbs": 1,
+   "lumens": 800,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [],
+   "look": "Turned brass table lamp with a white shade",
+   "basis": "read from the video +/- 0.15"
+  },
+  {
+   "id": "study-torchiere",
+   "asset": "study-torchiere-led",
+   "mount": [
+    5.62,
+    -0.93,
+    0
+   ],
+   "rotation": 0,
+   "room": "study",
+   "kind": "floor-lamp",
+   "position": [
+    5.62,
+    -0.93,
+    1.8
+   ],
+   "bulbs": 1,
+   "lumens": 2200,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Black pole, flat LED head that shines at the ceiling",
+   "basis": "estimated +/- 0.1"
+  },
+  {
+   "id": "study-fan-light",
+   "in": "study-fan",
+   "room": "study",
+   "kind": "fan-light",
+   "position": [
+    4.75,
+    0.557,
+    2.28
+   ],
+   "bulbs": 1,
+   "lumens": 1,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "layer": "study-torchiere",
+   "look": "No light: only here so that the switch finds the fan",
+   "basis": "measured"
+  }
+ ],
+ "switches": [
+  {
+   "id": "basement-bath-switch",
+   "asset": "switch-plate-toggle-double",
+   "room": "basement-bath",
+   "wall": "left",
+   "position": [
+    -4.338,
+    2.015,
+    -1.458
+   ],
+   "levers": [
+    {
+     "runs": [
+      "basement-bath-dome"
+     ]
+    },
+    {
+     "runs": [
+      "basement-bath-sconce-left",
+      "basement-bath-sconce-right"
+     ]
+    }
+   ],
+   "style": "white",
+   "lights": [
+    "basement-bath-dome",
+    "basement-bath-sconce-left",
+    "basement-bath-sconce-right"
+   ]
+  },
+  {
+   "id": "closet-guest-switch",
+   "asset": "switch-plate-toggle-single",
+   "room": "closet-guest",
+   "wall": "right",
+   "position": [
+    -4.46,
+    2.96,
+    -1.458
+   ],
+   "levers": [
+    {
+     "runs": [
+      "closet-guest-light"
+     ]
+    }
+   ],
+   "style": "white",
+   "lights": [
+    "closet-guest-light"
+   ]
+  },
+  {
+   "id": "basement-hall-switch",
+   "asset": "switch-plate-toggle-single",
+   "room": "basement-hall",
+   "wall": "left",
+   "position": [
+    -2.57,
+    3.42,
+    -1.518
+   ],
+   "levers": [
+    {
+     "runs": [
+      "basement-hall-light-1",
+      "basement-hall-light-2",
+      "basement-hall-light-3",
+      "basement-hall-light-4"
+     ]
+    }
+   ],
+   "style": "white",
+   "lights": [
+    "basement-hall-light-1",
+    "basement-hall-light-2",
+    "basement-hall-light-3",
+    "basement-hall-light-4"
+   ]
+  },
+  {
+   "id": "basement-hall-switch-stairs",
+   "asset": "switch-plate-toggle-single",
+   "room": "basement-hall",
+   "wall": "front",
+   "position": [
+    1.6,
+    0.198,
+    -1.458
+   ],
+   "levers": [
+    {
+     "runs": [
+      "basement-hall-light-1",
+      "basement-hall-light-2",
+      "basement-hall-light-3",
+      "basement-hall-light-4"
+     ]
+    }
+   ],
+   "style": "white",
+   "lights": [
+    "basement-hall-light-1",
+    "basement-hall-light-2",
+    "basement-hall-light-3",
+    "basement-hall-light-4"
+   ]
+  },
+  {
+   "id": "storage-switch",
+   "asset": "switch-plate-toggle-single",
+   "room": "storage",
+   "wall": "left",
+   "position": [
+    1.971,
+    1.17,
+    -1.458
+   ],
+   "levers": [
+    {
+     "runs": [
+      "storage-bulb",
+      "storage-bulb-2"
+     ]
+    }
+   ],
+   "style": "white",
+   "lights": [
+    "storage-bulb",
+    "storage-bulb-2"
+   ]
+  },
+  {
+   "id": "bedroom-2-switch",
+   "asset": "switch-plate-fan-double",
+   "room": "bedroom-2",
+   "wall": "front",
+   "position": [
+    -0.42,
+    4.453,
+    3.918
+   ],
+   "levers": [
+    {
+     "runs": [
+      "bedroom-2-fan"
+     ]
+    },
+    {
+     "runs": "fan"
+    }
+   ],
+   "style": "white double plate",
+   "lights": [
+    "bedroom-2-fan"
+   ]
+  },
+  {
+   "id": "bedroom-3-switch",
+   "asset": "switch-plate-dimmer-rocker",
+   "room": "bedroom-3",
+   "wall": "back",
+   "position": [
+    -2.87,
+    2.405,
+    3.918
+   ],
+   "levers": [
+    {
+     "runs": [
+      "bedroom-3-fan"
+     ]
+    },
+    {
+     "runs": "fan"
+    }
+   ],
+   "style": "white double plate",
+   "lights": [
+    "bedroom-3-fan"
+   ]
+  },
+  {
+   "id": "dining-switch",
+   "asset": "switch-plate-toggle-single",
+   "room": "dining",
+   "wall": "back wall, left of the mirror",
+   "position": [
+    -4.62,
+    3.557,
+    1.2
+   ],
+   "levers": [
+    {
+     "runs": [
+      "dining-chandelier"
+     ]
+    }
+   ],
+   "style": "white single plate",
+   "lights": [
+    "dining-chandelier"
+   ]
+  },
+  {
+   "id": "entry-switch",
+   "asset": "switch-plate-toggle-single",
+   "room": "entry",
+   "wall": "kitchen wall, beside the passage",
+   "position": [
+    -4.326,
+    4.27,
+    1.12
+   ],
+   "levers": [
+    {
+     "runs": [
+      "entry-light"
+     ]
+    }
+   ],
+   "style": "white single plate",
+   "lights": [
+    "entry-light"
+   ]
+  },
+  {
+   "id": "laundry-switch",
+   "asset": "switch-plate-toggle-single",
+   "room": "laundry",
+   "wall": "front wall, left of the door",
+   "position": [
+    -6.86,
+    5.779,
+    1.2
+   ],
+   "levers": [
+    {
+     "runs": [
+      "laundry-light"
+     ]
+    }
+   ],
+   "style": "white single plate",
+   "lights": [
+    "laundry-light"
+   ]
+  },
+  {
+   "id": "half-bath-switch",
+   "asset": "switch-plate-toggle-single",
+   "room": "half-bath",
+   "wall": "right wall, behind the door opening",
+   "position": [
+    -6.85,
+    5.13,
+    1.2
+   ],
+   "levers": [
+    {
+     "runs": [
+      "half-bath-vanity-light"
+     ]
+    }
+   ],
+   "style": "white single plate",
+   "lights": [
+    "half-bath-vanity-light"
+   ]
+  },
+  {
+   "id": "garage-switch",
+   "asset": "switch-plate-toggle-triple",
+   "room": "garage",
+   "wall": "back",
+   "position": [
+    -6.9,
+    3.575,
+    0.98
+   ],
+   "levers": [
+    {
+     "runs": [
+      "garage-light-1",
+      "garage-light-2"
+     ]
+    },
+    {
+     "runs": [
+      "ext-garage-lantern-left",
+      "ext-garage-lantern-right"
+     ]
+    },
+    {
+     "runs": [
+      "ext-service-lantern"
+     ]
+    }
+   ],
+   "style": "white",
+   "lights": [
+    "ext-garage-lantern-left",
+    "ext-garage-lantern-right",
+    "ext-service-lantern",
+    "garage-light-1",
+    "garage-light-2"
+   ]
+  },
+  {
+   "id": "great-room-switch-fan",
+   "asset": "switch-plate-fan-double",
+   "room": "great-room",
+   "wall": "right",
+   "position": [
+    6.497,
+    3.86,
+    1.26
+   ],
+   "levers": [
+    {
+     "runs": [
+      "great-room-fan"
+     ]
+    },
+    {
+     "runs": "fan"
+    }
+   ],
+   "style": "White double plate, lights and fan",
+   "lights": [
+    "great-room-fan"
+   ]
+  },
+  {
+   "id": "great-room-switch-lamps",
+   "asset": "switch-plate-rocker-single",
+   "room": "great-room",
+   "wall": "right",
+   "position": [
+    6.497,
+    3.86,
+    1.09
+   ],
+   "levers": [
+    {
+     "runs": [
+      "great-room-fan",
+      "great-room-lamp-brass",
+      "great-room-lamp-urn"
+     ]
+    }
+   ],
+   "style": "White rocker below it, all lights of the room",
+   "lights": [
+    "great-room-fan",
+    "great-room-lamp-brass",
+    "great-room-lamp-urn"
+   ]
+  },
+  {
+   "id": "guest-switch",
+   "asset": "switch-plate-toggle-single",
+   "room": "guest-room",
+   "wall": "right",
+   "position": [
+    -3.576,
+    6.935,
+    -1.518
+   ],
+   "levers": [
+    {
+     "runs": [
+      "guest-recessed-1",
+      "guest-recessed-2",
+      "guest-recessed-3",
+      "guest-recessed-4"
+     ]
+    }
+   ],
+   "style": "white",
+   "lights": [
+    "guest-recessed-1",
+    "guest-recessed-2",
+    "guest-recessed-3",
+    "guest-recessed-4"
+   ]
+  },
+  {
+   "id": "hall-bath-switch",
+   "asset": "switch-plate-rocker-double",
+   "room": "hall-bath",
+   "wall": "front",
+   "position": [
+    -2.33,
+    3.587,
+    3.918
+   ],
+   "levers": [
+    {
+     "runs": [
+      "hall-bath-vanity-light"
+     ]
+    },
+    {
+     "runs": [
+      "hall-bath-fan-light"
+     ]
+    }
+   ],
+   "style": "rocker, white, two-gang",
+   "lights": [
+    "hall-bath-vanity-light",
+    "hall-bath-fan-light"
+   ]
+  },
+  {
+   "id": "foyer-switch-door",
+   "asset": "switch-plate-toggle-toggle-rocker",
+   "room": "foyer",
+   "wall": "front",
+   "position": [
+    1.12,
+    0.03,
+    1.2
+   ],
+   "levers": [
+    {
+     "runs": [
+      "foyer-chandelier"
+     ]
+    },
+    {
+     "runs": [
+      "foyer-dormer-light"
+     ]
+    },
+    {
+     "runs": [
+      "ext-entry-lantern-left",
+      "ext-entry-lantern-right"
+     ]
+    }
+   ],
+   "style": "White, three switches, part of a wider plate in the video",
+   "lights": [
+    "foyer-chandelier",
+    "foyer-dormer-light",
+    "ext-entry-lantern-left",
+    "ext-entry-lantern-right"
+   ]
+  },
+  {
+   "id": "foyer-switch-stairs",
+   "asset": "switch-plate-toggle-double",
+   "room": "foyer",
+   "wall": "left",
+   "position": [
+    -1.772,
+    3.1,
+    1.21
+   ],
+   "levers": [
+    {
+     "runs": [
+      "foyer-chandelier"
+     ]
+    },
+    {
+     "runs": [
+      "stairs-landing-light"
+     ]
+    }
+   ],
+   "style": "White toggles",
+   "lights": [
+    "foyer-chandelier",
+    "stairs-landing-light"
+   ]
+  },
+  {
+   "id": "hall-switch",
+   "asset": "switch-plate-toggle-double",
+   "room": "hall",
+   "wall": "diagonal",
+   "position": [
+    -1.662,
+    3.816,
+    3.9
+   ],
+   "levers": [
+    {
+     "runs": [
+      "hall-light"
+     ]
+    },
+    {
+     "runs": [
+      "foyer-chandelier"
+     ]
+    }
+   ],
+   "style": "White toggles",
+   "lights": [
+    "hall-light",
+    "foyer-chandelier"
+   ]
+  },
+  {
+   "id": "kitchen-switches",
+   "asset": "switch-plate-toggle-double",
+   "room": "kitchen",
+   "wall": "back",
+   "position": [
+    -1.05,
+    7.742,
+    1.17
+   ],
+   "levers": [
+    {
+     "runs": [
+      "dinette-chandelier"
+     ]
+    },
+    {
+     "runs": [
+      "ext-deck-lantern"
+     ]
+    }
+   ],
+   "style": "White, two levers, the only plate the video shows near the deck door",
+   "lights": [
+    "dinette-chandelier",
+    "ext-deck-lantern"
+   ]
+  },
+  {
+   "id": "kitchen-switches-foyer",
+   "asset": "switch-plate-toggle-double",
+   "room": "kitchen",
+   "wall": "front",
+   "position": [
+    -0.8,
+    3.691,
+    1.17
+   ],
+   "levers": [
+    {
+     "runs": [
+      "kitchen-pendant-1",
+      "kitchen-pendant-2",
+      "kitchen-pendant-3"
+     ]
+    },
+    {
+     "runs": [
+      "kitchen-pendant-sink"
+     ]
+    }
+   ],
+   "style": "White, two levers, place guessed, beside the passage to the foyer",
+   "lights": [
+    "kitchen-pendant-1",
+    "kitchen-pendant-2",
+    "kitchen-pendant-3",
+    "kitchen-pendant-sink"
+   ]
+  },
+  {
+   "id": "primary-bath-switch",
+   "asset": "switch-plate-toggle-single",
+   "room": "primary-bath",
+   "wall": "left",
+   "position": [
+    -4.006,
+    7.19,
+    3.868
+   ],
+   "levers": [
+    {
+     "runs": [
+      "primary-bath-vanity-light"
+     ]
+    }
+   ],
+   "style": "white triple plate",
+   "lights": [
+    "primary-bath-vanity-light"
+   ]
+  },
+  {
+   "id": "primary-switch",
+   "asset": "switch-plate-toggle-toggle-rocker",
+   "room": "primary-bedroom",
+   "wall": "right",
+   "position": [
+    -4.122,
+    3.56,
+    3.888
+   ],
+   "levers": [
+    {
+     "runs": [
+      "primary-lamp-closet-side"
+     ]
+    },
+    {
+     "runs": [
+      "primary-lamp-window-side"
+     ]
+    },
+    {
+     "runs": "fan"
+    }
+   ],
+   "style": "white triple plate",
+   "lights": [
+    "primary-lamp-closet-side",
+    "primary-lamp-window-side",
+    "primary-fan"
+   ]
+  },
+  {
+   "id": "rec-room-switch",
+   "asset": "switch-plate-toggle-single",
+   "room": "rec-room",
+   "wall": "front wall, beside the hall door",
+   "position": [
+    -1.96,
+    3.691,
+    -1.438
+   ],
+   "levers": [
+    {
+     "runs": [
+      "rec-room-pendant",
+      "rec-room-lamp-barrel",
+      "rec-room-lamp-pedestal",
+      "rec-room-lamp-sofa"
+     ]
+    }
+   ],
+   "style": "white single plate",
+   "lights": [
+    "rec-room-pendant",
+    "rec-room-lamp-barrel",
+    "rec-room-lamp-pedestal",
+    "rec-room-lamp-sofa"
+   ]
+  },
+  {
+   "id": "rec-room-switch-outside",
+   "asset": "switch-plate-toggle-double",
+   "room": "rec-room",
+   "wall": "back wall, left of the sliding door",
+   "position": [
+    -1.69,
+    7.544,
+    -1.438
+   ],
+   "levers": [
+    {
+     "runs": [
+      "ext-patio-lantern"
+     ]
+    },
+    {
+     "runs": [
+      "deck-string-1",
+      "deck-string-2",
+      "deck-string-3"
+     ]
+    }
+   ],
+   "style": "white double plate",
+   "lights": [
+    "ext-patio-lantern",
+    "deck-string-1",
+    "deck-string-2",
+    "deck-string-3"
+   ]
+  },
+  {
+   "id": "study-switch",
+   "asset": "switch-plate-toggle-double",
+   "room": "study",
+   "wall": "back",
+   "position": [
+    3.735,
+    2.304,
+    1.2
+   ],
+   "levers": [
+    {
+     "runs": [
+      "study-torchiere",
+      "study-fan-light"
+     ]
+    },
+    {
+     "runs": "fan"
+    }
+   ],
+   "style": "White toggles, a plate with four in the video",
+   "lights": [
+    "study-torchiere",
+    "study-fan-light"
+   ]
+  }
+ ],
+ "automatic": [
+  "garage-motor-light"
+ ]
 }

@@ -1,0 +1,16 @@
+{
+  "id": "art-study-boats",
+  "color": "#ffffff",
+  "roughness": 0.6,
+  "metallic": 0,
+  "size_m": [
+    0.4,
+    0.56
+  ],
+  "texels_per_m": 1300,
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "made for this project (assets/foyer-kit/pictures.py)",
+  "license": "Original work"
+}

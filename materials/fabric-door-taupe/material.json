@@ -1,0 +1,1 @@
+{ "id": "fabric-door-taupe", "license": "made for this project", "source": "weave of materials/fabric-linen-gray, warmer", "about": "Taupe cloth behind the panes of the french doors", "size_m": [0.16, 0.16], "roughness": 0.9, "normal_strength": 0.25, "translucency": 0.15, "color": "#f6ece2", "files": { "color": "color.jpg", "normal": "normal.jpg" }, "sheet": true }

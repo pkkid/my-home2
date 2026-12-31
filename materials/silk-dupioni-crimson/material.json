@@ -1,0 +1,24 @@
+{
+  "id": "silk-dupioni-crimson",
+  "source": [
+    "materials/linen-oatmeal-slub, recolored",
+    "made for this project (materials/linen-oatmeal-slub/make.py)"
+  ],
+  "license": "Original work",
+  "color": "#ffffff",
+  "roughness": 0.55,
+  "translucency": 0.3,
+  "normal_strength": 0.5,
+  "size_m": [
+    0.4,
+    0.4
+  ],
+  "texels_per_m": 2500,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  },
+  "through": "#ff5a78",
+  "about": "Crimson dupioni curtain silk",
+  "dyed": "#7d1230"
+}

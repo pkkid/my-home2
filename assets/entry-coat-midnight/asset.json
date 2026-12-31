@@ -1,0 +1,25 @@
+{
+  "id": "entry-coat-midnight",
+  "name": "Long midnight coat hanging by its loop",
+  "size": [
+    0.4,
+    0.19,
+    1.0
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 18000
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-main 188 to 242"
+  ],
+  "estimated": [
+    "exact sizes, hidden sides"
+  ],
+  "moving": [],
+  "size_tolerance": 0.15,
+  "about": "Origin as in jacket-navy-hung"
+}

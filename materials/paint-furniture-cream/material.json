@@ -1,0 +1,21 @@
+{
+  "id": "paint-furniture-cream",
+  "source": "made for this project (materials/paint-cabinet-teal/make.py)",
+  "license": "Original work",
+  "roughness": 0.36,
+  "roughness_range": [
+    0.28,
+    0.44
+  ],
+  "normal_strength": 0.4,
+  "size_m": [
+    0.4,
+    0.4
+  ],
+  "files": {
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  },
+  "color": "#ddd2b6",
+  "note": "Satin cream furniture paint. Dinette table and chairs"
+}

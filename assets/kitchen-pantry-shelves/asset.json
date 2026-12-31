@@ -1,0 +1,90 @@
+{
+ "id": "kitchen-pantry-shelves",
+ "name": "Five white pantry shelves, wall to wall",
+ "size": [
+  1.153,
+  0.34,
+  1.42
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 2500
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "never seen open"
+ ],
+ "estimated": [
+  "everything"
+ ],
+ "moving": [],
+ "shelves": [
+  {
+   "name": "s1",
+   "z": 0.42,
+   "min": [
+    -0.57,
+    -0.34
+   ],
+   "max": [
+    0.57,
+    0
+   ],
+   "clear": 0.29
+  },
+  {
+   "name": "s2",
+   "z": 0.78,
+   "min": [
+    -0.57,
+    -0.34
+   ],
+   "max": [
+    0.57,
+    0
+   ],
+   "clear": 0.27
+  },
+  {
+   "name": "s3",
+   "z": 1.12,
+   "min": [
+    -0.57,
+    -0.34
+   ],
+   "max": [
+    0.57,
+    0
+   ],
+   "clear": 0.27
+  },
+  {
+   "name": "s4",
+   "z": 1.45,
+   "min": [
+    -0.57,
+    -0.34
+   ],
+   "max": [
+    0.57,
+    0
+   ],
+   "clear": 0.27
+  },
+  {
+   "name": "s5",
+   "z": 1.78,
+   "min": [
+    -0.57,
+    -0.34
+   ],
+   "max": [
+    0.57,
+    0
+   ],
+   "clear": 0.6
+  }
+ ]
+}

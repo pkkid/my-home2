@@ -1,0 +1,24 @@
+{
+  "id": "bedroom-3-leaning-mirror",
+  "name": "Tall white framed mirror, leaning back",
+  "size": [
+    0.35,
+    0.146,
+    1.215
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 82",
+    "video-upstairs 85",
+    "video-upstairs 114"
+  ],
+  "estimated": [],
+  "moving": [],
+  "size_tolerance": 0.02
+}

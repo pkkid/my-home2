@@ -1,0 +1,24 @@
+{
+ "id": "kitchen-kettle-glass",
+ "name": "Electric kettle, glass",
+ "size": [
+  0.22,
+  0.16,
+  0.238
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 6000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-main 176"
+ ],
+ "estimated": [
+  "details"
+ ],
+ "moving": [],
+ "size_tolerance": 0.03
+}

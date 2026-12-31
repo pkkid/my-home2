@@ -1,0 +1,23 @@
+{
+  "id": "great-room-chickens",
+  "name": "Ceramic rooster and hen",
+  "size": [
+    0.33,
+    0.08,
+    0.165
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 7000
+  },
+  "status": "done",
+  "seen": [
+    "video-main 95-133"
+  ],
+  "estimated": [
+    "exact shapes, small in the video"
+  ],
+  "moving": [],
+  "size_tolerance": 0.2
+}

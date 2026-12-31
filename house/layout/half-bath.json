@@ -1,0 +1,321 @@
+{
+ "room": "half-bath",
+ "items": [
+  {
+   "id": "half-bath-vanity",
+   "asset": "hall-bath-vanity",
+   "position": [
+    -7.438,
+    3.967,
+    0
+   ],
+   "rotation": 180,
+   "size": [
+    0.76,
+    0.578,
+    0.97
+   ],
+   "look": "Maple vanity with a pale stone top and an undermount basin",
+   "seen": "main 3:48 to 3:55",
+   "basis": "measured +/- 0.15"
+  },
+  {
+   "id": "half-bath-faucet",
+   "asset": "primary-faucet-nickel",
+   "position": [
+    -7.438,
+    3.776,
+    0.87
+   ],
+   "rotation": 180,
+   "size": [
+    0.052,
+    0.17,
+    0.19
+   ],
+   "look": "Basin faucet, brushed nickel, one hole, lever on top",
+   "seen": "main 3:48 to 3:55",
+   "basis": "measured +/- 0.15",
+   "on": "half-bath-vanity",
+   "solid": false
+  },
+  {
+   "id": "half-bath-mirror",
+   "asset": "entry-mirror-arched-wood",
+   "position": [
+    -7.438,
+    3.704,
+    0.985
+   ],
+   "rotation": 180,
+   "size": [
+    0.58,
+    0.026,
+    0.86
+   ],
+   "look": "Arched mirror in a thin wooden frame",
+   "seen": "main 3:48 to 3:55",
+   "basis": "measured +/- 0.15",
+   "mount": [
+    -7.438,
+    3.691,
+    0.985
+   ],
+   "solid": false
+  },
+  {
+   "id": "half-bath-plant",
+   "asset": "plant-boxwood-small-white-pot",
+   "position": [
+    -7.68,
+    3.8,
+    0.87
+   ],
+   "rotation": 170,
+   "size": [
+    0.14,
+    0.14,
+    0.165
+   ],
+   "look": "Small artificial plant, little round leaves, square white pot",
+   "seen": "main 3:48 to 3:55",
+   "basis": "measured +/- 0.15",
+   "on": "half-bath-vanity",
+   "solid": false
+  },
+  {
+   "id": "half-bath-print",
+   "asset": "entry-print-small",
+   "position": [
+    -7.7,
+    3.99,
+    0.87
+   ],
+   "rotation": 115,
+   "size": [
+    0.175,
+    0.054,
+    0.15
+   ],
+   "look": "Small framed print that leans",
+   "seen": "main 3:48 to 3:55",
+   "basis": "measured +/- 0.15",
+   "on": "half-bath-vanity",
+   "solid": false
+  },
+  {
+   "id": "half-bath-soap",
+   "asset": "soap-pump-amber",
+   "position": [
+    -7.235,
+    3.775,
+    0.87
+   ],
+   "rotation": 185,
+   "size": [
+    0.066,
+    0.055,
+    0.188
+   ],
+   "look": "Hand soap, amber bottle with a white pump, invented label",
+   "seen": "main 3:48 to 3:55",
+   "basis": "measured +/- 0.15",
+   "on": "half-bath-vanity",
+   "solid": false
+  },
+  {
+   "id": "half-bath-toilet",
+   "asset": "toilet-white-elongated-lever",
+   "position": [
+    -7.345,
+    5.258,
+    0
+   ],
+   "rotation": 0,
+   "size": [
+    0.45,
+    0.8,
+    0.745
+   ],
+   "look": "Toilet, white, two pieces, chrome lever",
+   "seen": "main 3:48 to 3:55",
+   "basis": "measured +/- 0.15"
+  },
+  {
+   "id": "half-bath-tissues",
+   "asset": "entry-basket-tissue",
+   "position": [
+    -7.345,
+    5.553,
+    0.745
+   ],
+   "rotation": 0,
+   "size": [
+    0.29,
+    0.16,
+    0.15
+   ],
+   "look": "Small basket with tissues",
+   "seen": "main 3:48 to 3:55",
+   "basis": "measured +/- 0.15",
+   "on": "half-bath-toilet",
+   "solid": false
+  },
+  {
+   "id": "half-bath-paper",
+   "asset": "entry-paper-holder-nickel",
+   "position": [
+    -7.752,
+    4.7,
+    0.7
+   ],
+   "rotation": 90,
+   "size": [
+    0.205,
+    0.12,
+    0.11
+   ],
+   "look": "Nickel paper holder",
+   "seen": "main 3:48 to 3:55",
+   "basis": "measured +/- 0.15",
+   "mount": [
+    -7.752,
+    4.7,
+    0.7
+   ],
+   "solid": false
+  },
+  {
+   "id": "half-bath-register",
+   "asset": "wall-register-white",
+   "position": [
+    -7.814,
+    4.45,
+    0.18
+   ],
+   "rotation": 90,
+   "size": [
+    0.33,
+    0.01,
+    0.2
+   ],
+   "look": "White wall register with upright slots",
+   "seen": "main 3:48 to 3:55",
+   "basis": "measured +/- 0.15",
+   "mount": [
+    -7.819,
+    4.45,
+    0.28
+   ],
+   "solid": false
+  },
+  {
+   "id": "half-bath-towel",
+   "asset": "entry-towel-bar-nickel",
+   "position": [
+    -6.885,
+    3.985,
+    0.88
+   ],
+   "rotation": 270,
+   "size": [
+    0.45,
+    0.07,
+    0.36
+   ],
+   "look": "Nickel towel bar with a white towel",
+   "seen": "main 3:48 to 3:55",
+   "basis": "measured +/- 0.15",
+   "mount": [
+    -6.885,
+    3.985,
+    1.2
+   ],
+   "solid": false
+  },
+  {
+   "id": "half-bath-shade",
+   "asset": "entry-shade-cream",
+   "position": [
+    -7.845,
+    4.758,
+    1.928
+   ],
+   "rotation": 90,
+   "size": [
+    0.59,
+    0.04,
+    0.15
+   ],
+   "look": "Cream shade of the half bath window",
+   "seen": "main 3:48 to 3:55",
+   "basis": "measured +/- 0.15",
+   "solid": false
+  },
+  {
+   "id": "half-bath-grille",
+   "asset": "ceiling-register-white-4way",
+   "position": [
+    -7.33,
+    4.75,
+    2.447
+   ],
+   "rotation": 0,
+   "size": [
+    0.3,
+    0.3,
+    0.02
+   ],
+   "look": "White four-way ceiling register, 30 x 30 cm",
+   "seen": "main 3:58",
+   "basis": "measured +/- 0.15",
+   "mount": [
+    -7.33,
+    4.75,
+    2.467
+   ],
+   "solid": false
+  }
+ ],
+ "art": [
+  {
+   "id": "entry-abstract",
+   "wall": "back",
+   "center": [
+    -7.345,
+    5.663,
+    1.56
+   ],
+   "size": [
+    0.48,
+    0.76
+   ],
+   "picture": "Tall abstract in teal and cream",
+   "source": "drawn in the colors of the real one, which only shows with glare"
+  }
+ ],
+ "inside": [],
+ "surfaces": {
+  "half-bath-vanity": [
+   "plant",
+   "small print",
+   "soap"
+  ],
+  "half-bath-toilet": [
+   "basket with tissues"
+  ]
+ },
+ "finishes": {
+  "walls": {
+   "front": "#a39b94",
+   "back": "#a39b94",
+   "left": "#a39b94",
+   "right": "#a39b94"
+  },
+  "ceiling": "#efede8",
+  "floor_material": "tile-floor-slate-plank"
+ },
+ "trim": {
+  "baseboard": 0.13
+ }
+}

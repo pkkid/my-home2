@@ -25,8 +25,8 @@ RIDGE, PITCH = 23.5, 5 / 12                                            # the vau
 room("study", "main", "Study", P((.35, 6.35), (11.81, 6.35), (11.81, 16.2), (10.0, 17.81), (.35, 17.81)))
 room("closet-coats", "main", "Coat closet", box(12.19, 8.02, 15.48, 10.12))
 room("great-room", "main", "Great room", P((.35, 18.19), (10.2, 18.19), (12.19, 16.38), (12.19, 10.5), (15.667, 10.5), (15.667, 21.98), (15.48, 21.98), (15.48, 35.65), (.35, 35.65)), "vault",
-     vault=dict(ridge=dict(y=Y(RIDGE), z=round((8.09 + (36 - RIDGE) * PITCH) * F, 3)), eaves=[dict(y=Y(36), z=round(8.09 * F, 3)), dict(y=Y(10), z=round((8.09 + (36 - RIDGE) * PITCH - (RIDGE - 10) * PITCH) * F, 3))]),
-     shelf=dict(plan=P((.35, 15.6), (9.2, 15.6), (9.2, 18.3), (.35, 18.3)), z=2.62, note="Plant shelf on top of the study, open to the great room, under the same slope"))
+     vault=dict(ridge=dict(y=4.1, z=4.87), eaves=[dict(y=7.849, z=3.03), dict(y=-.076, z=3.02)]),      # fitted to six frames of the video, 0.6 m higher than the plan
+     shelf=dict(plan=P((.35, 15.6), (10.2, 15.6), (10.2, 18.3), (.35, 18.3)), z=2.62, note="Plant shelf on top of the study, open to the great room, under the same slope"))
 room("foyer", "main", "Foyer", P((15.667, 10.35), (27.48, 10.35), (27.48, 21.98), (24.2, 21.98), (24.2, 18.2), (19.5, 18.2), (19.5, 14.42), (15.667, 14.42)))
 room("stairs", "main", "", P((15.667, 14.42), (19.5, 14.42), (19.5, 18.2), (24.2, 18.2), (24.2, 21.98), (15.667, 21.98)))
 BAY = [(37.9, 10.35), (36.1, 8.35), (30.9, 8.35), (29.1, 10.35)]
@@ -62,8 +62,8 @@ room("rec-room", "basement", "Rec room", P((.95, 21.0), (11.0, 21.0), (11.0, 23.
 room("closet-basement", "basement", "Closet", box(27.4, 10.9, 35.9, 13.8), LOW)
 room("basement-bath", "basement", "Basement bath", box(30.5, 14.2, 35.9, 21.98), LOW)
 room("closet-guest", "basement", "Closet", box(36.3, 10.9, 38.7, 23.9), LOW)
-room("guest-room", "basement", "Guest room", box(33.4, 24.3, 46.7, 35.0), LOW)
-room("closet-utility", "basement", "Closet", box(42.9, 22.75, 46.5, 23.9), LOW)
+room("guest-room", "basement", "Guest room", P((33.4, 24.3), (45.62, 24.3), (45.62, 28.2), (46.7, 28.2), (46.7, 35.0), (33.4, 35.0)), LOW)
+room("closet-utility", "basement", "Closet", box(45.91, 24.3, 46.7, 27.9), LOW)
 
 # ---------------------------------------------------------------- openings
 openings = []
@@ -87,7 +87,7 @@ def window(id, level, a, wall, at, w, h, top=HEAD, depth=EXT, **kw): return op(i
 fr, bk, lt, rt = 10 + .12, 36 - .12, "left", "right"                    # left is toward the garage, right toward the great room
 
 # front and sides of the main floor
-f = door("front-door", "main", "foyer", "outside", "front", (21.667, 10.12), ft(3), "hi", "+", depth=EXT, sidelights=dict(width=ft(1), transom=ft(1)))
+f = door("front-door", "main", "foyer", "outside", "front", (21.667, 10.12), ft(3), "lo", "+", depth=EXT, sidelights=dict(width=ft(1), transom=ft(1)))
 for s, n in ((-1, "right"), (1, "left")): window(f"front-sidelight-{n}", "main", "foyer", "front", (21.667 + s * 2.15, 10.12), ft(1), 1.95, top=2.04)
 window("front-transom", "main", "foyer", "front", (21.667, 10.12), ft(5, 5), ft(0, 11), top=2.04 + ft(1, 1))
 window("study-window", "main", "study", "front", (6, 6.12), ft(5, 5), ft(5, 6), units=2)
@@ -95,31 +95,32 @@ window("dining-window", "main", "dining", "front", (33.5, 8.12), ft(3, 8), ft(5,
 for s, n in ((-1, "right"), (1, "left")):
     a, b = (30.0, 9.35), (37.0, 9.35); c = a if s < 0 else b; ang = math.degrees(math.atan2(2.0, 1.8)); window(f"dining-window-{n}", "main", "dining", "front", (c[0] + s * .17, c[1] - .15), ft(1, 9), ft(5, 6), top=2.05, angle=round(ang if s < 0 else -ang, 2))
 TALL = ft(5, 6) + ft(0, 11) + .05
-window("great-back-right", "main", "great-room", "back", (3, bk), ft(2, 8), TALL, top=2.36, transom=ft(0, 11)); window("great-back-left", "main", "great-room", "back", (13.17, bk), ft(2, 8), TALL, top=2.36, transom=ft(0, 11))
-window("great-side-back", "main", "great-room", rt, (.12, 32.5), ft(2, 8), TALL, top=2.36, transom=ft(0, 11)); window("great-side-front", "main", "great-room", rt, (.12, 21), ft(2, 8), TALL, top=2.36, transom=ft(0, 11))
+window("great-back-right", "main", "great-room", "back", (3, bk), ft(2, 8), TALL, top=2.65, transom=ft(0, 11)); window("great-back-left", "main", "great-room", "back", (13.17, bk), ft(2, 8), TALL, top=2.65, transom=ft(0, 11))
+window("great-side-back", "main", "great-room", rt, (.12, 32.5), ft(2, 8), TALL, top=2.65, transom=ft(0, 11)); window("great-side-front", "main", "great-room", rt, (.12, 21), ft(2, 8), TALL, top=2.65, transom=ft(0, 11))
 ang = math.degrees(math.atan2(2.4, 2.3))
-door("deck-door", "main", "kitchen", "outside", "back", (20.8, 38.28), ft(2, 8), "lo", "-", kind="glass-door", depth=EXT)
+door("deck-door", "main", "kitchen", "outside", "back", (20.8, 38.28), ft(2, 8), "hi", "-", kind="glass-door", depth=EXT)
 for s, n in ((-1, "right"), (1, "left")): window(f"nook-window-{n}", "main", "kitchen", "back", (20.8 + s * 2.97, 37.02), ft(2, 2), ft(4, 8), top=2.04, angle=round(-ang if s < 0 else ang, 2))
 window("kitchen-window", "main", "kitchen", "back", (29.1, bk), ft(4), ft(3, 6), units=2, casement=True)
 window("laundry-window", "main", "laundry", "back", (43.6, bk), ft(2, 6), ft(3, 4)); window("half-bath-window", "main", "half-bath", lt, (47.55, 25.86), ft(2), ft(3, 2))
 op("garage-overhead", "overhead-door", "garage", "garage", "outside", "front", (50.333, .12), ft(16), 0, ft(7, 8), EXT)
-door("garage-service-door", "garage", "garage", "outside", "back", (50.0, 22.09), ft(2, 8), "lo", "-", depth=EXT, half_glass=True); openings[-1]["opens"] = "no"; openings[-1]["bottom"] = .02
+door("garage-service-door", "garage", "garage", "outside", "back", (50.0, 22.09), ft(2, 8), "hi", "-", depth=EXT, half_glass=True); openings[-1]["opens"] = "no"; openings[-1]["bottom"] = .02
 
 # inside the main floor
 open_wall = lambda id, a, b, wall, at, w, top=2.04, level="main", depth=INT, **kw: op(id, "passage", level, a, b, wall, at, w, 0, top, depth, **kw)
-open_wall("great-foyer", "great-room", "foyer", lt, (15.667, 12.46), ft(3, 11), 2.3, depth=.004, border=True)
-open_wall("great-stairs", "great-room", "stairs", lt, (15.667, 18.2), ft(7, 6.7), 2.3, depth=.004, border=True)
+VAULT = lambda v: round(4.87 - (4.1 - Y(v)) * (4.87 - 3.02) / 4.176 - .004, 3)      # open up to the slope of the great room (video)
+open_wall("great-foyer", "great-room", "foyer", lt, (15.667, 12.46), ft(3, 11), VAULT(14.42), depth=.004, border=True, tops=[VAULT(10.5), VAULT(14.42)])
+open_wall("great-stairs", "great-room", "stairs", lt, (15.667, 18.2), ft(7, 6.7), VAULT(21.98), depth=.004, border=True, tops=[VAULT(14.42), VAULT(21.98)])
 open_wall("great-kitchen", "great-room", "kitchen", lt, (15.67, 29.7), ft(10, 8), 2.13)
 open_wall("foyer-dining", "foyer", "dining", lt, (27.67, 14.35), ft(7), 2.13); open_wall("foyer-kitchen", "foyer", "kitchen", "back", (25.95, 22.17), ft(2, 8), 2.13)
-open_wall("kitchen-entry", "kitchen", "entry", lt, (35.67, 24.75), ft(3, 8), 2.13)
+open_wall("kitchen-entry", "kitchen", "entry", lt, (35.67, 26.42), ft(2, 10), 2.13)      # right after the fridge, a piece of wall before it (video 188 to 197)
 door("study-doors", "main", "study", "great-room", lt, (12, 13.75), ft(4, 8), "both", "+", kind="french-doors")
 door("closet-coats-door", "main", "closet-coats", "great-room", "back", (13.95, 10.31), ft(2, 4), "lo", "+", depth=.116)
 door("pantry-door", "main", "pantry", "kitchen", "back", (18.4, 24.36), ft(2), "lo", "+", depth=.116)
 door("entry-garage-door", "main", "entry", "garage-steps", "front", (42.2, 22.17), ft(2, 8), "lo", "+", depth=.116); openings[-1]["rooms"] = ["entry", "garage"]
 door("closet-entry-door", "main", "closet-entry", "entry", "front", (38.6, 28.19), ft(2, 4), "hi", "-", depth=.116)
-door("half-bath-door", "main", "half-bath", "entry", rt, (43.95, 26.6), ft(2, 4), "lo", "-", depth=.116)
+door("half-bath-door", "main", "half-bath", "entry", rt, (43.95, 25.54), ft(2), "lo", "+", depth=.116); openings[-1]["swing"][0]["to"] = -60      # folds back toward the wall, or nobody gets past it
 door("laundry-door", "main", "laundry", "entry", "front", (42.2, 29.02), ft(2, 8), "lo", "+", depth=.116)
-door("closet-shoes-door", "main", "closet-shoes", "laundry", lt, (40.33, 33.7), ft(2, 4), "hi", "-", depth=.116)
+door("closet-shoes-door", "main", "closet-shoes", "laundry", lt, (40.33, 32.165), ft(2, 4), "lo", "+", depth=.116)
 
 # upper floor
 window("foyer-dormer-window", "upper", "foyer", "front", (21.667, 8.12), ft(4), ft(4), top=2.2)
@@ -134,7 +135,7 @@ door("primary-door", "upper", "primary-bedroom", "hall", rt, (35, 20.1), ft(2, 6
 door("primary-bath-door", "upper", "primary-bath", "primary-bedroom", lt, (35, 32.2), ft(2, 4), "lo", "+", depth=.116)
 door("closet-bath-door", "upper", "closet-bath", "primary-bath", "back", (33.4, 30.49), ft(2), "lo", "+", depth=.116)
 door("closet-primary-door", "upper", "closet-primary", "primary-bedroom", "back", (44.6, 18.33), ft(2), "lo", "-", depth=.116)
-door("closet-bedroom-3-doors", "upper", "closet-bedroom-3", "bedroom-3", rt, (38.49, 15.7), ft(4), "both", "+", kind="double-door", depth=.116)
+op("closet-bedroom-3-doors", "sliding-doors", "upper", "closet-bedroom-3", "bedroom-3", rt, (38.49, 15.7), ft(4), 0, 2.04, .116, opens="yes")
 
 # basement
 BLOCK = .3
@@ -144,12 +145,13 @@ S("rec-window", "basement", "rec-room", "back", (8.6, 35.45), ft(5, 4), ft(4), t
 S("rec-side-window", "basement", "rec-room", rt, (.45, 31.4), ft(2, 8), ft(1, 4), top=2.24, glass_block=True); S("storage-window", "basement", "storage", rt, (.45, 15.33), ft(2, 8), ft(1, 4), top=2.24, glass_block=True); S("guest-side-window", "basement", "guest-room", lt, (47.2, 32.67), ft(2, 8), ft(1, 4), top=2.24, glass_block=True)
 door("storage-door", "basement", "storage", "basement-hall", lt, (15.4, 12.4), ft(2, 6), "lo", "+", depth=.122)
 door("closet-basement-door", "basement", "closet-basement", "basement-hall", rt, (27.2, 12.5), ft(2, 6), "lo", "+", depth=.122)
-door("basement-bath-door", "basement", "basement-bath", "basement-hall", rt, (30.3, 18.6), ft(2, 4), "hi", "-", depth=.122)
+door("basement-bath-door", "basement", "basement-bath", "basement-hall", rt, (30.3, 18.6), ft(2, 4), "lo", "-", depth=.122)
 door("rec-hall-door", "basement", "rec-room", "basement-hall", "front", (26.35, 22.17), ft(2, 8), "hi", "-", depth=.116)
-door("bath-closet-door", "basement", "basement-bath", "closet-guest", lt, (36.1, 18.4), ft(2, 4), "hi", "-", depth=.122)
-door("closet-guest-door", "basement", "closet-guest", "guest-room", "back", (37.5, 24.1), ft(2, 3), "hi", "-", depth=.122)
-door("guest-doors", "basement", "guest-room", "rec-room", rt, (33.2, 28.6), ft(4, 10), "both", "+", kind="double-door", depth=.122)
-door("closet-utility-door", "basement", "closet-utility", "guest-room", "back", (44.7, 24.1), ft(2, 4), "lo", "+", depth=.122)
+door("bath-closet-door", "basement", "basement-bath", "closet-guest", lt, (36.1, 18.4), ft(2, 4), "lo", "-", depth=.122)
+door("closet-guest-door", "basement", "closet-guest", "guest-room", "back", (37.5, 24.1), ft(2, 3), "lo", "-", depth=.122)
+op("guest-doors", "sliding-doors", "basement", "guest-room", "rec-room", rt, (33.2, 30.26), ft(4, 10), 0, 2.04, .122, opens="yes", pocket=True)
+door("closet-utility-door", "basement", "closet-utility", "guest-room", rt, (45.765, 25.74), ft(2, 4), "lo", "+", depth=.09)
+openings[-1]["opens"] = "no"      # the treadmill stands in front of it (video-basement 143 to 162)
 
 # ---------------------------------------------------------------- stairs
 T = .75
@@ -175,7 +177,7 @@ outline_low = P((0, 7.33), (15.5, 7.33), (15.5, 10), (39.33, 10), (39.33, 22.17)
 z = lambda feet: round(feet * F, 3)
 M, S7 = 17.25, 7 / 12
 roofs = [dict(id="main-front", ridge=dict(y=Y(23), z=z(M + 13 * S7)), eave=dict(y=Y(10), z=z(M)), axis="y", pitch="7 in 12", covers="two story part, u 15.67 to 41.2"), dict(id="side-front", ridge=dict(y=Y(27.17), z=z(M + 8.83 * S7)), eave=dict(y=Y(2.2), z=z(M + (8.83 - 24.97) * S7)), axis="y", pitch="7 in 12", x=-5.97, covers="u 41.2 to 47.67: a long slope from a lower ridge down to the garage. Seen in the aerial photo"), dict(id="main-back", ridge=dict(y=Y(23), z=z(M + 13 * S7)), eave=dict(y=Y(36), z=z(M)), axis="y", pitch="7 in 12"),
-         dict(id="great-front", ridge=dict(y=Y(21), z=z(8.45 + 15 * S7)), eave=dict(y=Y(6), z=z(8.45)), axis="y", pitch="7 in 12", covers="study, great room, and porch"), dict(id="great-back", ridge=dict(y=Y(21), z=z(8.45 + 15 * S7)), eave=dict(y=Y(36), z=z(8.45)), axis="y", pitch="7 in 12"),
+         dict(id="great-front", ridge=dict(y=Y(23.04), z=z(8.45 + 17.04 * S7)), eave=dict(y=Y(6), z=z(8.45)), axis="y", pitch="7 in 12", covers="study, great room, and porch"), dict(id="great-back", ridge=dict(y=Y(23.04), z=z(8.45 + 17.04 * S7)), eave=dict(y=Y(36), z=z(8.45 + (17.04 - 12.96) * S7)), axis="y", pitch="7 in 12"),
          *[dict(id=f"{n}-{s}", ridge=dict(x=X(c), z=z(e + w * p)), eave=dict(x=X(c + (w if s == "left" else -w)), z=z(e)), axis="x", pitch=f"{round(p * 12)} in 12", gable=True) for n, c, w, e, p in (("garage", 50.33, 11, 8.45, 8 / 12), ("study", 6, 6, 8.45, 10 / 12), ("bedroom", 33.5, 6.17, M, 9 / 12), ("dormer", 21.667, 2.67, M, 10 / 12)) for s in ("left", "right")]]
 grade = [("driveway at the garage", 50, -1, -.47), ("garage front left", 62, 0, -.5), ("porch step", 21.667, 2, -.52), ("dining bay", 33.5, 6.5, -.5), ("study front", 6, 5, -.62), ("study front right", -1, 5, -.75), ("south side", -2, 14, -1.15), ("south side by the filter", -3, 22, -1.75), ("great room back corner", -1.5, 35, -2.66), ("garage left", 62.3, 12, -.95), ("garage back left", 62.3, 23, -1.45), ("service door", 50, 23, -1.55), ("north wall", 48.7, 29, -1.95), ("north back corner", 48.7, 36, -2.45), ("patio", 24, 40, -2.68), ("patio far", 24, 50, -2.74), ("patio left", 40, 40, -2.62)]
 house = dict(

@@ -1,0 +1,24 @@
+{
+  "id": "dining-mirror-silver",
+  "name": "Wall mirror in a wide antique silver frame",
+  "size": [
+    1.06,
+    0.032,
+    0.84
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 24000
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-main 12 to 30"
+  ],
+  "estimated": [
+    "depth and hidden sides"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02
+}

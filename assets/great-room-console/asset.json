@@ -1,0 +1,119 @@
+{
+  "id": "great-room-console",
+  "name": "Dark console with reeded drawers, open shelves, and ribbed glass doors",
+  "size": [
+    1.544,
+    0.483,
+    0.9
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 14000
+  },
+  "status": "done",
+  "seen": [
+    "video-main 95-133"
+  ],
+  "estimated": [
+    "depth",
+    "inside, which stays closed"
+  ],
+  "moving": [
+    {
+      "object": "drawer-1",
+      "type": "slide",
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "travel": 0.28,
+      "default": 0
+    },
+    {
+      "object": "drawer-2",
+      "type": "slide",
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "travel": 0.28,
+      "default": 0
+    },
+    {
+      "object": "drawer-3",
+      "type": "slide",
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "travel": 0.28,
+      "default": 0
+    },
+    {
+      "object": "drawer-4",
+      "type": "slide",
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "travel": 0.28,
+      "default": 0
+    },
+    {
+      "object": "door-left",
+      "type": "hinge",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "travel": -100,
+      "default": 0
+    },
+    {
+      "object": "door-right",
+      "type": "hinge",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "travel": 100,
+      "default": 0
+    }
+  ],
+  "size_tolerance": 0.03,
+  "shelves": [
+    {
+      "name": "top",
+      "z": 0.9,
+      "min": [
+        -0.74,
+        -0.2
+      ],
+      "max": [
+        0.74,
+        0.2
+      ],
+      "clear": 0.6
+    },
+    {
+      "name": "middle",
+      "z": 0.492,
+      "min": [
+        -0.29,
+        -0.19
+      ],
+      "max": [
+        0.29,
+        0.2
+      ],
+      "clear": 0.19
+    }
+  ]
+}

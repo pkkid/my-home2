@@ -1,0 +1,22 @@
+{
+  "id": "great-room-rug",
+  "name": "Ivory and blue gray floral rug, 8 by 10 ft",
+  "size": [
+    2.44,
+    3.05,
+    0.008
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "status": "done",
+  "seen": [
+    "video-main 95-133"
+  ],
+  "estimated": [
+    "exact size, from known floor points"
+  ],
+  "moving": []
+}

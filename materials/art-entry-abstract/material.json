@@ -1,0 +1,16 @@
+{
+  "id": "art-entry-abstract",
+  "color": "#ffffff",
+  "roughness": 0.7,
+  "metallic": 0,
+  "size_m": [
+    0.26,
+    0.5
+  ],
+  "texels_per_m": 2462,
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "made for this project (drawn), in the colors of the real picture, which only shows with glare",
+  "license": "made for this project"
+}

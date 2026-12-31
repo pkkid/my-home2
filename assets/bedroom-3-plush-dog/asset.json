@@ -1,0 +1,24 @@
+{
+  "id": "bedroom-3-plush-dog",
+  "name": "Big round cushion dog, own design",
+  "size": [
+    0.4,
+    0.37,
+    0.37
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 15000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 85",
+    "video-upstairs 90"
+  ],
+  "estimated": [],
+  "moving": [],
+  "size_tolerance": 0.06,
+  "loose": true
+}

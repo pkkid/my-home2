@@ -1,0 +1,28 @@
+{
+  "id": "bedroom-3-bedding",
+  "name": "White quilt, pink plush blanket, satin pillows and sherpa cushions",
+  "size": [
+    1.75,
+    2.15,
+    0.88
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 34000
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-upstairs 78",
+    "video-upstairs 97",
+    "video-upstairs 100",
+    "video-upstairs 108"
+  ],
+  "estimated": [
+    "skirt left out"
+  ],
+  "moving": [],
+  "size_tolerance": 0.25,
+  "about": "Same origin as the bed. Its left side (-x) is pressed to a wall 0.73 away"
+}

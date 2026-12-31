@@ -1,0 +1,35 @@
+{
+  "id": "great-room-shade",
+  "name": "White cellular shade for the tall windows",
+  "size": [
+    0.8,
+    0.04,
+    0.15
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 22000
+  },
+  "status": "done",
+  "seen": [
+    "video-main 95-133"
+  ],
+  "estimated": [
+    "exact size"
+  ],
+  "moving": [],
+  "size_tolerance": 0.4,
+  "covers": {
+    "say": "shade",
+    "kind": "drop",
+    "parts": [
+      "cloth",
+      "rail"
+    ],
+    "area": [
+      0.8,
+      1.95
+    ]
+  }
+}

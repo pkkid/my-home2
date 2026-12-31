@@ -1,0 +1,24 @@
+{
+  "id": "entry-basket-dark",
+  "name": "Long dark basket",
+  "size": [
+    0.54,
+    0.25,
+    0.2
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 14000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 188 to 242"
+  ],
+  "estimated": [
+    "exact sizes, hidden sides"
+  ],
+  "moving": [],
+  "size_tolerance": 0.05
+}

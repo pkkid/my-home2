@@ -1,148 +1,207 @@
-"""Driveway, road, the walk of pavers, the porch slab, stepping stones, and gravel. They follow the measured ground."""
-from outkit import *
-from outwalls import CONCRETE, OUT
-from mathutils.geometry import tessellate_polygon
-from bl.house import LAYOUT, faces, mesh_of, split
+"""Everything hard on the ground: driveway, road, front walk, patio, pool deck, and the pool. The outlines come from house/yard.json."""
+import math, random
+import bpy, numpy as np
+from mathutils import Vector
+from bl.common import add, unroll
+from bl.house import mesh_of
+from outkit import Sheet
+from outplan import *
 
-ASPHALT, PAVER, GRAVEL = "asphalt-driveway", "paver-concrete-mixed", "gravel-crushed-gray"
-
-
-class Ground:
-    """How high the measured ground is."""
-    def __init__(self, *kinds): self.t = np.concatenate([faces(k, "outside") for k in kinds]).astype(float)
-    def __call__(self, x, y):
-        a, b, c = self.t[:, 0], self.t[:, 1], self.t[:, 2]; d = (b[:, 1] - c[:, 1]) * (a[:, 0] - c[:, 0]) + (c[:, 0] - b[:, 0]) * (a[:, 1] - c[:, 1]); d = np.where(np.abs(d) < 1e-12, 1e-12, d)
-        u = ((b[:, 1] - c[:, 1]) * (x - c[:, 0]) + (c[:, 0] - b[:, 0]) * (y - c[:, 1])) / d; v = ((c[:, 1] - a[:, 1]) * (x - c[:, 0]) + (a[:, 0] - c[:, 0]) * (y - c[:, 1])) / d; w = 1 - u - v; i = np.argmax(np.minimum(np.minimum(u, v), w)); p = np.clip([u[i], v[i], w[i]], 0, 1); p /= p.sum()
-        return float(p[0] * a[i, 2] + p[1] * b[i, 2] + p[2] * c[i, 2])
+ASPHALT, PAVER, CONCRETE, LINER = "asphalt-driveway", "paver-tan-rust-gray", "concrete-brushed-warm", "pool-liner-blue"
+POOL = loop(PLAN["pool"]["outline"]); WATER = PLAN["pool"]["water_z"]; RIM = PLAN["pool"]["rim"]; DECK = PLAN["pool_deck"]["outline"]
 
 
-def area(P): return sum(a[0] * b[1] - b[0] * a[1] for a, b in zip(P, P[1:] + P[:1])) / 2
-def ccw(P): return list(P) if area(P) > 0 else list(P)[::-1]
+def coarse(o, k):
+    """Fewer texels in the light map for a large plain surface."""
+    if o: unroll(o.data, [tuple(v.co * k) for v in o.data.vertices])
+    return o
 
 
-def clip(P, Q):
-    """The part of polygon P inside the convex polygon Q."""
-    Q = ccw(Q)
-    for a, b in zip(Q, Q[1:] + Q[:1]):
-        if not P: return []
-        side = lambda p: (b[0] - a[0]) * (p[1] - a[1]) - (b[1] - a[1]) * (p[0] - a[0]); out = []
-        for p, q in zip(P, P[1:] + P[:1]):
-            s, t = side(p), side(q)
-            if s >= 0: out.append(p)
-            if (s > 0 > t) or (s < 0 < t): k = s / (s - t); out.append((p[0] + (q[0] - p[0]) * k, p[1] + (q[1] - p[1]) * k))
-        P = out
-    clean = []
-    for p in P:
-        if not clean or math.dist(p, clean[-1]) > 5e-4: clean.append(p)
-    while len(clean) > 1 and math.dist(clean[0], clean[-1]) <= 5e-4: clean.pop()
-    return clean
+def asphalt():
+    D = PLAN["driveway"]["outline"]; keep = [D[i] for i in (0, 1, 2, 3, 4, 5, 6, 7)] + [p for p in D if p[1] < -59]; drive = soften(D, keep); lift = lambda x, y: ground(x, y) + 0.012
+    t = fill(drive, 0.8, lift); near = t[:, :, 1].mean(1) > -24; coarse(mesh_of("driveway", t[near], ASPHALT, **OUT), 0.6); mesh_of("driveway-far", t[~near], ASPHALT, role="dynamic")
+    mesh_of("driveway-under", fill(D, 2.0, lambda x, y: ground(x, y) - 0.004), "ground-lawn", role="dynamic")      # grass under the curves, where they cut a corner of the measured outline
+    shoulder("driveway-edge", drive, lift, lambda p: p[1] < -5.3 and p[1] > -58.5 and not (-1.75 < p[0] < 1.6 and p[1] > -6.2))
+    for name, P, step in (("road", road(), 1.6), ("neighbor-drive", soften(PLAN["neighbor_drive"]["outline"], [p for p in PLAN["neighbor_drive"]["outline"] if p[1] < -59]), 1.6)):
+        mesh_of(name, fill(P, step, lambda x, y: ground(x, y) + (0.010 if name == "road" else 0.006)), ASPHALT, role="dynamic")
+        shoulder(f"{name}-edge", P, lambda x, y: ground(x, y) + (0.010 if name == "road" else 0.006), lambda p: abs(p[0]) < 60 and not (name == "road" and p[1] > -62 and (-1.9 < p[0] < 6.4 or 11 < p[0] < 20)) and not (name != "road" and p[1] < -59))
 
 
-def shrink(P, d):
-    """Moves every side of a polygon inward."""
-    P = ccw(P); n = len(P); out = []
-    for i in range(n):
-        a, b, c = Vector(P[i - 1]), Vector(P[i]), Vector(P[(i + 1) % n]); u, v = (b - a).normalized(), (c - b).normalized(); m = Vector((-u.y - v.y, u.x + v.x)); q = m.dot(Vector((-u.y, u.x)))
-        out.append(tuple(b + m * (d / max(q, 0.25)))) if q > 1e-6 else out.append(tuple(b))
+def road():
+    """The road, and how it goes on past the drawn land on both sides."""
+    P = PLAN["road"]["outline"]; low, high = [p for p in P if p[1] < -63], [p for p in P if p[1] > -63]; low.sort(); high.sort()
+    return ccw([(-130, -69.5), (-80, -66.6), *low, (80, -70.5), (130, -77), (130, -70.8), (80, -64.3), *high[::-1], (-80, -60.6), (-130, -63.5)])
+
+
+def shoulder(name, P, z, want, mat=ASPHALT):
+    """Asphalt ends in a soft crumbled slope, not in a line."""
+    P = ccw(P); s = Sheet(); rnd = random.Random(2)
+    for a, b in zip(P, P[1:] + P[:1]):
+        a, b = Vector(a), Vector(b)
+        if not want((a + b) / 2): continue
+        d = (b - a).normalized(); m = Vector((d.y, -d.x)); n = max(1, int((b - a).length / 0.3)); last = None
+        for i in range(n + 1):
+            p = a.lerp(b, i / n); h = z(*p); w = 0.028 + (rnd.uniform(-0.010, 0.014) if 0 < i < n else 0); now = [(*(p - m * 0.004), h + 0.0002), (*(p + m * w), h - 0.007), (*(p + m * (w + 0.02)), h - 0.045)]
+            if last:
+                for (p0, p1), (q0, q1) in zip(zip(last, last[1:]), zip(now, now[1:])): q = [Vector(v) for v in (p0, p1, q1, q0)]; q = q if (q[1] - q[0]).cross(q[2] - q[1]).z > 0 else q[::-1]; s.face(q, [(v.x / 2, v.y / 2) for v in q])
+            last = now
+    s.make(name, mat, flat=False, role="dynamic")
+
+
+def pavers(name, outline, mix, seed, turn=0.0, course=(), z=lambda x, y: ground(x, y) + 0.012, unit=0.083):
+    """Tumbled pavers of several sizes in no pattern. mix: shares of tan, rust, and gray. course: sides of the outline (by number) with a row laid across them. turn: degrees."""
+    rnd = random.Random(seed); s = Sheet(); P = ccw(outline); G = 0.008; field = P; W = 0.21
+    def uv(p0, a, kind): c, q = math.cos(a), math.sin(a); u0, v0 = rnd.uniform(0.22, 0.78) + kind, rnd.random(); return lambda x, y: ((u0 + (x - p0[0]) * c + (y - p0[1]) * q) / 3, v0 - (x - p0[0]) * q + (y - p0[1]) * c)
+    kind = lambda: rnd.choices((0, 1, 2), mix)[0]; hue = lambda: kind()
+    def worn(Q):                                                    # the corners of tumbled stones are knocked off
+        out = []; n = len(Q)
+        for i in range(n):
+            a, b, c = Vector(Q[i - 1]), Vector(Q[i]), Vector(Q[(i + 1) % n]); r0, r1 = min(rnd.uniform(0.008, 0.020), (a - b).length * 0.3), min(rnd.uniform(0.008, 0.020), (c - b).length * 0.3); out += [tuple(b + (a - b).normalized() * r0), tuple(b + (c - b).normalized() * r1)]
+        return out
+    def lay(Q, a):
+        if len(Q) < 3 or abs(area(Q)) < 9e-4: return
+        m = (sum(p[0] for p in Q) / len(Q), sum(p[1] for p in Q) / len(Q)); h, tx, ty = rnd.uniform(-0.0022, 0.0022), rnd.gauss(0, 0.006), rnd.gauss(0, 0.006); Q = worn(Q) if len(Q) < 6 else Q; tile(s, Q, lambda x, y: z(x, y) + h + (x - m[0]) * tx + (y - m[1]) * ty, 0.03, 0.006, uv(m, a, hue()))
+    if course:
+        I = shrink(P, W); n = len(P)
+        for i in course:
+            a, b, c, d = Vector(P[i]), Vector(P[(i + 1) % n]), Vector(I[(i + 1) % n]), Vector(I[i]); m = max(1, round((b - a).length / 0.125))
+            for k in range(m): t0, t1 = k / m, (k + 1) / m; e = G / 2 / max((b - a).length, 0.1); lay([tuple(a.lerp(b, t0 + e)), tuple(a.lerp(b, t1 - e)), tuple(d.lerp(c, t1 - e)), tuple(d.lerp(c, t0 + e))], math.atan2(b.y - a.y, b.x - a.x) + math.pi / 2)
+        field = [];
+        for i in range(n):                                          # only the sides with a row move inward
+            a, b, c = P[i - 1], P[i], P[(i + 1) % n]; before, after = (i - 1) % n in course, i in course; e0, e1 = Vector(b) - Vector(a), Vector(c) - Vector(b); n0, n1 = Vector((-e0.y, e0.x)).normalized() * (W + G if before else 0), Vector((-e1.y, e1.x)).normalized() * (W + G if after else 0); det = e0.x * e1.y - e0.y * e1.x
+            if abs(det) < 1e-3 * e0.length * e1.length: field.append(tuple(Vector(b) + (n0 if n0.length > n1.length else n1))); continue
+            p, q = Vector(a) + n0, Vector(b) + n1; t = ((q.x - p.x) * e1.y - (q.y - p.y) * e1.x) / det; field.append(tuple(p + e0 * t))
+    ca, sa = math.cos(math.radians(turn)), math.sin(math.radians(turn)); o = Vector(P[0]); back = [((p[0] - o.x) * ca + (p[1] - o.y) * sa, -(p[0] - o.x) * sa + (p[1] - o.y) * ca) for p in field]; x0, y0 = (min(p[k] for p in back) for k in (0, 1)); nx, ny = (int((max(p[k] for p in back) - (x0, y0)[k]) / unit) + 2 for k in (0, 1)); full = np.zeros((ny, nx), bool)
+    for j in range(ny):
+        for i in range(nx):
+            if full[j, i]: continue
+            sizes = [(2, 2), (3, 2), (2, 3), (2, 2), (3, 2), (2, 1), (1, 2), (1, 1)]; pick = sizes[:5]; rnd.shuffle(pick)
+            for w, h in pick + sizes[5:]:
+                if i + w <= nx + 2 and j + h <= ny + 2 and not full[j:j + h, i:i + w].any(): break
+            full[j:j + h, i:i + w] = True; r = [x0 + i * unit + G / 2, y0 + j * unit + G / 2, x0 + (i + w) * unit - G / 2, y0 + (j + h) * unit - G / 2]; r = [v + rnd.uniform(-0.002, 0.002) for v in r]
+            Q = [(o.x + u * ca - v * sa, o.y + u * sa + v * ca) for u, v in ((r[0], r[1]), (r[2], r[1]), (r[2], r[3]), (r[0], r[3]))]; lay(clip(field, Q), math.radians(turn) + (math.pi / 2 if h > w else 0))
+    s.make(name, PAVER, density=1.1, **OUT); mesh_of(f"{name}-joints", fill(P, 0.4, lambda x, y: z(x, y) - 0.007), "sand-joint-tan", role="dynamic")
+
+
+def terrace():
+    """The pool deck: slabs of brushed concrete between tooled joints, and a band that follows the pool."""
+    s = Sheet(); z = lambda x, y: ground(x, y) + 0.012; gap = 0.0045; uv = lambda turn: (lambda x, y: (x / 2, y / 2) if not turn else (y / 2, x / 2)); D = ccw(soften(DECK, [p for p in DECK if p[1] < 11.8 and (p[0] < -2.2 or p[1] < 8)] + [[3.7, 11.7]], reach=0.6, step=0.12))
+    A, B = offset(POOL, RIM + gap), offset(POOL, 0.86); n = len(POOL); cuts = [round(n * k / 14) for k in range(15)]
+    for i, j in zip(cuts, cuts[1:]):                                # the band, cut into 14 pieces
+        ring = [A[k % n] for k in range(i, j + 1)]; outer = [B[k % n] for k in range(i, j + 1)]
+        for q in (ring, outer): a, b = Vector(q[0]), Vector(q[-1]); q[0], q[-1] = tuple(a.lerp(Vector(q[1]), min(1, gap / max((Vector(q[1]) - a).length, 1e-3)))), tuple(b.lerp(Vector(q[-2]), min(1, gap / max((Vector(q[-2]) - b).length, 1e-3))))
+        for k in range(len(ring) - 1):                              # as small steps, so that each is convex and can be cut at the border of the deck
+            q = clip(D, [ring[k], ring[k + 1], outer[k + 1], outer[k]])
+            if len(q) > 2 and abs(area(q)) > 1e-5: q = ccw(q); f = flat(q); [s.face([(*q[a], z(*q[a])) for a in t], [uv(False)(*q[a]) for a in t]) for t in f]
+        for line, sign in ((outer, 1), (ring, -1)):
+            for a, b in zip(line, line[1:]):
+                if inside(D, *a) and inside(D, *b): e = [a, b] if sign > 0 else [b, a]; s.face([(*e[0], z(*e[0]) - 0.05), (*e[1], z(*e[1]) - 0.05), (*e[1], z(*e[1])), (*e[0], z(*e[0]))], [(0, 0), (0.1, 0), (0.1, 0.02), (0, 0.02)])
+    far = offset(POOL, 0.86 + 2 * gap); far = far if area(far) > 0 else far[::-1]                 # everything else: a grid of slabs with the pool cut out
+    for x0, x1 in zip(GX, GX[1:]):
+        for y0, y1 in zip(GY, GY[1:]):
+            q = clip(D, [(x0 + gap, y0 + gap), (x1 - gap, y0 + gap), (x1 - gap, y1 - gap), (x0 + gap, y1 - gap)])
+            if len(q) < 3 or abs(area(q)) < 0.01: continue
+            hit = any(inside(far, *p) for p in q) or any(inside(q, *p) for p in far)
+            if not hit: tile(s, q, z, 0.05, 0.005, uv(False)); continue
+            for t in less(q, far): s.face([(*p, z(*p)) for p in t], [uv(False)(*p) for p in t])
+    for a, b in zip(far, far[1:] + far[:1]):
+        if inside(D, *a) and inside(D, *b): s.face([(*b, z(*b) - 0.05), (*a, z(*a) - 0.05), (*a, z(*a)), (*b, z(*b))], [(0, 0), (0.1, 0), (0.1, 0.02), (0, 0.02)])
+    for a, b in zip(D, D[1:] + D[:1]): s.face([(*a, z(*a) - 0.12), (*b, z(*b) - 0.12), (*b, z(*b) - 0.001), (*a, z(*a) - 0.001)], [(0, 0), (0.2, 0), (0.2, 0.05), (0, 0.05)])
+    s.make("pool-deck", CONCRETE, density=0.8, **OUT)
+    hole = offset(POOL, 0.02); mesh_of("pool-deck-joints", fill(D, 0.8, lambda x, y: z(x, y) - 0.02, [hole]), "sand-joint-dark", role="dynamic"); mesh_of("pool-deck-under", fill(DECK, 0.8, lambda x, y: z(x, y) - 0.05, [hole]), "stone-river-rust", role="dynamic")
+
+
+GX, GY = (-8.2, -6.1, -4.2, -2.3, -0.3, 1.7, 3.7, 5.9, 8.8), (7.9, 9.9, 11.7, 13.2, 15.4, 17.6, 19.8, 22.2)
+
+
+def less(P, H):
+    """Triangles of polygon P without the part inside H."""
+    V = [Vector(p) for p in P] + [Vector(p) for p in H]; n, m = len(P), len(H); E = [(i, (i + 1) % n) for i in range(n)] + [(n + i, n + (i + 1) % m) for i in range(m)]; v, _, f, *_ = delaunay_2d_cdt(V, E, [], 0, 1e-6); out = []
+    for t in f:
+        for i in range(1, len(t) - 1):
+            q = [tuple(v[t[0]]), tuple(v[t[i]]), tuple(v[t[i + 1]])]; c = tuple(sum(p[k] for p in q) / 3 for k in (0, 1))
+            if abs(area(q)) > 1e-7 and inside(P, *c) and not inside(H, *c): out.append(ccw(q))
     return out
 
 
-def flat(P):
-    """Triangles that fill a polygon, also one with inner corners. Corner numbers, all seen from above."""
-    out = tessellate_polygon([[Vector((*p, 0)) for p in P]]); return [t if area([P[k] for k in t]) > 0 else t[::-1] for t in out]
+def depth(x, y):
+    """How deep the water is: a level shallow end, a slope, and a level deep end."""
+    d = PLAN["pool"]["deep"]; a, b = Vector(d["shallow"][:2]), Vector(d["deep"][:2]); t = (Vector((x, y)) - a).dot(b - a) / (b - a).length_squared; t = min(max((t - 0.30) / 0.52, 0), 1); return d["shallow"][2] + (d["deep"][2] - d["shallow"][2]) * t * t * (3 - 2 * t)
 
 
-def tile(s, P, z, thick, cut_, uv):
-    """A flat stone or board with softly cut upper edges. z(x, y): the height of its top."""
-    P = ccw(P); I = shrink(P, cut_)
-    if len(P) < 3 or area(I) < 1e-5 or area(I) > area(P): return
-    top = [(*p, z(*p)) for p in I]; rim = [(*p, z(*p) - cut_) for p in P]; low = [(*p, z(*p) - thick) for p in P]
-    wide = [(*p, low[i][2]) for i, p in enumerate(shrink(P, -0.0015))]                 # the sides lie next to the top in the light map, almost without width
-    up = lambda q, i: (q[0], q[1], top[i][2])
-    if any((b[0] - a[0]) * (c[1] - b[1]) - (b[1] - a[1]) * (c[0] - b[0]) < -1e-7 for a, b, c in zip(I[-1:] + I, I, I[1:] + I[:1])): [s.face([top[k] for k in t], [uv(*I[k]) for k in t]) for t in flat(I)]      # a board notched around a corner
-    elif len(P) <= 4: s.face(top, [uv(*p) for p in I])
-    else: m = tuple(sum(c) / len(I) for c in zip(*I)); [s.face([(*m, z(*m)), top[i], top[(i + 1) % len(I)]], [uv(*m), uv(*I[i]), uv(*I[(i + 1) % len(I)])]) for i in range(len(I))]
-    for i in range(len(P)): j = (i + 1) % len(P); s.face([rim[i], rim[j], top[j], top[i]], [uv(*P[i]), uv(*P[j]), uv(*I[j]), uv(*I[i])], [up(rim[i], i), up(rim[j], j), top[j], top[i]]); s.face([low[i], low[j], rim[j], rim[i]], [uv(*I[i]), uv(*I[j]), uv(*P[j]), uv(*P[i])], [(*wide[i][:2], top[i][2]), (*wide[j][:2], top[j][2]), up(rim[j], j), up(rim[i], i)])
-
-
-def curve(P, step=0.03):
-    """A smooth line through points."""
-    P = [Vector(p) for p in P]; out = []
-    for k in range(len(P) - 1):
-        a, b, c, d = P[max(k - 1, 0)], P[k], P[k + 1], P[min(k + 2, len(P) - 1)]; n = max(2, int((c - b).length / step))
-        for i in range(n): t = i / n; out.append(0.5 * (2 * b + (c - a) * t + (2 * a - 5 * b + 4 * c - d) * t * t + (3 * b - a - 3 * c + d) * t ** 3))
-    return out + [P[-1]]
-
-
-def walk():
-    rnd = random.Random(5); s = Sheet(); g = Ground("stone", "mulch", "asphalt"); z = lambda x, y: g(x, y) + 0.012
-    L = curve([(-0.85, -1.9), (-0.95, -2.75), (-1.65, -3.55), (-2.4, -4.2)]); R = curve([(0.55, -1.9), (0.45, -2.3), (-0.2, -3.6), (-1.2, -4.9), (-2.45, -5.45)]); E = [Vector((-2.4, -4.2)), Vector((-2.45, -5.45))]; W, G = 0.198, 0.0055
-    def uv(p0, a, red):                                             # its own spot in the picture, red ones from the left half
-        c, q = math.cos(a), math.sin(a); u0, v0 = rnd.uniform(0.16, 0.84) + (0 if red else 1), rnd.uniform(0, 1); return lambda x, y: ((u0 + (x - p0[0]) * c + (y - p0[1]) * q) / 2, v0 - (x - p0[0]) * q + (y - p0[1]) * c)
-    a, b = Vector((-2.40, -4.10)), Vector((-2.45, -5.60)); d = (b - a).normalized(); m = Vector((-d.y, d.x)); dry = [tuple(a - d * 9), tuple(b + d * 9), tuple(b + d * 9 + m * 9), tuple(a - d * 9 + m * 9)]      # the edge of the driveway, and everything on the walk's side of it
-    def soldier(line, sign):                                        # one row across the edge, wedge shaped where the edge bends
-        run = [0.0]; [run.append(run[-1] + (b - a).length) for a, b in zip(line, line[1:])]; n = round(run[-1] / 0.105); at = []
-        for i in range(n + 1):
-            t = run[-1] * i / n; k = min(max(np.searchsorted(run, t) - 1, 0), len(line) - 2); f = (t - run[k]) / max(run[k + 1] - run[k], 1e-9); p = line[k].lerp(line[k + 1], f); q0, q1 = line[max(k - 3, 0)], line[min(k + 4, len(line) - 1)]; d = (q1 - q0).normalized(); at.append((p, Vector((-d.y, d.x)) * sign, d))
-        for (p, n0, d), (q, n1, e) in zip(at, at[1:]):
-            P = [p + d * G / 2, q - e * G / 2, q - e * G / 2 + n1 * W, p + d * G / 2 + n0 * W]; j = rnd.uniform(-0.0012, 0.0012); P = clip([tuple(v) for v in P], dry)
-            if len(P) > 2 and abs(area(P)) > 6e-4: tile(s, P, lambda x, y, j=j: z(x, y) + j, 0.03, 0.004, uv(p, math.atan2(n0.y, n0.x), False))
-        return [p + m * (W + G) for p, m, _ in at]
-    li, ri = soldier(L, 1), soldier(R, -1)
-    # the row along the driveway, cut to fit between the ends of the two curves
-    n = round((b - a).length / 0.105); st = (b - a).length / n
-    def within(p, q): e = (q - p).normalized(); o = Vector((e.y, -e.x)); o = o if o.y > 0 else -o; return [tuple(p - e * 9), tuple(p + e * 9), tuple(p + e * 9 + o * 9), tuple(p - e * 9 + o * 9)]      # the side of the right row that the walk is on
-    def beyond(line):                                         # everything past the end of a curve, as a very large rectangle
-        e = (line[-1] - line[-4]).normalized(); p = line[-1] + e * G; q = Vector((-e.y, e.x)); return [tuple(p - q * 9), tuple(p + q * 9), tuple(p + q * 9 + e * 9), tuple(p - q * 9 + e * 9)]
+def pool():
+    n = len(POOL); top = ground(0, 15.8) + 0.012; s = Sheet(); P = POOL if area(POOL) > 0 else POOL[::-1]; run = [0.0]
+    for a, b in zip(P, P[1:] + P[:1]): run.append(run[-1] + math.dist(a, b))
+    # coping: cast stones of about 0.6 m with a round nose that hangs a little over the water
+    profile = [(RIM, -0.05), (RIM, -0.004), (RIM - 0.004, 0.0), (0.004, 0.004), (-0.016, 0.000), (-0.030, -0.010), (-0.036, -0.026), (-0.030, -0.042), (-0.016, -0.052), (0.02, -0.054)]; lines = [offset(P, d) for d, _ in profile]; along = [0.0]
+    for (a, b), (c, d) in zip(profile, profile[1:]): along.append(along[-1] + math.hypot(c - a, d - b))
+    stones = round(run[-1] / 0.61); size = n / stones; rnd = random.Random(4)
+    for k in range(stones):
+        i0, i1 = k * size, (k + 1) * size; at = [i0 + 0.03, *range(math.ceil(i0 + 0.2), math.floor(i1 - 0.2) + 1), i1 - 0.03]; du, dv, dz = rnd.random(), rnd.random(), rnd.uniform(-0.001, 0.001)
+        def spot(j, i): a = int(math.floor(i)); f = i - a; p, q = lines[j][a % n], lines[j][(a + 1) % n]; return (p[0] + (q[0] - p[0]) * f, p[1] + (q[1] - p[1]) * f, top + profile[j][1] + dz)
+        for i, i2 in zip(at, at[1:]):
+            for j in range(len(profile) - 1): q = [spot(j, i2), spot(j, i), spot(j + 1, i), spot(j + 1, i2)]; r0, r1 = i * 0.12, i2 * 0.12; s.face(q, [(du + r1 / 2, dv + along[j] / 2), (du + r0 / 2, dv + along[j] / 2), (du + r0 / 2, dv + along[j + 1] / 2), (du + r1 / 2, dv + along[j + 1] / 2)], [(r1, along[j] + 300, 0), (r0, along[j] + 300, 0), (r0, along[j + 1] + 300, 0), (r1, along[j + 1] + 300, 0)] )
+        for i, side in ((at[0], 1), (at[-1], -1)): q = [spot(j, i) for j in range(len(profile))]; q = q if side > 0 else q[::-1]; s.face(q, [(0.1 * p[0], 0.1 * p[2]) for p in q])
+    o = s.make("pool-coping", "coping-stone-gray", flat=False, role="dynamic"); from_smooth(o, 40)
+    # the shell: a white track, a printed border, and the liner down to the floor with a rounded foot
+    cove = [(0.0, 0.17), (0.02, 0.09), (0.06, 0.035), (0.13, 0.008), (0.22, 0.0)]; walls = [("vinyl-white", top - 0.05, top - 0.085), ("pool-liner-border", top - 0.085, top - 0.085 - 0.23)]
+    for mat, z0, z1 in walls:
+        w = Sheet()
+        for i in range(n): j = (i + 1) % n; w.face([(*P[i], z0), (*P[j], z0), (*P[j], z1), (*P[i], z1)], [(run[i], 1), (run[i + 1], 1), (run[i + 1], 0), (run[i], 0)])
+        from_smooth(w.make(f"pool-{mat}", mat, flat=False, role="dynamic"), 60)
+    w = Sheet(); rows = [offset(P, -a) for a, _ in cove]; high = top - 0.085 - 0.23; down = [0, 0.4, *[None] * len(cove)]
+    def row(k, i):
+        if k == 0: return (*P[i], high)
+        p = rows[k - 1][i]; return (*p, WATER - depth(*P[i]) + cove[k - 1][1])
     for i in range(n):
-        p = a + d * (i * st + G / 2); q = a + d * ((i + 1) * st - G / 2); part = clip(clip([tuple(v) for v in (p, q, q + m * W, p + m * W)], beyond(L)), within(ri[-6], ri[-1]))
-        if len(part) > 2 and abs(area(part)) > 6e-4: tile(s, part, z, 0.03, 0.004, uv(p, math.atan2(m.y, m.x), False))
-    x = lambda y: a.x + (y - a.y) * d.x / d.y + W + G; li = [p for p in li if p.x > x(p.y)]; ri = [p for p in ri if p.x > x(p.y)]; field = [tuple(p) for p in li] + [(x(li[-1].y - 0.01), li[-1].y - 0.01), (x(ri[-1].y + 0.004), ri[-1].y + 0.004)] + [tuple(p) for p in ri[::-1]]
-    field = [p for i, p in enumerate(field) if i % 2 == 0 or i in (0, len(field) - 1)]; w, l = 0.1, 0.2; c = math.cos(math.pi / 4)
-    for i in range(-60, 60):
-        for j in range(-60, 60):                                    # herringbone: a flat one and an upright one, shifted by one step in every row
-            for flat in (True, False):
-                x, y = (i + 4 * j) * w + (0 if flat else 0) , i * w; r = (x, y, x + l, y + w) if flat else (x + l, y - w, x + l + w, y + w); r = (r[0] + G / 2, r[1] + G / 2, r[2] - G / 2, r[3] - G / 2)
-                Q = [(-0.9 + (u - v) * c, -3.5 + (u + v) * c) for u, v in ((r[0], r[1]), (r[2], r[1]), (r[2], r[3]), (r[0], r[3]))]; mx, my = sum(q[0] for q in Q) / 4, sum(q[1] for q in Q) / 4
-                if not (-2.6 < mx < 0.8 and -5.7 < my < -1.7): continue
-                P = clip(field, Q)
-                if len(P) < 3 or abs(area(P)) < 4e-4: continue
-                h = rnd.uniform(-0.0012, 0.0012); tile(s, P, lambda x, y, h=h: z(x, y) + h, 0.03, 0.004, uv((mx, my), math.pi / 4 + (0 if flat else math.pi / 2), rnd.random() < 0.56))
-    s.make("walk", PAVER, density=1.3, **OUT)
-    bed = Sheet(); ring = [tuple(p) for p in L] + [tuple(E[1])] + [tuple(p) for p in R[::-1]]; mid = [((a.x + b.x) / 2, (a.y + b.y) / 2) for a, b in zip([L[int(i * (len(L) - 1) / 40)] for i in range(41)], [R[int(i * (len(R) - 1) / 40)] for i in range(41)])]      # sand in the joints
-    LL, RR = [L[int(i * (len(L) - 1) / 40)] for i in range(41)], [R[int(i * (len(R) - 1) / 40)] for i in range(41)]; zz = lambda p: (*p, z(*p) - 0.007)
-    for i in range(40):
-        q = [tuple(LL[i]), tuple(LL[i + 1]), tuple(RR[i + 1]), tuple(RR[i])]; bed.face([zz(p) for p in q], [(p[0] / 2, p[1] / 2) for p in q])
-    bed.make("walk-joints", ASPHALT, density=0.3, role="dynamic")
+        j = (i + 1) % n
+        for k in range(len(cove)): q = [row(k, i), row(k, j), row(k + 1, j), row(k + 1, i)]; v = [q_[2] for q_ in q]; w.face(q, [(run[i] / 2, v[0] / 2), (run[i + 1] / 2, v[1] / 2), (run[i + 1] / 2, v[2] / 2 - 0.05 * k), (run[i] / 2, v[3] / 2 - 0.05 * k)])
+    from_smooth(w.make("pool-wall", LINER, flat=False, role="dynamic"), 60); o = mesh_of("pool-floor", fill(rows[-1], 0.35, lambda x, y: WATER - depth(x, y)), LINER, role="dynamic"); from_smooth(o, 60)
+    steps(P); fittings(P, top)
+    t = fill(offset(P, -0.002), 0.16, lambda x, y: WATER); o = mesh_of("pool-water", t, "water-pool", role="glass"); o.visible_shadow = False; me = o.data; me.uv_layers.new(name="UVMap").data.foreach_set("uv", [c / 4 for l in me.loops for c in me.vertices[l.vertex_index].co[:2]]); o["both"] = False
+    rip = np.random.default_rng(8); waves = [(rip.uniform(0, 6.283), 6.283 / rip.uniform(0.35, 1.5), rip.uniform(0, 6.283)) for _ in range(14)]; N = []
+    for v in me.vertices: gx = sum(math.cos(a) * math.cos((v.co.x * math.cos(a) + v.co.y * math.sin(a)) * k + p) for a, k, p in waves); gy = sum(math.sin(a) * math.cos((v.co.x * math.cos(a) + v.co.y * math.sin(a)) * k + p) for a, k, p in waves); N.append(Vector((-gx * 0.011, -gy * 0.011, 1)).normalized())
+    me.polygons.foreach_set("use_smooth", [True] * len(me.polygons)); me.normals_split_custom_set_from_vertices(N)
 
 
-def build():
-    OUTLINE, PAVED = LAYOUT["front"]["plan"]["driveway"]["outline"], LAYOUT["side-yard"]["plan"]["left"]["pavers"]["outline"]
-    for k, near in (("asphalt", True),):
-        t = faces("asphalt", "outside"); c = t.mean(1); drive = (np.abs(c[:, 0] + 5.6) < 5) & (c[:, 1] > -16.31); a = t[drive].copy(); a[..., 2] += 0.010; mesh_of("driveway", a, ASPHALT, atlas="outside")
-    edge = Sheet(); g = Ground("asphalt"); P = [Vector(p) for p in OUTLINE]                 # the asphalt ends in a soft shoulder, not in a line
-    rnd = random.Random(2)
-    for a, b in zip(P, P[1:]):
-        if a.y < -16 and b.y < -16 or a.y > -0.2 and b.y > -0.2: continue
-        d = (b - a).normalized(); m = Vector((-d.y, d.x)); m = m if m.dot((a + b) / 2 - Vector((-5.4, (a.y + b.y) / 2))) > 0 else -m; n = max(1, int((b - a).length / 0.12)); last = None
-        for i in range(n + 1):
-            p = a.lerp(b, i / n); z = g(*p); w = 0.022 + rnd.uniform(-0.009, 0.012); now = [(*(p - m * 0.004), z + 0.0101), (*(p + m * w), z + 0.004), (*(p + m * (w + 0.018)), z - 0.03)]
-            if last:
-                for (p0, p1), (q0, q1) in zip(zip(last, last[1:]), zip(now, now[1:])): q = [Vector(v) for v in (p0, q0, q1, p1)]; q = q if (q[1] - q[0]).cross(q[2] - q[1]).z > 0 else q[::-1]; edge.face(q, [(v.x / 2, v.y / 2) for v in q])
-            last = now
-    edge.make("driveway-edge", ASPHALT, density=0.5, role="dynamic")          # half of it lies under the soil, which a light map would show as black dashes
-    walk()
-    # the porch slab, rounded at the edge, with a tooled joint across the middle
-    s = Sheet(); x0, x1, y0, y1, t = -1.6, 1.55, -1.9, -0.085, -0.2
-    for a, b in ((x0, -0.028), (-0.022, x1)): s.block((a, y0, -0.60), (b, y1, t), chamfer=0.006, skip="zY", size=(2, 2))
-    s.block((-0.05, y0 + 0.01, -0.5), (0.0, y1, t - 0.006), skip="zY", size=(2, 2)); s.make("porch-slab", CONCRETE, density=1.3, **OUT)
-    # behind the house: gravel along the living room, square stones behind the garage, both right up to the walls. In the narrow joints: soil
-    x1, y0 = max(p[0] for p in PAVED), min(p[1] for p in PAVED); t = split(faces("stone", "outside"), [(0, x1)]); c = t.mean(1); back = c[:, 1] > 6; stones = back & (c[:, 0] < x1)
-    mesh_of("gravel", t[back & ~stones], GRAVEL, atlas="outside"); mesh_of("stones-bed", t[stones], "soil-mulch", role="dynamic"); mesh_of("walk-bed", t[~back], "soil-mulch", role="dynamic")
-    st = Sheet(); g = Ground("stone"); rnd = random.Random(9); w, pitch = 0.40, 0.41; nx, ny = round((x1 - min(p[0] for p in PAVED)) / pitch), round((max(p[1] for p in PAVED) - y0) / pitch)
-    for row in range(ny):
-        for k in range(nx):
-            x, y = x1 - (k + 0.5) * pitch, y0 + (row + 0.5) * pitch; h = g(x, y) + 0.014 + rnd.uniform(-0.0015, 0.0015); tx, ty = (g(x + 0.2, y) - g(x - 0.2, y)) / 0.4 + rnd.uniform(-0.004, 0.004), (g(x, y + 0.2) - g(x, y - 0.2)) / 0.4 + rnd.uniform(-0.004, 0.004)
-            u, v = rnd.uniform(1.0, 1.58), rnd.uniform(0, 1); jx, jy, turn = (rnd.uniform(-0.0015, 0.0015) for _ in range(3)); ca, sa = math.cos(turn * 2), math.sin(turn * 2); Q = [(x + jx + dx * ca - dy * sa, y + jy + dx * sa + dy * ca) for dx, dy in ((-w / 2, -w / 2), (w / 2, -w / 2), (w / 2, w / 2), (-w / 2, w / 2))]
-            tile(st, Q, lambda p, q, x=x, y=y, h=h, tx=tx, ty=ty: h + (p - x) * tx + (q - y) * ty, 0.05, 0.006, lambda p, q, x=x, y=y, u=u, v=v: ((u + p - x + w / 2) / 2, v + q - y))
-    st.make("stepping-stones", PAVER, **OUT)
+def from_smooth(o, angle): o.data.polygons.foreach_set("use_smooth", [True] * len(o.data.polygons)); weld(o); o.data.set_sharp_from_angle(angle=math.radians(angle))
+
+
+def weld(o):
+    import bmesh
+    bm = bmesh.new(); bm.from_mesh(o.data); bmesh.ops.remove_doubles(bm, verts=bm.verts[:], dist=2e-4); bm.to_mesh(o.data); bm.free(); o.data.polygons.foreach_set("use_smooth", [True] * len(o.data.polygons))
+
+
+def steps(P):
+    """White steps in the corner of the shallow end, each a slice of a circle."""
+    c = PLAN["pool"]["steps"]["at"]; k = min(range(len(P)), key=lambda i: math.dist(P[i], c)); cx, cy = P[k]; floor = WATER - depth(cx, cy); s = Sheet(); body = offset(P, -0.012); rows = 4; high = -0.20
+    for i in range(rows):
+        r = 1.75 - 0.38 * i; z = floor + (WATER + high - floor) * (i + 1) / rows; ring = [(cx + r * math.cos(a), cy + r * math.sin(a)) for a in (q * math.tau / 56 for q in range(56))]; Q = clip(body, ring); tile(s, Q, lambda x, y, z=z: z, z - floor + 0.02 - (0 if i == 0 else (WATER + high - floor) * i / rows), 0.02, lambda x, y: (x, y))
+    from_smooth(s.make("pool-steps", "plastic-pool-step", flat=False, role="dynamic"), 50)
+
+
+def fittings(P, top):
+    """Skimmer mouth and lid, returns, and drain."""
+    white = []; n = len(P)
+    def near(q): return min(range(n), key=lambda i: math.dist(P[i], q))
+    def frame(k): a, b = Vector(P[k - 2]), Vector(P[(k + 2) % n]); t = (b - a).normalized(); return Vector(P[k]), t, Vector((-t.y, t.x))      # inward
+    p, t, m = frame(near((-1.0, 14.5))); s, d = Sheet(), Sheet()
+    def box(sh, u0, u1, z0, z1, o0, o1):
+        q = lambda u, z, o: (*(p + t * u + m * o), z); F = [[q(u0, z0, o1), q(u1, z0, o1), q(u1, z1, o1), q(u0, z1, o1)], [q(u0, z1, o1), q(u1, z1, o1), q(u1, z1, o0), q(u0, z1, o0)], [q(u0, z0, o0), q(u1, z0, o0), q(u1, z0, o1), q(u0, z0, o1)], [q(u0, z0, o0), q(u0, z0, o1), q(u0, z1, o1), q(u0, z1, o0)], [q(u1, z0, o1), q(u1, z0, o0), q(u1, z1, o0), q(u1, z1, o1)]]
+        for f in F: a, b, c = (Vector(v) for v in f[:3]); want = sum((Vector(v) for v in f), Vector()) / 4 - Vector((*(p + t * (u0 + u1) / 2 + m * (o0 + o1) / 2), (z0 + z1) / 2)); f = f if (b - a).cross(c - b).dot(want) > 0 else f[::-1]; sh.face(f, [(0, 0), (1, 0), (1, 1), (0, 1)])
+    a, b = WATER - 0.09, WATER + 0.075
+    for u0, u1, z0, z1 in ((-0.23, 0.23, b, b + 0.035), (-0.23, 0.23, a - 0.035, a), (-0.23, -0.195, a, b), (0.195, 0.23, a, b)): box(s, u0, u1, z0, z1, -0.01, 0.012)
+    box(d, -0.195, 0.195, a, b, -0.02, 0.003)
+    def disc(sh, at, up, r, h, sides=20):
+        at, up = Vector(at), Vector(up).normalized(); x = up.cross(Vector((0, 0, 1)) if abs(up.z) < 0.9 else Vector((1, 0, 0))).normalized(); y = up.cross(x); R = [x * math.cos(k * math.tau / sides) + y * math.sin(k * math.tau / sides) for k in range(sides)]; sh.face([at + v * (r - 0.004) + up * h for v in R], [(0, 0)] * sides); [sh.face([at + R[i - 1] * r, at + R[i] * r, at + R[i] * (r - 0.004) + up * h, at + R[i - 1] * (r - 0.004) + up * h], [(0, 0)] * 4) for i in range(sides)]
+    q = p - m * 0.62; disc(s, (*q, ground(*q) + 0.012), (0, 0, 1), 0.125, 0.006, 32)
+    for at in ((3.0, 19.5), (-4.5, 17.0), (5.3, 16.4)): k = near(at); a, _, b = frame(k); disc(s, (*(a + b * 0.001), WATER - 0.32), (*b, 0), 0.045, 0.012)
+    e = PLAN["pool"]["deep"]["deep"]
+    for dx in (-0.35, 0.35): disc(s, (e[0] + dx, e[1], WATER - depth(e[0] + dx, e[1])), (0, 0, 1), 0.12, 0.02)
+    s.make("pool-fittings", "plastic-white", flat=False, role="dynamic"); d.make("pool-skimmer-mouth", "plastic-black-dull", flat=False, role="dynamic")
+
+
+def build(C):
+    asphalt(); W = PLAN["walkway"]["outline"]; P = ccw(W); long = [i for i in range(len(P)) if abs(P[i][1] - P[(i + 1) % len(P)][1]) > 0.8 or P[i][1] < -5 and P[(i + 1) % len(P)][1] < -5]
+    pavers("front-walk", P, (0.52, 0.40, 0.08), 5, turn=3, course=long); Q = ccw(PLAN["patio"]["outline"]); Q = [Q[0]] + Q[1:]; outer = [i for i in range(len(Q)) if min(Q[i][0], Q[(i + 1) % len(Q)][0]) > 3 and Q[i][1] + Q[(i + 1) % len(Q)][1] > 16]
+    pavers("patio", Q, (0.60, 0.12, 0.28), 9, course=outer); terrace(); pool()

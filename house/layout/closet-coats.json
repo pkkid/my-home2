@@ -1,0 +1,135 @@
+{
+ "room": "closet-coats",
+ "items": [
+  {
+   "id": "closet-coats-shelf",
+   "asset": "closet-rod-shelf-94",
+   "position": [
+    2.388,
+    -0.51,
+    1.599
+   ],
+   "rotation": 180,
+   "size": [
+    0.941,
+    0.34,
+    0.146
+   ],
+   "look": "White shelf with a chrome rod",
+   "seen": "never seen open",
+   "basis": "staged",
+   "mount": [
+    2.3875,
+    -0.68,
+    0
+   ]
+  },
+  {
+   "id": "closet-coats-coats",
+   "asset": "clothes-row-foyer-left",
+   "position": [
+    2.32,
+    -0.395,
+    0.55
+   ],
+   "rotation": 90,
+   "size": [
+    0.523,
+    0.547,
+    1.114
+   ],
+   "look": "Three coats side by side on hangers",
+   "seen": "never seen open",
+   "basis": "staged",
+   "mount": [
+    2.32,
+    -0.395,
+    1.645
+   ],
+   "touches": [
+    "closet-coats-shelf"
+   ]
+  },
+  {
+   "id": "closet-coats-umbrella",
+   "asset": "umbrella-black-folded",
+   "position": [
+    2.74,
+    -0.395,
+    0.787
+   ],
+   "rotation": 90,
+   "size": [
+    0.125,
+    0.058,
+    0.874
+   ],
+   "look": "Rolled umbrella on the rod",
+   "seen": "never seen open",
+   "basis": "staged",
+   "mount": [
+    2.74,
+    -0.395,
+    1.645
+   ],
+   "touches": [
+    "closet-coats-shelf"
+   ]
+  },
+  {
+   "id": "closet-coats-box",
+   "asset": "storage-box-lid-gray",
+   "position": [
+    2.18,
+    -0.52,
+    1.745
+   ],
+   "rotation": 180,
+   "size": [
+    0.38,
+    0.28,
+    0.2
+   ],
+   "look": "Gray box with a lid",
+   "seen": "never seen open",
+   "basis": "staged",
+   "on": "closet-coats-shelf",
+   "solid": false
+  },
+  {
+   "id": "closet-coats-boots",
+   "asset": "boots-pair",
+   "position": [
+    2.1,
+    -0.45,
+    0
+   ],
+   "rotation": 176,
+   "size": [
+    0.243,
+    0.322,
+    0.189
+   ],
+   "look": "One pair of boots",
+   "seen": "never seen open",
+   "basis": "staged",
+   "solid": false
+  }
+ ],
+ "art": [],
+ "inside": [],
+ "surfaces": {},
+ "finishes": {
+  "walls": {
+   "front": "#e6e0d4",
+   "back": "#e6e0d4",
+   "left": "#e6e0d4",
+   "right": "#e6e0d4"
+  },
+  "ceiling": "#efede8",
+  "floor_material": "floor-oak-umber-wide"
+ },
+ "trim": {
+  "baseboard": 0.13
+ }
+}

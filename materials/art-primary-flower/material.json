@@ -1,0 +1,16 @@
+{
+ "id": "art-primary-flower",
+ "color": "#ffffff",
+ "roughness": 0.6,
+ "metallic": 0,
+ "size_m": [
+  0.405,
+  0.405
+ ],
+ "texels_per_m": 2222,
+ "files": {
+  "color": "color.jpg"
+ },
+ "source": "the owner's wall art, from video frames, cropped to the picture",
+ "license": "owner's artwork, only for this walkthrough"
+}

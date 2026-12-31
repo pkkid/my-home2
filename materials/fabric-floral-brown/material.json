@@ -1,0 +1,8 @@
+{
+  "id": "fabric-floral-brown",
+  "source": "drawn by make.py in this folder, an original design",
+  "license": "made for this project",
+  "files": { "color": "color.jpg", "normal": "normal.jpg", "roughness": "roughness.jpg" },
+  "size_m": [0.60, 0.60],
+  "texels_per_m": 3400
+}

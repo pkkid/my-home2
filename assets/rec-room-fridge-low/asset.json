@@ -1,0 +1,88 @@
+{
+ "id": "rec-room-fridge-low",
+ "name": "Small fridge with one steel door",
+ "size": [
+  0.47,
+  0.504,
+  0.84
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 12000
+ },
+ "origin": "floor",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 175 to 275"
+ ],
+ "estimated": [
+  "back, underside, exact size"
+ ],
+ "moving": [
+  {
+   "object": "door",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "travel": -105,
+   "default": 0
+  }
+ ],
+ "opens": [
+  {
+   "say": "small fridge",
+   "parts": [
+    "door"
+   ]
+  }
+ ],
+ "shelves": [
+  {
+   "name": "floor",
+   "z": 0.077,
+   "min": [
+    -0.18,
+    -0.135
+   ],
+   "max": [
+    0.18,
+    0.16499999999999998
+   ],
+   "clear": 0.16,
+   "behind": "small fridge"
+  },
+  {
+   "name": "shelf-1",
+   "z": 0.3372,
+   "min": [
+    -0.18,
+    -0.135
+   ],
+   "max": [
+    0.18,
+    0.16499999999999998
+   ],
+   "clear": 0.16,
+   "behind": "small fridge"
+  },
+  {
+   "name": "shelf-2",
+   "z": 0.5676,
+   "min": [
+    -0.18,
+    -0.135
+   ],
+   "max": [
+    0.18,
+    0.16499999999999998
+   ],
+   "clear": 0.16,
+   "behind": "small fridge"
+  }
+ ]
+}

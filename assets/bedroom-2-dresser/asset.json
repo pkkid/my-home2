@@ -1,0 +1,29 @@
+{
+  "id": "bedroom-2-dresser",
+  "name": "Walnut chest of four drawers with reeded edges and brass pulls",
+  "size": [
+    0.92,
+    0.47,
+    1.09
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 24",
+    "video-upstairs 40",
+    "video-upstairs 48"
+  ],
+  "estimated": [
+    "depth",
+    "lowest drawer"
+  ],
+  "moving": [],
+  "surfaces": {
+    "top": 1.09
+  }
+}

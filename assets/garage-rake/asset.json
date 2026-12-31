@@ -1,0 +1,24 @@
+{
+  "id": "garage-rake",
+  "name": "Leaf rake, green fan, wood handle",
+  "size": [
+    0.349,
+    0.1,
+    1.62
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-outside 142-158"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": [],
+  "size_tolerance": 0.05
+}

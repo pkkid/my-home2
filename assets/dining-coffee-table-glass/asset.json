@@ -1,0 +1,23 @@
+{
+  "id": "dining-coffee-table-glass",
+  "name": "Black coffee table with a glass top",
+  "size": [
+    1.2,
+    0.74,
+    0.45
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 12 to 30"
+  ],
+  "estimated": [
+    "depth and hidden sides"
+  ],
+  "moving": []
+}

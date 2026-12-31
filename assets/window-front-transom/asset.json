@@ -1,0 +1,19 @@
+{
+  "id": "window-front-transom",
+  "name": "Low window over the front door, five panes",
+  "size": [
+    1.6510000228881836,
+    0.12399999797344208,
+    0.27900001406669617
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4000
+  },
+  "origin": "custom",
+  "seen": "video-main 60 to 63, video-outside 9 to 10",
+  "estimated": "frame width",
+  "moving": [],
+  "status": "done"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "bedroom-2-desk",
+  "name": "Small black desk on square steel legs",
+  "size": [
+    1.04,
+    0.55,
+    0.75
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 58",
+    "video-upstairs 60"
+  ],
+  "estimated": [
+    "depth"
+  ],
+  "moving": [],
+  "surfaces": {
+    "top": 0.75
+  }
+}

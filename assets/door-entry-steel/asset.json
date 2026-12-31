@@ -1,0 +1,39 @@
+{
+  "id": "door-entry-steel",
+  "name": "White six-panel steel door from the entry to the garage",
+  "size": [
+    0.8130000233650208,
+    0.20399999618530273,
+    2.052000045776367
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "origin": "custom",
+  "seen": "video-main 194 to 203, 245, video-outside 148, 166",
+  "estimated": "threshold",
+  "moving": [
+    {
+      "object": "door",
+      "type": "hinge",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "travel": 90,
+      "default": 0
+    }
+  ],
+  "opens": [
+    {
+      "say": "garage door",
+      "parts": [
+        "door"
+      ]
+    }
+  ],
+  "status": "done"
+}

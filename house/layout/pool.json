@@ -1,0 +1,560 @@
+{
+ "room": "pool",
+ "items": [
+  {
+   "id": "pool-slide",
+   "asset": "pool-slide-tan",
+   "position": [
+    -5.65,
+    16.95,
+    0.0
+   ],
+   "rotation": 0,
+   "size": [
+    2.7,
+    1.1,
+    2.35
+   ],
+   "look": "Tan molded slide. Its ladder is on the garage side",
+   "seen": "O 1:30, 1:37, 1:56",
+   "basis": "aerial +/- 0.4, turned as in the video",
+   "mount": [
+    -5.65,
+    16.95,
+    -2.743
+   ]
+  },
+  {
+   "id": "waterfall",
+   "asset": "pool-waterfall-rocks",
+   "position": [
+    -2.2,
+    21.15,
+    -0.05
+   ],
+   "rotation": 194,
+   "size": [
+    3.1,
+    1.4,
+    0.85
+   ],
+   "look": "Rocks behind the deep end. Its water is off",
+   "seen": "O 1:34, 1:45",
+   "basis": "aerial +/- 0.4",
+   "mount": [
+    -2.2,
+    21.15,
+    -2.823
+   ]
+  },
+  {
+   "id": "pool-lounger-1",
+   "asset": "pool-lounger-black",
+   "position": [
+    6.75,
+    15.65,
+    0.0
+   ],
+   "rotation": 262,
+   "size": [
+    0.66,
+    1.9,
+    0.83
+   ],
+   "look": "Black lounger with dark mesh",
+   "seen": "aerial",
+   "basis": "aerial +/- 0.4",
+   "mount": [
+    6.75,
+    15.65,
+    -2.734
+   ]
+  },
+  {
+   "id": "pool-lounger-2",
+   "asset": "pool-lounger-black",
+   "position": [
+    6.65,
+    14.35,
+    0.0
+   ],
+   "rotation": 276,
+   "size": [
+    0.66,
+    1.9,
+    0.83
+   ],
+   "look": "Black lounger with dark mesh",
+   "seen": "aerial",
+   "basis": "aerial +/- 0.4",
+   "mount": [
+    6.65,
+    14.35,
+    -2.724
+   ]
+  },
+  {
+   "id": "pool-gate-south",
+   "asset": "pool-gate-south",
+   "position": [
+    8.675,
+    11.55,
+    0.011
+   ],
+   "rotation": 74.93,
+   "size": [
+    1.346,
+    0.07,
+    1.2
+   ],
+   "look": "Black aluminum gate like the fence, closed",
+   "seen": "O 1:02, 1:52",
+   "basis": "measured +/- 0.2",
+   "mount": [
+    8.5,
+    10.9,
+    -2.687
+   ],
+   "solid": false
+  },
+  {
+   "id": "pool-gate",
+   "asset": "pool-gate-north",
+   "position": [
+    -8.175,
+    12.6,
+    0.011
+   ],
+   "rotation": 272.86,
+   "size": [
+    1.001,
+    0.07,
+    1.2
+   ],
+   "look": "Black aluminum gate like the fence, closed",
+   "seen": "O 1:02, 1:52",
+   "basis": "measured +/- 0.2",
+   "mount": [
+    -8.2,
+    13.1,
+    -2.679
+   ],
+   "solid": false
+  },
+  {
+   "id": "boulder-6",
+   "asset": "yard-boulder-c",
+   "position": [
+    6.3,
+    11.3,
+    -0.024
+   ],
+   "rotation": 335,
+   "size": [
+    0.86,
+    0.62,
+    0.5
+   ],
+   "look": "Field boulder in the river stone",
+   "seen": "O 0:02 to 0:06, 1:30 to 1:58",
+   "basis": "staging: about where the video shows some",
+   "mount": [
+    6.3,
+    11.3,
+    -2.727
+   ]
+  },
+  {
+   "id": "boulder-7",
+   "asset": "yard-boulder-d",
+   "position": [
+    6.9,
+    9.9,
+    0.027
+   ],
+   "rotation": 42,
+   "size": [
+    0.42,
+    0.36,
+    0.24
+   ],
+   "look": "Field boulder in the river stone",
+   "seen": "O 0:02 to 0:06, 1:30 to 1:58",
+   "basis": "staging: about where the video shows some",
+   "mount": [
+    6.9,
+    9.9,
+    -2.666
+   ]
+  },
+  {
+   "id": "boulder-8",
+   "asset": "yard-boulder-a",
+   "position": [
+    8.2,
+    20.2,
+    -0.022
+   ],
+   "rotation": 109,
+   "size": [
+    0.68,
+    0.52,
+    0.4
+   ],
+   "look": "Field boulder in the river stone",
+   "seen": "O 0:02 to 0:06, 1:30 to 1:58",
+   "basis": "staging: about where the video shows some",
+   "mount": [
+    8.2,
+    20.2,
+    -2.781
+   ]
+  },
+  {
+   "id": "boulder-9",
+   "asset": "yard-boulder-c",
+   "position": [
+    5.4,
+    20.7,
+    0.015
+   ],
+   "rotation": 176,
+   "size": [
+    0.86,
+    0.62,
+    0.5
+   ],
+   "look": "Field boulder in the river stone",
+   "seen": "O 0:02 to 0:06, 1:30 to 1:58",
+   "basis": "staging: about where the video shows some",
+   "mount": [
+    5.4,
+    20.7,
+    -2.762
+   ]
+  },
+  {
+   "id": "boulder-10",
+   "asset": "yard-boulder-b",
+   "position": [
+    4.6,
+    21.6,
+    0.017
+   ],
+   "rotation": 243,
+   "size": [
+    0.55,
+    0.46,
+    0.36
+   ],
+   "look": "Field boulder in the river stone",
+   "seen": "O 0:02 to 0:06, 1:30 to 1:58",
+   "basis": "staging: about where the video shows some",
+   "mount": [
+    4.6,
+    21.6,
+    -2.777
+   ]
+  },
+  {
+   "id": "boulder-11",
+   "asset": "yard-boulder-a",
+   "position": [
+    2.0,
+    22.2,
+    0.024
+   ],
+   "rotation": 310,
+   "size": [
+    0.68,
+    0.52,
+    0.4
+   ],
+   "look": "Field boulder in the river stone",
+   "seen": "O 0:02 to 0:06, 1:30 to 1:58",
+   "basis": "staging: about where the video shows some",
+   "mount": [
+    2.0,
+    22.2,
+    -2.777
+   ]
+  },
+  {
+   "id": "boulder-12",
+   "asset": "yard-boulder-d",
+   "position": [
+    0.6,
+    22.75,
+    0.012
+   ],
+   "rotation": 17,
+   "size": [
+    0.42,
+    0.36,
+    0.24
+   ],
+   "look": "Field boulder in the river stone",
+   "seen": "O 0:02 to 0:06, 1:30 to 1:58",
+   "basis": "staging: about where the video shows some",
+   "mount": [
+    0.6,
+    22.75,
+    -2.799
+   ]
+  },
+  {
+   "id": "boulder-13",
+   "asset": "yard-boulder-c",
+   "position": [
+    -3.6,
+    22.2,
+    0.002
+   ],
+   "rotation": 84,
+   "size": [
+    0.86,
+    0.62,
+    0.5
+   ],
+   "look": "Field boulder in the river stone",
+   "seen": "O 0:02 to 0:06, 1:30 to 1:58",
+   "basis": "staging: about where the video shows some",
+   "mount": [
+    -3.6,
+    22.2,
+    -2.785
+   ]
+  },
+  {
+   "id": "boulder-14",
+   "asset": "yard-boulder-b",
+   "position": [
+    -5.7,
+    20.9,
+    0.012
+   ],
+   "rotation": 151,
+   "size": [
+    0.55,
+    0.46,
+    0.36
+   ],
+   "look": "Field boulder in the river stone",
+   "seen": "O 0:02 to 0:06, 1:30 to 1:58",
+   "basis": "staging: about where the video shows some",
+   "mount": [
+    -5.7,
+    20.9,
+    -2.753
+   ]
+  },
+  {
+   "id": "boulder-15",
+   "asset": "yard-boulder-e",
+   "position": [
+    -5.35,
+    21.2,
+    0.01
+   ],
+   "rotation": 218,
+   "size": [
+    0.6,
+    0.4,
+    0.22
+   ],
+   "look": "Field boulder in the river stone",
+   "seen": "O 0:02 to 0:06, 1:30 to 1:58",
+   "basis": "staging: about where the video shows some",
+   "mount": [
+    -5.35,
+    21.2,
+    -2.758
+   ]
+  },
+  {
+   "id": "boulder-16",
+   "asset": "yard-boulder-a",
+   "position": [
+    -7.0,
+    18.6,
+    0.021
+   ],
+   "rotation": 285,
+   "size": [
+    0.68,
+    0.52,
+    0.4
+   ],
+   "look": "Field boulder in the river stone",
+   "seen": "O 0:02 to 0:06, 1:30 to 1:58",
+   "basis": "staging: about where the video shows some",
+   "mount": [
+    -7.0,
+    18.6,
+    -2.731
+   ]
+  },
+  {
+   "id": "boulder-17",
+   "asset": "yard-boulder-b",
+   "position": [
+    -7.4,
+    15.9,
+    0.014
+   ],
+   "rotation": 352,
+   "size": [
+    0.55,
+    0.46,
+    0.36
+   ],
+   "look": "Field boulder in the river stone",
+   "seen": "O 0:02 to 0:06, 1:30 to 1:58",
+   "basis": "staging: about where the video shows some",
+   "mount": [
+    -7.4,
+    15.9,
+    -2.72
+   ]
+  },
+  {
+   "id": "boulder-18",
+   "asset": "yard-boulder-d",
+   "position": [
+    -6.7,
+    13.9,
+    0.0
+   ],
+   "rotation": 59,
+   "size": [
+    0.42,
+    0.36,
+    0.24
+   ],
+   "look": "Field boulder in the river stone",
+   "seen": "O 0:02 to 0:06, 1:30 to 1:58",
+   "basis": "staging: about where the video shows some",
+   "mount": [
+    -6.7,
+    13.9,
+    -2.721
+   ]
+  },
+  {
+   "id": "boulder-19",
+   "asset": "yard-boulder-b",
+   "position": [
+    8.75,
+    13.4,
+    -0.035
+   ],
+   "rotation": 126,
+   "size": [
+    0.55,
+    0.46,
+    0.36
+   ],
+   "look": "Field boulder in the river stone",
+   "seen": "O 0:02 to 0:06, 1:30 to 1:58",
+   "basis": "staging: about where the video shows some",
+   "mount": [
+    8.75,
+    13.4,
+    -2.752
+   ]
+  },
+  {
+   "id": "boulder-20",
+   "asset": "yard-boulder-e",
+   "position": [
+    8.6,
+    18.1,
+    0.001
+   ],
+   "rotation": 193,
+   "size": [
+    0.6,
+    0.4,
+    0.22
+   ],
+   "look": "Field boulder in the river stone",
+   "seen": "O 0:02 to 0:06, 1:30 to 1:58",
+   "basis": "staging: about where the video shows some",
+   "mount": [
+    8.6,
+    18.1,
+    -2.748
+   ]
+  },
+  {
+   "id": "boulder-21",
+   "asset": "yard-boulder-b",
+   "position": [
+    -7.3,
+    9.9,
+    0.006
+   ],
+   "rotation": 260,
+   "size": [
+    0.55,
+    0.46,
+    0.36
+   ],
+   "look": "Field boulder in the river stone",
+   "seen": "O 0:02 to 0:06, 1:30 to 1:58",
+   "basis": "staging: about where the video shows some",
+   "mount": [
+    -7.3,
+    9.9,
+    -2.644
+   ]
+  },
+  {
+   "id": "boulder-22",
+   "asset": "yard-boulder-e",
+   "position": [
+    -6.7,
+    11.4,
+    0.006
+   ],
+   "rotation": 327,
+   "size": [
+    0.6,
+    0.4,
+    0.22
+   ],
+   "look": "Field boulder in the river stone",
+   "seen": "O 0:02 to 0:06, 1:30 to 1:58",
+   "basis": "staging: about where the video shows some",
+   "mount": [
+    -6.7,
+    11.4,
+    -2.69
+   ]
+  },
+  {
+   "id": "boulder-23",
+   "asset": "yard-boulder-d",
+   "position": [
+    -6.5,
+    9.0,
+    -0.008
+   ],
+   "rotation": 34,
+   "size": [
+    0.42,
+    0.36,
+    0.24
+   ],
+   "look": "Field boulder in the river stone",
+   "seen": "O 0:02 to 0:06, 1:30 to 1:58",
+   "basis": "staging: about where the video shows some",
+   "mount": [
+    -6.5,
+    9.0,
+    -2.663
+   ]
+  }
+ ],
+ "art": []
+}

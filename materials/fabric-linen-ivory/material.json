@@ -1,0 +1,20 @@
+{
+  "id": "fabric-linen-ivory",
+  "source": [
+    "materials/fabric-linen-cream, recolored",
+    "drawn by make.py in this folder"
+  ],
+  "license": "made for this project",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  },
+  "size_m": [
+    0.5,
+    0.5
+  ],
+  "texels_per_m": 3000,
+  "about": "Ivory upholstery linen",
+  "dyed": "#d8cfc2"
+}

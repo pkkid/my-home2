@@ -1,0 +1,25 @@
+{
+ "id": "rec-room-throw-navy",
+ "name": "Navy and red fleece over the back of the loveseat",
+ "size": [
+  0.956,
+  0.418,
+  0.543
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 8000
+ },
+ "origin": "floor",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 175 to 275"
+ ],
+ "estimated": [
+  "back, underside, exact size"
+ ],
+ "moving": [],
+ "loose": true
+}

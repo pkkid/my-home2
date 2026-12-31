@@ -1,0 +1,24 @@
+{
+  "id": "basement-bath-sconce",
+  "name": "Wall light: dark bronze arm on a tall plate, cream glass bell facing up",
+  "size": [
+    0.155,
+    0.175,
+    0.3
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 7000
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-basement 40, 48"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02
+}

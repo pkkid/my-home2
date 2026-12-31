@@ -1,0 +1,99 @@
+{
+ "garden": true,
+ "name": "Reddish barberry, a loose upright mound",
+ "seed": 75,
+ "bark": "bark-twig-gray",
+ "gloss": 0.7,
+ "form": {
+  "step": 0.06,
+  "stem_radius": 0.007,
+  "tip": 0.0012,
+  "pipe": 2.6,
+  "bark_m": 0.1,
+  "heart": 0.35,
+  "dense": 0.6,
+  "stems": [
+   {
+    "count": 34,
+    "angle": [
+     4,
+     56
+    ],
+    "spread": 0.3,
+    "length": [
+     0.55,
+     0.85
+    ],
+    "up": 0.05,
+    "wiggle": 0.07,
+    "side": [
+     {
+      "every": 0.1,
+      "ratio": 0.42,
+      "angle": 38,
+      "up": 0.12,
+      "wiggle": 0.08,
+      "from": 0.25,
+      "deeper": false
+     }
+    ]
+   }
+  ]
+ },
+ "sprigs": [
+  {
+   "type": "shoot",
+   "cells": [
+    "spirea-1"
+   ],
+   "twig": 0.09,
+   "count": 11,
+   "order": "spiral",
+   "leaf": 0.032,
+   "tint": [
+    0.8,
+    0.17,
+    0.3
+   ],
+   "angle": 55,
+   "light": 0.7,
+   "lift": 0.8,
+   "droop": 0.35,
+   "fold": 0.2,
+   "rows": 2,
+   "cols": 2,
+   "stalk": 0.05,
+   "new": [
+    "spirea-2"
+   ],
+   "new_from": 0.8,
+   "new_size": 0.75,
+   "spacing": 0.05,
+   "max_radius": 0.0035,
+   "twig_angle": 36,
+   "reach_up": 0.55,
+   "reach_out": 0.25,
+   "variants": 4,
+   "stem": "#6b3f35",
+   "twig_radius": 0.001
+  }
+ ],
+ "sway": {
+  "trunk": 0.008,
+  "limb": 0.05,
+  "side": 0.05,
+  "leaf": 0.4,
+  "speed": 0.55
+ },
+ "steps": {
+  "lod": [
+   1.6,
+   6
+  ],
+  "thin": [
+   7,
+   30,
+   0.25
+  ]
+ }
+}

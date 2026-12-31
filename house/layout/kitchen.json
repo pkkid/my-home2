@@ -1,0 +1,2210 @@
+{
+ "room": "kitchen",
+ "items": [
+  {
+   "id": "kitchen-base-back",
+   "asset": "kitchen-base-back",
+   "position": [
+    -2.2228,
+    7.4145,
+    0.0
+   ],
+   "rotation": 0,
+   "size": [
+    2.146,
+    0.655,
+    1.014
+   ],
+   "look": "White doors with an arched panel above and flat panels below, long black bar pulls. White quartz top with soft gray veins, a 10 cm splash",
+   "seen": "M 0:80 to 2:50",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -1.924,
+    7.4195,
+    0
+   ],
+   "touches": [
+    "kitchen-base-corner",
+    "kitchen-base-coffee",
+    "kitchen-dishwasher",
+    "kitchen-range",
+    "kitchen-sink",
+    "kitchen-base-front",
+    "kitchen-base-bar",
+    "kitchen-beverage-fridge",
+    "kitchen-uppers-bar",
+    "kitchen-uppers-left",
+    "kitchen-upper-corner",
+    "kitchen-uppers-window-left",
+    "kitchen-uppers-window-right",
+    "kitchen-uppers-front",
+    "kitchen-microwave",
+    "kitchen-fridge",
+    "kitchen-faucet"
+   ]
+  },
+  {
+   "id": "kitchen-base-corner",
+   "asset": "kitchen-base-corner",
+   "position": [
+    -3.753,
+    7.285,
+    0.0
+   ],
+   "rotation": 0,
+   "size": [
+    0.914,
+    0.914,
+    1.014
+   ],
+   "look": "Corner cabinet with one slanted door and round trays",
+   "seen": "M 172 to 176",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -3.753,
+    7.285,
+    0
+   ],
+   "touches": [
+    "kitchen-base-back",
+    "kitchen-base-coffee",
+    "kitchen-dishwasher",
+    "kitchen-range",
+    "kitchen-sink",
+    "kitchen-base-front",
+    "kitchen-base-bar",
+    "kitchen-beverage-fridge",
+    "kitchen-uppers-bar",
+    "kitchen-uppers-left",
+    "kitchen-upper-corner",
+    "kitchen-uppers-window-left",
+    "kitchen-uppers-window-right",
+    "kitchen-uppers-front",
+    "kitchen-microwave",
+    "kitchen-fridge",
+    "kitchen-faucet"
+   ]
+  },
+  {
+   "id": "kitchen-base-coffee",
+   "asset": "kitchen-base-coffee",
+   "position": [
+    -3.8825,
+    5.751,
+    0.0
+   ],
+   "rotation": 90,
+   "size": [
+    0.63,
+    0.655,
+    1.014
+   ],
+   "look": "Two drawers over two doors",
+   "seen": "M 172",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -3.8875,
+    5.761,
+    0
+   ],
+   "touches": [
+    "kitchen-base-back",
+    "kitchen-base-corner",
+    "kitchen-dishwasher",
+    "kitchen-range",
+    "kitchen-sink",
+    "kitchen-base-front",
+    "kitchen-base-bar",
+    "kitchen-beverage-fridge",
+    "kitchen-uppers-bar",
+    "kitchen-uppers-left",
+    "kitchen-upper-corner",
+    "kitchen-uppers-window-left",
+    "kitchen-uppers-window-right",
+    "kitchen-uppers-front",
+    "kitchen-microwave",
+    "kitchen-fridge",
+    "kitchen-faucet"
+   ]
+  },
+  {
+   "id": "kitchen-base-front",
+   "asset": "kitchen-base-front",
+   "position": [
+    -2.514,
+    4.0185,
+    0.0
+   ],
+   "rotation": 180,
+   "size": [
+    1.472,
+    0.655,
+    1.014
+   ],
+   "look": "Four drawers over four doors",
+   "seen": "M 187 to 191",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -2.52,
+    4.0135,
+    0
+   ],
+   "touches": [
+    "kitchen-base-back",
+    "kitchen-base-corner",
+    "kitchen-base-coffee",
+    "kitchen-dishwasher",
+    "kitchen-range",
+    "kitchen-sink",
+    "kitchen-base-bar",
+    "kitchen-beverage-fridge",
+    "kitchen-uppers-bar",
+    "kitchen-uppers-left",
+    "kitchen-upper-corner",
+    "kitchen-uppers-window-left",
+    "kitchen-uppers-window-right",
+    "kitchen-uppers-front",
+    "kitchen-microwave",
+    "kitchen-fridge",
+    "kitchen-faucet"
+   ]
+  },
+  {
+   "id": "kitchen-base-bar",
+   "asset": "kitchen-base-bar",
+   "position": [
+    -0.202,
+    4.0185,
+    0.0
+   ],
+   "rotation": 180,
+   "size": [
+    1.004,
+    0.655,
+    1.014
+   ],
+   "look": "One wide drawer over two doors, beside the beverage fridge",
+   "seen": "M 184",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -0.392,
+    4.0135,
+    0
+   ],
+   "touches": [
+    "kitchen-base-back",
+    "kitchen-base-corner",
+    "kitchen-base-coffee",
+    "kitchen-dishwasher",
+    "kitchen-range",
+    "kitchen-sink",
+    "kitchen-base-front",
+    "kitchen-beverage-fridge",
+    "kitchen-uppers-bar",
+    "kitchen-uppers-left",
+    "kitchen-upper-corner",
+    "kitchen-uppers-window-left",
+    "kitchen-uppers-window-right",
+    "kitchen-uppers-front",
+    "kitchen-microwave",
+    "kitchen-fridge",
+    "kitchen-faucet"
+   ]
+  },
+  {
+   "id": "kitchen-uppers-left",
+   "asset": "kitchen-uppers-left",
+   "position": [
+    -4.03,
+    6.2675,
+    1.372
+   ],
+   "rotation": 90,
+   "size": [
+    1.731,
+    0.36,
+    0.824
+   ],
+   "look": "White doors with an arched panel above and flat panels below, long black bar pulls",
+   "seen": "M 172",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -4.0275,
+    6.2945,
+    1.372
+   ],
+   "touches": [
+    "kitchen-base-back",
+    "kitchen-base-corner",
+    "kitchen-base-coffee",
+    "kitchen-dishwasher",
+    "kitchen-range",
+    "kitchen-sink",
+    "kitchen-base-front",
+    "kitchen-base-bar",
+    "kitchen-beverage-fridge",
+    "kitchen-uppers-bar",
+    "kitchen-upper-corner",
+    "kitchen-uppers-window-left",
+    "kitchen-uppers-window-right",
+    "kitchen-uppers-front",
+    "kitchen-microwave",
+    "kitchen-fridge",
+    "kitchen-faucet"
+   ]
+  },
+  {
+   "id": "kitchen-upper-corner",
+   "asset": "kitchen-upper-corner",
+   "position": [
+    -3.9618,
+    7.4938,
+    1.372
+   ],
+   "rotation": 45,
+   "size": [
+    0.863,
+    0.702,
+    0.824
+   ],
+   "look": "Glass door with six panes and an arched top",
+   "seen": "M 176",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -3.7525,
+    7.2845,
+    1.372
+   ],
+   "touches": [
+    "kitchen-base-back",
+    "kitchen-base-corner",
+    "kitchen-base-coffee",
+    "kitchen-dishwasher",
+    "kitchen-range",
+    "kitchen-sink",
+    "kitchen-base-front",
+    "kitchen-base-bar",
+    "kitchen-beverage-fridge",
+    "kitchen-uppers-bar",
+    "kitchen-uppers-left",
+    "kitchen-uppers-window-left",
+    "kitchen-uppers-window-right",
+    "kitchen-uppers-front",
+    "kitchen-microwave",
+    "kitchen-fridge",
+    "kitchen-faucet"
+   ]
+  },
+  {
+   "id": "kitchen-uppers-window-left",
+   "asset": "kitchen-uppers-window-left",
+   "position": [
+    -3.283,
+    7.562,
+    1.372
+   ],
+   "rotation": 0,
+   "size": [
+    0.634,
+    0.36,
+    0.824
+   ],
+   "look": "White doors with an arched panel above and flat panels below, long black bar pulls",
+   "seen": "M 176",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -3.31,
+    7.5595,
+    1.372
+   ],
+   "touches": [
+    "kitchen-base-back",
+    "kitchen-base-corner",
+    "kitchen-base-coffee",
+    "kitchen-dishwasher",
+    "kitchen-range",
+    "kitchen-sink",
+    "kitchen-base-front",
+    "kitchen-base-bar",
+    "kitchen-beverage-fridge",
+    "kitchen-uppers-bar",
+    "kitchen-uppers-left",
+    "kitchen-upper-corner",
+    "kitchen-uppers-window-right",
+    "kitchen-uppers-front",
+    "kitchen-microwave",
+    "kitchen-fridge",
+    "kitchen-faucet"
+   ]
+  },
+  {
+   "id": "kitchen-uppers-window-right",
+   "asset": "kitchen-uppers-window-right",
+   "position": [
+    -1.357,
+    7.562,
+    1.372
+   ],
+   "rotation": 0,
+   "size": [
+    0.498,
+    0.36,
+    0.824
+   ],
+   "look": "White doors with an arched panel above and flat panels below, long black bar pulls",
+   "seen": "M 133, 163",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -1.357,
+    7.5595,
+    1.372
+   ],
+   "touches": [
+    "kitchen-base-back",
+    "kitchen-base-corner",
+    "kitchen-base-coffee",
+    "kitchen-dishwasher",
+    "kitchen-range",
+    "kitchen-sink",
+    "kitchen-base-front",
+    "kitchen-base-bar",
+    "kitchen-beverage-fridge",
+    "kitchen-uppers-bar",
+    "kitchen-uppers-left",
+    "kitchen-upper-corner",
+    "kitchen-uppers-window-left",
+    "kitchen-uppers-front",
+    "kitchen-microwave",
+    "kitchen-fridge",
+    "kitchen-faucet"
+   ]
+  },
+  {
+   "id": "kitchen-uppers-front",
+   "asset": "kitchen-uppers-front",
+   "position": [
+    -2.963,
+    3.871,
+    1.372
+   ],
+   "rotation": 180,
+   "size": [
+    2.454,
+    0.36,
+    0.824
+   ],
+   "look": "White doors with an arched panel above and flat panels below, long black bar pulls. The low pair hangs over the fridge",
+   "seen": "M 187 to 191",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -2.99,
+    3.8735,
+    1.372
+   ],
+   "touches": [
+    "kitchen-base-back",
+    "kitchen-base-corner",
+    "kitchen-base-coffee",
+    "kitchen-dishwasher",
+    "kitchen-range",
+    "kitchen-sink",
+    "kitchen-base-front",
+    "kitchen-base-bar",
+    "kitchen-beverage-fridge",
+    "kitchen-uppers-bar",
+    "kitchen-uppers-left",
+    "kitchen-upper-corner",
+    "kitchen-uppers-window-left",
+    "kitchen-uppers-window-right",
+    "kitchen-microwave",
+    "kitchen-fridge",
+    "kitchen-faucet"
+   ]
+  },
+  {
+   "id": "kitchen-uppers-bar",
+   "asset": "kitchen-uppers-bar",
+   "position": [
+    -0.217,
+    3.871,
+    1.342
+   ],
+   "rotation": 180,
+   "size": [
+    1.034,
+    0.36,
+    0.854
+   ],
+   "look": "White doors with an arched panel above and flat panels below, long black bar pulls, a rack for wine glasses under it",
+   "seen": "M 184",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -0.19,
+    3.8735,
+    1.372
+   ],
+   "touches": [
+    "kitchen-base-back",
+    "kitchen-base-corner",
+    "kitchen-base-coffee",
+    "kitchen-dishwasher",
+    "kitchen-range",
+    "kitchen-sink",
+    "kitchen-base-front",
+    "kitchen-base-bar",
+    "kitchen-beverage-fridge",
+    "kitchen-uppers-left",
+    "kitchen-upper-corner",
+    "kitchen-uppers-window-left",
+    "kitchen-uppers-window-right",
+    "kitchen-uppers-front",
+    "kitchen-microwave",
+    "kitchen-fridge",
+    "kitchen-faucet"
+   ]
+  },
+  {
+   "id": "kitchen-dishwasher",
+   "asset": "dishwasher-stainless-24in",
+   "position": [
+    -2.991,
+    7.4425,
+    0.0
+   ],
+   "rotation": 0,
+   "size": [
+    0.597,
+    0.595,
+    0.866
+   ],
+   "look": "Stainless steel",
+   "seen": "M 163",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -2.991,
+    7.445,
+    0
+   ],
+   "touches": [
+    "kitchen-base-back",
+    "kitchen-base-corner",
+    "kitchen-base-coffee",
+    "kitchen-range",
+    "kitchen-sink",
+    "kitchen-base-front",
+    "kitchen-base-bar",
+    "kitchen-beverage-fridge",
+    "kitchen-uppers-bar",
+    "kitchen-uppers-left",
+    "kitchen-upper-corner",
+    "kitchen-uppers-window-left",
+    "kitchen-uppers-window-right",
+    "kitchen-uppers-front",
+    "kitchen-microwave",
+    "kitchen-fridge",
+    "kitchen-faucet"
+   ]
+  },
+  {
+   "id": "kitchen-range",
+   "asset": "range-electric-stainless-30in",
+   "position": [
+    -3.8597,
+    6.447,
+    0.0
+   ],
+   "rotation": 90,
+   "size": [
+    0.76,
+    0.677,
+    1.27
+   ],
+   "look": "Black glass top, stainless front, long curved handle",
+   "seen": "M 172",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -3.888,
+    6.447,
+    0
+   ],
+   "touches": [
+    "kitchen-base-back",
+    "kitchen-base-corner",
+    "kitchen-base-coffee",
+    "kitchen-dishwasher",
+    "kitchen-sink",
+    "kitchen-base-front",
+    "kitchen-base-bar",
+    "kitchen-beverage-fridge",
+    "kitchen-uppers-bar",
+    "kitchen-uppers-left",
+    "kitchen-upper-corner",
+    "kitchen-uppers-window-left",
+    "kitchen-uppers-window-right",
+    "kitchen-uppers-front",
+    "kitchen-microwave",
+    "kitchen-fridge",
+    "kitchen-faucet"
+   ]
+  },
+  {
+   "id": "kitchen-microwave",
+   "asset": "microwave-over-range-stainless",
+   "position": [
+    -3.9837,
+    6.447,
+    1.353
+   ],
+   "rotation": 90,
+   "size": [
+    0.758,
+    0.448,
+    0.4
+   ],
+   "look": "Stainless steel, black window",
+   "seen": "M 172",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -4.004,
+    6.447,
+    1.353
+   ],
+   "touches": [
+    "kitchen-base-back",
+    "kitchen-base-corner",
+    "kitchen-base-coffee",
+    "kitchen-dishwasher",
+    "kitchen-range",
+    "kitchen-sink",
+    "kitchen-base-front",
+    "kitchen-base-bar",
+    "kitchen-beverage-fridge",
+    "kitchen-uppers-bar",
+    "kitchen-uppers-left",
+    "kitchen-upper-corner",
+    "kitchen-uppers-window-left",
+    "kitchen-uppers-window-right",
+    "kitchen-uppers-front",
+    "kitchen-fridge",
+    "kitchen-faucet"
+   ]
+  },
+  {
+   "id": "kitchen-fridge",
+   "asset": "kitchen-fridge-french-dark",
+   "position": [
+    -3.7257,
+    4.1425,
+    0.0
+   ],
+   "rotation": 180,
+   "size": [
+    0.912,
+    0.865,
+    1.77
+   ],
+   "look": "Dark stainless steel, two doors and two drawers, water and ice in the left door",
+   "seen": "M 187 to 191",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -3.725,
+    4.105,
+    0
+   ],
+   "touches": [
+    "kitchen-base-back",
+    "kitchen-base-corner",
+    "kitchen-base-coffee",
+    "kitchen-dishwasher",
+    "kitchen-range",
+    "kitchen-sink",
+    "kitchen-base-front",
+    "kitchen-base-bar",
+    "kitchen-beverage-fridge",
+    "kitchen-uppers-bar",
+    "kitchen-uppers-left",
+    "kitchen-upper-corner",
+    "kitchen-uppers-window-left",
+    "kitchen-uppers-window-right",
+    "kitchen-uppers-front",
+    "kitchen-microwave",
+    "kitchen-faucet"
+   ]
+  },
+  {
+   "id": "kitchen-beverage-fridge",
+   "asset": "beverage-fridge-15in",
+   "position": [
+    0.116,
+    4.0602,
+    0.0
+   ],
+   "rotation": 180,
+   "size": [
+    0.372,
+    0.632,
+    0.861
+   ],
+   "look": "Black glass door",
+   "seen": "M 184",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    0.116,
+    4.039,
+    0
+   ],
+   "touches": [
+    "kitchen-base-back",
+    "kitchen-base-corner",
+    "kitchen-base-coffee",
+    "kitchen-dishwasher",
+    "kitchen-range",
+    "kitchen-sink",
+    "kitchen-base-front",
+    "kitchen-base-bar",
+    "kitchen-uppers-bar",
+    "kitchen-uppers-left",
+    "kitchen-upper-corner",
+    "kitchen-uppers-window-left",
+    "kitchen-uppers-window-right",
+    "kitchen-uppers-front",
+    "kitchen-microwave",
+    "kitchen-fridge",
+    "kitchen-faucet"
+   ]
+  },
+  {
+   "id": "kitchen-sink",
+   "asset": "kitchen-sink-steel",
+   "position": [
+    -2.229,
+    7.404,
+    0.659
+   ],
+   "rotation": 0,
+   "size": [
+    0.796,
+    0.466,
+    0.225
+   ],
+   "look": "One wide steel bowl under the counter, a rack at the bottom",
+   "seen": "M 176",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -2.229,
+    7.404,
+    0.659
+   ],
+   "touches": [
+    "kitchen-base-back",
+    "kitchen-base-corner",
+    "kitchen-base-coffee",
+    "kitchen-dishwasher",
+    "kitchen-range",
+    "kitchen-base-front",
+    "kitchen-base-bar",
+    "kitchen-beverage-fridge",
+    "kitchen-uppers-bar",
+    "kitchen-uppers-left",
+    "kitchen-upper-corner",
+    "kitchen-uppers-window-left",
+    "kitchen-uppers-window-right",
+    "kitchen-uppers-front",
+    "kitchen-microwave",
+    "kitchen-fridge",
+    "kitchen-faucet"
+   ]
+  },
+  {
+   "id": "kitchen-faucet",
+   "asset": "kitchen-faucet-nickel",
+   "position": [
+    -2.2018,
+    7.559,
+    0.914
+   ],
+   "rotation": 0,
+   "size": [
+    0.112,
+    0.27,
+    0.417
+   ],
+   "look": "Brushed nickel, pull-down head, one lever on the right",
+   "seen": "M 176",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -2.229,
+    7.665,
+    0.914
+   ],
+   "touches": [
+    "kitchen-base-back",
+    "kitchen-base-corner",
+    "kitchen-base-coffee",
+    "kitchen-dishwasher",
+    "kitchen-range",
+    "kitchen-sink",
+    "kitchen-base-front",
+    "kitchen-base-bar",
+    "kitchen-beverage-fridge",
+    "kitchen-uppers-bar",
+    "kitchen-uppers-left",
+    "kitchen-upper-corner",
+    "kitchen-uppers-window-left",
+    "kitchen-uppers-window-right",
+    "kitchen-uppers-front",
+    "kitchen-microwave",
+    "kitchen-fridge"
+   ]
+  },
+  {
+   "id": "kitchen-island",
+   "asset": "kitchen-island",
+   "position": [
+    -1.62,
+    5.625,
+    0.0
+   ],
+   "rotation": 180,
+   "size": [
+    1.55,
+    0.96,
+    0.914
+   ],
+   "look": "Blue base, white quartz top that reaches out over the stools",
+   "seen": "M 133, 184",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -1.62,
+    5.62,
+    0
+   ]
+  },
+  {
+   "id": "kitchen-stool-1",
+   "asset": "kitchen-bar-stool-saddle",
+   "position": [
+    -0.93,
+    5.4,
+    0.0
+   ],
+   "rotation": 270,
+   "size": [
+    0.45,
+    0.29,
+    0.606
+   ],
+   "look": "Dark brown saddle stool",
+   "seen": "M 133",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -0.93,
+    5.4,
+    0
+   ],
+   "touches": [
+    "kitchen-island",
+    "kitchen-stool-2"
+   ]
+  },
+  {
+   "id": "kitchen-stool-2",
+   "asset": "kitchen-bar-stool-saddle",
+   "position": [
+    -0.93,
+    5.89,
+    0.0
+   ],
+   "rotation": 270,
+   "size": [
+    0.45,
+    0.29,
+    0.606
+   ],
+   "look": "Dark brown saddle stool",
+   "seen": "M 133",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -0.93,
+    5.89,
+    0
+   ],
+   "touches": [
+    "kitchen-island",
+    "kitchen-stool-1"
+   ]
+  },
+  {
+   "id": "dinette-table",
+   "asset": "kitchen-dinette-table",
+   "position": [
+    0.45,
+    6.32,
+    0.0
+   ],
+   "rotation": 90,
+   "size": [
+    1.75,
+    1.07,
+    0.765
+   ],
+   "look": "Oval, dark brown top with one leaf, cream apron and turned legs",
+   "seen": "M 133 to 137",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    0.45,
+    6.32,
+    0
+   ],
+   "touches": [
+    "dinette-chair-1",
+    "dinette-chair-2",
+    "dinette-chair-3",
+    "dinette-chair-4",
+    "dinette-chair-5",
+    "dinette-chair-6"
+   ]
+  },
+  {
+   "id": "dinette-chair-1",
+   "asset": "kitchen-dinette-chair",
+   "position": [
+    -0.2037,
+    5.99,
+    0.0
+   ],
+   "rotation": 90,
+   "size": [
+    0.476,
+    0.601,
+    0.98
+   ],
+   "look": "Cream, open oval back, reddish brown seat",
+   "seen": "M 133 to 137",
+   "basis": "number and look measured, pushed in",
+   "mount": [
+    -0.15,
+    5.99,
+    0
+   ],
+   "touches": [
+    "dinette-table",
+    "dinette-chair-2",
+    "dinette-chair-3",
+    "dinette-chair-4",
+    "dinette-chair-5",
+    "dinette-chair-6"
+   ]
+  },
+  {
+   "id": "dinette-chair-2",
+   "asset": "kitchen-dinette-chair",
+   "position": [
+    -0.2037,
+    6.65,
+    0.0
+   ],
+   "rotation": 90,
+   "size": [
+    0.476,
+    0.601,
+    0.98
+   ],
+   "look": "Cream, open oval back, reddish brown seat",
+   "seen": "M 133 to 137",
+   "basis": "number and look measured, pushed in",
+   "mount": [
+    -0.15,
+    6.65,
+    0
+   ],
+   "touches": [
+    "dinette-table",
+    "dinette-chair-1",
+    "dinette-chair-3",
+    "dinette-chair-4",
+    "dinette-chair-5",
+    "dinette-chair-6"
+   ]
+  },
+  {
+   "id": "dinette-chair-3",
+   "asset": "kitchen-dinette-chair",
+   "position": [
+    1.1037,
+    5.99,
+    0.0
+   ],
+   "rotation": 270,
+   "size": [
+    0.476,
+    0.601,
+    0.98
+   ],
+   "look": "Cream, open oval back, reddish brown seat",
+   "seen": "M 133 to 137",
+   "basis": "number and look measured, pushed in",
+   "mount": [
+    1.05,
+    5.99,
+    0
+   ],
+   "touches": [
+    "dinette-table",
+    "dinette-chair-1",
+    "dinette-chair-2",
+    "dinette-chair-4",
+    "dinette-chair-5",
+    "dinette-chair-6"
+   ]
+  },
+  {
+   "id": "dinette-chair-4",
+   "asset": "kitchen-dinette-chair",
+   "position": [
+    1.1037,
+    6.65,
+    0.0
+   ],
+   "rotation": 270,
+   "size": [
+    0.476,
+    0.601,
+    0.98
+   ],
+   "look": "Cream, open oval back, reddish brown seat",
+   "seen": "M 133 to 137",
+   "basis": "number and look measured, pushed in",
+   "mount": [
+    1.05,
+    6.65,
+    0
+   ],
+   "touches": [
+    "dinette-table",
+    "dinette-chair-1",
+    "dinette-chair-2",
+    "dinette-chair-3",
+    "dinette-chair-5",
+    "dinette-chair-6"
+   ]
+  },
+  {
+   "id": "dinette-chair-5",
+   "asset": "kitchen-dinette-chair",
+   "position": [
+    0.45,
+    5.3363,
+    0.0
+   ],
+   "rotation": 180,
+   "size": [
+    0.476,
+    0.601,
+    0.98
+   ],
+   "look": "Cream, open oval back, reddish brown seat",
+   "seen": "M 133 to 137",
+   "basis": "number and look measured, pushed in",
+   "mount": [
+    0.45,
+    5.39,
+    0
+   ],
+   "touches": [
+    "dinette-table",
+    "dinette-chair-1",
+    "dinette-chair-2",
+    "dinette-chair-3",
+    "dinette-chair-4",
+    "dinette-chair-6"
+   ]
+  },
+  {
+   "id": "dinette-chair-6",
+   "asset": "kitchen-dinette-chair",
+   "position": [
+    0.45,
+    7.3037,
+    0.0
+   ],
+   "rotation": 0,
+   "size": [
+    0.476,
+    0.601,
+    0.98
+   ],
+   "look": "Cream, open oval back, reddish brown seat",
+   "seen": "M 133 to 137",
+   "basis": "number and look measured, pushed in",
+   "mount": [
+    0.45,
+    7.25,
+    0
+   ],
+   "touches": [
+    "dinette-table",
+    "dinette-chair-1",
+    "dinette-chair-2",
+    "dinette-chair-3",
+    "dinette-chair-4",
+    "dinette-chair-5"
+   ]
+  },
+  {
+   "id": "dinette-bowl",
+   "asset": "bowl-fruit-stoneware",
+   "position": [
+    0.45,
+    6.32,
+    0.7654
+   ],
+   "rotation": 20,
+   "size": [
+    0.286,
+    0.286,
+    0.151
+   ],
+   "look": "Bowl of fruit, the one centerpiece",
+   "seen": "staging",
+   "basis": "place chosen",
+   "mount": [
+    0.45,
+    6.32,
+    0.765
+   ],
+   "on": "dinette-table",
+   "touches": [
+    "dinette-table"
+   ],
+   "solid": false
+  },
+  {
+   "id": "kitchen-coffee-maker",
+   "asset": "coffee-maker-12cup-black-steel",
+   "position": [
+    -3.9789,
+    5.598,
+    0.914
+   ],
+   "rotation": 92,
+   "size": [
+    0.24,
+    0.299,
+    0.39
+   ],
+   "look": "Black and steel, glass pot",
+   "seen": "M 172",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -3.98,
+    5.6,
+    0.914
+   ],
+   "on": "kitchen-base-coffee",
+   "touches": [
+    "kitchen-base-coffee"
+   ],
+   "solid": false
+  },
+  {
+   "id": "kitchen-espresso-machine",
+   "asset": "kitchen-espresso-machine",
+   "position": [
+    -3.9321,
+    5.89,
+    0.914
+   ],
+   "rotation": 88,
+   "size": [
+    0.287,
+    0.386,
+    0.41
+   ],
+   "look": "Brushed steel espresso machine",
+   "seen": "M 172",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -3.975,
+    5.895,
+    0.914
+   ],
+   "on": "kitchen-base-coffee",
+   "touches": [
+    "kitchen-base-coffee"
+   ],
+   "solid": false
+  },
+  {
+   "id": "kitchen-knife-block",
+   "asset": "knife-block-wood",
+   "position": [
+    -4.0291,
+    6.9998,
+    0.9139
+   ],
+   "rotation": 75,
+   "size": [
+    0.114,
+    0.194,
+    0.241
+   ],
+   "look": "Wooden block with black handles",
+   "seen": "M 172",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -4.03,
+    7.0,
+    0.914
+   ],
+   "on": "kitchen-base-corner",
+   "touches": [
+    "kitchen-base-corner"
+   ],
+   "solid": false
+  },
+  {
+   "id": "kitchen-toaster-oven",
+   "asset": "toaster-oven-stainless",
+   "position": [
+    -3.7516,
+    7.3216,
+    0.914
+   ],
+   "rotation": 45,
+   "size": [
+    0.4,
+    0.384,
+    0.27
+   ],
+   "look": "Stainless steel, three knobs",
+   "seen": "M 176",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -3.76,
+    7.33,
+    0.914
+   ],
+   "on": "kitchen-base-corner",
+   "touches": [
+    "kitchen-base-corner"
+   ],
+   "solid": false
+  },
+  {
+   "id": "kitchen-kettle",
+   "asset": "kitchen-kettle-glass",
+   "position": [
+    -3.1121,
+    7.5425,
+    0.914
+   ],
+   "rotation": -35,
+   "size": [
+    0.228,
+    0.16,
+    0.238
+   ],
+   "look": "Glass kettle, black handle",
+   "seen": "M 176",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -3.13,
+    7.555,
+    0.914
+   ],
+   "on": "kitchen-base-back",
+   "touches": [
+    "kitchen-base-back"
+   ],
+   "solid": false
+  },
+  {
+   "id": "kitchen-paper-towels",
+   "asset": "kitchen-paper-towels",
+   "position": [
+    -2.74,
+    7.55,
+    0.914
+   ],
+   "rotation": 0,
+   "size": [
+    0.164,
+    0.164,
+    0.334
+   ],
+   "look": "Paper towels on a black stand",
+   "seen": "M 176",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -2.74,
+    7.55,
+    0.914
+   ],
+   "on": "kitchen-base-back",
+   "touches": [
+    "kitchen-base-back"
+   ],
+   "solid": false
+  },
+  {
+   "id": "kitchen-cutting-board",
+   "asset": "kitchen-cutting-board",
+   "position": [
+    -2.93,
+    7.32,
+    0.914
+   ],
+   "rotation": 4,
+   "size": [
+    0.42,
+    0.3,
+    0.019
+   ],
+   "look": "Maple cutting board",
+   "seen": "M 176",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -2.93,
+    7.32,
+    0.914
+   ],
+   "on": "kitchen-base-back",
+   "touches": [
+    "kitchen-base-back"
+   ],
+   "solid": false
+  },
+  {
+   "id": "kitchen-soap",
+   "asset": "soap-pump-amber",
+   "position": [
+    -1.99,
+    7.6469,
+    0.914
+   ],
+   "rotation": 0,
+   "size": [
+    0.066,
+    0.056,
+    0.188
+   ],
+   "look": "Soap pump",
+   "seen": "M 176",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -1.99,
+    7.655,
+    0.914
+   ],
+   "on": "kitchen-base-back",
+   "touches": [
+    "kitchen-base-back"
+   ],
+   "solid": false
+  },
+  {
+   "id": "kitchen-plant-1",
+   "asset": "plant-strap-white-pot",
+   "position": [
+    -1.6995,
+    7.5133,
+    0.9144
+   ],
+   "rotation": 10,
+   "size": [
+    0.309,
+    0.322,
+    0.291
+   ],
+   "look": "Small plant in a white pot",
+   "seen": "M 163, 184",
+   "basis": "kind chosen",
+   "mount": [
+    -1.7,
+    7.52,
+    0.914
+   ],
+   "on": "kitchen-base-back",
+   "touches": [
+    "kitchen-base-back"
+   ],
+   "solid": false
+  },
+  {
+   "id": "kitchen-plant-2",
+   "asset": "plant-boxwood-small-white-pot",
+   "position": [
+    -1.4539,
+    7.5811,
+    0.914
+   ],
+   "rotation": 0,
+   "size": [
+    0.141,
+    0.123,
+    0.157
+   ],
+   "look": "Small plant in a white pot",
+   "seen": "M 163, 184",
+   "basis": "kind chosen",
+   "mount": [
+    -1.45,
+    7.58,
+    0.914
+   ],
+   "on": "kitchen-base-back",
+   "touches": [
+    "kitchen-base-back"
+   ],
+   "solid": false
+  },
+  {
+   "id": "kitchen-plant-3",
+   "asset": "plant-aloe",
+   "position": [
+    -1.2698,
+    7.4715,
+    0.914
+   ],
+   "rotation": 40,
+   "size": [
+    0.175,
+    0.169,
+    0.204
+   ],
+   "look": "Small plant in a white pot",
+   "seen": "M 163, 184",
+   "basis": "kind chosen",
+   "mount": [
+    -1.28,
+    7.47,
+    0.914
+   ],
+   "on": "kitchen-base-back",
+   "touches": [
+    "kitchen-base-back"
+   ],
+   "solid": false
+  },
+  {
+   "id": "kitchen-plant-island",
+   "asset": "plant-pothos-large",
+   "position": [
+    -1.531,
+    5.6055,
+    0.914
+   ],
+   "rotation": 30,
+   "size": [
+    0.541,
+    0.486,
+    0.503
+   ],
+   "look": "Leafy trailing plant",
+   "seen": "M 184",
+   "basis": "kind chosen",
+   "mount": [
+    -1.55,
+    5.63,
+    0.914
+   ],
+   "on": "kitchen-island",
+   "touches": [
+    "kitchen-island"
+   ],
+   "solid": false
+  },
+  {
+   "id": "kitchen-coffee-maker-front",
+   "asset": "coffee-maker-12cup-black-steel",
+   "position": [
+    -2.048,
+    3.9211,
+    0.914
+   ],
+   "rotation": 183,
+   "size": [
+    0.24,
+    0.299,
+    0.39
+   ],
+   "look": "Second coffee maker, black",
+   "seen": "M 187",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -2.05,
+    3.92,
+    0.914
+   ],
+   "on": "kitchen-base-front",
+   "touches": [
+    "kitchen-base-front"
+   ],
+   "solid": false
+  },
+  {
+   "id": "kitchen-oil",
+   "asset": "bottles-oil-vinegar",
+   "position": [
+    -2.95,
+    3.87,
+    0.914
+   ],
+   "rotation": 180,
+   "size": [
+    0.236,
+    0.072,
+    0.285
+   ],
+   "look": "Oil and vinegar",
+   "seen": "staging",
+   "basis": "place chosen",
+   "mount": [
+    -2.95,
+    3.87,
+    0.914
+   ],
+   "on": "kitchen-base-front",
+   "touches": [
+    "kitchen-base-front"
+   ],
+   "solid": false
+  },
+  {
+   "id": "kitchen-wine-1",
+   "asset": "bottle-wine-red",
+   "position": [
+    -0.61,
+    4.03,
+    0.9144
+   ],
+   "rotation": 180,
+   "size": [
+    0.075,
+    0.075,
+    0.3
+   ],
+   "look": "Wine bottle, made-up label",
+   "seen": "M 184",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -0.61,
+    4.03,
+    0.914
+   ],
+   "on": "kitchen-base-bar",
+   "touches": [
+    "kitchen-base-bar"
+   ],
+   "solid": false
+  },
+  {
+   "id": "kitchen-wine-2",
+   "asset": "bottle-wine-white",
+   "position": [
+    -0.52,
+    4.09,
+    0.9144
+   ],
+   "rotation": 220,
+   "size": [
+    0.075,
+    0.075,
+    0.3
+   ],
+   "look": "Wine bottle, made-up label",
+   "seen": "M 184",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -0.52,
+    4.09,
+    0.914
+   ],
+   "on": "kitchen-base-bar",
+   "touches": [
+    "kitchen-base-bar"
+   ],
+   "solid": false
+  },
+  {
+   "id": "kitchen-plant-bar",
+   "asset": "plant-pothos",
+   "position": [
+    0.1093,
+    4.1161,
+    0.914
+   ],
+   "rotation": 0,
+   "size": [
+    0.334,
+    0.329,
+    0.339
+   ],
+   "look": "Small leafy plant",
+   "seen": "M 184",
+   "basis": "kind chosen",
+   "mount": [
+    0.1,
+    4.11,
+    0.914
+   ],
+   "on": "kitchen-base-bar",
+   "touches": [
+    "kitchen-base-bar"
+   ],
+   "solid": false
+  },
+  {
+   "id": "kitchen-stemware",
+   "asset": "kitchen-stemware-hanging",
+   "position": [
+    -0.19,
+    3.865,
+    1.146
+   ],
+   "rotation": 180,
+   "size": [
+    0.673,
+    0.173,
+    0.183
+   ],
+   "look": "Wine glasses hanging by their feet",
+   "seen": "M 184",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -0.19,
+    3.86,
+    1.342
+   ],
+   "touches": [
+    "kitchen-uppers-bar"
+   ],
+   "solid": false
+  },
+  {
+   "id": "kitchen-mat",
+   "asset": "kitchen-mat-gray",
+   "position": [
+    -2.229,
+    6.85,
+    0.0
+   ],
+   "rotation": 0,
+   "size": [
+    1.2,
+    0.48,
+    0.016
+   ],
+   "look": "Dark mat in front of the sink",
+   "seen": "M 176",
+   "basis": "size guessed",
+   "mount": [
+    -2.229,
+    6.85,
+    0
+   ],
+   "solid": false
+  },
+  {
+   "id": "dinette-rod-left",
+   "asset": "kitchen-curtain-rod-iron",
+   "position": [
+    -0.5549,
+    8.0765,
+    2.164
+   ],
+   "rotation": 46.22,
+   "size": [
+    0.894,
+    0.099,
+    0.042
+   ],
+   "look": "Short black rod, ball ends",
+   "seen": "M 133",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -0.5313,
+    8.0538,
+    2.19
+   ],
+   "solid": false,
+   "touches": [
+    "dinette-curtain-left"
+   ]
+  },
+  {
+   "id": "dinette-curtain-left",
+   "asset": "kitchen-curtain-floral-left",
+   "position": [
+    -0.5736,
+    8.0127,
+    0.03
+   ],
+   "rotation": 46.22,
+   "size": [
+    0.689,
+    0.146,
+    2.192
+   ],
+   "look": "Cream with large brown flowers, tied back",
+   "seen": "M 133 to 137",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    -0.7873,
+    7.7867,
+    0.022
+   ],
+   "solid": false,
+   "touches": [
+    "dinette-rod-left"
+   ]
+  },
+  {
+   "id": "dinette-rod-right",
+   "asset": "kitchen-curtain-rod-iron",
+   "position": [
+    1.0839,
+    8.0765,
+    2.164
+   ],
+   "rotation": -46.22,
+   "size": [
+    0.894,
+    0.099,
+    0.042
+   ],
+   "look": "Short black rod, ball ends",
+   "seen": "M 133",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    1.0603,
+    8.0538,
+    2.19
+   ],
+   "solid": false,
+   "touches": [
+    "dinette-curtain-right"
+   ]
+  },
+  {
+   "id": "dinette-curtain-right",
+   "asset": "kitchen-curtain-floral-right",
+   "position": [
+    1.1031,
+    8.0139,
+    0.03
+   ],
+   "rotation": -46.22,
+   "size": [
+    0.69,
+    0.144,
+    2.192
+   ],
+   "look": "Cream with large brown flowers, tied back",
+   "seen": "M 133 to 137",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    1.3163,
+    7.7867,
+    0.022
+   ],
+   "solid": false,
+   "touches": [
+    "dinette-rod-right"
+   ]
+  },
+  {
+   "id": "kitchen-clock",
+   "asset": "kitchen-clock-white",
+   "position": [
+    1.7523,
+    5.93,
+    2.147
+   ],
+   "rotation": 270,
+   "size": [
+    0.3,
+    0.035,
+    0.3
+   ],
+   "look": "Round and white, its lower part pale wood",
+   "seen": "M 184",
+   "basis": "measured +/- 0.05",
+   "mount": [
+    1.77,
+    5.93,
+    2.297
+   ],
+   "solid": false
+  },
+  {
+   "id": "kitchen-outlet-1",
+   "asset": "outlet-white",
+   "position": [
+    -3.02,
+    7.728,
+    1.1028
+   ],
+   "rotation": 0,
+   "size": [
+    0.07,
+    0.007,
+    0.114
+   ],
+   "look": "White, in the tile",
+   "seen": "M 176, 187",
+   "basis": "place +/- 0.2",
+   "mount": [
+    -3.02,
+    7.7315,
+    1.16
+   ],
+   "solid": false
+  },
+  {
+   "id": "kitchen-outlet-2",
+   "asset": "outlet-white",
+   "position": [
+    -1.3,
+    7.728,
+    1.1028
+   ],
+   "rotation": 0,
+   "size": [
+    0.07,
+    0.007,
+    0.114
+   ],
+   "look": "White, in the tile",
+   "seen": "M 176, 187",
+   "basis": "place +/- 0.2",
+   "mount": [
+    -1.3,
+    7.7315,
+    1.16
+   ],
+   "solid": false
+  },
+  {
+   "id": "kitchen-outlet-3",
+   "asset": "outlet-white",
+   "position": [
+    -4.196,
+    5.55,
+    1.1028
+   ],
+   "rotation": 90,
+   "size": [
+    0.07,
+    0.007,
+    0.114
+   ],
+   "look": "White, in the tile",
+   "seen": "M 176, 187",
+   "basis": "place +/- 0.2",
+   "mount": [
+    -4.1995,
+    5.55,
+    1.16
+   ],
+   "solid": false
+  },
+  {
+   "id": "kitchen-outlet-4",
+   "asset": "outlet-white",
+   "position": [
+    -2.6,
+    3.705,
+    1.1028
+   ],
+   "rotation": 180,
+   "size": [
+    0.07,
+    0.007,
+    0.114
+   ],
+   "look": "White, in the tile",
+   "seen": "M 176, 187",
+   "basis": "place +/- 0.2",
+   "mount": [
+    -2.6,
+    3.7015,
+    1.16
+   ],
+   "solid": false
+  },
+  {
+   "id": "kitchen-outlet-5",
+   "asset": "outlet-white",
+   "position": [
+    -0.6,
+    3.705,
+    1.1028
+   ],
+   "rotation": 180,
+   "size": [
+    0.07,
+    0.007,
+    0.114
+   ],
+   "look": "White, in the tile",
+   "seen": "M 176, 187",
+   "basis": "place +/- 0.2",
+   "mount": [
+    -0.6,
+    3.7015,
+    1.16
+   ],
+   "solid": false
+  }
+ ],
+ "art": [
+  {
+   "id": "kitchen-herb-1",
+   "wall": "right",
+   "center": [
+    0.304,
+    4.18,
+    1.83
+   ],
+   "size": [
+    0.13,
+    0.14
+   ],
+   "picture": "Plant in a white pail",
+   "frame": "Narrow, washed gray wood",
+   "look": "Small gray plaque, a plant in a white pail",
+   "source": "stand-in, drawn"
+  },
+  {
+   "id": "kitchen-herb-2",
+   "wall": "right",
+   "center": [
+    0.304,
+    4.18,
+    1.62
+   ],
+   "size": [
+    0.13,
+    0.14
+   ],
+   "picture": "Plant in a white pail",
+   "frame": "Narrow, washed gray wood",
+   "look": "Small gray plaque, a plant in a white pail",
+   "source": "stand-in, drawn"
+  }
+ ],
+ "inside": [
+  {
+   "id": "kitchen-fridge-1",
+   "asset": "food-fridge-dairy",
+   "in": "kitchen-fridge",
+   "shelf": "top",
+   "at": [
+    -0.2,
+    0.02
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "kitchen-fridge-2",
+   "asset": "food-fridge-jars",
+   "in": "kitchen-fridge",
+   "shelf": "top",
+   "at": [
+    0.18,
+    0.02
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "kitchen-fridge-3",
+   "asset": "food-fridge-containers",
+   "in": "kitchen-fridge",
+   "shelf": "middle",
+   "at": [
+    -0.18,
+    0.02
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "kitchen-fridge-4",
+   "asset": "food-fridge-grapes-cheese",
+   "in": "kitchen-fridge",
+   "shelf": "middle",
+   "at": [
+    0.19,
+    0.02
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "kitchen-fridge-5",
+   "asset": "food-fridge-eggs",
+   "in": "kitchen-fridge",
+   "shelf": "low",
+   "at": [
+    -0.19,
+    -0.06
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "kitchen-fridge-6",
+   "asset": "food-fridge-vegetables",
+   "in": "kitchen-fridge",
+   "shelf": "crisper-left",
+   "at": [
+    -0.195,
+    0
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "kitchen-fridge-7",
+   "asset": "food-fridge-fruit",
+   "in": "kitchen-fridge",
+   "shelf": "crisper-right",
+   "at": [
+    0.195,
+    0
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "kitchen-fridge-8",
+   "asset": "food-fridge-milk",
+   "in": "kitchen-fridge",
+   "shelf": "door-right-low",
+   "at": [
+    0.16,
+    -0.28
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "kitchen-fridge-9",
+   "asset": "food-fridge-juice",
+   "in": "kitchen-fridge",
+   "shelf": "door-right-low",
+   "at": [
+    0.28,
+    -0.28
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "kitchen-fridge-10",
+   "asset": "food-freezer-boxes",
+   "in": "kitchen-fridge",
+   "shelf": "freezer",
+   "at": [
+    -0.15,
+    -0.04
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "kitchen-can-1",
+   "asset": "can-citrus-soda",
+   "in": "kitchen-beverage-fridge",
+   "shelf": "top",
+   "at": [
+    -0.09,
+    -0.12
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "kitchen-can-2",
+   "asset": "can-citrus-soda",
+   "in": "kitchen-beverage-fridge",
+   "shelf": "top",
+   "at": [
+    -0.01,
+    -0.12
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "kitchen-can-3",
+   "asset": "can-orange-soda",
+   "in": "kitchen-beverage-fridge",
+   "shelf": "top",
+   "at": [
+    0.07,
+    -0.12
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "kitchen-can-4",
+   "asset": "can-blueberry-water",
+   "in": "kitchen-beverage-fridge",
+   "shelf": "middle",
+   "at": [
+    -0.09,
+    -0.12
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "kitchen-can-5",
+   "asset": "can-blueberry-water",
+   "in": "kitchen-beverage-fridge",
+   "shelf": "middle",
+   "at": [
+    -0.01,
+    -0.12
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "kitchen-can-6",
+   "asset": "can-orange-soda",
+   "in": "kitchen-beverage-fridge",
+   "shelf": "middle",
+   "at": [
+    0.07,
+    -0.12
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "kitchen-plates",
+   "asset": "plates-stack-white",
+   "in": "kitchen-uppers-left",
+   "shelf": "unit-1-1",
+   "at": [
+    -0.66,
+    0.03
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "kitchen-plates-small",
+   "asset": "plates-stack-small",
+   "in": "kitchen-uppers-left",
+   "shelf": "unit-1-1",
+   "at": [
+    -0.41,
+    0.03
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "kitchen-glasses",
+   "asset": "glasses-low-set",
+   "in": "kitchen-uppers-window-left",
+   "shelf": "unit-1-1",
+   "at": [
+    -0.1,
+    0.03
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "kitchen-spices",
+   "asset": "spice-jars",
+   "in": "kitchen-uppers-window-right",
+   "shelf": "unit-1-1",
+   "at": [
+    0,
+    0.0
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "kitchen-corner-plates",
+   "asset": "plates-stack-white",
+   "in": "kitchen-upper-corner",
+   "shelf": "low",
+   "at": [
+    0,
+    0.18
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "kitchen-corner-glasses",
+   "asset": "glasses-low-set",
+   "in": "kitchen-upper-corner",
+   "shelf": "middle",
+   "at": [
+    0,
+    0.17
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "kitchen-corner-small",
+   "asset": "plates-stack-small",
+   "in": "kitchen-upper-corner",
+   "shelf": "top",
+   "at": [
+    0,
+    0.18
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "kitchen-pot",
+   "asset": "pot-stock-steel",
+   "in": "kitchen-island",
+   "shelf": "unit-1-1",
+   "at": [
+    -0.17,
+    -0.1
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "kitchen-saucepan",
+   "asset": "pot-saucepan-steel",
+   "in": "kitchen-island",
+   "shelf": "unit-1-2",
+   "at": [
+    -0.17,
+    -0.12
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "kitchen-pan",
+   "asset": "pan-frying-black",
+   "in": "kitchen-base-front",
+   "shelf": "unit-1-2",
+   "at": [
+    -0.45,
+    0.05
+   ],
+   "rotation": 0
+  },
+  {
+   "id": "kitchen-saute",
+   "asset": "pan-saute-steel",
+   "in": "kitchen-base-corner",
+   "shelf": "tray-low",
+   "at": [
+    -0.117,
+    0.117
+   ],
+   "rotation": 45
+  }
+ ],
+ "finishes": {
+  "walls": {
+   "front": "#a49d95",
+   "back": "#a49d95",
+   "left": "#a49d95",
+   "right": "#a49d95"
+  },
+  "ceiling": "#efede8",
+  "floor_material": "tile-floor-slate-plank"
+ },
+ "trim": {
+  "baseboard": 0.13
+ }
+}

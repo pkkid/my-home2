@@ -1,0 +1,24 @@
+{
+ "id": "kitchen-stemware-hanging",
+ "name": "Wine glasses hanging in the rack",
+ "size": [
+  0.673,
+  0.173,
+  0.196
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 16000
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-main 184"
+ ],
+ "estimated": [
+  "how many"
+ ],
+ "moving": [],
+ "size_tolerance": 0.02
+}

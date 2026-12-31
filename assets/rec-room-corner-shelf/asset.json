@@ -1,0 +1,104 @@
+{
+ "id": "rec-room-corner-shelf",
+ "name": "Tall black corner shelf, scalloped frame, pine back",
+ "size": [
+  0.56,
+  0.56,
+  1.92
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 9000
+ },
+ "origin": "floor",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 175 to 275"
+ ],
+ "estimated": [
+  "back, underside, exact size"
+ ],
+ "moving": [],
+ "shelves": [
+  {
+   "name": "s1",
+   "z": 0.12,
+   "min": [
+    0,
+    0
+   ],
+   "max": [
+    0.24,
+    0.24
+   ],
+   "clear": 0.33
+  },
+  {
+   "name": "s2",
+   "z": 0.49,
+   "min": [
+    0,
+    0
+   ],
+   "max": [
+    0.24,
+    0.24
+   ],
+   "clear": 0.31
+  },
+  {
+   "name": "s3",
+   "z": 0.84,
+   "min": [
+    0,
+    0
+   ],
+   "max": [
+    0.24,
+    0.24
+   ],
+   "clear": 0.3
+  },
+  {
+   "name": "s4",
+   "z": 1.18,
+   "min": [
+    0,
+    0
+   ],
+   "max": [
+    0.24,
+    0.24
+   ],
+   "clear": 0.3
+  },
+  {
+   "name": "s5",
+   "z": 1.52,
+   "min": [
+    0,
+    0
+   ],
+   "max": [
+    0.24,
+    0.24
+   ],
+   "clear": 0.34
+  },
+  {
+   "name": "s6",
+   "z": 1.9,
+   "min": [
+    0,
+    0
+   ],
+   "max": [
+    0.24,
+    0.24
+   ],
+   "clear": 0.3
+  }
+ ]
+}

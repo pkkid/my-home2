@@ -1,0 +1,19 @@
+{
+ "id": "fabric-coral-twigs",
+ "about": "Coral cotton printed with pale twigs, seed heads, and open flowers",
+ "color": "#ffffff",
+ "size_m": [
+  0.56,
+  0.56
+ ],
+ "texels_per_m": 1829,
+ "files": {
+  "color": "color.jpg"
+ },
+ "source": "made for this project (code)",
+ "license": "Original work",
+ "roughness": 0.86,
+ "sheen": 0.08,
+ "sheen_color": "#f6b0a4",
+ "sheen_roughness": 0.5
+}

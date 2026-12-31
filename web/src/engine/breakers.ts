@@ -3,6 +3,7 @@
 import * as THREE from 'three/webgpu';
 import { circuitOf, CIRCUITS, LATCHED, OFF, ON, Power, TRIPPED } from '../../server/power';
 import { calm, touch } from './controls';
+import { on } from '../house';
 import { toThree } from './coords';
 import { Held } from './held';
 import { tsl } from './tsl';
@@ -52,6 +53,7 @@ export class Breakers {
 
   /** Whether a room has power now. During the big reset nothing has. */
   has(room: string | undefined) {
+    if (!on.breakers) return true;
     if (this.black > 0) return false;
     const i = room ? circuitOf(room) : -1;
     return i < 0 || this.state[i] === ON;
@@ -97,7 +99,7 @@ export class Breakers {
   // ------------------------------------------------ news
 
   hear(state: number[]) {
-    if (!Array.isArray(state) || state.length !== CIRCUITS.length) return;
+    if (!on.breakers || !Array.isArray(state) || state.length !== CIRCUITS.length) return;
     const was = this.state;
     this.state = [...state];
     if (was.join() === state.join()) return;
@@ -112,6 +114,7 @@ export class Breakers {
   }
   /** Somebody pulled the big one. */
   reset(dark: number) {
+    if (!on.breakers) return;
     this.black = dark / 1000;
     if (!this.link) {
       this.own.start();
@@ -342,6 +345,7 @@ export class Breakers {
   }
 
   tick(dt: number) {
+    if (!on.breakers) return;
     if ((this.saying -= dt) < 0) this.say = '';
     if (this.flicker > 0) {
       this.flicker -= dt;

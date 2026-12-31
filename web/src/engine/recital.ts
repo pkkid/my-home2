@@ -1,4 +1,6 @@
 // The piano and the ukulele: loaded when somebody sits down or takes one, and heard by everybody.
+import { on as uses } from '../house';
+import { toThree } from './coords';
 import { type Piano } from './piano';
 import { type Ukulele } from './ukulele';
 import { type World } from './world';
@@ -17,17 +19,19 @@ export class Recital {
     if (this.piano) this.piano.taken = on;
     const { cfg } = this.world;
     const light = this.world.carry.light;
-    const living = this.world.kept.get('living');
-    if (!on || this.opening || !light || !cfg.placed?.['piano-upright'] || !living) return;
+    const at = cfg.placed?.['piano-upright'];
+    const zone = at ? this.world.plan.zoneAt(toThree([at[0], at[1], at[2] + 1])) : '';
+    const home = this.world.kept.get(cfg.zones[zone]?.chunk ?? zone);
+    if (!on || this.opening || !light || !uses.piano || !home) return;
     this.opening = import('./piano')
       .then(({ Piano }) =>
         Piano.open({
           scene: this.world.scene,
-          meshes: living.meshes,
+          meshes: home.meshes,
           placed: cfg.placed!,
           materials: this.world.materials,
           sounds: this.world.sounds,
-          room: this.world.rooms.get('living')!,
+          room: this.world.rooms.get(zone)!,
           light,
           calm: this.world.calm,
         }),

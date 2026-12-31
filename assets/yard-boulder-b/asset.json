@@ -1,0 +1,28 @@
+{
+ "id": "yard-boulder-b",
+ "name": "Field boulder B",
+ "size": [
+  0.55,
+  0.46,
+  0.36
+ ],
+ "size_tolerance": 0.4,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 6000
+ },
+ "origin": "floor",
+ "status": "draft",
+ "seen": [
+  "video-outside 0:06",
+  "video-outside 1:34",
+  "video-outside 1:52"
+ ],
+ "estimated": [
+  "Shape"
+ ],
+ "moving": [],
+ "opens": [],
+ "seats": []
+}

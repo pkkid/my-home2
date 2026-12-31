@@ -1,0 +1,19 @@
+{
+  "id": "window-study",
+  "name": "Pair of double-hung windows of the study, 3 x 2 panes in each sash",
+  "size": [
+    1.7949999570846558,
+    0.17100000381469727,
+    1.8209999799728394
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 16000
+  },
+  "origin": "custom",
+  "seen": "video-main 78 to 84, video-outside 7 to 9",
+  "estimated": "depth in the wall, locks",
+  "moving": [],
+  "status": "done"
+}

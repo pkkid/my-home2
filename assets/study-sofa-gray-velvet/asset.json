@@ -1,0 +1,52 @@
+{
+  "id": "study-sofa-gray-velvet",
+  "name": "Gray velvet sofa with pale piping",
+  "size": [
+    2.06,
+    0.95,
+    0.87
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 25000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 69, 87"
+  ],
+  "estimated": [
+    "closed shape: it stands open as a bed in the video"
+  ],
+  "moving": [],
+  "seats": [
+    {
+      "position": [
+        -0.42,
+        -0.14,
+        0.45
+      ],
+      "facing": 0,
+      "eye": 1.16,
+      "stand": [
+        -0.42,
+        -0.82
+      ]
+    },
+    {
+      "position": [
+        0.42,
+        -0.14,
+        0.45
+      ],
+      "facing": 0,
+      "eye": 1.16,
+      "stand": [
+        0.42,
+        -0.82
+      ]
+    }
+  ],
+  "size_tolerance": 0.02
+}

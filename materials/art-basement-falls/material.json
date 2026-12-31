@@ -1,0 +1,15 @@
+{
+  "id": "art-basement-falls",
+  "color": "#ffffff",
+  "roughness": 0.4,
+  "metallic": 0,
+  "size_m": [
+    0.2,
+    0.16
+  ],
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "drawn by materials/osb-board/make.py",
+  "license": "made for this project"
+}

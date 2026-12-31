@@ -1,0 +1,19 @@
+{
+ "room": "closet-utility",
+ "items": [],
+ "art": [],
+ "inside": [],
+ "finishes": {
+  "walls": {
+   "front": "#d9d5cc",
+   "back": "#d9d5cc",
+   "left": "#d9d5cc",
+   "right": "#d9d5cc"
+  },
+  "ceiling": "#efede8",
+  "floor_material": "floor-plank-pine-knotty"
+ },
+ "trim": {
+  "baseboard": 0.09
+ }
+}

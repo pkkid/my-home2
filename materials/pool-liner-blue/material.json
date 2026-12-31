@@ -1,0 +1,17 @@
+{
+  "id": "pool-liner-blue",
+  "note": "Pale blue vinyl pool liner with a faint pebble print. Made by materials/pool-liner-blue/make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    2.0,
+    2.0
+  ],
+  "texels_per_m": 512,
+  "untile": 1.7,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

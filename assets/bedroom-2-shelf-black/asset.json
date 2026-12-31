@@ -1,0 +1,25 @@
+{
+  "id": "bedroom-2-shelf-black",
+  "name": "Black floating shelf, 30 cm",
+  "size": [
+    0.3,
+    0.12,
+    0.035
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 400
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-upstairs 28",
+    "video-upstairs 30"
+  ],
+  "estimated": [
+    "depth"
+  ],
+  "moving": [],
+  "about": "Origin: middle of the back on the wall, at the top"
+}

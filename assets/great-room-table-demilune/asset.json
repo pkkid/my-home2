@@ -1,0 +1,22 @@
+{
+  "id": "great-room-table-demilune",
+  "name": "Half round hall table, dark cherry",
+  "size": [
+    0.72,
+    0.32,
+    0.712
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 7000
+  },
+  "status": "done",
+  "seen": [
+    "video-main 95-133"
+  ],
+  "estimated": [
+    "exact size"
+  ],
+  "moving": []
+}

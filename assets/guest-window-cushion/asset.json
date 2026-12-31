@@ -1,0 +1,24 @@
+{
+  "id": "guest-window-cushion",
+  "name": "Thin cushion with teal and green palm leaves, on the window sill",
+  "size": [
+    1.58,
+    0.19,
+    0.035
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-basement 138, 142, 148"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02
+}

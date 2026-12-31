@@ -1,0 +1,23 @@
+{
+  "id": "art-study-trio",
+  "name": "Three small landscapes in one black frame",
+  "size": [
+    0.28,
+    0.02,
+    0.56
+  ],
+  "source": "build.py",
+  "license": "made for this project, picture included. It stands in for a picture that cannot be shown or read",
+  "budget": {
+    "triangles": 4000
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-main 71.5"
+  ],
+  "estimated": [
+    "size"
+  ],
+  "moving": []
+}

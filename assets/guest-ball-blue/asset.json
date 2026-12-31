@@ -1,0 +1,24 @@
+{
+  "id": "guest-ball-blue",
+  "name": "Turquoise exercise ball with fine rings",
+  "size": [
+    0.52,
+    0.52,
+    0.495
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 7500
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-basement 146, 160"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02
+}

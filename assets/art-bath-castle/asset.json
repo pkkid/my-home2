@@ -1,0 +1,23 @@
+{
+  "id": "art-bath-castle",
+  "name": "Drawing of a castle above gardens, white mat, gold rope frame",
+  "size": [
+    0.53,
+    0.03,
+    0.42
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: the owner's wall art, cropped from the video",
+  "budget": {
+    "triangles": 2500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-basement 36, 48"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": []
+}

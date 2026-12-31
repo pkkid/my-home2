@@ -1,0 +1,19 @@
+{
+  "id": "plush-green-moss",
+  "source": "drawn by materials/fabric-suede-cream/make.py",
+  "license": "made for this project",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  },
+  "size_m": [
+    0.55,
+    0.55
+  ],
+  "roughness": 0.95,
+  "normal_strength": 0.8,
+  "texels_per_m": 1862,
+  "sheen": 0.7,
+  "sheen_color": "#8ea184",
+  "sheen_roughness": 0.4
+}

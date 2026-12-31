@@ -26,7 +26,7 @@ const failed = (() => {
   } catch {
     return [];
   }
-})().filter(n => TESTS[n]);
+})().filter(n => TESTS[n] && !TESTS[n].off);
 const again = args.includes('--failed');
 const names = again ? failed : args.filter(a => !a.startsWith('--'));
 if (again && !names.length) {
@@ -35,12 +35,17 @@ if (again && !names.length) {
 }
 if (!full && !names.length) {
   for (const [n, t] of Object.entries(TESTS))
-    console.log(`${n.padEnd(12)} ${t.full === false ? '(not in --full) ' : ''}${t.about}`);
+    console.log(`${n.padEnd(12)} ${t.off ? '(off) ' : t.full === false ? '(not in --full) ' : ''}${t.about}`);
   process.exit(0);
 }
 const wrong = names.filter(n => !TESTS[n]);
 if (wrong.length) {
   console.log(`No such test: ${wrong.join(', ')}. Without a name this lists them.`);
+  process.exit(2);
+}
+const idle = names.filter(n => TESTS[n].off);
+if (idle.length) {
+  for (const n of idle) console.log(`${n} is off: ${TESTS[n].off}.`);
   process.exit(2);
 }
 if (!full && !again && names.length > MOST) {

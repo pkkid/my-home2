@@ -67,7 +67,7 @@ def outside():
              under(prism(garage, SIDING, 9), "garage-left", "garage-right"), under(prism(front_gable(study, 2.0), SIDING, 6), "study-left", "study-right"),
              under(prism(front_gable(bed, 3.6), 2.42, 9), "bedroom-left", "bedroom-right"), under(prism(front_gable((bounds(R_outline_dormer)[0] + t, dormer[1], bounds(R_outline_dormer)[2] - t, 0), 3.0), Z["upper"] + 0.35, 9), "dormer-left", "dormer-right"),
              prism(H["chase"]["plan"], SIDING, H["chase"]["top"]), prism(H["nook"]["plan"], H["nook"]["bottom"], H["nook"]["top"])]
-    stones = prism(Polygon(H["levels"]["basement"]["outline"][0]).buffer(0.03, join_style=2), BELOW, SIDING + 0.001); footing = prism(garage.buffer(-0.02), BELOW, SIDING + 0.001); hearth = prism(H["chase"]["plan"], BELOW, SIDING + 0.001)
+    stones = prism(Polygon(H["levels"]["basement"]["outline"][0]).buffer(0.03, join_style=2), BELOW, SIDING + 0.001); footing = prism(garage.buffer(-0.02), BELOW, SIDING + 0.001); under = wing.buffer(0.03, join_style=2).difference(Polygon(H["levels"]["basement"]["outline"][0]).buffer(0.02, join_style=2)).buffer(-0.01).buffer(0.01); hearth = add([prism(g, BELOW, SIDING + 0.001) for g in getattr(under, "geoms", [under]) if g.area > 0.05 and g.geom_type == "Polygon"])      # under the front of the study, which reaches past the basement. The chimney hangs over the wall
     ridge, gr = R["main-front"]["ridge"]["y"], R["great-front"]["ridge"]["y"]; e0, e1 = R["main-front"]["eave"]["y"], R["main-back"]["eave"]["y"]; g0, g1 = R["great-front"]["eave"]["y"], R["great-back"]["eave"]["y"]
     roofs = [P["main-front"].slab(SX - RAKE, ux1 + RAKE, e0 - EAVE, ridge), P["main-back"].slab(SX - RAKE, ux1 + RAKE, ridge, e1 + EAVE), P["main-back"].slab(ux0 - RAKE, SX, sr["ridge"]["y"], e1 + EAVE), P["garage-right"].over(P["side-front"].slab(ux0 - RAKE, mx_garage + 0.03, sr["eave"]["y"] - 0.2, sr["ridge"]["y"]), -0.05), P["great-front"].slab(ux1 - 0.05, mx1_wing + RAKE, g0 - EAVE, gr), P["great-back"].slab(ux1 - 0.05, mx1_wing + RAKE, gr, g1 + EAVE)]
     foyer = bounds(ROOMS["foyer"]["floor"]); roofs.append(P["great-front"].slab(foyer[0] - 0.05, ux1 + 0.05, g0 - EAVE, foyer[1] - 0.1))      # the porch goes on with the same slope
@@ -100,9 +100,9 @@ def ceiling(r, solid):
     return solid
 
 
-def hole(o, reach=0.03, grow=0.0):
+def hole(o, reach=0.05, grow=0.0):
     """The space an opening takes, a little deeper than its wall."""
-    w, h = o["width"], o["top"] - o["bottom"]; z = Z[o["level"]] + o["bottom"]; pts = [(-w / 2, 0), (w / 2, 0), (w / 2, h), (-w / 2, h)]
+    w, h = o["width"], o["top"] - o["bottom"]; z = Z[o["level"]] + o["bottom"]; a, b = [t - o["bottom"] for t in o.get("tops", [o["top"]] * 2)]; pts = [(-w / 2, 0), (w / 2, 0), (w / 2, b), (-w / 2, a)]      # tops: at the low and at the high end
     d = o["depth"] / 2 + reach; s = mf.Manifold.extrude(mf.CrossSection([np.array(pts)]), 2 * d).translate((0, 0, -d)).rotate((90, 0, 0))
     turn = o.get("angle", 90 if o["wall"] in ("left", "right") else 0)
     return s.rotate((0, 0, turn)).translate((*o["center"], z))

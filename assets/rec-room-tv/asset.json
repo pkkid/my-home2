@@ -1,0 +1,32 @@
+{
+ "id": "rec-room-tv",
+ "name": "Black 55 inch TV with a silver bar below, screen off",
+ "size": [
+  1.23,
+  0.06,
+  0.76
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 4000
+ },
+ "origin": "custom",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 175 to 275"
+ ],
+ "estimated": [
+  "back, underside, exact size"
+ ],
+ "moving": [],
+ "about": "Origin: middle of the lower edge of the back, on the wall",
+ "picture": {
+  "object": "screen",
+  "size": [
+   1.2096,
+   0.6804
+  ]
+ }
+}

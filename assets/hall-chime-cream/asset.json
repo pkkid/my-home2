@@ -1,0 +1,23 @@
+{
+  "id": "hall-chime-cream",
+  "name": "Cream cover of the door chime",
+  "size": [
+    0.131,
+    0.05,
+    0.2
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 1500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-main 62"
+  ],
+  "estimated": [
+    "slots"
+  ],
+  "moving": []
+}

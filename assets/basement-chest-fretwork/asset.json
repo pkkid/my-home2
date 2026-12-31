@@ -1,0 +1,24 @@
+{
+  "id": "basement-chest-fretwork",
+  "name": "Dark chest with carved fretwork over its doors, on tapered legs",
+  "size": [
+    0.95,
+    0.45,
+    0.74
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 26000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-basement 16, 20"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02
+}

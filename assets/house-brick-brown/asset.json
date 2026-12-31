@@ -1,0 +1,26 @@
+{
+ "id": "house-brick-brown",
+ "name": "Brick house with a red brown roof",
+ "size": [
+  16,
+  12.5,
+  8
+ ],
+ "size_tolerance": 2,
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 12000
+ },
+ "origin": "custom",
+ "status": "draft",
+ "seen": [
+  "video-outside 1:37"
+ ],
+ "estimated": [
+  "Invented design. Only place, size, and colors follow the video"
+ ],
+ "moving": [],
+ "opens": [],
+ "seats": []
+}

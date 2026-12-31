@@ -1,0 +1,27 @@
+{
+ "id": "primary-counter-quartz-double",
+ "name": "Counter for two basins, white quartz, splash at the wall",
+ "size": [
+  1.555,
+  0.57,
+  0.13
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 3000
+ },
+ "status": "done",
+ "origin": "floor",
+ "seen": [
+  "video-upstairs 183",
+  "video-upstairs 204"
+ ],
+ "estimated": [
+  "sizes, +/- 0.02"
+ ],
+ "moving": [],
+ "surfaces": {
+  "top": 0.03
+ }
+}

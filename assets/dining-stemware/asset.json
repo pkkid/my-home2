@@ -1,0 +1,24 @@
+{
+  "id": "dining-stemware",
+  "name": "Twelve stemmed glasses in two rows",
+  "size": [
+    0.73,
+    0.22,
+    0.205
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 22000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 12 to 30"
+  ],
+  "estimated": [
+    "exact shapes"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02
+}

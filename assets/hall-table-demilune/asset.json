@@ -1,0 +1,23 @@
+{
+  "id": "hall-table-demilune",
+  "name": "Half-round table of dark cherry",
+  "size": [
+    0.56,
+    0.28,
+    0.7
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 74, video-basement 9"
+  ],
+  "estimated": [
+    "legs"
+  ],
+  "moving": []
+}

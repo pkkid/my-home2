@@ -1,0 +1,24 @@
+{
+ "id": "art-rec-room-constitution",
+ "name": "Old parchment with the opening of the Constitution",
+ "size": [
+  0.68,
+  0.018,
+  0.83
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 1500
+ },
+ "origin": "wall",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 178 to 270"
+ ],
+ "estimated": [
+  "size, depth of the frame"
+ ],
+ "moving": []
+}

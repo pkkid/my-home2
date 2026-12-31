@@ -1,0 +1,33 @@
+{
+  "id": "bedroom-2-tv",
+  "name": "32 inch TV on a wall bracket with a small shelf, screen off",
+  "size": [
+    0.735,
+    0.225,
+    0.747
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4500
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-upstairs 44.5",
+    "video-upstairs 50",
+    "video-upstairs 52"
+  ],
+  "estimated": [
+    "back"
+  ],
+  "moving": [],
+  "about": "Origin: middle of the back on the wall, at the top of the bracket shelf",
+  "picture": {
+    "object": "screen",
+    "size": [
+      0.703,
+      0.399
+    ]
+  }
+}

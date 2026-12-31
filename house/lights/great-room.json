@@ -1,0 +1,129 @@
+{
+ "lights": [
+  {
+   "id": "great-room-fan",
+   "asset": "great-room-fan",
+   "mount": [
+    4.2,
+    5.04,
+    4.409
+   ],
+   "rotation": 0,
+   "room": "great-room",
+   "kind": "fan-light",
+   "position": [
+    4.2,
+    5.04,
+    3.56
+   ],
+   "bulbs": 4,
+   "lumens": 2600,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Nickel fan on a long rod from the vault, five dark blades, four frosted bells",
+   "basis": "measured +/- 0.08"
+  },
+  {
+   "id": "great-room-lamp-brass",
+   "asset": "great-room-lamp-brass",
+   "mount": [
+    6.345,
+    6.46,
+    0.712
+   ],
+   "rotation": 0,
+   "room": "great-room",
+   "kind": "table",
+   "position": [
+    6.345,
+    6.46,
+    1.1219999999999999
+   ],
+   "bulbs": 1,
+   "lumens": 600,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [],
+   "look": "Slim brass lamp with a square tan shade",
+   "basis": "measured +/- 0.08"
+  },
+  {
+   "id": "great-room-lamp-urn",
+   "asset": "great-room-lamp-urn",
+   "mount": [
+    5.93,
+    3.1,
+    0.6
+   ],
+   "rotation": 0,
+   "room": "great-room",
+   "kind": "table",
+   "position": [
+    5.93,
+    3.1,
+    1.06
+   ],
+   "bulbs": 1,
+   "lumens": 700,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [],
+   "look": "Glass urn lamp with a white bell shade",
+   "basis": "measured +/- 0.08"
+  }
+ ],
+ "switches": [
+  {
+   "id": "great-room-switch-fan",
+   "asset": "switch-plate-fan-double",
+   "room": "great-room",
+   "wall": "right",
+   "position": [
+    6.497,
+    3.86,
+    1.26
+   ],
+   "levers": [
+    {
+     "runs": [
+      "great-room-fan"
+     ]
+    },
+    {
+     "runs": "fan"
+    }
+   ],
+   "style": "White double plate, lights and fan",
+   "lights": [
+    "great-room-fan"
+   ]
+  },
+  {
+   "id": "great-room-switch-lamps",
+   "asset": "switch-plate-rocker-single",
+   "room": "great-room",
+   "wall": "right",
+   "position": [
+    6.497,
+    3.86,
+    1.09
+   ],
+   "levers": [
+    {
+     "runs": [
+      "great-room-fan",
+      "great-room-lamp-brass",
+      "great-room-lamp-urn"
+     ]
+    }
+   ],
+   "style": "White rocker below it, all lights of the room",
+   "lights": [
+    "great-room-fan",
+    "great-room-lamp-brass",
+    "great-room-lamp-urn"
+   ]
+  }
+ ]
+}

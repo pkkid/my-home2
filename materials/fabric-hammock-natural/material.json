@@ -1,0 +1,17 @@
+{
+  "id": "fabric-hammock-natural",
+  "about": "Heavy natural cotton of a hammock chair",
+  "source": "drawn by assets/bedrooms-kit/fabrics.py",
+  "license": "made for this project",
+  "size_m": [
+    0.15,
+    0.15
+  ],
+  "roughness": 0.93,
+  "sheen": 0.15,
+  "normal_strength": 0.7,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

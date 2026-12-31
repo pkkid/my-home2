@@ -1,0 +1,24 @@
+{
+  "id": "garage-spade",
+  "name": "Round point shovel with a D handle",
+  "size": [
+    0.21,
+    0.11,
+    1.05
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-outside 142-158"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": [],
+  "size_tolerance": 0.05
+}

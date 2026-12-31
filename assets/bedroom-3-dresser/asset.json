@@ -1,0 +1,27 @@
+{
+  "id": "bedroom-3-dresser",
+  "name": "White dresser with seven framed drawers, round knobs, and a glass top",
+  "size": [
+    1.4,
+    0.46,
+    0.86
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 26000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 104",
+    "video-upstairs 106.5"
+  ],
+  "estimated": [
+    "depth"
+  ],
+  "moving": [],
+  "surfaces": {
+    "top": 0.86
+  }
+}

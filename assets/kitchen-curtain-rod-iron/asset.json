@@ -1,0 +1,24 @@
+{
+ "id": "kitchen-curtain-rod-iron",
+ "name": "Short black curtain rod",
+ "size": [
+  0.894,
+  0.1,
+  0.042
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 3500
+ },
+ "origin": "custom",
+ "status": "done",
+ "seen": [
+  "video-main 133 to 137"
+ ],
+ "estimated": [
+  "size, +/- 0.05"
+ ],
+ "moving": [],
+ "size_tolerance": 0.03
+}

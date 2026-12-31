@@ -1,0 +1,18 @@
+{
+  "id": "fabric-leaf-print",
+  "about": "Cream cloth with an original print of tan and sage leaves",
+  "source": "made for this project (assets/rec-room-kit/materials.py)",
+  "license": "Original work",
+  "size_m": [
+    0.5,
+    0.5
+  ],
+  "sheen": 0.1,
+  "sheen_color": "#d9c9aa",
+  "sheen_roughness": 0.6,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

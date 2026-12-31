@@ -1,0 +1,82 @@
+{
+ "lights": [
+  {
+   "id": "hall-bath-vanity-light",
+   "asset": "sconce-bath-3-bowl-chrome",
+   "mount": [
+    -1.872,
+    5.38,
+    4.838
+   ],
+   "rotation": 0,
+   "room": "hall-bath",
+   "kind": "sconce",
+   "position": [
+    -1.872,
+    5.241,
+    4.838
+   ],
+   "bulbs": 3,
+   "lumens": 1200,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Chrome bar with three frosted bowls",
+   "basis": "not filmed. Place from the plan, style of the primary bath"
+  },
+  {
+   "id": "hall-bath-fan-light",
+   "asset": "light-fan-square-white",
+   "mount": [
+    -2.75,
+    4.4,
+    5.1850000000000005
+   ],
+   "rotation": 0,
+   "room": "hall-bath",
+   "kind": "ceiling",
+   "position": [
+    -2.75,
+    4.4,
+    5.175
+   ],
+   "bulbs": 1,
+   "lumens": 1400,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "White square exhaust fan with a light",
+   "basis": "not filmed. Place from the plan, style of the primary bath"
+  }
+ ],
+ "switches": [
+  {
+   "id": "hall-bath-switch",
+   "asset": "switch-plate-rocker-double",
+   "room": "hall-bath",
+   "wall": "front",
+   "position": [
+    -2.33,
+    3.587,
+    3.918
+   ],
+   "levers": [
+    {
+     "runs": [
+      "hall-bath-vanity-light"
+     ]
+    },
+    {
+     "runs": [
+      "hall-bath-fan-light"
+     ]
+    }
+   ],
+   "style": "rocker, white, two-gang",
+   "lights": [
+    "hall-bath-vanity-light",
+    "hall-bath-fan-light"
+   ]
+  }
+ ]
+}

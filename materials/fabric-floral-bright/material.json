@@ -1,0 +1,17 @@
+{
+ "id": "fabric-floral-bright",
+ "about": "White cotton with large loose flowers in red, pink, and yellow, green leaves, and ink blossoms",
+ "color": "#ffffff",
+ "size_m": [
+  0.66,
+  0.99
+ ],
+ "texels_per_m": 1552,
+ "files": {
+  "color": "color.jpg"
+ },
+ "source": "made for this project (code)",
+ "license": "Original work",
+ "roughness": 0.88,
+ "translucency": 0.35
+}

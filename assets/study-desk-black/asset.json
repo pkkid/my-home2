@@ -1,0 +1,23 @@
+{
+  "id": "study-desk-black",
+  "name": "Dark desk in two parts on black frames",
+  "size": [
+    1.4,
+    0.6,
+    0.74
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 78"
+  ],
+  "estimated": [
+    "depth"
+  ],
+  "moving": []
+}

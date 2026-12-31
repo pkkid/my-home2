@@ -1,0 +1,19 @@
+{
+  "id": "rug-great-room-floral",
+  "note": "Original drawing in the manner of the real rug, made by make.py",
+  "source": "made for this project",
+  "license": "Original work",
+  "size_m": [
+    2.44,
+    3.05
+  ],
+  "texels_per_m": 672,
+  "roughness": 0.95,
+  "sheen": 0.15,
+  "sheen_color": "#d8d8d4",
+  "sheen_roughness": 0.6,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

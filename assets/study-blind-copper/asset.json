@@ -1,0 +1,35 @@
+{
+  "id": "study-blind-copper",
+  "name": "Copper-colored wooden blind",
+  "size": [
+    0.815,
+    0.064,
+    0.13
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 78, 83"
+  ],
+  "estimated": [
+    "height when raised, in the video it is down"
+  ],
+  "moving": [],
+  "covers": {
+    "say": "blind",
+    "kind": "drop",
+    "parts": [
+      "slats",
+      "cords"
+    ],
+    "area": [
+      0.82,
+      1.66
+    ]
+  }
+}

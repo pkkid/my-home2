@@ -13,10 +13,11 @@ export const CHANNELS: Record<string, string> = {
   'stuff-made-here': 'j1VqrHhDte54oLgPG4xpuQ',
   'rudan-brothers': 'YKM1RwsI6nhQrWPbP5MKCA',
 };
-const LIVING = ['mrbeast', 'ryan-trahan', 'tested', 'hacksmith'];
+const USUAL = ['mrbeast', 'ryan-trahan', 'tested', 'hacksmith'];
 export const ROOMS: Record<string, string[]> = {
-  living: LIVING,
-  'bedroom-a': LIVING,
+  usual: USUAL,
+  'great-room': USUAL,
+  'bedroom-2': USUAL,
   'primary-bedroom': ['unprofessional-idiots', 'taskmaster', 'stuff-made-here', 'rudan-brothers'],
 };
 

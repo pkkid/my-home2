@@ -1,0 +1,20 @@
+{
+  "id": "wood-barrel-oak",
+  "about": "Oak staves of a used wine barrel, grain along u",
+  "source": "https://polyhaven.com/a/coated_pine_02, recolored by assets/rec-room-kit/materials.py",
+  "license": "CC0-1.0",
+  "size_m": [
+    0.9,
+    0.9
+  ],
+  "roughness_range": [
+    0.55,
+    0.8
+  ],
+  "normal_strength": 0.7,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}

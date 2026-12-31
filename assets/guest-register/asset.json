@@ -1,0 +1,23 @@
+{
+  "id": "guest-register",
+  "name": "White slot register in a ceiling tile",
+  "size": [
+    0.56,
+    0.13,
+    0.012
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2500
+  },
+  "origin": "ceiling",
+  "status": "done",
+  "seen": [
+    "video-basement 144, 161"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": []
+}

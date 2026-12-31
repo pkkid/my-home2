@@ -1,0 +1,24 @@
+{
+  "id": "wood-cherry-honey",
+  "license": "CC0-1.0",
+  "source": [
+    "materials/wood-mahogany-satin, recolored",
+    "https://polyhaven.com/a/walnut_veneer_02, stained by materials/wood-walnut-espresso/make.py, stained by materials/fish-orange/make.py"
+  ],
+  "about": "Honey colored cherry, satin varnish",
+  "size_m": [
+    0.6,
+    0.6
+  ],
+  "normal_strength": 0.3,
+  "roughness_range": [
+    0.26,
+    0.42
+  ],
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  },
+  "dyed": "#96501f"
+}

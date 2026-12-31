@@ -1,0 +1,23 @@
+{
+  "id": "great-room-tray",
+  "name": "Oval cream tray with gold handles",
+  "size": [
+    0.309,
+    0.23,
+    0.066
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "status": "done",
+  "seen": [
+    "video-main 95-133"
+  ],
+  "estimated": [
+    "exact size"
+  ],
+  "moving": [],
+  "size_tolerance": 0.05
+}

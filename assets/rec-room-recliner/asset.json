@@ -1,0 +1,39 @@
+{
+ "id": "rec-room-recliner",
+ "name": "Wide recliner in taupe suede cloth",
+ "size": [
+  0.941,
+  0.887,
+  1.044
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 26000
+ },
+ "origin": "floor",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 175 to 275"
+ ],
+ "estimated": [
+  "back, underside, exact size"
+ ],
+ "moving": [],
+ "seats": [
+  {
+   "position": [
+    0,
+    -0.14,
+    0.47
+   ],
+   "facing": 0,
+   "eye": 1.16,
+   "stand": [
+    0,
+    -0.85
+   ]
+  }
+ ]
+}

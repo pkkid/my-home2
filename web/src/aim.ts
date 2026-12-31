@@ -41,12 +41,12 @@ export interface Parts {
   camera: THREE.PerspectiveCamera;
   controls: Controls;
   chase: Chase;
-  hide: Hide;
-  signs: Signs;
-  closet: Closet;
-  race: Race;
-  book: LogBook;
-  throwing: Throwing;
+  hide: Hide | null;
+  signs: Signs | null;
+  closet: Closet | null;
+  race: Race | null;
+  book: LogBook | null;
+  throwing: Throwing | null;
   mover: () => Furniture | null;
 }
 
@@ -180,13 +180,13 @@ export class Aim {
     const { target, game } = this;
     $('dot').classList.toggle('on', !!target && !target.silent?.());
     const own = target ? null : this.own();
-    const places = world.carry.held && !throwing.on && !world.carry.busy && !game && this.free;
+    const places = world.carry.held && !throwing?.on && !world.carry.busy && !game && this.free;
     const lands = places ? world.putting.land(this.ray, player.yaw, true) : world.putting.land(NOWHERE, 0);
     this.sight();
     this.lean = (!!game?.lean || !!world.corn?.game?.leans) && !calm;
     this.second = this.other(pc);
     if (touch) this.label(lands);
-    const say = this.now(own) + (throwing.on ? '' : this.puts(own, lands)) + this.throws();
+    const say = this.now(own) + (throwing?.on ? '' : this.puts(own, lands)) + this.throws();
     this.prompt((say || this.rest()) + this.score(own));
   }
 
@@ -196,11 +196,11 @@ export class Aim {
     const { desks, headset, chess, boards, closeup, lock, scope } = this.parts.world;
     if (desks.busy) return touch ? '' : desks.keys.map(([k, what]) => `<kbd>${k}</kbd>${what}`).join(''); // at a PC, only its own keys count
     if (headset.on) return '';
-    if (signs.line) return signs.line;
+    if (signs?.line) return signs.line;
     if (chess?.busy) return chess.line;
     if (boards.busy) return boards.line;
     if (closeup?.busy) return closeup.line;
-    if (book.busy) return '';
+    if (book?.busy) return '';
     if (lock.busy) return lock.line;
     if (!scope.on || scope.action.silent!()) return scope.on ? '' : null;
     return touch ? 'Pinch to look closer' : `<kbd>E</kbd>${scope.action.label()}<kbd>Wheel</kbd>look closer`;
@@ -229,7 +229,7 @@ export class Aim {
     ray.direction.set(0, 0, -1).transformDirection(camera.matrixWorld);
     const seen = this.free ? world.picker.aim(ray, 6) : null;
     const game = (this.game = world.tool ? null : world.dartroom.dart(seen));
-    const person = hide.target(ray) ?? signs.target(ray);
+    const person = hide?.target(ray) ?? signs?.target(ray) ?? null;
     this.target = null;
     if (person) this.target = person;
     else if (game) {
@@ -286,13 +286,13 @@ export class Aim {
     const { take } = target ?? {};
     if (take && take !== world.carry.held)
       return { label: `Take the ${take.cfg.say}`, use: () => void world.carry.take(take) };
-    if (closet.action) return closet.action;
+    if (closet?.action) return closet.action;
     const also = target ? target.also?.() : world.tool ? null : (world.corn?.action ?? world.carry.action)?.also?.();
     if (also) return also;
     if (pc && target !== pc) return { label: pc.label(), use: pc.use };
     if (world.mower?.riding && world.mower.stuck)
       return { label: 'Pull the mower free', use: () => void world.mower!.pull() };
-    return race.offer;
+    return race?.offer ?? null;
   }
 
   // ------------------------------------------------ what the prompt says
@@ -356,13 +356,13 @@ export class Aim {
       const stands = this.sits && !this.game && !carry.busy && !(this.target ?? (own as Usable | null))?.silent?.();
       return stands ? q(training.on || world.swings.on ? 'Get off' : 'Get up') : '';
     }
-    if (!lands) return putting.looking || throwing.on ? '' : line('There is no room for it here');
+    if (!lands) return putting.looking || throwing?.on ? '' : line('There is no room for it here');
     return q(lands.home ? 'Put it back' : putting.cupped ? 'Put it in the cup holder' : 'Put it down here');
   }
 
   private throws() {
     const { world, throwing } = this.parts;
-    if (world.carry.held && !this.game) return throwing.hint || world.recital.ukulele!.hint;
+    if (world.carry.held && !this.game) return throwing?.hint || world.recital.ukulele?.hint || '';
     return line(world.putting.back && 'Nobody could reach it there, so it is back beside you');
   }
 
@@ -381,7 +381,7 @@ export class Aim {
   private score(own: Aiming) {
     const { world, signs, race, book } = this.parts;
     const s =
-      own && world.corn?.action ? world.corn.game!.note : signs.small || training.note || race.note || book.hint;
+      own && world.corn?.action ? world.corn.game!.note : signs?.small || training.note || race?.note || book?.hint;
     return s ? `<small>${s}</small>` : '';
   }
 

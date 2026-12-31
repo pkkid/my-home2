@@ -1,0 +1,23 @@
+{
+  "id": "hall-bench-dark",
+  "name": "Low dark wooden bench",
+  "size": [
+    0.95,
+    0.25,
+    0.43
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-basement 1"
+  ],
+  "estimated": [
+    "legs"
+  ],
+  "moving": []
+}

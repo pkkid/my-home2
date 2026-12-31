@@ -1,0 +1,24 @@
+{
+  "id": "basement-bath-towel-ring",
+  "name": "Dark bronze towel ring with a teal hand towel",
+  "size": [
+    0.2,
+    0.09,
+    0.42
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-basement 40, 48"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": [],
+  "size_tolerance": 0.03
+}

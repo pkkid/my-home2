@@ -1,0 +1,56 @@
+{
+ "lights": [
+  {
+   "id": "bedroom-2-fan",
+   "asset": "fan-white-5blade-bowl",
+   "mount": [
+    0.18,
+    6.1,
+    5.1850000000000005
+   ],
+   "rotation": 0,
+   "room": "bedroom-2",
+   "kind": "fan-light",
+   "position": [
+    0.18,
+    6.1,
+    4.915
+   ],
+   "bulbs": 1,
+   "lumens": 1600,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "White fan with five blades and a frosted bowl",
+   "basis": "middle of the room +/- 0.15",
+   "layer": "bedroom-2-ceiling"
+  }
+ ],
+ "switches": [
+  {
+   "id": "bedroom-2-switch",
+   "asset": "switch-plate-fan-double",
+   "room": "bedroom-2",
+   "wall": "front",
+   "position": [
+    -0.42,
+    4.453,
+    3.918
+   ],
+   "levers": [
+    {
+     "runs": [
+      "bedroom-2-fan"
+     ]
+    },
+    {
+     "runs": "fan"
+    }
+   ],
+   "style": "white double plate",
+   "lights": [
+    "bedroom-2-fan"
+   ]
+  }
+ ]
+}

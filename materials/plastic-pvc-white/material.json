@@ -1,0 +1,13 @@
+{
+ "id": "plastic-pvc-white",
+ "note": "White PVC pipe",
+ "source": "made for this project",
+ "license": "Original work",
+ "color": "#dcdbd5",
+ "roughness": 0.35,
+ "metallic": 0,
+ "size_m": [
+  1,
+  1
+ ]
+}

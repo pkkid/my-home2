@@ -1,0 +1,23 @@
+{
+ "id": "art-primary-flower",
+ "name": "Canvas, a large painted flower on pink",
+ "size": [
+  0.405,
+  0.03,
+  0.405
+ ],
+ "source": "build.py",
+ "license": "frame made for this project. picture: cut from the owner's video, see docs/wall-art.md",
+ "budget": {
+  "triangles": 9000
+ },
+ "status": "done",
+ "origin": "wall",
+ "seen": [
+  "video-upstairs 140"
+ ],
+ "estimated": [
+  "sizes, +/- 0.02"
+ ],
+ "moving": []
+}

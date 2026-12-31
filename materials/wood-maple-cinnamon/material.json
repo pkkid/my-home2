@@ -1,0 +1,21 @@
+{
+ "id": "wood-maple-cinnamon",
+ "source": "https://polyhaven.com/a/cherry_veneer, stained by materials/paint-furniture-graphite/make.py",
+ "license": "CC0-1.0",
+ "size_m": [
+  0.3,
+  0.3
+ ],
+ "roughness_range": [
+  0.28,
+  0.46
+ ],
+ "normal_strength": 0.35,
+ "files": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "roughness": "roughness.jpg"
+ },
+ "about": "Maple in a cinnamon brown stain",
+ "dyed": "#6f472f"
+}

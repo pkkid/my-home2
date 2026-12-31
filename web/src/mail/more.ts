@@ -726,7 +726,7 @@ export const MORE: Record<string, (g: G, w: number, h: number, seed: number) => 
   }),
   school: letter({
     paper: '#f4efd9',
-    from: ['Mild Suburbia School', 'Office of Good Tries'],
+    from: ['Town School', 'Office of Good Tries'],
     logo: book,
     tint: '#27465a',
     window: false,
@@ -781,7 +781,7 @@ export const MORE: Record<string, (g: G, w: number, h: number, seed: number) => 
   photos: (g, w, h, s) => {
     paper(g, '#cfae7c', w, h, s);
     fill(g, '#fbfbf6', 38, 56, 92, 36);
-    many(g, ['THE NEIGHBORS', 'THIS HOUSE', 'MILD SUBURBIA'], 44, 67, 7, { size: 5.4, font: PLAIN });
+    many(g, ['THE NEIGHBORS', 'THIS HOUSE', 'THIS TOWN'], 44, 67, 7, { size: 5.4, font: PLAIN });
     g.save();
     g.translate(14, h - 14);
     g.rotate(-0.03);

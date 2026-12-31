@@ -1,0 +1,23 @@
+{
+  "id": "great-room-lamp-urn",
+  "name": "Table lamp with a clear glass urn on silver, white bell shade",
+  "size": [
+    0.38,
+    0.38,
+    0.755
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 14000
+  },
+  "status": "done",
+  "seen": [
+    "video-main 95-133"
+  ],
+  "estimated": [
+    "foot, half hidden",
+    "harp and socket"
+  ],
+  "moving": []
+}

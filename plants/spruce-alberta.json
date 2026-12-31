@@ -1,0 +1,124 @@
+{
+ "garden": true,
+ "name": "Dwarf Alberta spruce, a tight cone",
+ "seed": 77,
+ "bark": "bark-spruce",
+ "gloss": 0.35,
+ "form": {
+  "step": 0.07,
+  "stem_radius": 0.028,
+  "tip": 0.002,
+  "pipe": 2.7,
+  "bark_m": 0.4,
+  "heart": 0.4,
+  "dense": 0.6,
+  "paths": [
+   {
+    "id": "t",
+    "points": [
+     [
+      0,
+      0,
+      -0.03
+     ],
+     [
+      0.01,
+      0,
+      0.6
+     ],
+     [
+      -0.01,
+      0.01,
+      1.2
+     ],
+     [
+      0,
+      0,
+      1.8
+     ]
+    ]
+   }
+  ],
+  "clouds": [
+   {
+    "kind": "turned",
+    "points": 6000,
+    "base": 0.08,
+    "top": 1.9,
+    "radius": 0.52,
+    "profile": [
+     0.95,
+     1,
+     0.86,
+     0.7,
+     0.52,
+     0.34,
+     0.08
+    ],
+    "shell": 0.42,
+    "lumps": 0.05
+   }
+  ],
+  "fill": {
+   "reach": 0.5,
+   "kill": 0.072,
+   "momentum": 0.45,
+   "rise": 0.12,
+   "wiggle": 0.1
+  }
+ },
+ "sprigs": [
+  {
+   "type": "comb",
+   "cells": [
+    "spruce-comb-1",
+    "spruce-comb-2"
+   ],
+   "star": "spruce-end",
+   "star_new": "spruce-end-new",
+   "twig": 0.085,
+   "side": 4,
+   "needle": 0.017,
+   "fresh": 0.45,
+   "tint": [
+    0.75,
+    0.92,
+    0.42
+   ],
+   "star_tint": [
+    0.9,
+    1.0,
+    0.7
+   ],
+   "spacing": 0.05,
+   "max_radius": 0.006,
+   "twig_angle": 40,
+   "reach_up": 0.45,
+   "reach_out": 0.6,
+   "light_out": 0.15,
+   "variants": 4,
+   "sizes": [
+    0.8,
+    1.15
+   ]
+  }
+ ],
+ "sway": {
+  "trunk": 0.004,
+  "limb": 0.012,
+  "side": 0.012,
+  "leaf": 0.0,
+  "speed": 0.5
+ },
+ "steps": {
+  "lod": [
+   1.6,
+   6
+  ],
+  "thin": [
+   7,
+   30,
+   0.25
+  ]
+ }
+}

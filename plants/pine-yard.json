@@ -1,0 +1,57 @@
+{
+ "note": "Pine beside the drive: open below, a broad irregular crown",
+ "form": "conifer",
+ "habit": "pine",
+ "seed": 72,
+ "bark": "bark-furrowed-gray",
+ "height": 9.2,
+ "trunk_radius": 0.15,
+ "branches": {
+  "from": 1.7,
+  "gap": 0.62,
+  "ring": 5,
+  "between": 2,
+  "length": 3.0,
+  "profile": [
+   0.7,
+   1,
+   1,
+   0.92,
+   0.78,
+   0.55,
+   0.25
+  ],
+  "pitch": [
+   -4,
+   40
+  ],
+  "side_gap": 0.17
+ },
+ "steps": {
+  "lod": [
+   6,
+   22
+  ],
+  "thin": [
+   8,
+   56,
+   0.3
+  ]
+ },
+ "sway": {
+  "trunk": 0.014,
+  "limb": 0.02,
+  "side": 0.022,
+  "leaf": 0.35,
+  "speed": 0.3
+ },
+ "stubs": 10,
+ "wood_mid": 0.03,
+ "wood_far": 0.055,
+ "gloss": 0.6,
+ "under": [
+  1.3,
+  1.35,
+  1.7
+ ]
+}

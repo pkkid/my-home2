@@ -1,0 +1,43 @@
+{
+  "id": "bedroom-3-nightstand",
+  "name": "White nightstand with one drawer, an open shelf, and a glass top",
+  "size": [
+    0.46,
+    0.38,
+    0.62
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 8000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 85",
+    "video-upstairs 90",
+    "video-upstairs 92"
+  ],
+  "estimated": [
+    "height"
+  ],
+  "moving": [],
+  "surfaces": {
+    "top": 0.62
+  },
+  "shelves": [
+    {
+      "name": "low",
+      "z": 0.116,
+      "min": [
+        -0.17,
+        -0.14
+      ],
+      "max": [
+        0.17,
+        0.15
+      ],
+      "clear": 0.28
+    }
+  ]
+}

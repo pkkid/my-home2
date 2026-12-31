@@ -1,0 +1,24 @@
+{
+  "id": "entry-cabinet-butcher",
+  "name": "Small white cabinet with a butcher block top",
+  "size": [
+    0.47,
+    0.57,
+    0.913
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 3000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-main 188 to 242"
+  ],
+  "estimated": [
+    "exact sizes, hidden sides"
+  ],
+  "moving": [],
+  "size_tolerance": 0.03
+}

@@ -1,0 +1,195 @@
+{
+ "room": "closet-guest",
+ "items": [
+  {
+   "id": "closet-guest-bookcase",
+   "asset": "closet-guest-bookcase",
+   "position": [
+    -5.05,
+    1.655,
+    -2.638
+   ],
+   "rotation": 90,
+   "size": [
+    0.95,
+    0.28,
+    1.12
+   ],
+   "look": "Low oak bookcase, beside the door to the bath instead of right in front of it",
+   "seen": "B 68, 72",
+   "basis": "estimate +/- 0.1"
+  },
+  {
+   "id": "closet-guest-books",
+   "asset": "books-row-three",
+   "position": [
+    -5.052,
+    1.4,
+    -1.878
+   ],
+   "rotation": 90,
+   "size": [
+    0.125,
+    0.148,
+    0.205
+   ],
+   "look": "Books",
+   "seen": "",
+   "basis": "estimate +/- 0.1",
+   "on": "closet-guest-bookcase",
+   "touches": [
+    "closet-guest-bookcase"
+   ]
+  },
+  {
+   "id": "closet-guest-box",
+   "asset": "towels-folded-stack-beige",
+   "position": [
+    -5.05,
+    1.83,
+    -2.398
+   ],
+   "rotation": 90,
+   "size": [
+    0.342,
+    0.287,
+    0.131
+   ],
+   "look": "Tidy box",
+   "seen": "",
+   "basis": "ours",
+   "on": "closet-guest-bookcase",
+   "touches": [
+    "closet-guest-bookcase"
+   ]
+  },
+  {
+   "id": "closet-guest-books-2",
+   "asset": "books-flat-stack",
+   "position": [
+    -5.052,
+    1.75,
+    -1.878
+   ],
+   "rotation": 85,
+   "size": [
+    0.23,
+    0.17,
+    0.112
+   ],
+   "look": "Books",
+   "seen": "",
+   "basis": "estimate +/- 0.1",
+   "on": "closet-guest-bookcase",
+   "touches": [
+    "closet-guest-bookcase"
+   ]
+  },
+  {
+   "id": "closet-guest-plant",
+   "asset": "picture-frame-tabletop-fern",
+   "position": [
+    -5.042,
+    1.45,
+    -1.518
+   ],
+   "rotation": 90,
+   "size": [
+    0.16,
+    0.06,
+    0.21
+   ],
+   "look": "Small framed leaf print",
+   "seen": "",
+   "basis": "estimate +/- 0.1",
+   "on": "closet-guest-bookcase",
+   "touches": [
+    "closet-guest-bookcase"
+   ]
+  },
+  {
+   "id": "closet-guest-basket",
+   "asset": "basket-woven",
+   "position": [
+    -5.05,
+    1.86,
+    -1.518
+   ],
+   "rotation": 90,
+   "size": [
+    0.367,
+    0.27,
+    0.238
+   ],
+   "look": "Basket",
+   "seen": "",
+   "basis": "estimate +/- 0.1",
+   "on": "closet-guest-bookcase",
+   "touches": [
+    "closet-guest-bookcase"
+   ]
+  },
+  {
+   "id": "closet-guest-shelf",
+   "asset": "closet-rod-shelf-94",
+   "position": [
+    -5.022,
+    0.685,
+    -1.039
+   ],
+   "rotation": 90,
+   "size": [
+    0.941,
+    0.34,
+    0.146
+   ],
+   "look": "White wire shelf with a rod",
+   "seen": "B 74",
+   "basis": "estimate +/- 0.1",
+   "mount": [
+    -5.192,
+    0.685,
+    -2.638
+   ]
+  },
+  {
+   "id": "closet-guest-clothes",
+   "asset": "clothes-row-bedroom-b",
+   "position": [
+    -4.9083,
+    0.6536,
+    -1.631
+   ],
+   "rotation": 0,
+   "size": [
+    0.4,
+    0.482,
+    0.643
+   ],
+   "look": "A few shirts on hangers",
+   "seen": "B 74",
+   "basis": "estimate +/- 0.1",
+   "mount": [
+    -4.907,
+    0.66,
+    -0.9929999999999999
+   ],
+   "solid": false
+  }
+ ],
+ "art": [],
+ "inside": [],
+ "finishes": {
+  "walls": {
+   "front": "#b9b2a3",
+   "back": "#b9b2a3",
+   "left": "#b9b2a3",
+   "right": "#b9b2a3"
+  },
+  "ceiling": "#efede8",
+  "floor_material": "floor-plank-pine-knotty"
+ },
+ "trim": {
+  "baseboard": 0.09
+ }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "garage-loppers",
+  "name": "Two long loppers on hooks, red and orange grips",
+  "size": [
+    0.32,
+    0.08,
+    0.655
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 5000
+  },
+  "origin": "custom",
+  "status": "done",
+  "seen": [
+    "video-outside 142-158"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": [],
+  "size_tolerance": 0.05
+}

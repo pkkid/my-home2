@@ -1,0 +1,23 @@
+{
+  "id": "art-basement-falls",
+  "name": "Small dark picture of a waterfall, white frame",
+  "size": [
+    0.29,
+    0.03,
+    0.25
+  ],
+  "source": "build.py",
+  "license": "frame made for this project. Picture: made for this project",
+  "budget": {
+    "triangles": 2500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-basement 12, 24"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": []
+}

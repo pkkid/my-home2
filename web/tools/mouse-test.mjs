@@ -38,14 +38,14 @@ await Promise.all(
         await wait(150);
         return Math.abs((await yaw()) - a) > 0.05;
       };
-      await page.goto(`${base}${path}?scene=living&webgl`);
+      await page.goto(`${base}${path}?webgl`);
       await page.waitForFunction(() => window.lab || window.labError, null, { timeout: 240000 });
       check('no hint on the start screen', (await hint()) === '', await hint());
       await page.click('#enter');
       await wait(400);
       check('entering takes the mouse', (await locked()) && (await hint()) === '');
       check('moving looks around, no button pressed', await moves());
-      if (path === '/') {
+      if (path === '/' && (await page.isVisible('#needsbutton'))) {
         const a = await yaw();
         const big = () => page.evaluate(() => document.getElementById('needs').classList.contains('up'));
         await page.keyboard.press('Tab');

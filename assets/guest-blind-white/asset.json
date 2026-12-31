@@ -1,0 +1,35 @@
+{
+  "id": "guest-blind-white",
+  "name": "White two-inch blind for the wide window, raised",
+  "size": [
+    1.6,
+    0.055,
+    0.125
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-basement 138, 150"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": [],
+  "covers": {
+    "say": "blind",
+    "kind": "drop",
+    "parts": [
+      "slats",
+      "cords"
+    ],
+    "area": [
+      1.626,
+      1.219
+    ]
+  }
+}

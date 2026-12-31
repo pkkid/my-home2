@@ -1,0 +1,17 @@
+{
+  "id": "fabric-mesh-gray",
+  "about": "Gray sports mesh",
+  "source": "drawn by assets/bedrooms-kit/fabrics.py",
+  "license": "made for this project",
+  "size_m": [
+    0.06,
+    0.06
+  ],
+  "roughness": 0.85,
+  "sheen": 0.1,
+  "normal_strength": 0.7,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "art-great-room-sunset",
+  "color": "#ffffff",
+  "roughness": 0.6,
+  "metallic": 0,
+  "size_m": [
+    0.93,
+    0.89
+  ],
+  "texels_per_m": 1024,
+  "files": {
+    "color": "color.jpg"
+  },
+  "source": "drawn by make.py as a stand-in for the real print",
+  "license": "made for this project"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "velvet-rose",
+  "about": "Dusty rose velvet",
+  "source": "drawn by assets/bedrooms-kit/fabrics.py",
+  "license": "made for this project",
+  "size_m": [
+    0.3,
+    0.3
+  ],
+  "roughness": 0.82,
+  "sheen": 0.35,
+  "sheen_color": "#efc9ce",
+  "sheen_roughness": 0.35,
+  "normal_strength": 0.45,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

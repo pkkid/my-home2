@@ -1,0 +1,25 @@
+{
+  "id": "bedroom-2-pixel-parrot",
+  "name": "Parrot of small square bricks on a stand, own design",
+  "size": [
+    0.3,
+    0.1,
+    0.42
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 26000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-upstairs 40",
+    "video-upstairs 42"
+  ],
+  "estimated": [
+    "our own picture"
+  ],
+  "moving": [],
+  "size_tolerance": 0.05
+}

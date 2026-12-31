@@ -1,0 +1,16 @@
+{
+ "id": "fabric-coral-medallion",
+ "about": "Cream cotton duck printed with coral medallions",
+ "color": "#ffffff",
+ "size_m": [
+  0.44,
+  0.44
+ ],
+ "texels_per_m": 2327,
+ "files": {
+  "color": "color.jpg"
+ },
+ "source": "made for this project (code)",
+ "license": "Original work",
+ "roughness": 0.9
+}

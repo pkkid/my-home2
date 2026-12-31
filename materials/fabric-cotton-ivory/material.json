@@ -1,0 +1,16 @@
+{
+  "id": "fabric-cotton-ivory",
+  "source": "drawn by materials/fabric-suede-cream/make.py",
+  "license": "made for this project",
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  },
+  "size_m": [
+    0.25,
+    0.25
+  ],
+  "roughness": 0.9,
+  "normal_strength": 1.0,
+  "texels_per_m": 4096
+}

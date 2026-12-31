@@ -742,7 +742,7 @@ export const paid = (
 export const to = (g: G, x: number, y: number, name: string, hand = false, color = hand ? '#26324f' : '#222') =>
   many(
     g,
-    hand ? [name, 'The house with the porch', 'Mild Suburbia'] : [name, 'THIS HOUSE', 'MILD SUBURBIA'],
+    hand ? [name, 'The house with the porch', 'This Town'] : [name, 'THIS HOUSE', 'THIS TOWN'],
     x,
     y,
     hand ? 9.5 : 5.4,

@@ -1,0 +1,110 @@
+{
+ "lights": [
+  {
+   "id": "primary-lamp-closet-side",
+   "asset": "primary-lamp-bronze-bell",
+   "mount": [
+    -7.609,
+    3.9,
+    3.278
+   ],
+   "rotation": 90,
+   "room": "primary-bedroom",
+   "kind": "table",
+   "position": [
+    -7.609,
+    3.9,
+    3.778
+   ],
+   "bulbs": 1,
+   "lumens": 700,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [],
+   "look": "Dark bronze, bell shade with small twigs",
+   "basis": "measured +/- 0.05"
+  },
+  {
+   "id": "primary-lamp-window-side",
+   "asset": "primary-lamp-bronze-bell",
+   "mount": [
+    -7.609,
+    6.5,
+    3.278
+   ],
+   "rotation": 90,
+   "room": "primary-bedroom",
+   "kind": "table",
+   "position": [
+    -7.609,
+    6.5,
+    3.778
+   ],
+   "bulbs": 1,
+   "lumens": 700,
+   "color": "#ffd9b0",
+   "at_lamp": true,
+   "on_at": [],
+   "look": "Dark bronze, bell shade with small twigs",
+   "basis": "measured +/- 0.05"
+  },
+  {
+   "id": "primary-fan",
+   "asset": "primary-fan-washed",
+   "mount": [
+    -5.97,
+    5.157,
+    6.056
+   ],
+   "rotation": 0,
+   "room": "primary-bedroom",
+   "kind": "fan-light",
+   "position": [
+    -5.97,
+    5.157,
+    5.318
+   ],
+   "bulbs": 0,
+   "lumens": 0,
+   "color": "#ffd9b0",
+   "at_lamp": false,
+   "on_at": [],
+   "look": "Pewter, five gray washed blades, no lamp",
+   "basis": "measured +/- 0.05"
+  }
+ ],
+ "switches": [
+  {
+   "id": "primary-switch",
+   "asset": "switch-plate-toggle-toggle-rocker",
+   "room": "primary-bedroom",
+   "wall": "right",
+   "position": [
+    -4.122,
+    3.56,
+    3.888
+   ],
+   "levers": [
+    {
+     "runs": [
+      "primary-lamp-closet-side"
+     ]
+    },
+    {
+     "runs": [
+      "primary-lamp-window-side"
+     ]
+    },
+    {
+     "runs": "fan"
+    }
+   ],
+   "style": "white triple plate",
+   "lights": [
+    "primary-lamp-closet-side",
+    "primary-lamp-window-side",
+    "primary-fan"
+   ]
+  }
+ ]
+}

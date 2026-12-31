@@ -1,0 +1,19 @@
+{
+  "id": "plush-pink-leopard",
+  "about": "Pink plush blanket with small spots pressed in",
+  "source": "drawn by assets/bedrooms-kit/fabrics.py",
+  "license": "made for this project",
+  "size_m": [
+    0.5,
+    0.5
+  ],
+  "roughness": 0.95,
+  "sheen": 0.5,
+  "sheen_color": "#f9dbe4",
+  "sheen_roughness": 0.5,
+  "normal_strength": 0.7,
+  "files": {
+    "color": "color.jpg",
+    "normal": "normal.jpg"
+  }
+}

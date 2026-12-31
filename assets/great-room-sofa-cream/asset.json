@@ -1,0 +1,51 @@
+{
+  "id": "great-room-sofa-cream",
+  "name": "Deep cream sofa with two seats",
+  "size": [
+    2.12,
+    1.02,
+    0.9
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 26000
+  },
+  "status": "done",
+  "seen": [
+    "video-main 95-133"
+  ],
+  "estimated": [
+    "exact size"
+  ],
+  "moving": [],
+  "size_tolerance": 0.05,
+  "seats": [
+    {
+      "position": [
+        -0.45,
+        -0.15,
+        0.45
+      ],
+      "facing": 0,
+      "eye": 1.14,
+      "stand": [
+        -0.45,
+        -0.85
+      ]
+    },
+    {
+      "position": [
+        0.45,
+        -0.15,
+        0.45
+      ],
+      "facing": 0,
+      "eye": 1.14,
+      "stand": [
+        0.45,
+        -0.85
+      ]
+    }
+  ]
+}

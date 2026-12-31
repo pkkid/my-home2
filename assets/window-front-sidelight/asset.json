@@ -1,0 +1,19 @@
+{
+  "id": "window-front-sidelight",
+  "name": "Brown panel beside the front door with five narrow panes",
+  "size": [
+    0.3050000071525574,
+    0.05700000002980232,
+    1.9500000476837158
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 4000
+  },
+  "origin": "custom",
+  "seen": "video-main 47, 58 to 61, video-outside 9 to 10",
+  "estimated": "height of the glass",
+  "moving": [],
+  "status": "done"
+}

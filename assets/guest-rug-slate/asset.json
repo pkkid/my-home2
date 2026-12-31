@@ -1,0 +1,24 @@
+{
+  "id": "guest-rug-slate",
+  "name": "Soft dark slate rug",
+  "size": [
+    1.7,
+    0.6,
+    0.016
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 6000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-basement 138, 146"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02
+}

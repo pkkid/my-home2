@@ -1,0 +1,24 @@
+{
+  "id": "art-entry-abstract",
+  "name": "Tall abstract, black frame",
+  "size": [
+    0.48,
+    0.026,
+    0.76
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 2500
+  },
+  "origin": "wall",
+  "status": "done",
+  "seen": [
+    "video-main 188 to 242"
+  ],
+  "estimated": [
+    "exact sizes, hidden sides"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02
+}

@@ -1,0 +1,24 @@
+{
+ "id": "rec-room-bar-cart",
+ "name": "Narrow pine cart with a black tray and two wine racks",
+ "size": [
+  0.36,
+  0.39,
+  0.82
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 12000
+ },
+ "origin": "floor",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 175 to 275"
+ ],
+ "estimated": [
+  "back, underside, exact size"
+ ],
+ "moving": []
+}

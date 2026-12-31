@@ -1,0 +1,24 @@
+{
+  "id": "basement-bath-sink",
+  "name": "Small sink: white ceramic top with a bowed front on a dark wood cabinet",
+  "size": [
+    0.64,
+    0.5,
+    0.845
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 14000
+  },
+  "origin": "floor",
+  "status": "done",
+  "seen": [
+    "video-basement 36, 40, 44"
+  ],
+  "estimated": [
+    "sizes, from doors and outlet plates in the same frames"
+  ],
+  "moving": [],
+  "size_tolerance": 0.02
+}

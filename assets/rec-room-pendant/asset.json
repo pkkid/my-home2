@@ -1,0 +1,24 @@
+{
+ "id": "rec-room-pendant",
+ "name": "Square zinc lantern on a chain",
+ "size": [
+  0.196,
+  0.196,
+  0.457
+ ],
+ "source": "build.py",
+ "license": "made for this project",
+ "budget": {
+  "triangles": 9000
+ },
+ "origin": "ceiling",
+ "status": "done",
+ "size_tolerance": 0.02,
+ "seen": [
+  "video-basement 175 to 275"
+ ],
+ "estimated": [
+  "back, underside, exact size"
+ ],
+ "moving": []
+}

@@ -1,0 +1,19 @@
+{
+  "id": "window-block-white",
+  "name": "Glass block window of the guest room with white trim",
+  "size": [
+    0.9570000171661377,
+    0.30799999833106995,
+    0.550000011920929
+  ],
+  "source": "build.py",
+  "license": "made for this project",
+  "budget": {
+    "triangles": 9000
+  },
+  "origin": "custom",
+  "seen": "video-basement 140, video-outside 130",
+  "estimated": "trim",
+  "moving": [],
+  "status": "done"
+}

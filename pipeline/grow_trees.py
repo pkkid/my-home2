@@ -378,7 +378,15 @@ FORMS = {"crown": crown, "conifer": conifer, "fern": fern}
 
 def grow_form(pid, cfg, rng, out, arrays):
     if cfg["form"] == "grove": from woods import grove; return grove(pid, cfg, out, arrays)
-    leaves, parts = FORMS[cfg["form"]](cfg, rng, out, arrays); extras(cfg, out); report(pid, out, f"{leaves} leaves or sprays, {parts} branch parts")
+    leaves, parts = FORMS[cfg["form"]](cfg, rng, out, arrays); tinted(cfg, out, arrays); extras(cfg, out); report(pid, out, f"{leaves} leaves or sprays, {parts} branch parts")
+
+
+def tinted(cfg, out, arrays):
+    """tint: three numbers that the color of every leaf is multiplied with, for garden kinds of another color."""
+    if "tint" not in cfg: return
+    for b in out["batches"]:
+        for d in range(3):
+            k = f"{b['name']}.lod{d}.color"; v = arrays[k]; a, s = v if isinstance(v, tuple) else (v, None); top = np.iinfo(a.dtype).max if a.dtype.kind in "iu" else np.inf; c = np.array(a, float); c[:, :3] = c[:, :3] * cfg["tint"]; grow = max(1.0, c.max() / top) if s else 1.0; c = np.clip(c / grow, 0, top); c = (np.round(c) if a.dtype.kind in "iu" else c).astype(a.dtype); arrays[k] = (c, s * grow) if s else c
 
 
 def extras(cfg, out):
