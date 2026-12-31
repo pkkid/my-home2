@@ -838,7 +838,7 @@
    "id": "dinette-table",
    "asset": "kitchen-dinette-table",
    "position": [
-    0.45,
+    0.75,
     6.32,
     0.0
    ],
@@ -852,7 +852,7 @@
    "seen": "M 133 to 137",
    "basis": "measured +/- 0.05",
    "mount": [
-    0.45,
+    0.75,
     6.32,
     0
    ],
@@ -869,7 +869,7 @@
    "id": "dinette-chair-1",
    "asset": "kitchen-dinette-chair",
    "position": [
-    -0.2037,
+    0.0963,
     5.99,
     0.0
    ],
@@ -883,7 +883,7 @@
    "seen": "M 133 to 137",
    "basis": "number and look measured, pushed in",
    "mount": [
-    -0.15,
+    0.15,
     5.99,
     0
    ],
@@ -900,7 +900,7 @@
    "id": "dinette-chair-2",
    "asset": "kitchen-dinette-chair",
    "position": [
-    -0.2037,
+    0.0963,
     6.65,
     0.0
    ],
@@ -914,7 +914,7 @@
    "seen": "M 133 to 137",
    "basis": "number and look measured, pushed in",
    "mount": [
-    -0.15,
+    0.15,
     6.65,
     0
    ],
@@ -931,7 +931,7 @@
    "id": "dinette-chair-3",
    "asset": "kitchen-dinette-chair",
    "position": [
-    1.1037,
+    1.4037,
     5.99,
     0.0
    ],
@@ -945,7 +945,7 @@
    "seen": "M 133 to 137",
    "basis": "number and look measured, pushed in",
    "mount": [
-    1.05,
+    1.35,
     5.99,
     0
    ],
@@ -962,7 +962,7 @@
    "id": "dinette-chair-4",
    "asset": "kitchen-dinette-chair",
    "position": [
-    1.1037,
+    1.4037,
     6.65,
     0.0
    ],
@@ -976,7 +976,7 @@
    "seen": "M 133 to 137",
    "basis": "number and look measured, pushed in",
    "mount": [
-    1.05,
+    1.35,
     6.65,
     0
    ],
@@ -993,7 +993,7 @@
    "id": "dinette-chair-5",
    "asset": "kitchen-dinette-chair",
    "position": [
-    0.45,
+    0.75,
     5.3363,
     0.0
    ],
@@ -1007,7 +1007,7 @@
    "seen": "M 133 to 137",
    "basis": "number and look measured, pushed in",
    "mount": [
-    0.45,
+    0.75,
     5.39,
     0
    ],
@@ -1024,7 +1024,7 @@
    "id": "dinette-chair-6",
    "asset": "kitchen-dinette-chair",
    "position": [
-    0.45,
+    0.75,
     7.3037,
     0.0
    ],
@@ -1038,7 +1038,7 @@
    "seen": "M 133 to 137",
    "basis": "number and look measured, pushed in",
    "mount": [
-    0.45,
+    0.75,
     7.25,
     0
    ],
@@ -1055,7 +1055,7 @@
    "id": "dinette-bowl",
    "asset": "bowl-fruit-stoneware",
    "position": [
-    0.45,
+    0.75,
     6.32,
     0.7654
    ],
@@ -1069,7 +1069,7 @@
    "seen": "staging",
    "basis": "place chosen",
    "mount": [
-    0.45,
+    0.75,
     6.32,
     0.765
    ],
