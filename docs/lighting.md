@@ -73,6 +73,9 @@ Learned in phase 0, so the house avoids it:
 
 - Split any piece that runs from outdoors to indoors, such as a door frame, where the two meet.
   Outdoors is a hundred times brighter and bleeds through the light map.
+- The solid house is hollow, and its foundation ends at the lawn. `lid()` in `pipeline/bl/whole.py` puts a black tray around the basement, or light from under the lawn comes up inside the
+  walls and glows along the edges of dark rooms. The browser never gets it.
+- `seal()` in `pipeline/bl/house.py` gives every edge of a wall the points of its neighbors. Without it the sky shines through the corners as a dotted line.
 - Give exterior doors black weatherstripping. Without it, light shows in the gap.
 - Give beveled boxes `harden()` normals (`box()` does). Plain smooth shading bends light across flat
   faces, and doors look curved.
