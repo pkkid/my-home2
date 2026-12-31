@@ -78,6 +78,8 @@ Learned in phase 0, so the house avoids it:
 - The solid house is hollow, and its foundation ends at the lawn. `lid()` in `pipeline/bl/whole.py` puts a black tray around the basement, or light from under the lawn comes up inside the
   walls and glows along the edges of dark rooms. The browser never gets it.
 - `seal()` in `pipeline/bl/house.py` gives every edge of a wall the points of its neighbors. Without it the sky shines through the corners as a dotted line.
+- Built-in pieces (tubs, counters, trim over tile) end 3 to 4 mm before the wall, never on it or in it. Where they touch, the wall catches light from a bright room behind it, a glowing line
+  along the edge (hall bath, 2026-12-31).
 - Give exterior doors black weatherstripping. Without it, light shows in the gap.
 - Give beveled boxes `harden()` normals (`box()` does). Plain smooth shading bends light across flat
   faces, and doors look curved.

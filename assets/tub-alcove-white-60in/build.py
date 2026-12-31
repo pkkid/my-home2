@@ -2,7 +2,7 @@
 from bl.common import *
 from bathkit import *
 
-W, D, H = 1.48, 0.735, 0.35; E = "porcelain-white"; FRONT = -D / 2
+W, D, H = 1.473, 0.735, 0.35; E = "porcelain-white"; FRONT = -D / 2      # 3.5 mm clear of the walls at both ends: what touches them catches light from the next room
 
 
 def build():
