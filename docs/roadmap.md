@@ -1,13 +1,12 @@
 # House Two roadmap
 
-The first complete version stood on 2026-12-31: all rooms, the yard, and the light. The owner has not walked through it yet. Nothing is online or pushed.
+The first complete version stood on 2026-12-31: all rooms, the yard, and the light. It went online at house2.pkarma.com the same day. The owner will come back with changes. Nothing is pushed.
 
 ## Open
 
 - [ ] The owner looks at the house and says what is wrong.
 - [ ] Better sources for the pictures that are stand-ins, see `wall-art.md`.
 - [ ] Speed: the front view is far over the budget, see `speed.md`. Try a mid-range computer and a phone.
-- [ ] Put it online at the owner's address for it, once they say so. Then the questions in section 15 of `AGENTS.md`.
 - [ ] Water in the waterfall at the pool.
 
 ## Later, when the owner asks
