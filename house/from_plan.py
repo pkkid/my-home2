@@ -42,10 +42,10 @@ room("half-bath", "main", "Half bath", box(44.14, 22.36, 47.32, 28.83))
 room("garage", "garage", "Garage", box(39.68, .35, 60.98, 21.98), 2.887)
 
 # ---------------------------------------------------------------- upper floor
-room("hall", "upper", "Hall", P((24.0, 18.2), (27.48, 18.2), (27.48, 18.52), (34.81, 18.52), (34.81, 21.64), (28.1, 21.64), (26.14, 23.9), (26.14, 24.48), (23.5, 24.48), (23.5, 21.98), (24.0, 21.98)))
+room("hall", "upper", "Hall", P((24.0, 18.2), (27.48, 18.2), (27.48, 18.52), (34.81, 18.52), (34.81, 21.64), (28.1, 21.64), (26.14, 23.9), (26.14, 24.48), (22.65, 24.48), (22.65, 21.98), (24.0, 21.98)))      # the hall reaches past the top of the stairs, as far as the short railing (video-upstairs 11 to 12, 224)
 room("bedroom-2", "upper", "Bedroom", box(16.02, 24.86, 26.14, 35.65))
 room("closet-bedroom-2", "upper", "Closet", box(16.02, 22.36, 20.4, 24.48))
-room("closet-linen", "upper", "Linen", box(20.78, 22.36, 23.12, 24.48))
+room("closet-linen", "upper", "Linen", box(20.78, 22.36, 22.27, 24.48))
 room("hall-bath", "upper", "Hall bath", P((26.52, 24.05), (28.27, 22.02), (34.81, 22.02), (34.81, 27.9), (26.52, 27.9)))
 room("primary-bath", "upper", "Primary bath", P((26.52, 28.28), (31.82, 28.28), (31.82, 30.68), (34.81, 30.68), (34.81, 35.65), (26.52, 35.65)))
 room("closet-bath", "upper", "Linen", box(32.2, 28.28, 34.81, 30.3))
@@ -128,7 +128,7 @@ for u, n in ((30.67, "right"), (36.33, "left")): window(f"bedroom-3-window-{n}",
 window("bedroom-2-window", "upper", "bedroom-2", "back", (21.17, bk), ft(3, 4), ft(4, 6)); window("primary-bath-window", "upper", "primary-bath", "back", (28.3, bk), ft(2), ft(3))
 window("primary-window", "upper", "primary-bedroom", "back", (41.33, bk), ft(5, 5), ft(5, 2), units=2)
 door("bedroom-2-door", "upper", "bedroom-2", "hall", "front", (24.8, 24.67), ft(2, 6), "lo", "+", depth=.116); open_wall("closet-bedroom-2-opening", "closet-bedroom-2", "bedroom-2", "back", (18.2, 24.67), ft(4), 2.04, "upper", .116)
-door("closet-linen-door", "upper", "closet-linen", "hall", lt, (23.31, 23.35), ft(1, 8), "hi", "-", depth=.116)
+door("closet-linen-door", "upper", "closet-linen", "hall", lt, (22.46, 23.35), ft(1, 8), "hi", "-", depth=.116)
 door("hall-bath-door", "upper", "hall-bath", "hall", "front", (31.0, 21.83), ft(2, 2), "lo", "+", depth=.116); openings[-1]["swing"][0]["to"] = 78      # stops before the shower curtain
 door("bedroom-3-door", "upper", "bedroom-3", "hall", "back", (29.35, 18.33), ft(2, 6), "hi", "-", depth=.116)
 door("primary-door", "upper", "primary-bedroom", "hall", rt, (35, 20.1), ft(2, 6), "lo", "-", depth=.116)
@@ -166,7 +166,7 @@ railings = [dict(id="rail-flight-1-right", level="main", path=line((15.78, 14.3)
             dict(id="rail-flight-1-left", level="main", path=line((19.4, 14.3), (19.4, 18.2)), foot=[round(up * .5, 3), round(up * 6 + .02, 3)], hand=[round(up + .86, 3), round(up * 6 + .9, 3)], look="Foyer side"),
             dict(id="rail-flight-2", level="main", path=line((19.4, 18.3), (24.0, 18.3)), foot=[round(up * 6.5, 3), round(up * 13, 3)], hand=[round(up * 7 + .86, 3), round(Z["upper"] + .92, 3)], look="Foyer side of the upper flight"),
             dict(id="rail-hall", level="upper", path=line((24.0, 18.3), (27.48, 18.3)), foot=[round(Z["upper"] + .02, 3)] * 2, hand=[round(Z["upper"] + .92, 3)] * 2, look="Upper hall, over the foyer"),
-            dict(id="rail-hall-stairs", level="upper", path=line((24.0, 21.0), (24.0, 21.98)), foot=[round(Z["upper"] + .02, 3)] * 2, hand=[round(Z["upper"] + .92, 3)] * 2, look="A short piece against the wall at the top of the stairs", skip=True),
+            dict(id="rail-hall-stairs", level="upper", path=line((24.0, 22.08), (22.65, 22.08)), foot=[round(Z["upper"] + .02, 3)] * 2, hand=[round(Z["upper"] + .92, 3)] * 2, look="A short piece along the side of the last steps, from a newel at the top riser to the end of the wall", skip=True),
             dict(id="rail-well", level="main", path=line((19.6, 18.1), (24.1, 18.1)), foot=[.02] * 2, hand=[.92] * 2, look="Foyer floor, along the opening of the basement stairs")]
 
 # ---------------------------------------------------------------- outside

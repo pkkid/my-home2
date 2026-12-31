@@ -92,7 +92,7 @@ def along(name, profile, path, side, mat, grain=0.0, **kw):
 HALF = [(0.0, 0.0), (0.019, 0.0), (0.021, 0.004), (0.021, 0.014), (0.026, 0.020), (0.0305, 0.030), (0.031, 0.040), (0.0275, 0.050), (0.019, 0.0575), (0.009, 0.0605), (0.0, 0.061)]
 GRIP = HALF + [(-u, v) for u, v in HALF[-2:0:-1]]; H = 0.061                      # a common handrail: narrow foot, rounded grip. The path is its underside
 CAPS = [(-0.041, 0.0), (0.041, 0.0), (0.041, 0.006), (0.038, 0.012), (0.036, 0.018), (0.033, 0.022), (-0.033, 0.022), (-0.036, 0.018), (-0.038, 0.012), (-0.041, 0.006)]      # the molded board the balusters stand on
-GROW = 0.0855
+GROW = 0.0855; SIDE, END = 3.607, -0.300                                      # the short railing beside the last steps: its middle, and the wall it ends at
 
 
 def rail(path, side, mat=RAIL, grain=0.0): return along("rail", GRIP, path, side, mat, grain, role="dynamic")
@@ -145,7 +145,7 @@ def railings():
     out += [newel(XL, Y2, land - 0.022, r2(XL) + 0.034), rail([(XL - 0.036, Y2, r2(XL - 0.036)), (-0.672, Y2, r2(-0.672))], (0, 1, 0), grain=0.23)] + [baluster(x, Y2, cap2(x), r2(x) + 0.006) for x in between(XL - 0.04, -0.67)]
     # Upstairs, over the foyer, and the short piece at the top of the stairs
     out += [newel(-0.711, YH, hallcap - 0.03, hall + 0.032), rail([(-0.750, YH, hall), (-1.753, YH, hall)], (0, 1, 0), grain=0.71), rosette(-1.772, YH, hall + 0.030, (1, 0, 0))] + [baluster(x, YH, hallcap, hall + 0.006) for x in between(-0.753, -1.772)]
-    out += [newel(-0.711, 3.277, hallcap - 0.03, hall + 0.032), rail([(-0.711, 3.316, hall), (-0.711, 3.556, hall)], (1, 0, 0), grain=0.83), rosette(-0.711, 3.575, hall + 0.030, (0, -1, 0))] + [baluster(-0.711, y, hallcap, hall + 0.006) for y in between(3.32, 3.575, 0.075)]
+    out += [newel(-0.711, SIDE, hallcap - 0.03, hall + 0.032), rail([(-0.672, SIDE, hall), (END + 0.002, SIDE, hall)], (0, 1, 0), grain=0.83)] + [baluster(x, SIDE, hallcap, hall + 0.006) for x in between(-0.672, END, 0.095)]
     # Foyer floor, along the opening of the basement stairs
     well = 0.862; out += [rail([(-0.672, 2.402, well), (0.630, 2.402, well)], (0, 1, 0), grain=0.37), rosette(0.649, 2.402, well + 0.030, (-1, 0, 0))] + [baluster(x, 2.402, 0.058, well + 0.006) for x in between(-0.675, 0.649)]
     # Oak rails on the walls of the basement stairs, on nickel brackets
@@ -172,10 +172,10 @@ def trim():
     board("stair-fascia", face, 1, y, -w); board("stair-fascia-lip", [(a, n(a) + 0.010), (a, n(a) + 0.034), (b, n(b) + 0.034), (-1.772, TOP + 0.014), (-1.772, TOP - 0.008), (b, n(b) + 0.010)], 1, y - w, -0.008, bevel=0.0025)
     board("stair-curb", [(a, n(a) - 0.12), (a, n(a) + 0.045), (b, n(b) + 0.045), (b, n(b) - 0.12)], 1, y + 0.046, -0.046, bevel=0.001)      # what the treads end at
     along("stair-cap-2", CAPS, [(0.640, 2.446, n(0.640) + 0.045), (b + 0.01, 2.446, n(b + 0.01) + 0.045)], (0, 1, 0), TRIM, role="shell", **A)
-    bars("hall-curb", [((-1.772, 2.423, TOP), (-0.672, 2.487, TOP + 0.025)), ((-0.748, 3.236, TOP - 0.21), (-0.664, 3.575, TOP + 0.025))], TRIM, bevel=0.003, **A)
-    along("hall-cap", CAPS, [(-1.772, 2.454, TOP + 0.023), (-0.668, 2.454, TOP + 0.023)], (0, 1, 0), TRIM, role="shell", **A); along("hall-cap-2", CAPS, [(-0.711, 3.232, TOP + 0.023), (-0.711, 3.575, TOP + 0.023)], (1, 0, 0), TRIM, role="shell", **A)
+    bars("hall-curb", [((-1.772, 2.423, TOP), (-0.672, 2.487, TOP + 0.025)), ((-0.748, 3.575, TOP - 0.004), (END, 3.639, TOP + 0.025))], TRIM, bevel=0.003, **A)
+    along("hall-cap", CAPS, [(-1.772, 2.454, TOP + 0.023), (-0.668, 2.454, TOP + 0.023)], (0, 1, 0), TRIM, role="shell", **A); along("hall-cap-2", CAPS, [(-0.755, SIDE, TOP + 0.023), (END, SIDE, TOP + 0.023)], (0, 1, 0), TRIM, role="shell", **A)
     # Skirts on the walls: upper flight, then both flights to the basement
-    board("skirt-up", [(0.700, 1.254), (0.700, n(0.700) + 0.055), (-0.711, n(-0.711) + 0.055), (-0.711, n(-0.711) - 0.25), (0.55, 1.254)], 1, 3.575, -w)
+    board("skirt-up", [(0.700, 1.254), (0.700, n(0.700) + 0.055), (END, n(END) + 0.055), (END, TOP + 0.024), (-0.711, TOP + 0.024), (-0.711, n(-0.711) - 0.25), (0.55, 1.254)], 1, 3.575, -w)      # past the end of the wall it covers the edge of the hall floor
     zl = LOW + 6 * DOWN["rise"]; m = lambda x: zl + DOWN["rise"] + (0.600 - x) * S2; k = lambda y: LOW + DOWN["rise"] + (y - 1.280) * S2
     for at, out, x in ((3.575, -1, -0.772), (2.423, 1, -0.690)): board("skirt-down", [(0.640, zl), (0.640, m(0.640) + 0.055), (x, m(x) + 0.055), (x, m(x) - 0.25), (0.50, zl)], 1, at, out * w)
     for at, out in ((1.829, -1), (0.600, 1)): board("skirt-low", [(1.280, LOW), (1.280, LOW + 0.13), (1.31, k(1.31) + 0.060), (2.423, k(2.423) + 0.060), (2.423, k(2.423) - 0.26), (1.40, LOW)], 0, at, out * w)
@@ -199,5 +199,5 @@ def shell(C):
     wood("landing-risers", [((0.699, 2.404, zu - r), (1.779, 2.414, zu - 0.023)), ((0.600, 2.413, zl - q), (1.829, 2.423, zl - 0.023)), ((-0.711, 2.468, TOP - r), (-0.701, 3.575, TOP - 0.023)), ((-0.772, 2.423, -q), (-0.762, 3.575, -0.023))], 0.001, seed=30)
     trim(); railings()
     baseboards("foyer", "hall", 0.13, gaps=[(0.640, 1.271, 1.840, 1.271), (0.661, 1.2, 0.661, 2.45), (-0.80, 2.423, 0.70, 2.423), (-0.772, 2.40, -0.772, 3.60), (-0.86, 0.03, 0.86, 0.03)])
-    edge = ROOMS["hall"]["floor"]; baseboards("hall", "hall", 0.13, gaps=[(-1.80, 2.423, -0.70, 2.423), (-0.711, 2.42, -0.711, 3.60)])
+    edge = ROOMS["hall"]["floor"]; baseboards("hall", "hall", 0.13, gaps=[(-1.80, 2.423, -0.70, 2.423), (-0.711, 2.42, -0.711, 3.60), (-0.75, 3.575, END, 3.575)])
     return HALL

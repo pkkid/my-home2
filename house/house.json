@@ -717,11 +717,11 @@
      3.575
     ],
     [
-     -0.559,
+     -0.3,
      3.575
     ],
     [
-     -0.559,
+     -0.3,
      4.337
     ],
     [
@@ -814,11 +814,11 @@
      4.337
     ],
     [
-     -0.443,
+     -0.184,
      4.337
     ],
     [
-     -0.443,
+     -0.184,
      3.691
     ],
     [
@@ -2203,7 +2203,7 @@
    ],
    "wall": "left",
    "center": [
-    -0.501,
+    -0.242,
     3.993
    ],
    "width": 0.508,
@@ -2214,7 +2214,7 @@
    "swing": [
     {
      "hinge": [
-      -0.559,
+      -0.3,
       4.247
      ],
      "width": 0.508,
@@ -3345,11 +3345,11 @@
    "path": [
     [
      -0.711,
-     3.277
+     3.606
     ],
     [
-     -0.711,
-     3.575
+     -0.3,
+     3.606
     ]
    ],
    "foot": [
@@ -3360,7 +3360,7 @@
     3.638,
     3.638
    ],
-   "look": "A short piece against the wall at the top of the stairs",
+   "look": "A short piece along the side of the last steps, from a newel at the top riser to the end of the wall",
    "skip": true
   },
   {
