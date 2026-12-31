@@ -397,7 +397,7 @@ class Chunk:
     def watch(self):
         for p in self.items:
             s = p.objects.get("screen")
-            if not (p.asset.startswith("tv-") and s and "remote" not in p.asset): continue
+            if not (re.search(r"(^|-)tv(-|$)", p.asset) and s and "remote" not in p.asset): continue
             w, h = p.spec["size"][0], p.spec["size"][2]; self.lamps[p.id] = dict(room=p.room, lumens=1650 * w * h / 1.754, color="#ffffff", tv=True, touch=[o.name for o in p.objects.values()]); s["lamp"] = p.id
             remotes = [o for q in self.items if q.room == p.room and re.search("remote.*tv|tv.*remote", q.asset + q.id) for o in q.objects.values()]
             self.tvs.append(dict(room=p.room, screen=s.name, lamp=p.id, center=p.point([0, 0, h / 2]), way=p.way([0, -1, 0]), remote=[o.name for o in remotes]))
@@ -509,7 +509,7 @@ def main(id, check=False):
         if "/" not in o.name and not o.name.startswith(id + ":"): old = o.name; o.name = f"{id}:{old}"; rename(C, old, o.name)
     for o in bpy.data.objects:
         if o.type == "MESH" and o.get("role") not in ("plant", "blocker", "glass") and o.data.polygons and (n := outward(o)): print(f"  turned {n} shapes of {o.name} that were built inside out")
-    check_uv(); movers = [dict(object=p.objects[m["object"]].name, item=p.id, type=m["type"], axis=m["axis"], travel=m["travel"], start=m.get("default", 0)) for p in C.items for m in p.spec.get("moving", []) if m["object"] in p.objects]
+    seal([o for o in bpy.data.objects if o.get("flat")]); check_uv(); movers = [dict(object=p.objects[m["object"]].name, item=p.id, type=m["type"], axis=m["axis"], travel=m["travel"], start=m.get("default", 0)) for p in C.items for m in p.spec.get("moving", []) if m["object"] in p.objects]
     spin = {m["object"] for m in movers if m["type"] == "spin" and m["object"].endswith("/spin")}
     for o in bpy.data.objects:
         if o.name in spin: o["unbaked"] = True                  # spinning blades must not leave a baked shadow

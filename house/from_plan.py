@@ -129,7 +129,7 @@ window("bedroom-2-window", "upper", "bedroom-2", "back", (21.17, bk), ft(3, 4), 
 window("primary-window", "upper", "primary-bedroom", "back", (41.33, bk), ft(5, 5), ft(5, 2), units=2)
 door("bedroom-2-door", "upper", "bedroom-2", "hall", "front", (24.8, 24.67), ft(2, 6), "lo", "+", depth=.116); open_wall("closet-bedroom-2-opening", "closet-bedroom-2", "bedroom-2", "back", (18.2, 24.67), ft(4), 2.04, "upper", .116)
 door("closet-linen-door", "upper", "closet-linen", "hall", lt, (23.31, 23.35), ft(1, 8), "hi", "-", depth=.116)
-door("hall-bath-door", "upper", "hall-bath", "hall", "front", (31.0, 21.83), ft(2, 2), "lo", "+", depth=.116)
+door("hall-bath-door", "upper", "hall-bath", "hall", "front", (31.0, 21.83), ft(2, 2), "lo", "+", depth=.116); openings[-1]["swing"][0]["to"] = 78      # stops before the shower curtain
 door("bedroom-3-door", "upper", "bedroom-3", "hall", "back", (29.35, 18.33), ft(2, 6), "hi", "-", depth=.116)
 door("primary-door", "upper", "primary-bedroom", "hall", rt, (35, 20.1), ft(2, 6), "lo", "-", depth=.116)
 door("primary-bath-door", "upper", "primary-bath", "primary-bedroom", lt, (35, 32.2), ft(2, 4), "lo", "+", depth=.116)

@@ -323,6 +323,26 @@
    ]
   },
   {
+   "id": "bedroom-3-tv-remote",
+   "asset": "tv-remote-black",
+   "position": [
+    -2.27,
+    0.56,
+    3.578
+   ],
+   "rotation": 255,
+   "size": [
+    0.045,
+    0.17,
+    0.02
+   ],
+   "look": "Black remote",
+   "seen": [],
+   "basis": "staging",
+   "solid": false,
+   "on": "bedroom-3-dresser"
+  },
+  {
    "id": "bedroom-3-dresser-plant",
    "asset": "plant-jade",
    "position": [

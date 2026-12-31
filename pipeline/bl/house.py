@@ -29,7 +29,34 @@ def mesh_of(name, tris, mat, weld=1e-4, **kw):
     bm = bmesh.new()
     for t in tris: bm.faces.new([bm.verts.new(p) for p in t.tolist()])
     bmesh.ops.remove_doubles(bm, verts=bm.verts[:], dist=weld); bmesh.ops.dissolve_degenerate(bm, edges=bm.edges[:], dist=1e-5)
-    me = bpy.data.meshes.new(name); bm.to_mesh(me); bm.free(); return add(name, me, mat, **kw)
+    me = bpy.data.meshes.new(name); bm.to_mesh(me); bm.free(); o = add(name, me, mat, **kw); o["flat"] = True; return o
+
+
+def seal(objs):
+    """Closes the hairline cracks between large faces. Where a point of one wall lies in the middle of an edge of its neighbor, the browser rounds the two differently and the sky shines
+    through in a dotted line. So every edge gets the points that lie on it, and points at the same place become exactly the same."""
+    from mathutils.kdtree import KDTree
+    objs = [o for o in objs if o.type == "MESH" and o.data.polygons]; near = 2e-4; count = 0
+    pts = np.concatenate([np.unique(_points.reshape(-1, 3), axis=0), *[np.array([o.matrix_world @ v.co for v in o.data.vertices], np.float32) for o in objs]])
+    tree = KDTree(len(pts)); [tree.insert(p, i) for i, p in enumerate(pts.tolist())]; tree.balance(); first = lambda p: Vector(pts[min(i for _, i, _ in tree.find_range(p, near))].tolist())
+    keep = sorted({min(i for _, i, _ in tree.find_range(p, near)) for p in pts.tolist()}); boxes = pts[keep]
+    for o in objs:
+        me = o.data; m = o.matrix_world; back = m.inverted(); bm = bmesh.new(); bm.from_mesh(me); hit = 0
+        for v in bm.verts: v.co = back @ first(m @ v.co)
+        for e in list(bm.edges):
+            a, b = m @ e.verts[0].co, m @ e.verts[1].co; A, d = np.array(a), np.array(b - a); L = float(np.linalg.norm(d))
+            if L < 0.002: continue
+            lo, hi = np.minimum(A, A + d) - near, np.maximum(A, A + d) + near; q = boxes[((boxes >= lo) & (boxes <= hi)).all(1)]
+            if not len(q): continue
+            t = (q - A) @ d / L; far = np.linalg.norm(q - A - np.outer(t / L, d), axis=1); on = (far < near) & (t > 5e-4) & (t < L - 5e-4); q, t = q[on], t[on]; start, edge, done = e.verts[0], e, 0.0
+            for i in np.argsort(t):
+                edge, v = bmesh.utils.edge_split(edge, start, (t[i] - done) / (L - done)); v.co = back @ Vector(q[i].tolist()); done = t[i]; hit += 1
+                edge = next(x for x in v.link_edges if x.other_vert(v) is not start); start = v
+        if hit:
+            bmesh.ops.triangulate(bm, faces=[f for f in bm.faces if len(f.verts) > 3], quad_method="BEAUTY", ngon_method="EAR_CLIP"); bm.to_mesh(me); me.update()
+        elif len(bm.verts): bm.to_mesh(me); me.update()
+        bm.free(); count += hit
+    print(f"  sealed {count} edges of {len(objs)} walls, floors, and ceilings")
 
 
 def hexes(text): return re.findall("#[0-9a-fA-F]{6}", str(text))

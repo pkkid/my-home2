@@ -136,6 +136,10 @@ def _tables(count):
     return freq, np.cumsum(freq, 1) - freq
 
 
+class TooFar(Exception):
+    """Two neighbors differ by more than the code for large numbers can say."""
+
+
 def _pad(b): return b + b"\0" * (-len(b) % 4)
 
 
@@ -152,6 +156,7 @@ def _plane(v, step, unit, zone=0.42):
             bh, bw = (h >> l + 1, w >> l + 1) if l < L else (h >> L, w >> L); y0, x0 = (bh if band & 2 else 0), (bw if band & 1 else 0)
             if l < L: _round(a, y0, x0, bh, bw, int(steps[l, band - 1]), zone)
             n, nl = _scan(a, y0, x0, bh, bw, 3 + l * CONTEXTS, WHERE, syms, tabs, n, large, nl)
+    if int(syms[:n].max(initial=0)) > 31: raise TooFar
     T = 3 + (L + 1) * CONTEXTS; freq, start = _tables(np.bincount(tabs[:n] * 32 + syms[:n], minlength=T * 32).reshape(T, 32)); code = _press(syms, tabs, n, freq, start)
     many = large[:nl]; ends = np.cumsum(many[:, 1]); bits = np.zeros(int(ends[-1]) if nl else 0, np.uint8)
     for k in range(int(many[:, 1].max()) if nl else 0): has = many[:, 1] > k; bits[(ends - many[:, 1])[has] + k] = many[has, 0] >> k & 1
@@ -201,7 +206,10 @@ def encode(rgb, used=None, step=STEP, floor=None, base=None, day=False):
     body = b""
     for i, (v, on, s, unit) in enumerate(pictures):
         if before: v = v - before["planes"][i]
-        body += _plane(np.round(_fill(v, on)), s, unit)
+        for most in (4000, 2000, 1400, 1000):                       # a few dots of glaring light next to black do not fit: then the brightest are held a little lower
+            try: body += _plane(np.round(_fill(np.clip(v, -most, most), on)), s, unit); break
+            except TooFar: print(f"  light map {w} x {h}: {int((np.abs(v[on]) > most / 2).sum())} of {int(on.sum())} texels stand out by more than {most / 2 / STEPS:.0f} doublings")
+        else: raise ValueError("this light does not fit into its file")
     return struct.pack("<6f2I", MAGIC, w, h, floor, STEPS, CHROMA, zlib.crc32(body) | 1, before["id"] if before else 0) + body
 
 

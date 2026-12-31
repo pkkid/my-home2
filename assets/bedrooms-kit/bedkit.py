@@ -189,7 +189,7 @@ def wall_tv(W=.735, H=.445):
     k, g, gl = "plastic-black-matte", "plastic-black-gloss", "screen-black-plain"; X = W / 2; y = -.135; z0 = .042; b, bb = .016, .030; p = []
     me = bpy.data.meshes.new("screen"); q = [(-X + b, y - .001, z0 + bb), (X - b, y - .001, z0 + bb), (X - b, y - .001, z0 + H - b), (-X + b, y - .001, z0 + H - b)]; me.from_pydata(q, [], [(0, 1, 2, 3)]); l = me.uv_layers.new(name="UVMap")
     for i, c in enumerate(((0, 0), (1, 0), (1, 1), (0, 1))): l.data[i].uv = c
-    add("screen", me, gl, role="shell")
+    add("screen", me, "screen-black-gloss", role="dynamic")
     for lo, hi in (((-X, y - .006, z0), (X, y + .02, z0 + bb)), ((-X, y - .006, z0 + H - b), (X, y + .02, z0 + H)), ((-X, y - .006, z0 + bb), (-X + b, y + .02, z0 + H - b)), ((X - b, y - .006, z0 + bb), (X, y + .02, z0 + H - b))): p.append(box("bezel", lo, hi, g, .003))
     p += [box("body", (-X + .004, y + .008, z0 + .004), (X - .004, y + .030, z0 + H - .004), k, .006), box("hump", (-.26, y + .028, z0 + .04), (.26, y + .062, z0 + .30), k, .012), box("neck", (-.055, y + .006, .008), (.055, y + .030, z0 + .06), g, .006), box("foot", (-.165, -.215, .0005), (.165, -.020, .012), g, .005)]
     p += [box("shelf", (-.255, -.225, -.012), (.255, -.004, 0), k, .003), box("plate", (-.05, -.010, -.20), (.05, 0, .02), STEEL, .002), box("arm", (-.018, -.17, -.030), (.018, -.008, -.012), STEEL, .002), box("box", (-.048, -.045, -.190), (.048, -.010, -.030), k, .006)]
@@ -413,7 +413,7 @@ def bulb_mirror():
 def small_tv(W=.56, H=.345):
     k, g = "plastic-black-matte", "plastic-black-gloss"; X, z0, b = W / 2, .050, .018; me = bpy.data.meshes.new("screen"); me.from_pydata([(-X + b, -.0055, z0 + b), (X - b, -.0055, z0 + b), (X - b, -.0055, z0 + H - b), (-X + b, -.0055, z0 + H - b)], [], [(0, 1, 2, 3)]); l = me.uv_layers.new(name="UVMap")
     for i, c in enumerate(((0, 0), (1, 0), (1, 1), (0, 1))): l.data[i].uv = c
-    add("screen", me, "screen-black-plain", role="shell"); p = [box("bezel", lo, hi, g, .003) for lo, hi in (((-X, -.010, z0), (X, .012, z0 + b)), ((-X, -.010, z0 + H - b), (X, .012, z0 + H)), ((-X, -.010, z0 + b), (-X + b, .012, z0 + H - b)), ((X - b, -.010, z0 + b), (X, .012, z0 + H - b)))]
+    add("screen", me, "screen-black-gloss", role="dynamic"); p = [box("bezel", lo, hi, g, .003) for lo, hi in (((-X, -.010, z0), (X, .012, z0 + b)), ((-X, -.010, z0 + H - b), (X, .012, z0 + H)), ((-X, -.010, z0 + b), (-X + b, .012, z0 + H - b)), ((X - b, -.010, z0 + b), (X, .012, z0 + H - b)))]
     p += [box("body", (-X + .004, .002, z0 + .004), (X - .004, .028, z0 + H - .004), k, .006), box("hump", (-.18, .026, z0 + .04), (.18, .052, z0 + .24), k, .010), box("neck", (-.045, .0, .010), (.045, .022, z0 + .05), g, .005), prism("foot", [(0, .135, .088), (.004, .137, .090), (.010, .134, .087), (.013, .120, .075)], g, .03, 5)]; fuse("tv", p)
 
 

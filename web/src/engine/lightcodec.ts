@@ -304,7 +304,7 @@ const work = () => {
 
 /** What an open outside door changes is stored as a difference from the light of the same room with that door closed: hall-day-early-front-doors.light belongs to hall-day-early.light. */
 const closed = (url: string) => {
-  const m = /^(.*?-day-[a-z]+)-[a-z-]+(\.light)$/.exec(url);
+  const m = /^(.*?-day-[a-z]+)-[a-z0-9-]+(\.light)$/.exec(url);
   return m && m[1] + m[2];
 };
 let pool: Worker[] = [];

@@ -3,7 +3,7 @@ from outkit import *
 from outwalls import OUT, S, SIDING, SOFFIT, TRIM, UP, facing
 from bl.house import HOUSE, faces, mesh_of, sweep
 
-DARK, METAL = "shingle-architectural-charcoal", "metal-aluminum-satin"
+DARK, METAL = "shingle-architectural-charcoal", "metal-bronze-dark"
 STEP, THICK, LIP = 0.143, 0.0075, 0.036
 
 
