@@ -3,6 +3,7 @@ from outkit import *
 from bl.house import HOUSE, OPENINGS, Z, faces, mesh_of
 
 SIDING, STONE, MORTAR, BLOCK, TRIM, BRICKS, SOFFIT = "outside-siding-tan", "outside-fieldstone", "outside-mortar-brown", "outside-block-cream", "vinyl-trim-white", "brick-red-mixed", "soffit-vinyl-vented"
+SLAB = "concrete-slab-gray"
 BROWN, TAUPE = "paint-43342d", "paint-6f5d50"                             # shutters, bay panels, ends of the columns, and lower keystones; upper keystones
 LAP = dict(pitch=0.102, bottom=-0.3, deep=0.014); BOARD = 0.026         # how far trim stands out of the measured wall
 LOW = -0.3                                                               # where the siding starts
@@ -194,6 +195,11 @@ def build(C):
     door = OPENINGS["garage-overhead"]; g0, g1 = door["center"][0] - door["width"] / 2, door["center"][0] + door["width"] / 2; G = Z["garage"] + door["top"]; w = 0.10
     stones(stone, mortar, wall("y", -3.158, -1), [(-12.123, g0 - w, -0.62, G + w), (g1 + w, -5.364, -0.62, G + w)], rnd)
     stones(stone, mortar, wall("y", -0.11, -1), [(-5.35, -5.035, -0.7, 2.42), (-2.19, -1.77, -0.7, 2.42), (-1.77, -0.915, -0.19, 2.45), (0.915, 1.862, -0.19, 2.45)], rnd); stones(stone, mortar, wall("y", -0.82, -1), [(1.862, 2.864, -0.75, 2.30)], rnd); stones(stone, mortar, wall("x", 1.862, -1), [(0.11, 0.82, -0.7, 2.45)], rnd)
+
+    # The front of the garage below the door and behind the stones, down into the ground. Without it one looks under the door and through the house. Lit live, so the baked walls keep their light
+    sill, ends = Sheet(), Sheet(); sill.block((g0 - w, -3.20, -1.0), (g1 + w, -3.13, Z["garage"] - 0.0015), chamfer=0.004, skip="zY", size=material_spec(SLAB)["size_m"]); sill.make("garage-slab-edge", SLAB, role="dynamic")
+    for x0, x1 in ((-12.119, -12.09), (-5.40, -5.348)): ends.block((x0, -3.174, -1.0), (x1, -3.136, LOW), skip="zY", size=(1.624, 0.812))
+    ends.make("foundation-corners", BLOCK, role="dynamic")
 
     # ------------------------------------------------ boards
     Fg, Fu, Fs, Fd = wall("y", -3.158, -1), wall("y", -0.872, -1), wall("y", -1.329, -1), wall("y", -0.719, -1)

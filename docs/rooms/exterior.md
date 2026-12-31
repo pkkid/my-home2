@@ -2,7 +2,7 @@
 
 Code: `rooms/outside/outwalls.py`, `outroof.py`, `outdeck.py`. Small parts: `house/layout/exterior.json`, `front.json`. Lamps: `house/lights/outside.json`. Video: outside 0 to 60, 78 to 80, 100 to 135.
 
-- **Walls.** Tan vinyl lap siding, 10 cm a course, tan corner posts, white casings, friezes, and rakes. Field stone in browns at both garage piers, the entry, and the coat closet. The painted cream block below starts 0.30 m under the main floor. The chimney hangs over it.
+- **Walls.** Tan vinyl lap siding, 10 cm a course, tan corner posts, white casings, friezes, and rakes. Field stone in browns at both garage piers, the entry, and the coat closet. The painted cream block below starts 0.30 m under the main floor. The chimney hangs over it. Under the garage door the edge of the concrete floor shows, about 8 cm above the driveway.
 - **Front.** White dining bay with dark brown panels above and below the windows, brown shutters at the study, keystones over the upper windows and the garage door, an arched white vent in the garage gable, a white panel around the dormer window.
 - **Porch.** Red brick with a rounded edge, four square white columns with brown ends, white beam, vented ceiling.
 - **Roof.** Charcoal shingles, 7 in 12 and steeper at the gables, with ridge caps. Valleys are cut, without metal. The small bay at the back has the same dark shingles. White gutters, tan downspouts, one white at the porch.
