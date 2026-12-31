@@ -5,8 +5,8 @@
    "id": "deck-table",
    "asset": "outside-table-mesh-black",
    "position": [
-    2.0,
-    10.05,
+    1.7,
+    9.7,
     -0.12
    ],
    "rotation": 0,
@@ -23,8 +23,8 @@
    "id": "deck-chair-1",
    "asset": "patio-chair-black-cast",
    "position": [
-    2.0,
-    9.25,
+    1.7,
+    8.9,
     -0.12
    ],
    "rotation": 180,
@@ -41,8 +41,8 @@
    "id": "deck-chair-2",
    "asset": "patio-chair-black-cast",
    "position": [
-    2.8,
-    10.05,
+    2.5,
+    9.7,
     -0.12
    ],
    "rotation": 270,
@@ -59,8 +59,8 @@
    "id": "deck-chair-3",
    "asset": "patio-chair-black-cast",
    "position": [
-    2.0,
-    10.850000000000001,
+    1.7,
+    10.5,
     -0.12
    ],
    "rotation": 0,
@@ -77,8 +77,8 @@
    "id": "deck-chair-4",
    "asset": "patio-chair-black-cast",
    "position": [
-    1.2,
-    10.05,
+    0.9,
+    9.7,
     -0.12
    ],
    "rotation": 90,
