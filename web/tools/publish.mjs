@@ -2,7 +2,7 @@
 //   node web/tools/publish.mjs                          builds and checks build/online, sends nothing
 //   node web/tools/publish.mjs house2.pkarma.com        the same, then publishes it there
 // Both work only with OWNER_SAID_PUBLISH=yes in the environment, and only the owner says that. The other house has an address and a worker of its own, which this never touches.
-// The private word list goes in through stdin for the privacy check: `<print the words> | node web/tools/publish.mjs`.
+// The privacy check compares everything with where the owner's videos were filmed. It needs no word list.
 import { execFileSync } from 'node:child_process';
 import {
   cpSync,
@@ -30,9 +30,6 @@ const site = join(ROOT, 'build/online');
 const pack = join(ROOT, 'build/pack');
 const run = (cmd, args, o = {}) => execFileSync(cmd, args, { cwd: ROOT, stdio: 'inherit', ...o });
 if (host && host !== HOST) throw new Error(`This house goes to ${HOST} and nowhere else.`);
-let words = '';
-if (!process.stdin.isTTY) for await (const part of process.stdin) words += part;
-if (!words.trim()) throw new Error('No private words came in, so the privacy check cannot run.');
 
 // Packing replaces files one by one. A copy made meanwhile would mix old and new light.
 const packing = () => {
@@ -87,7 +84,7 @@ const files = readdirSync(site, { recursive: true })
 const sizes = files.map(f => statSync(f).size);
 if (Math.max(...sizes) > 25 * 2 ** 20 || files.length > 20000)
   throw new Error('Cloudflare takes at most 25 MiB per file and 20,000 files.');
-run('python3', ['pipeline/privacy_check.py', site], { input: words, stdio: ['pipe', 'inherit', 'inherit'] });
+run('python3', ['pipeline/privacy_check.py', site]);
 console.log(
   `build/online: ${files.length} files, ${(sizes.reduce((a, b) => a + b) / 1e6).toFixed(0)} MB, biggest ${(Math.max(...sizes) / 2 ** 20).toFixed(1)} MiB`,
 );

@@ -50,6 +50,7 @@ A note is a request from the owner. Work on one at a time, oldest first. Command
 - If `done` says the note contains something private, give a neutral version with `--public "..."`. It replaces
   the note in the commit message. The original stays in `.devnotes/`, which is never committed.
 - Never open, copy, or send `.devnotes/` anywhere outside this computer.
+- In a worktree, `devnotes.mjs` works with the notes of the main folder.
 - Small edits to things that already exist do not need approval. Moving, adding, or removing a main piece of
   furniture does, unless the note itself asks for it.
 - How it works: `web/src/dev/notes.ts` (window and screenshot), `web/tools/devnotes-plugin.mjs` (saving, and the

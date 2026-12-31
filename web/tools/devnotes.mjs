@@ -11,19 +11,28 @@ import {
   closeSync,
   existsSync,
   mkdirSync,
+  mkdtempSync,
   openSync,
   readdirSync,
   readFileSync,
   renameSync,
+  rmSync,
   unlinkSync,
   writeFileSync,
 } from 'node:fs';
-import { homedir } from 'node:os';
-import { join, relative, resolve } from 'node:path';
+import { tmpdir } from 'node:os';
+import { dirname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-export const ROOT = resolve(fileURLToPath(import.meta.url), '../../..'),
-  DIR = process.env.DEVNOTES_DIR ?? join(ROOT, '.devnotes'); // the test uses its own folder
+export const ROOT = resolve(fileURLToPath(import.meta.url), '../../..');
+/** The main folder, also when this runs in a worktree. The notes are only there. */
+const MAIN = dirname(
+  execFileSync('git', ['rev-parse', '--path-format=absolute', '--git-common-dir'], {
+    cwd: ROOT,
+    encoding: 'utf8',
+  }).trim(),
+);
+export const DIR = process.env.DEVNOTES_DIR ?? join(MAIN, '.devnotes'); // the test uses its own folder
 const NAME = /^\d{4}-\d\d-\d\dT\d\d-\d\d-\d\d-\d{3}$/;
 const PNG = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
 const file = (name, end) => {
@@ -114,14 +123,6 @@ const finish = (name, more) => {
 };
 const committed = name => git('log', '--format=%h', `--grep=^Dev-Note: ${name}$`, '-1').trim();
 
-/** Words that must never be public. They live outside the project, and without them nothing is committed. */
-function secrets() {
-  const at = join(homedir(), '.claude/projects', ROOT.replace(/[^A-Za-z0-9]/g, '-'), 'memory/privacy-terms.py');
-  if (!existsSync(at))
-    throw new Error(`The private word list is missing (${at}). Nothing was committed. Ask the owner.`);
-  return execFileSync('python3', [at], { encoding: 'utf8' });
-}
-
 function done(name, { summary, public: open }, files) {
   const n = read(name);
   if (n.status !== 'working') throw new Error(`${name} is ${n.status}, not being worked on`);
@@ -137,22 +138,20 @@ function done(name, { summary, public: open }, files) {
       `These files already had unfinished changes from other work, so a commit would mix both: ${theirs.join(', ')}. Use "ask" and tell the owner.`,
     );
   if (same.length) throw new Error(`No changes in: ${same.join(', ')}`);
-  const terms = secrets();
-  const words = terms
-    .split('\n')
-    .map(t => t.trim().toLowerCase())
-    .filter(t => t.length > 3);
   const said = open ?? n.note;
   const first = said.split('\n')[0];
   const message = `Dev note: ${first.length > 60 ? first.slice(0, 59).trimEnd() + '...' : first}\n\nNote: ${said}\n\n${summary}\n\nDev-Note: ${name}\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n`;
-  if (words.some(w => message.toLowerCase().includes(w)))
-    throw new Error(
-      'The commit message contains something private. Give a neutral version of the note with --public "..." and check the summary.',
-    );
+  // The message is checked like a file: it becomes public with the commit
+  const box = mkdtempSync(join(tmpdir(), 'devnote-'));
   try {
-    execFileSync('python3', ['pipeline/privacy_check.py'], { cwd: ROOT, input: terms, encoding: 'utf8' });
+    writeFileSync(join(box, 'commit-message.txt'), message);
+    execFileSync('python3', ['pipeline/privacy_check.py', box], { cwd: ROOT, encoding: 'utf8' });
   } catch (e) {
-    throw new Error(`Privacy check failed, nothing was committed:\n${e.stdout}`);
+    throw new Error(
+      `Privacy check failed, nothing was committed. If it is the message, give a neutral version of the note with --public "..." and check the summary.\n${e.stdout}${e.stderr}`,
+    );
+  } finally {
+    rmSync(box, { recursive: true, force: true });
   }
   git('add', '--', ...paths);
   git('commit', '-q', '-m', message, '--', ...paths);
