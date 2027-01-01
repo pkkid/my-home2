@@ -206,11 +206,11 @@
    "id": "dining-coffee-table",
    "asset": "dining-coffee-table-glass",
    "position": [
-    -3.95,
-    1.8,
+    -3.718,
+    1.791,
     0
    ],
-   "rotation": 90,
+   "rotation": 0,
    "size": [
     1.2,
     0.74,
@@ -224,11 +224,11 @@
    "id": "dining-chess",
    "asset": "dining-chess-black-white",
    "position": [
-    -3.95,
-    1.47,
+    -4.047,
+    1.791,
     0.448
    ],
-   "rotation": 90,
+   "rotation": 0,
    "size": [
     0.42,
     0.42,
@@ -244,11 +244,11 @@
    "id": "dining-coffee-plant",
    "asset": "plant-low-bowl",
    "position": [
-    -3.97,
-    2.12,
+    -3.398,
+    1.811,
     0.448
    ],
-   "rotation": 20,
+   "rotation": -70,
    "size": [
     0.3,
     0.25,

@@ -12,7 +12,7 @@ Wide opening to the foyer on the right wall, a three-sided bay toward the street
 | Left wall | Dark cherry sideboard shaped like a mantel, two black iron candle sconces (candles, not lamps) |
 | Back wall | Cream leather sofa, silver framed mirror, small round table in the corner behind the sofa arm, return grille high on the right |
 | Right wall, back | Honey cherry display cabinet with leaded side windows and stemware. On top a carved clock (keeps time) and a green mosaic bowl with pine cones |
-| Middle | Black coffee table with a glass top, chess set in black and white on the front end |
+| Middle | Black coffee table with a glass top, long side along the sofa (owner, in the video it stands across). Chess set in black and white on the left end, low plant on the right |
 | Front right corner | Antique floor globe, sign "Friends FAITH Family" on the wall |
 | Ceiling | Nickel chandelier, five arms, white glass bells |
 
